@@ -118,6 +118,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::CharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -220,6 +222,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -322,6 +326,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -472,6 +478,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -586,6 +594,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                             "{}"
                                                                                         ),
                                                                                     ],
+                                                                                    CharGeometry =
+                                                                                        Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                                     Chars =
                                                                                     [
                                                                                         new()
@@ -701,6 +711,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -816,6 +828,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                 "{}"
                                                                                             ),
                                                                                         ],
+                                                                                        CharGeometry =
+                                                                                            Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                                         Chars =
                                                                                         [
                                                                                             new()
@@ -950,6 +964,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -1053,6 +1069,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -1415,6 +1433,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::CharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -1516,6 +1536,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -1617,6 +1639,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -1767,6 +1791,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -1876,6 +1902,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -1985,6 +2013,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -2099,6 +2129,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                             "{}"
                                                                                         ),
                                                                                     ],
+                                                                                    CharGeometry =
+                                                                                        Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                                     Chars =
                                                                                     [
                                                                                         new()
@@ -2232,6 +2264,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -2334,6 +2368,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -2736,6 +2772,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::CharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -2838,6 +2876,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -2940,6 +2980,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -3090,6 +3132,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -3204,6 +3248,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                             "{}"
                                                                                         ),
                                                                                     ],
+                                                                                    CharGeometry =
+                                                                                        Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                                     Chars =
                                                                                     [
                                                                                         new()
@@ -3319,6 +3365,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -3434,6 +3482,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                 "{}"
                                                                                             ),
                                                                                         ],
+                                                                                        CharGeometry =
+                                                                                            Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                                         Chars =
                                                                                         [
                                                                                             new()
@@ -3568,6 +3618,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -3671,6 +3723,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -4048,6 +4102,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::CharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -4150,6 +4206,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -4252,6 +4310,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -4402,6 +4462,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -4516,6 +4578,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                             "{}"
                                                                                         ),
                                                                                     ],
+                                                                                    CharGeometry =
+                                                                                        Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                                     Chars =
                                                                                     [
                                                                                         new()
@@ -4631,6 +4695,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -4746,6 +4812,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                 "{}"
                                                                                             ),
                                                                                         ],
+                                                                                        CharGeometry =
+                                                                                            Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                                         Chars =
                                                                                         [
                                                                                             new()
@@ -4880,6 +4948,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -4983,6 +5053,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -5352,6 +5424,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::CharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -5453,6 +5527,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -5554,6 +5630,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -5704,6 +5782,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -5813,6 +5893,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -5922,6 +6004,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -6036,6 +6120,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                             "{}"
                                                                                         ),
                                                                                     ],
+                                                                                    CharGeometry =
+                                                                                        Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                                     Chars =
                                                                                     [
                                                                                         new()
@@ -6169,6 +6255,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -6271,6 +6359,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -6673,6 +6763,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::CharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -6775,6 +6867,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -6877,6 +6971,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -7027,6 +7123,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -7141,6 +7239,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                             "{}"
                                                                                         ),
                                                                                     ],
+                                                                                    CharGeometry =
+                                                                                        Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                                     Chars =
                                                                                     [
                                                                                         new()
@@ -7256,6 +7356,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -7371,6 +7473,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                 "{}"
                                                                                             ),
                                                                                         ],
+                                                                                        CharGeometry =
+                                                                                            Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                                         Chars =
                                                                                         [
                                                                                             new()
@@ -7505,6 +7609,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -7608,6 +7714,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -8153,6 +8261,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::CharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -8255,6 +8365,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -8357,6 +8469,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -8507,6 +8621,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -8621,6 +8737,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                             "{}"
                                                                                         ),
                                                                                     ],
+                                                                                    CharGeometry =
+                                                                                        Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                                     Chars =
                                                                                     [
                                                                                         new()
@@ -8736,6 +8854,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -8851,6 +8971,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                 "{}"
                                                                                             ),
                                                                                         ],
+                                                                                        CharGeometry =
+                                                                                            Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                                         Chars =
                                                                                         [
                                                                                             new()
@@ -8985,6 +9107,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -9088,6 +9212,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -9900,6 +10026,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::CharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -10001,6 +10129,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -10102,6 +10232,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -10252,6 +10384,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -10361,6 +10495,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -10470,6 +10606,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -10584,6 +10722,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                             "{}"
                                                                                         ),
                                                                                     ],
+                                                                                    CharGeometry =
+                                                                                        Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                                     Chars =
                                                                                     [
                                                                                         new()
@@ -10717,6 +10857,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -10819,6 +10961,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -10985,6 +11129,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            Parsing::CharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -11082,6 +11228,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -11179,6 +11327,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -11329,6 +11479,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -11434,6 +11586,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -11542,6 +11696,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -11648,6 +11804,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -11771,6 +11929,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -11873,6 +12033,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -12054,6 +12216,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::CharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -12155,6 +12319,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -12256,6 +12422,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -12406,6 +12574,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -12515,6 +12685,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -12624,6 +12796,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -12738,6 +12912,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                             "{}"
                                                                                         ),
                                                                                     ],
+                                                                                    CharGeometry =
+                                                                                        Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                                     Chars =
                                                                                     [
                                                                                         new()
@@ -12871,6 +13047,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -12973,6 +13151,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -13157,6 +13337,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::CharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -13258,6 +13440,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -13359,6 +13543,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -13509,6 +13695,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -13618,6 +13806,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -13727,6 +13917,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -13841,6 +14033,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                             "{}"
                                                                                         ),
                                                                                     ],
+                                                                                    CharGeometry =
+                                                                                        Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                                     Chars =
                                                                                     [
                                                                                         new()
@@ -13974,6 +14168,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -14076,6 +14272,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -14249,6 +14447,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            Parsing::CharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -14346,6 +14546,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -14443,6 +14645,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -14593,6 +14797,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -14698,6 +14904,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -14806,6 +15014,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -14912,6 +15122,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -15035,6 +15247,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -15137,6 +15351,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -15318,6 +15534,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::CharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -15419,6 +15637,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -15520,6 +15740,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -15670,6 +15892,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -15779,6 +16003,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -15888,6 +16114,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -16002,6 +16230,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                             "{}"
                                                                                         ),
                                                                                     ],
+                                                                                    CharGeometry =
+                                                                                        Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                                     Chars =
                                                                                     [
                                                                                         new()
@@ -16135,6 +16365,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -16237,6 +16469,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -16415,6 +16649,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::CharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -16516,6 +16752,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -16617,6 +16855,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -16767,6 +17007,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -16876,6 +17118,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -16985,6 +17229,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -17099,6 +17345,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                             "{}"
                                                                                         ),
                                                                                     ],
+                                                                                    CharGeometry =
+                                                                                        Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                                     Chars =
                                                                                     [
                                                                                         new()
@@ -17232,6 +17480,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -17334,6 +17584,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -17509,6 +17761,8 @@ public class PageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::CharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -17605,6 +17859,8 @@ public class PageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -17701,6 +17957,8 @@ public class PageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -17849,6 +18107,8 @@ public class PageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -17954,6 +18214,8 @@ public class PageTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -18057,6 +18319,8 @@ public class PageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -18163,6 +18427,8 @@ public class PageTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -18284,6 +18550,8 @@ public class PageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -18385,6 +18653,8 @@ public class PageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -18559,6 +18829,8 @@ public class PageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::CharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -18655,6 +18927,8 @@ public class PageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -18751,6 +19025,8 @@ public class PageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -18899,6 +19175,8 @@ public class PageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -19004,6 +19282,8 @@ public class PageTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -19107,6 +19387,8 @@ public class PageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -19213,6 +19495,8 @@ public class PageTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -19334,6 +19618,8 @@ public class PageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -19435,6 +19721,8 @@ public class PageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -19624,6 +19912,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::CharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -19720,6 +20010,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -19816,6 +20108,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -19964,6 +20258,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -20069,6 +20365,8 @@ public class FormsResultPageTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -20172,6 +20470,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -20278,6 +20578,8 @@ public class FormsResultPageTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -20399,6 +20701,8 @@ public class FormsResultPageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -20500,6 +20804,8 @@ public class FormsResultPageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -20656,6 +20962,7 @@ public class FormsResultPageTest : TestBase
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 ],
+                                                CharGeometry = Parsing::CharGeometry.GlyphAdvances,
                                                 Chars =
                                                 [
                                                     new()
@@ -20748,6 +21055,8 @@ public class FormsResultPageTest : TestBase
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 ],
+                                                CharGeometry =
+                                                    Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                 Chars =
                                                 [
                                                     new()
@@ -20840,6 +21149,8 @@ public class FormsResultPageTest : TestBase
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 ],
+                                                CharGeometry =
+                                                    Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                 Chars =
                                                 [
                                                     new()
@@ -20988,6 +21299,8 @@ public class FormsResultPageTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -21092,6 +21405,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -21195,6 +21510,8 @@ public class FormsResultPageTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -21301,6 +21618,8 @@ public class FormsResultPageTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -21414,6 +21733,8 @@ public class FormsResultPageTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -21511,6 +21832,8 @@ public class FormsResultPageTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -21693,6 +22016,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::CharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -21789,6 +22114,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -21885,6 +22212,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -22033,6 +22362,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -22138,6 +22469,8 @@ public class FormsResultPageTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -22241,6 +22574,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -22347,6 +22682,8 @@ public class FormsResultPageTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -22468,6 +22805,8 @@ public class FormsResultPageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -22569,6 +22908,8 @@ public class FormsResultPageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -22743,6 +23084,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::CharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -22839,6 +23182,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -22935,6 +23280,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -23083,6 +23430,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -23188,6 +23537,8 @@ public class FormsResultPageTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -23291,6 +23642,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -23397,6 +23750,8 @@ public class FormsResultPageTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -23518,6 +23873,8 @@ public class FormsResultPageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -23619,6 +23976,8 @@ public class FormsResultPageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -23782,6 +24141,7 @@ public class FormsResultPageTest : TestBase
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 ],
+                                                CharGeometry = Parsing::CharGeometry.GlyphAdvances,
                                                 Chars =
                                                 [
                                                     new()
@@ -23874,6 +24234,8 @@ public class FormsResultPageTest : TestBase
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 ],
+                                                CharGeometry =
+                                                    Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                 Chars =
                                                 [
                                                     new()
@@ -23966,6 +24328,8 @@ public class FormsResultPageTest : TestBase
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 ],
+                                                CharGeometry =
+                                                    Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                 Chars =
                                                 [
                                                     new()
@@ -24114,6 +24478,8 @@ public class FormsResultPageTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -24218,6 +24584,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -24321,6 +24689,8 @@ public class FormsResultPageTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -24427,6 +24797,8 @@ public class FormsResultPageTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -24540,6 +24912,8 @@ public class FormsResultPageTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -24637,6 +25011,8 @@ public class FormsResultPageTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -24819,6 +25195,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::CharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -24915,6 +25293,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -25011,6 +25391,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -25159,6 +25541,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -25264,6 +25648,8 @@ public class FormsResultPageTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -25367,6 +25753,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -25473,6 +25861,8 @@ public class FormsResultPageTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -25594,6 +25984,8 @@ public class FormsResultPageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -25695,6 +26087,8 @@ public class FormsResultPageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -25863,6 +26257,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::CharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -25959,6 +26355,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -26055,6 +26453,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -26203,6 +26603,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -26308,6 +26710,8 @@ public class FormsResultPageTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -26411,6 +26815,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -26517,6 +26923,8 @@ public class FormsResultPageTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -26638,6 +27046,8 @@ public class FormsResultPageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -26739,6 +27149,8 @@ public class FormsResultPageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -26909,6 +27321,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::CharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -27005,6 +27419,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -27101,6 +27517,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -27249,6 +27667,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -27354,6 +27774,8 @@ public class FormsResultPageTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -27457,6 +27879,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -27563,6 +27987,8 @@ public class FormsResultPageTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -27684,6 +28110,8 @@ public class FormsResultPageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -27785,6 +28213,8 @@ public class FormsResultPageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -27950,6 +28380,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::CharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -28046,6 +28478,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -28142,6 +28576,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -28290,6 +28726,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -28395,6 +28833,8 @@ public class FormsResultPageTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -28498,6 +28938,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -28604,6 +29046,8 @@ public class FormsResultPageTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -28725,6 +29169,8 @@ public class FormsResultPageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -28826,6 +29272,8 @@ public class FormsResultPageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -29000,6 +29448,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::CharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -29096,6 +29546,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -29192,6 +29644,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -29340,6 +29794,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -29445,6 +29901,8 @@ public class FormsResultPageTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -29548,6 +30006,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -29654,6 +30114,8 @@ public class FormsResultPageTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -29775,6 +30237,8 @@ public class FormsResultPageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -29876,6 +30340,8 @@ public class FormsResultPageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -30045,6 +30511,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::CharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -30141,6 +30609,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -30237,6 +30707,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -30385,6 +30857,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -30490,6 +30964,8 @@ public class FormsResultPageTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -30593,6 +31069,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -30699,6 +31177,8 @@ public class FormsResultPageTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -30820,6 +31300,8 @@ public class FormsResultPageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -30921,6 +31403,8 @@ public class FormsResultPageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()

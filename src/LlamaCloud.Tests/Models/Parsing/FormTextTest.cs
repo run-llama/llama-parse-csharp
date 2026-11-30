@@ -78,6 +78,8 @@ public class FormTextTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -166,6 +168,8 @@ public class FormTextTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -254,6 +258,8 @@ public class FormTextTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -365,6 +371,7 @@ public class FormTextTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry = GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -453,6 +460,8 @@ public class FormTextTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry =
+                                    GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -541,6 +550,8 @@ public class FormTextTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry =
+                                    GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -667,6 +678,8 @@ public class FormTextTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -755,6 +768,8 @@ public class FormTextTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -843,6 +858,8 @@ public class FormTextTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -965,6 +982,8 @@ public class FormTextTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -1053,6 +1072,8 @@ public class FormTextTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -1141,6 +1162,8 @@ public class FormTextTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -1259,6 +1282,7 @@ public class FormTextTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry = GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -1347,6 +1371,8 @@ public class FormTextTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry =
+                                    GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -1435,6 +1461,8 @@ public class FormTextTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry =
+                                    GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -1561,6 +1589,8 @@ public class FormTextTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -1649,6 +1679,8 @@ public class FormTextTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -1737,6 +1769,8 @@ public class FormTextTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -1856,6 +1890,8 @@ public class FormTextTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -1944,6 +1980,8 @@ public class FormTextTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -2032,6 +2070,8 @@ public class FormTextTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -2151,6 +2191,8 @@ public class FormTextTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -2239,6 +2281,8 @@ public class FormTextTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -2327,6 +2371,8 @@ public class FormTextTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -2445,6 +2491,8 @@ public class FormTextTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -2533,6 +2581,8 @@ public class FormTextTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -2621,6 +2671,8 @@ public class FormTextTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -2743,6 +2795,8 @@ public class FormTextTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -2831,6 +2885,8 @@ public class FormTextTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -2919,6 +2975,8 @@ public class FormTextTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -3092,6 +3150,8 @@ public class FormTextTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -3180,6 +3240,8 @@ public class FormTextTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -3268,6 +3330,8 @@ public class FormTextTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -3373,6 +3437,7 @@ public class GroundingModelTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry = GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -3461,6 +3526,8 @@ public class GroundingModelTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry =
+                                    GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -3549,6 +3616,8 @@ public class GroundingModelTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry =
+                                    GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -3639,6 +3708,7 @@ public class GroundingModelTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -3727,6 +3797,7 @@ public class GroundingModelTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -3815,6 +3886,7 @@ public class GroundingModelTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -3914,6 +3986,7 @@ public class GroundingModelTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry = GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -4002,6 +4075,8 @@ public class GroundingModelTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry =
+                                    GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -4090,6 +4165,8 @@ public class GroundingModelTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry =
+                                    GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -4194,6 +4271,7 @@ public class GroundingModelTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry = GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -4282,6 +4360,8 @@ public class GroundingModelTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry =
+                                    GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -4370,6 +4450,8 @@ public class GroundingModelTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry =
+                                    GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -4467,6 +4549,7 @@ public class GroundingModelTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -4555,6 +4638,7 @@ public class GroundingModelTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -4643,6 +4727,7 @@ public class GroundingModelTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -4742,6 +4827,7 @@ public class GroundingModelTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry = GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -4830,6 +4916,8 @@ public class GroundingModelTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry =
+                                    GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -4918,6 +5006,8 @@ public class GroundingModelTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry =
+                                    GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -5068,6 +5158,7 @@ public class GroundingModelTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry = GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -5156,6 +5247,8 @@ public class GroundingModelTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry =
+                                    GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -5244,6 +5337,8 @@ public class GroundingModelTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry =
+                                    GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -5345,6 +5440,7 @@ public class GroundingModelIDTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -5432,6 +5528,7 @@ public class GroundingModelIDTest : TestBase
                             JsonSerializer.Deserialize<JsonElement>("{}"),
                             JsonSerializer.Deserialize<JsonElement>("{}"),
                         ],
+                        CharGeometry = GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                         Chars =
                         [
                             new()
@@ -5531,6 +5628,7 @@ public class GroundingModelIDTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -5632,6 +5730,7 @@ public class GroundingModelIDTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -5726,6 +5825,7 @@ public class GroundingModelIDTest : TestBase
                             JsonSerializer.Deserialize<JsonElement>("{}"),
                             JsonSerializer.Deserialize<JsonElement>("{}"),
                         ],
+                        CharGeometry = GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                         Chars =
                         [
                             new()
@@ -5825,6 +5925,7 @@ public class GroundingModelIDTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -5920,6 +6021,7 @@ public class GroundingModelIDTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -6003,6 +6105,7 @@ public class GroundingModelIDTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -6085,6 +6188,7 @@ public class GroundingModelIDTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -6170,6 +6274,7 @@ public class GroundingModelIDTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -6254,6 +6359,7 @@ public class GroundingModelIDTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -6350,6 +6456,7 @@ public class GroundingModelIDLineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -6418,6 +6525,7 @@ public class GroundingModelIDLineTest : TestBase
                     JsonSerializer.Deserialize<JsonElement>("{}"),
                     JsonSerializer.Deserialize<JsonElement>("{}"),
                 ],
+                CharGeometry = GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                 Chars =
                 [
                     new()
@@ -6504,6 +6612,7 @@ public class GroundingModelIDLineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -6586,6 +6695,7 @@ public class GroundingModelIDLineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -6661,6 +6771,7 @@ public class GroundingModelIDLineTest : TestBase
                     JsonSerializer.Deserialize<JsonElement>("{}"),
                     JsonSerializer.Deserialize<JsonElement>("{}"),
                 ],
+                CharGeometry = GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                 Chars =
                 [
                     new()
@@ -6747,6 +6858,7 @@ public class GroundingModelIDLineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -6941,6 +7053,7 @@ public class GroundingModelIDLineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -7000,6 +7113,7 @@ public class GroundingModelIDLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = GroundingModelIDLineWordCharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -7044,6 +7158,8 @@ public class GroundingModelIDLineWordTest : TestBase
             JsonSerializer.Deserialize<JsonElement>("{}"),
             JsonSerializer.Deserialize<JsonElement>("{}"),
         ];
+        ApiEnum<string, GroundingModelIDLineWordCharGeometry> expectedCharGeometry =
+            GroundingModelIDLineWordCharGeometry.GlyphAdvances;
         List<GroundingModelIDLineWordChar> expectedChars =
         [
             new()
@@ -7075,6 +7191,7 @@ public class GroundingModelIDLineWordTest : TestBase
         {
             Assert.True(JsonElement.DeepEquals(expectedSpan[i], model.Span[i]));
         }
+        Assert.Equal(expectedCharGeometry, model.CharGeometry);
         Assert.NotNull(model.Chars);
         Assert.Equal(expectedChars.Count, model.Chars.Count);
         for (int i = 0; i < expectedChars.Count; i++)
@@ -7106,6 +7223,7 @@ public class GroundingModelIDLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = GroundingModelIDLineWordCharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -7164,6 +7282,7 @@ public class GroundingModelIDLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = GroundingModelIDLineWordCharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -7215,6 +7334,8 @@ public class GroundingModelIDLineWordTest : TestBase
             JsonSerializer.Deserialize<JsonElement>("{}"),
             JsonSerializer.Deserialize<JsonElement>("{}"),
         ];
+        ApiEnum<string, GroundingModelIDLineWordCharGeometry> expectedCharGeometry =
+            GroundingModelIDLineWordCharGeometry.GlyphAdvances;
         List<GroundingModelIDLineWordChar> expectedChars =
         [
             new()
@@ -7246,6 +7367,7 @@ public class GroundingModelIDLineWordTest : TestBase
         {
             Assert.True(JsonElement.DeepEquals(expectedSpan[i], deserialized.Span[i]));
         }
+        Assert.Equal(expectedCharGeometry, deserialized.CharGeometry);
         Assert.NotNull(deserialized.Chars);
         Assert.Equal(expectedChars.Count, deserialized.Chars.Count);
         for (int i = 0; i < expectedChars.Count; i++)
@@ -7277,6 +7399,7 @@ public class GroundingModelIDLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = GroundingModelIDLineWordCharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -7331,6 +7454,8 @@ public class GroundingModelIDLineWordTest : TestBase
             ],
         };
 
+        Assert.Null(model.CharGeometry);
+        Assert.False(model.RawData.ContainsKey("char_geometry"));
         Assert.Null(model.Chars);
         Assert.False(model.RawData.ContainsKey("chars"));
     }
@@ -7387,9 +7512,12 @@ public class GroundingModelIDLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
 
+            CharGeometry = null,
             Chars = null,
         };
 
+        Assert.Null(model.CharGeometry);
+        Assert.True(model.RawData.ContainsKey("char_geometry"));
         Assert.Null(model.Chars);
         Assert.True(model.RawData.ContainsKey("chars"));
     }
@@ -7418,6 +7546,7 @@ public class GroundingModelIDLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
 
+            CharGeometry = null,
             Chars = null,
         };
 
@@ -7447,6 +7576,7 @@ public class GroundingModelIDLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = GroundingModelIDLineWordCharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -7476,6 +7606,58 @@ public class GroundingModelIDLineWordTest : TestBase
         GroundingModelIDLineWord copied = new(model);
 
         Assert.Equal(model, copied);
+    }
+}
+
+public class GroundingModelIDLineWordCharGeometryTest : TestBase
+{
+    [Theory]
+    [InlineData(GroundingModelIDLineWordCharGeometry.GlyphAdvances)]
+    public void Validation_Works(GroundingModelIDLineWordCharGeometry rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, GroundingModelIDLineWordCharGeometry> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, GroundingModelIDLineWordCharGeometry>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+
+        Assert.NotNull(value);
+        Assert.Throws<LlamaCloudInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(GroundingModelIDLineWordCharGeometry.GlyphAdvances)]
+    public void SerializationRoundtrip_Works(GroundingModelIDLineWordCharGeometry rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, GroundingModelIDLineWordCharGeometry> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, GroundingModelIDLineWordCharGeometry>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, GroundingModelIDLineWordCharGeometry>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, GroundingModelIDLineWordCharGeometry>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
     }
 }
 
@@ -7736,6 +7918,7 @@ public class GroundingModelLabelTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -7823,6 +8006,7 @@ public class GroundingModelLabelTest : TestBase
                             JsonSerializer.Deserialize<JsonElement>("{}"),
                             JsonSerializer.Deserialize<JsonElement>("{}"),
                         ],
+                        CharGeometry = GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                         Chars =
                         [
                             new()
@@ -7922,6 +8106,7 @@ public class GroundingModelLabelTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -8023,6 +8208,7 @@ public class GroundingModelLabelTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -8117,6 +8303,7 @@ public class GroundingModelLabelTest : TestBase
                             JsonSerializer.Deserialize<JsonElement>("{}"),
                             JsonSerializer.Deserialize<JsonElement>("{}"),
                         ],
+                        CharGeometry = GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                         Chars =
                         [
                             new()
@@ -8216,6 +8403,7 @@ public class GroundingModelLabelTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -8311,6 +8499,7 @@ public class GroundingModelLabelTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -8394,6 +8583,7 @@ public class GroundingModelLabelTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -8476,6 +8666,7 @@ public class GroundingModelLabelTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -8561,6 +8752,7 @@ public class GroundingModelLabelTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -8645,6 +8837,7 @@ public class GroundingModelLabelTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -8741,6 +8934,7 @@ public class GroundingModelLabelLineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -8809,6 +9003,7 @@ public class GroundingModelLabelLineTest : TestBase
                     JsonSerializer.Deserialize<JsonElement>("{}"),
                     JsonSerializer.Deserialize<JsonElement>("{}"),
                 ],
+                CharGeometry = GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                 Chars =
                 [
                     new()
@@ -8895,6 +9090,7 @@ public class GroundingModelLabelLineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -8977,6 +9173,7 @@ public class GroundingModelLabelLineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -9052,6 +9249,7 @@ public class GroundingModelLabelLineTest : TestBase
                     JsonSerializer.Deserialize<JsonElement>("{}"),
                     JsonSerializer.Deserialize<JsonElement>("{}"),
                 ],
+                CharGeometry = GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                 Chars =
                 [
                     new()
@@ -9138,6 +9336,7 @@ public class GroundingModelLabelLineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -9332,6 +9531,7 @@ public class GroundingModelLabelLineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -9391,6 +9591,7 @@ public class GroundingModelLabelLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -9435,6 +9636,8 @@ public class GroundingModelLabelLineWordTest : TestBase
             JsonSerializer.Deserialize<JsonElement>("{}"),
             JsonSerializer.Deserialize<JsonElement>("{}"),
         ];
+        ApiEnum<string, GroundingModelLabelLineWordCharGeometry> expectedCharGeometry =
+            GroundingModelLabelLineWordCharGeometry.GlyphAdvances;
         List<GroundingModelLabelLineWordChar> expectedChars =
         [
             new()
@@ -9466,6 +9669,7 @@ public class GroundingModelLabelLineWordTest : TestBase
         {
             Assert.True(JsonElement.DeepEquals(expectedSpan[i], model.Span[i]));
         }
+        Assert.Equal(expectedCharGeometry, model.CharGeometry);
         Assert.NotNull(model.Chars);
         Assert.Equal(expectedChars.Count, model.Chars.Count);
         for (int i = 0; i < expectedChars.Count; i++)
@@ -9497,6 +9701,7 @@ public class GroundingModelLabelLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -9555,6 +9760,7 @@ public class GroundingModelLabelLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -9606,6 +9812,8 @@ public class GroundingModelLabelLineWordTest : TestBase
             JsonSerializer.Deserialize<JsonElement>("{}"),
             JsonSerializer.Deserialize<JsonElement>("{}"),
         ];
+        ApiEnum<string, GroundingModelLabelLineWordCharGeometry> expectedCharGeometry =
+            GroundingModelLabelLineWordCharGeometry.GlyphAdvances;
         List<GroundingModelLabelLineWordChar> expectedChars =
         [
             new()
@@ -9637,6 +9845,7 @@ public class GroundingModelLabelLineWordTest : TestBase
         {
             Assert.True(JsonElement.DeepEquals(expectedSpan[i], deserialized.Span[i]));
         }
+        Assert.Equal(expectedCharGeometry, deserialized.CharGeometry);
         Assert.NotNull(deserialized.Chars);
         Assert.Equal(expectedChars.Count, deserialized.Chars.Count);
         for (int i = 0; i < expectedChars.Count; i++)
@@ -9668,6 +9877,7 @@ public class GroundingModelLabelLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -9722,6 +9932,8 @@ public class GroundingModelLabelLineWordTest : TestBase
             ],
         };
 
+        Assert.Null(model.CharGeometry);
+        Assert.False(model.RawData.ContainsKey("char_geometry"));
         Assert.Null(model.Chars);
         Assert.False(model.RawData.ContainsKey("chars"));
     }
@@ -9778,9 +9990,12 @@ public class GroundingModelLabelLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
 
+            CharGeometry = null,
             Chars = null,
         };
 
+        Assert.Null(model.CharGeometry);
+        Assert.True(model.RawData.ContainsKey("char_geometry"));
         Assert.Null(model.Chars);
         Assert.True(model.RawData.ContainsKey("chars"));
     }
@@ -9809,6 +10024,7 @@ public class GroundingModelLabelLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
 
+            CharGeometry = null,
             Chars = null,
         };
 
@@ -9838,6 +10054,7 @@ public class GroundingModelLabelLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -9867,6 +10084,58 @@ public class GroundingModelLabelLineWordTest : TestBase
         GroundingModelLabelLineWord copied = new(model);
 
         Assert.Equal(model, copied);
+    }
+}
+
+public class GroundingModelLabelLineWordCharGeometryTest : TestBase
+{
+    [Theory]
+    [InlineData(GroundingModelLabelLineWordCharGeometry.GlyphAdvances)]
+    public void Validation_Works(GroundingModelLabelLineWordCharGeometry rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, GroundingModelLabelLineWordCharGeometry> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, GroundingModelLabelLineWordCharGeometry>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+
+        Assert.NotNull(value);
+        Assert.Throws<LlamaCloudInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(GroundingModelLabelLineWordCharGeometry.GlyphAdvances)]
+    public void SerializationRoundtrip_Works(GroundingModelLabelLineWordCharGeometry rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, GroundingModelLabelLineWordCharGeometry> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, GroundingModelLabelLineWordCharGeometry>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, GroundingModelLabelLineWordCharGeometry>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, GroundingModelLabelLineWordCharGeometry>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
     }
 }
 
@@ -10127,6 +10396,7 @@ public class GroundingModelValueTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -10214,6 +10484,7 @@ public class GroundingModelValueTest : TestBase
                             JsonSerializer.Deserialize<JsonElement>("{}"),
                             JsonSerializer.Deserialize<JsonElement>("{}"),
                         ],
+                        CharGeometry = GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                         Chars =
                         [
                             new()
@@ -10313,6 +10584,7 @@ public class GroundingModelValueTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -10414,6 +10686,7 @@ public class GroundingModelValueTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -10508,6 +10781,7 @@ public class GroundingModelValueTest : TestBase
                             JsonSerializer.Deserialize<JsonElement>("{}"),
                             JsonSerializer.Deserialize<JsonElement>("{}"),
                         ],
+                        CharGeometry = GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                         Chars =
                         [
                             new()
@@ -10607,6 +10881,7 @@ public class GroundingModelValueTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -10702,6 +10977,7 @@ public class GroundingModelValueTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -10785,6 +11061,7 @@ public class GroundingModelValueTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -10867,6 +11144,7 @@ public class GroundingModelValueTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -10952,6 +11230,7 @@ public class GroundingModelValueTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -11036,6 +11315,7 @@ public class GroundingModelValueTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -11132,6 +11412,7 @@ public class GroundingModelValueLineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -11200,6 +11481,7 @@ public class GroundingModelValueLineTest : TestBase
                     JsonSerializer.Deserialize<JsonElement>("{}"),
                     JsonSerializer.Deserialize<JsonElement>("{}"),
                 ],
+                CharGeometry = GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                 Chars =
                 [
                     new()
@@ -11286,6 +11568,7 @@ public class GroundingModelValueLineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -11368,6 +11651,7 @@ public class GroundingModelValueLineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -11443,6 +11727,7 @@ public class GroundingModelValueLineTest : TestBase
                     JsonSerializer.Deserialize<JsonElement>("{}"),
                     JsonSerializer.Deserialize<JsonElement>("{}"),
                 ],
+                CharGeometry = GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                 Chars =
                 [
                     new()
@@ -11529,6 +11814,7 @@ public class GroundingModelValueLineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -11723,6 +12009,7 @@ public class GroundingModelValueLineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -11782,6 +12069,7 @@ public class GroundingModelValueLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = GroundingModelValueLineWordCharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -11826,6 +12114,8 @@ public class GroundingModelValueLineWordTest : TestBase
             JsonSerializer.Deserialize<JsonElement>("{}"),
             JsonSerializer.Deserialize<JsonElement>("{}"),
         ];
+        ApiEnum<string, GroundingModelValueLineWordCharGeometry> expectedCharGeometry =
+            GroundingModelValueLineWordCharGeometry.GlyphAdvances;
         List<GroundingModelValueLineWordChar> expectedChars =
         [
             new()
@@ -11857,6 +12147,7 @@ public class GroundingModelValueLineWordTest : TestBase
         {
             Assert.True(JsonElement.DeepEquals(expectedSpan[i], model.Span[i]));
         }
+        Assert.Equal(expectedCharGeometry, model.CharGeometry);
         Assert.NotNull(model.Chars);
         Assert.Equal(expectedChars.Count, model.Chars.Count);
         for (int i = 0; i < expectedChars.Count; i++)
@@ -11888,6 +12179,7 @@ public class GroundingModelValueLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = GroundingModelValueLineWordCharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -11946,6 +12238,7 @@ public class GroundingModelValueLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = GroundingModelValueLineWordCharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -11997,6 +12290,8 @@ public class GroundingModelValueLineWordTest : TestBase
             JsonSerializer.Deserialize<JsonElement>("{}"),
             JsonSerializer.Deserialize<JsonElement>("{}"),
         ];
+        ApiEnum<string, GroundingModelValueLineWordCharGeometry> expectedCharGeometry =
+            GroundingModelValueLineWordCharGeometry.GlyphAdvances;
         List<GroundingModelValueLineWordChar> expectedChars =
         [
             new()
@@ -12028,6 +12323,7 @@ public class GroundingModelValueLineWordTest : TestBase
         {
             Assert.True(JsonElement.DeepEquals(expectedSpan[i], deserialized.Span[i]));
         }
+        Assert.Equal(expectedCharGeometry, deserialized.CharGeometry);
         Assert.NotNull(deserialized.Chars);
         Assert.Equal(expectedChars.Count, deserialized.Chars.Count);
         for (int i = 0; i < expectedChars.Count; i++)
@@ -12059,6 +12355,7 @@ public class GroundingModelValueLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = GroundingModelValueLineWordCharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -12113,6 +12410,8 @@ public class GroundingModelValueLineWordTest : TestBase
             ],
         };
 
+        Assert.Null(model.CharGeometry);
+        Assert.False(model.RawData.ContainsKey("char_geometry"));
         Assert.Null(model.Chars);
         Assert.False(model.RawData.ContainsKey("chars"));
     }
@@ -12169,9 +12468,12 @@ public class GroundingModelValueLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
 
+            CharGeometry = null,
             Chars = null,
         };
 
+        Assert.Null(model.CharGeometry);
+        Assert.True(model.RawData.ContainsKey("char_geometry"));
         Assert.Null(model.Chars);
         Assert.True(model.RawData.ContainsKey("chars"));
     }
@@ -12200,6 +12502,7 @@ public class GroundingModelValueLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
 
+            CharGeometry = null,
             Chars = null,
         };
 
@@ -12229,6 +12532,7 @@ public class GroundingModelValueLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = GroundingModelValueLineWordCharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -12258,6 +12562,58 @@ public class GroundingModelValueLineWordTest : TestBase
         GroundingModelValueLineWord copied = new(model);
 
         Assert.Equal(model, copied);
+    }
+}
+
+public class GroundingModelValueLineWordCharGeometryTest : TestBase
+{
+    [Theory]
+    [InlineData(GroundingModelValueLineWordCharGeometry.GlyphAdvances)]
+    public void Validation_Works(GroundingModelValueLineWordCharGeometry rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, GroundingModelValueLineWordCharGeometry> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, GroundingModelValueLineWordCharGeometry>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+
+        Assert.NotNull(value);
+        Assert.Throws<LlamaCloudInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(GroundingModelValueLineWordCharGeometry.GlyphAdvances)]
+    public void SerializationRoundtrip_Works(GroundingModelValueLineWordCharGeometry rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, GroundingModelValueLineWordCharGeometry> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, GroundingModelValueLineWordCharGeometry>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, GroundingModelValueLineWordCharGeometry>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, GroundingModelValueLineWordCharGeometry>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
     }
 }
 

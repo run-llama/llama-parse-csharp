@@ -83,6 +83,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = CharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -175,6 +176,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -267,6 +269,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -414,6 +417,8 @@ public class FormSectionTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -518,6 +523,8 @@ public class FormSectionTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    ColumnLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -620,6 +627,8 @@ public class FormSectionTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -725,6 +734,8 @@ public class FormSectionTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -838,6 +849,8 @@ public class FormSectionTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -934,6 +947,8 @@ public class FormSectionTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -1041,6 +1056,8 @@ public class FormSectionTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -1129,6 +1146,8 @@ public class FormSectionTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -1251,6 +1270,7 @@ public class FormSectionTest : TestBase
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                         ],
+                                        CharGeometry = CharGeometry.GlyphAdvances,
                                         Chars =
                                         [
                                             new()
@@ -1339,6 +1359,7 @@ public class FormSectionTest : TestBase
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                         ],
+                                        CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                         Chars =
                                         [
                                             new()
@@ -1427,6 +1448,7 @@ public class FormSectionTest : TestBase
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                         ],
+                                        CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                         Chars =
                                         [
                                             new()
@@ -1566,6 +1588,8 @@ public class FormSectionTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -1669,6 +1693,8 @@ public class FormSectionTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                ColumnLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -1767,6 +1793,8 @@ public class FormSectionTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -1872,6 +1900,8 @@ public class FormSectionTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -1981,6 +2011,8 @@ public class FormSectionTest : TestBase
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 ],
+                                                CharGeometry =
+                                                    FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                 Chars =
                                                 [
                                                     new()
@@ -2073,6 +2105,8 @@ public class FormSectionTest : TestBase
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 ],
+                                                CharGeometry =
+                                                    FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                 Chars =
                                                 [
                                                     new()
@@ -2180,6 +2214,8 @@ public class FormSectionTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry =
+                                    FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -2268,6 +2304,8 @@ public class FormSectionTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry =
+                                    FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -2411,6 +2449,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = CharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -2503,6 +2542,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -2595,6 +2635,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -2742,6 +2783,8 @@ public class FormSectionTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -2846,6 +2889,8 @@ public class FormSectionTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    ColumnLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -2948,6 +2993,8 @@ public class FormSectionTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -3053,6 +3100,8 @@ public class FormSectionTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -3166,6 +3215,8 @@ public class FormSectionTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -3262,6 +3313,8 @@ public class FormSectionTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -3369,6 +3422,8 @@ public class FormSectionTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -3457,6 +3512,8 @@ public class FormSectionTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -3593,6 +3650,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = CharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -3685,6 +3743,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -3777,6 +3836,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -3924,6 +3984,8 @@ public class FormSectionTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -4028,6 +4090,8 @@ public class FormSectionTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    ColumnLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -4130,6 +4194,8 @@ public class FormSectionTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -4235,6 +4301,8 @@ public class FormSectionTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -4348,6 +4416,8 @@ public class FormSectionTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -4444,6 +4514,8 @@ public class FormSectionTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -4551,6 +4623,8 @@ public class FormSectionTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -4639,6 +4713,8 @@ public class FormSectionTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -4768,6 +4844,7 @@ public class FormSectionTest : TestBase
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                         ],
+                                        CharGeometry = CharGeometry.GlyphAdvances,
                                         Chars =
                                         [
                                             new()
@@ -4856,6 +4933,7 @@ public class FormSectionTest : TestBase
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                         ],
+                                        CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                         Chars =
                                         [
                                             new()
@@ -4944,6 +5022,7 @@ public class FormSectionTest : TestBase
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                         ],
+                                        CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                         Chars =
                                         [
                                             new()
@@ -5083,6 +5162,8 @@ public class FormSectionTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -5186,6 +5267,8 @@ public class FormSectionTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                ColumnLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -5284,6 +5367,8 @@ public class FormSectionTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -5389,6 +5474,8 @@ public class FormSectionTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -5498,6 +5585,8 @@ public class FormSectionTest : TestBase
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 ],
+                                                CharGeometry =
+                                                    FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                 Chars =
                                                 [
                                                     new()
@@ -5590,6 +5679,8 @@ public class FormSectionTest : TestBase
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 ],
+                                                CharGeometry =
+                                                    FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                 Chars =
                                                 [
                                                     new()
@@ -5697,6 +5788,8 @@ public class FormSectionTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry =
+                                    FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -5785,6 +5878,8 @@ public class FormSectionTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry =
+                                    FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -5930,6 +6025,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = CharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -6022,6 +6118,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -6114,6 +6211,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -6261,6 +6359,8 @@ public class FormSectionTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -6365,6 +6465,8 @@ public class FormSectionTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    ColumnLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -6467,6 +6569,8 @@ public class FormSectionTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -6572,6 +6676,8 @@ public class FormSectionTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -6685,6 +6791,8 @@ public class FormSectionTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -6781,6 +6889,8 @@ public class FormSectionTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -6888,6 +6998,8 @@ public class FormSectionTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -6976,6 +7088,8 @@ public class FormSectionTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -7106,6 +7220,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = CharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -7198,6 +7313,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -7290,6 +7406,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -7437,6 +7554,8 @@ public class FormSectionTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -7541,6 +7660,8 @@ public class FormSectionTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    ColumnLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -7643,6 +7764,8 @@ public class FormSectionTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -7748,6 +7871,8 @@ public class FormSectionTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -7861,6 +7986,8 @@ public class FormSectionTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -7957,6 +8084,8 @@ public class FormSectionTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -8064,6 +8193,8 @@ public class FormSectionTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -8152,6 +8283,8 @@ public class FormSectionTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -8282,6 +8415,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = CharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -8374,6 +8508,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -8466,6 +8601,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -8613,6 +8749,8 @@ public class FormSectionTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -8717,6 +8855,8 @@ public class FormSectionTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    ColumnLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -8819,6 +8959,8 @@ public class FormSectionTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -8924,6 +9066,8 @@ public class FormSectionTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -9037,6 +9181,8 @@ public class FormSectionTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -9133,6 +9279,8 @@ public class FormSectionTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -9240,6 +9388,8 @@ public class FormSectionTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -9328,6 +9478,8 @@ public class FormSectionTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -9457,6 +9609,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = CharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -9549,6 +9702,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -9641,6 +9795,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -9788,6 +9943,8 @@ public class FormSectionTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -9892,6 +10049,8 @@ public class FormSectionTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    ColumnLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -9994,6 +10153,8 @@ public class FormSectionTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -10099,6 +10260,8 @@ public class FormSectionTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -10212,6 +10375,8 @@ public class FormSectionTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -10308,6 +10473,8 @@ public class FormSectionTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -10415,6 +10582,8 @@ public class FormSectionTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -10503,6 +10672,8 @@ public class FormSectionTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -10636,6 +10807,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = CharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -10728,6 +10900,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -10820,6 +10993,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -10967,6 +11141,8 @@ public class FormSectionTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -11071,6 +11247,8 @@ public class FormSectionTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    ColumnLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -11173,6 +11351,8 @@ public class FormSectionTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -11278,6 +11458,8 @@ public class FormSectionTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -11391,6 +11573,8 @@ public class FormSectionTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -11487,6 +11671,8 @@ public class FormSectionTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -11594,6 +11780,8 @@ public class FormSectionTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -11682,6 +11870,8 @@ public class FormSectionTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -11814,6 +12004,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = CharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -11906,6 +12097,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -11998,6 +12190,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -12145,6 +12338,8 @@ public class FormSectionTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -12249,6 +12444,8 @@ public class FormSectionTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    ColumnLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -12351,6 +12548,8 @@ public class FormSectionTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -12456,6 +12655,8 @@ public class FormSectionTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -12569,6 +12770,8 @@ public class FormSectionTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -12665,6 +12868,8 @@ public class FormSectionTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -12811,6 +13016,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = CharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -12903,6 +13109,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -12995,6 +13202,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -13142,6 +13350,8 @@ public class FormSectionTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -13246,6 +13456,8 @@ public class FormSectionTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    ColumnLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -13348,6 +13560,8 @@ public class FormSectionTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -13453,6 +13667,8 @@ public class FormSectionTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -13566,6 +13782,8 @@ public class FormSectionTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -13662,6 +13880,8 @@ public class FormSectionTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -13801,6 +14021,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = CharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -13893,6 +14114,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -13985,6 +14207,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -14132,6 +14355,8 @@ public class FormSectionTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -14236,6 +14461,8 @@ public class FormSectionTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    ColumnLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -14338,6 +14565,8 @@ public class FormSectionTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -14443,6 +14672,8 @@ public class FormSectionTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -14556,6 +14787,8 @@ public class FormSectionTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -14652,6 +14885,8 @@ public class FormSectionTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -14803,6 +15038,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = CharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -14895,6 +15131,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -14987,6 +15224,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -15134,6 +15372,8 @@ public class FormSectionTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -15238,6 +15478,8 @@ public class FormSectionTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    ColumnLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -15340,6 +15582,8 @@ public class FormSectionTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -15445,6 +15689,8 @@ public class FormSectionTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -15558,6 +15804,8 @@ public class FormSectionTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -15654,6 +15902,8 @@ public class FormSectionTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -15798,6 +16048,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = CharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -15890,6 +16141,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -15982,6 +16234,7 @@ public class FormSectionTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -16129,6 +16382,8 @@ public class FormSectionTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -16233,6 +16488,8 @@ public class FormSectionTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    ColumnLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -16335,6 +16592,8 @@ public class FormSectionTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -16440,6 +16699,8 @@ public class FormSectionTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -16553,6 +16814,8 @@ public class FormSectionTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -16649,6 +16912,8 @@ public class FormSectionTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -16756,6 +17021,8 @@ public class FormSectionTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -16844,6 +17111,8 @@ public class FormSectionTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -16975,6 +17244,7 @@ public class FormSectionItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = CharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -17063,6 +17333,7 @@ public class FormSectionItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -17151,6 +17422,7 @@ public class FormSectionItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -17290,6 +17562,8 @@ public class FormSectionItemTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -17388,6 +17662,8 @@ public class FormSectionItemTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            ColumnLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -17486,6 +17762,8 @@ public class FormSectionItemTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -17589,6 +17867,8 @@ public class FormSectionItemTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -17698,6 +17978,8 @@ public class FormSectionItemTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry =
+                                                FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -17790,6 +18072,8 @@ public class FormSectionItemTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry =
+                                                FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -17925,6 +18209,7 @@ public class FormSectionItemTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = CharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -18017,6 +18302,7 @@ public class FormSectionItemTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -18109,6 +18395,7 @@ public class FormSectionItemTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -18248,6 +18535,8 @@ public class FormSectionItemTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -18346,6 +18635,8 @@ public class FormSectionItemTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            ColumnLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -18444,6 +18735,8 @@ public class FormSectionItemTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -18547,6 +18840,8 @@ public class FormSectionItemTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -18658,6 +18953,8 @@ public class FormSectionItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -18746,6 +19043,8 @@ public class FormSectionItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -18875,6 +19174,8 @@ public class FormSectionItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -18965,6 +19266,7 @@ public class FormSectionItemTest : TestBase
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                         ],
+                                        CharGeometry = ColumnLineWordCharGeometry.GlyphAdvances,
                                         Chars =
                                         [
                                             new()
@@ -19054,6 +19356,8 @@ public class FormSectionItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -19145,6 +19449,8 @@ public class FormSectionItemTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry =
+                                                FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -19276,6 +19582,8 @@ public class FormSectionItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -19364,6 +19672,8 @@ public class FormSectionItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -19452,6 +19762,8 @@ public class FormSectionItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -19571,6 +19883,7 @@ public class FormSectionItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = CharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -19659,6 +19972,7 @@ public class FormSectionItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -19747,6 +20061,7 @@ public class FormSectionItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -19886,6 +20201,8 @@ public class FormSectionItemTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -19984,6 +20301,8 @@ public class FormSectionItemTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            ColumnLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -20082,6 +20401,8 @@ public class FormSectionItemTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -20185,6 +20506,8 @@ public class FormSectionItemTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -20294,6 +20617,8 @@ public class FormSectionItemTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry =
+                                                FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -20386,6 +20711,8 @@ public class FormSectionItemTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry =
+                                                FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -20527,6 +20854,7 @@ public class FormSectionItemTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = CharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -20619,6 +20947,7 @@ public class FormSectionItemTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -20711,6 +21040,7 @@ public class FormSectionItemTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -20850,6 +21180,8 @@ public class FormSectionItemTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -20948,6 +21280,8 @@ public class FormSectionItemTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            ColumnLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -21046,6 +21380,8 @@ public class FormSectionItemTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -21149,6 +21485,8 @@ public class FormSectionItemTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -21260,6 +21598,8 @@ public class FormSectionItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -21348,6 +21688,8 @@ public class FormSectionItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -21483,6 +21825,8 @@ public class FormSectionItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -21573,6 +21917,7 @@ public class FormSectionItemTest : TestBase
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                         ],
+                                        CharGeometry = ColumnLineWordCharGeometry.GlyphAdvances,
                                         Chars =
                                         [
                                             new()
@@ -21662,6 +22007,8 @@ public class FormSectionItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -21753,6 +22100,8 @@ public class FormSectionItemTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry =
+                                                FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -21890,6 +22239,8 @@ public class FormSectionItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -21978,6 +22329,8 @@ public class FormSectionItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -22066,6 +22419,8 @@ public class FormSectionItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -22174,6 +22529,8 @@ public class FormSectionGroundingTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry =
+                                    FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -22262,6 +22619,8 @@ public class FormSectionGroundingTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry =
+                                    FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -22352,6 +22711,7 @@ public class FormSectionGroundingTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -22440,6 +22800,8 @@ public class FormSectionGroundingTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry =
+                                FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -22538,6 +22900,8 @@ public class FormSectionGroundingTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry =
+                                    FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -22626,6 +22990,8 @@ public class FormSectionGroundingTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry =
+                                    FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -22730,6 +23096,8 @@ public class FormSectionGroundingTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry =
+                                    FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -22818,6 +23186,8 @@ public class FormSectionGroundingTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry =
+                                    FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -22915,6 +23285,7 @@ public class FormSectionGroundingTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -23003,6 +23374,8 @@ public class FormSectionGroundingTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry =
+                                FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -23101,6 +23474,8 @@ public class FormSectionGroundingTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry =
+                                    FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -23189,6 +23564,8 @@ public class FormSectionGroundingTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry =
+                                    FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -23325,6 +23702,8 @@ public class FormSectionGroundingTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry =
+                                    FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -23413,6 +23792,8 @@ public class FormSectionGroundingTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry =
+                                    FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -23514,6 +23895,7 @@ public class FormSectionGroundingIDTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -23601,6 +23983,7 @@ public class FormSectionGroundingIDTest : TestBase
                             JsonSerializer.Deserialize<JsonElement>("{}"),
                             JsonSerializer.Deserialize<JsonElement>("{}"),
                         ],
+                        CharGeometry = FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                         Chars =
                         [
                             new()
@@ -23700,6 +24083,7 @@ public class FormSectionGroundingIDTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -23801,6 +24185,7 @@ public class FormSectionGroundingIDTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -23895,6 +24280,7 @@ public class FormSectionGroundingIDTest : TestBase
                             JsonSerializer.Deserialize<JsonElement>("{}"),
                             JsonSerializer.Deserialize<JsonElement>("{}"),
                         ],
+                        CharGeometry = FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                         Chars =
                         [
                             new()
@@ -23994,6 +24380,7 @@ public class FormSectionGroundingIDTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -24089,6 +24476,7 @@ public class FormSectionGroundingIDTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -24172,6 +24560,7 @@ public class FormSectionGroundingIDTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -24254,6 +24643,7 @@ public class FormSectionGroundingIDTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -24339,6 +24729,7 @@ public class FormSectionGroundingIDTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -24423,6 +24814,7 @@ public class FormSectionGroundingIDTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -24519,6 +24911,7 @@ public class FormSectionGroundingIDLineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -24587,6 +24980,7 @@ public class FormSectionGroundingIDLineTest : TestBase
                     JsonSerializer.Deserialize<JsonElement>("{}"),
                     JsonSerializer.Deserialize<JsonElement>("{}"),
                 ],
+                CharGeometry = FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                 Chars =
                 [
                     new()
@@ -24673,6 +25067,7 @@ public class FormSectionGroundingIDLineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -24755,6 +25150,7 @@ public class FormSectionGroundingIDLineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -24830,6 +25226,7 @@ public class FormSectionGroundingIDLineTest : TestBase
                     JsonSerializer.Deserialize<JsonElement>("{}"),
                     JsonSerializer.Deserialize<JsonElement>("{}"),
                 ],
+                CharGeometry = FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                 Chars =
                 [
                     new()
@@ -24916,6 +25313,7 @@ public class FormSectionGroundingIDLineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -25110,6 +25508,7 @@ public class FormSectionGroundingIDLineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -25169,6 +25568,7 @@ public class FormSectionGroundingIDLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -25213,6 +25613,8 @@ public class FormSectionGroundingIDLineWordTest : TestBase
             JsonSerializer.Deserialize<JsonElement>("{}"),
             JsonSerializer.Deserialize<JsonElement>("{}"),
         ];
+        ApiEnum<string, FormSectionGroundingIDLineWordCharGeometry> expectedCharGeometry =
+            FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances;
         List<FormSectionGroundingIDLineWordChar> expectedChars =
         [
             new()
@@ -25244,6 +25646,7 @@ public class FormSectionGroundingIDLineWordTest : TestBase
         {
             Assert.True(JsonElement.DeepEquals(expectedSpan[i], model.Span[i]));
         }
+        Assert.Equal(expectedCharGeometry, model.CharGeometry);
         Assert.NotNull(model.Chars);
         Assert.Equal(expectedChars.Count, model.Chars.Count);
         for (int i = 0; i < expectedChars.Count; i++)
@@ -25275,6 +25678,7 @@ public class FormSectionGroundingIDLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -25333,6 +25737,7 @@ public class FormSectionGroundingIDLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -25384,6 +25789,8 @@ public class FormSectionGroundingIDLineWordTest : TestBase
             JsonSerializer.Deserialize<JsonElement>("{}"),
             JsonSerializer.Deserialize<JsonElement>("{}"),
         ];
+        ApiEnum<string, FormSectionGroundingIDLineWordCharGeometry> expectedCharGeometry =
+            FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances;
         List<FormSectionGroundingIDLineWordChar> expectedChars =
         [
             new()
@@ -25415,6 +25822,7 @@ public class FormSectionGroundingIDLineWordTest : TestBase
         {
             Assert.True(JsonElement.DeepEquals(expectedSpan[i], deserialized.Span[i]));
         }
+        Assert.Equal(expectedCharGeometry, deserialized.CharGeometry);
         Assert.NotNull(deserialized.Chars);
         Assert.Equal(expectedChars.Count, deserialized.Chars.Count);
         for (int i = 0; i < expectedChars.Count; i++)
@@ -25446,6 +25854,7 @@ public class FormSectionGroundingIDLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -25500,6 +25909,8 @@ public class FormSectionGroundingIDLineWordTest : TestBase
             ],
         };
 
+        Assert.Null(model.CharGeometry);
+        Assert.False(model.RawData.ContainsKey("char_geometry"));
         Assert.Null(model.Chars);
         Assert.False(model.RawData.ContainsKey("chars"));
     }
@@ -25556,9 +25967,12 @@ public class FormSectionGroundingIDLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
 
+            CharGeometry = null,
             Chars = null,
         };
 
+        Assert.Null(model.CharGeometry);
+        Assert.True(model.RawData.ContainsKey("char_geometry"));
         Assert.Null(model.Chars);
         Assert.True(model.RawData.ContainsKey("chars"));
     }
@@ -25587,6 +26001,7 @@ public class FormSectionGroundingIDLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
 
+            CharGeometry = null,
             Chars = null,
         };
 
@@ -25616,6 +26031,7 @@ public class FormSectionGroundingIDLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -25645,6 +26061,58 @@ public class FormSectionGroundingIDLineWordTest : TestBase
         FormSectionGroundingIDLineWord copied = new(model);
 
         Assert.Equal(model, copied);
+    }
+}
+
+public class FormSectionGroundingIDLineWordCharGeometryTest : TestBase
+{
+    [Theory]
+    [InlineData(FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances)]
+    public void Validation_Works(FormSectionGroundingIDLineWordCharGeometry rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, FormSectionGroundingIDLineWordCharGeometry> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, FormSectionGroundingIDLineWordCharGeometry>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+
+        Assert.NotNull(value);
+        Assert.Throws<LlamaCloudInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances)]
+    public void SerializationRoundtrip_Works(FormSectionGroundingIDLineWordCharGeometry rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, FormSectionGroundingIDLineWordCharGeometry> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, FormSectionGroundingIDLineWordCharGeometry>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, FormSectionGroundingIDLineWordCharGeometry>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, FormSectionGroundingIDLineWordCharGeometry>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
     }
 }
 
@@ -25905,6 +26373,8 @@ public class FormSectionGroundingLabelTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry =
+                                FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -25992,6 +26462,7 @@ public class FormSectionGroundingLabelTest : TestBase
                             JsonSerializer.Deserialize<JsonElement>("{}"),
                             JsonSerializer.Deserialize<JsonElement>("{}"),
                         ],
+                        CharGeometry = FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                         Chars =
                         [
                             new()
@@ -26091,6 +26562,8 @@ public class FormSectionGroundingLabelTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry =
+                                FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -26192,6 +26665,8 @@ public class FormSectionGroundingLabelTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry =
+                                FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -26286,6 +26761,7 @@ public class FormSectionGroundingLabelTest : TestBase
                             JsonSerializer.Deserialize<JsonElement>("{}"),
                             JsonSerializer.Deserialize<JsonElement>("{}"),
                         ],
+                        CharGeometry = FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                         Chars =
                         [
                             new()
@@ -26385,6 +26861,8 @@ public class FormSectionGroundingLabelTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry =
+                                FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -26480,6 +26958,8 @@ public class FormSectionGroundingLabelTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry =
+                                FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -26563,6 +27043,8 @@ public class FormSectionGroundingLabelTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry =
+                                FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -26645,6 +27127,8 @@ public class FormSectionGroundingLabelTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry =
+                                FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -26730,6 +27214,8 @@ public class FormSectionGroundingLabelTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry =
+                                FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -26814,6 +27300,8 @@ public class FormSectionGroundingLabelTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry =
+                                FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -26910,6 +27398,7 @@ public class FormSectionGroundingLabelLineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -26978,6 +27467,7 @@ public class FormSectionGroundingLabelLineTest : TestBase
                     JsonSerializer.Deserialize<JsonElement>("{}"),
                     JsonSerializer.Deserialize<JsonElement>("{}"),
                 ],
+                CharGeometry = FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                 Chars =
                 [
                     new()
@@ -27064,6 +27554,7 @@ public class FormSectionGroundingLabelLineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -27146,6 +27637,7 @@ public class FormSectionGroundingLabelLineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -27221,6 +27713,7 @@ public class FormSectionGroundingLabelLineTest : TestBase
                     JsonSerializer.Deserialize<JsonElement>("{}"),
                     JsonSerializer.Deserialize<JsonElement>("{}"),
                 ],
+                CharGeometry = FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                 Chars =
                 [
                     new()
@@ -27307,6 +27800,7 @@ public class FormSectionGroundingLabelLineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -27501,6 +27995,7 @@ public class FormSectionGroundingLabelLineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -27560,6 +28055,7 @@ public class FormSectionGroundingLabelLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -27604,6 +28100,8 @@ public class FormSectionGroundingLabelLineWordTest : TestBase
             JsonSerializer.Deserialize<JsonElement>("{}"),
             JsonSerializer.Deserialize<JsonElement>("{}"),
         ];
+        ApiEnum<string, FormSectionGroundingLabelLineWordCharGeometry> expectedCharGeometry =
+            FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances;
         List<FormSectionGroundingLabelLineWordChar> expectedChars =
         [
             new()
@@ -27635,6 +28133,7 @@ public class FormSectionGroundingLabelLineWordTest : TestBase
         {
             Assert.True(JsonElement.DeepEquals(expectedSpan[i], model.Span[i]));
         }
+        Assert.Equal(expectedCharGeometry, model.CharGeometry);
         Assert.NotNull(model.Chars);
         Assert.Equal(expectedChars.Count, model.Chars.Count);
         for (int i = 0; i < expectedChars.Count; i++)
@@ -27666,6 +28165,7 @@ public class FormSectionGroundingLabelLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -27724,6 +28224,7 @@ public class FormSectionGroundingLabelLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -27775,6 +28276,8 @@ public class FormSectionGroundingLabelLineWordTest : TestBase
             JsonSerializer.Deserialize<JsonElement>("{}"),
             JsonSerializer.Deserialize<JsonElement>("{}"),
         ];
+        ApiEnum<string, FormSectionGroundingLabelLineWordCharGeometry> expectedCharGeometry =
+            FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances;
         List<FormSectionGroundingLabelLineWordChar> expectedChars =
         [
             new()
@@ -27806,6 +28309,7 @@ public class FormSectionGroundingLabelLineWordTest : TestBase
         {
             Assert.True(JsonElement.DeepEquals(expectedSpan[i], deserialized.Span[i]));
         }
+        Assert.Equal(expectedCharGeometry, deserialized.CharGeometry);
         Assert.NotNull(deserialized.Chars);
         Assert.Equal(expectedChars.Count, deserialized.Chars.Count);
         for (int i = 0; i < expectedChars.Count; i++)
@@ -27837,6 +28341,7 @@ public class FormSectionGroundingLabelLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -27891,6 +28396,8 @@ public class FormSectionGroundingLabelLineWordTest : TestBase
             ],
         };
 
+        Assert.Null(model.CharGeometry);
+        Assert.False(model.RawData.ContainsKey("char_geometry"));
         Assert.Null(model.Chars);
         Assert.False(model.RawData.ContainsKey("chars"));
     }
@@ -27947,9 +28454,12 @@ public class FormSectionGroundingLabelLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
 
+            CharGeometry = null,
             Chars = null,
         };
 
+        Assert.Null(model.CharGeometry);
+        Assert.True(model.RawData.ContainsKey("char_geometry"));
         Assert.Null(model.Chars);
         Assert.True(model.RawData.ContainsKey("chars"));
     }
@@ -27978,6 +28488,7 @@ public class FormSectionGroundingLabelLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
 
+            CharGeometry = null,
             Chars = null,
         };
 
@@ -28007,6 +28518,7 @@ public class FormSectionGroundingLabelLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -28036,6 +28548,58 @@ public class FormSectionGroundingLabelLineWordTest : TestBase
         FormSectionGroundingLabelLineWord copied = new(model);
 
         Assert.Equal(model, copied);
+    }
+}
+
+public class FormSectionGroundingLabelLineWordCharGeometryTest : TestBase
+{
+    [Theory]
+    [InlineData(FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances)]
+    public void Validation_Works(FormSectionGroundingLabelLineWordCharGeometry rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, FormSectionGroundingLabelLineWordCharGeometry> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, FormSectionGroundingLabelLineWordCharGeometry>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+
+        Assert.NotNull(value);
+        Assert.Throws<LlamaCloudInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances)]
+    public void SerializationRoundtrip_Works(FormSectionGroundingLabelLineWordCharGeometry rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, FormSectionGroundingLabelLineWordCharGeometry> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, FormSectionGroundingLabelLineWordCharGeometry>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, FormSectionGroundingLabelLineWordCharGeometry>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, FormSectionGroundingLabelLineWordCharGeometry>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
     }
 }
 
