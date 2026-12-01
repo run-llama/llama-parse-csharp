@@ -1212,6 +1212,7 @@ public class ParsingGetResponseTest : TestBase
                         PageHeight = 0,
                         PageNumber = 0,
                         PageWidth = 0,
+                        ParseConcerns = [new() { Details = "details", Type = "type" }],
                         Revisions =
                         [
                             new()
@@ -2511,6 +2512,7 @@ public class ParsingGetResponseTest : TestBase
                     PageHeight = 0,
                     PageNumber = 0,
                     PageWidth = 0,
+                    ParseConcerns = [new() { Details = "details", Type = "type" }],
                     Revisions =
                     [
                         new()
@@ -3866,6 +3868,7 @@ public class ParsingGetResponseTest : TestBase
                         PageHeight = 0,
                         PageNumber = 0,
                         PageWidth = 0,
+                        ParseConcerns = [new() { Details = "details", Type = "type" }],
                         Revisions =
                         [
                             new()
@@ -5196,6 +5199,7 @@ public class ParsingGetResponseTest : TestBase
                         PageHeight = 0,
                         PageNumber = 0,
                         PageWidth = 0,
+                        ParseConcerns = [new() { Details = "details", Type = "type" }],
                         Revisions =
                         [
                             new()
@@ -6502,6 +6506,7 @@ public class ParsingGetResponseTest : TestBase
                     PageHeight = 0,
                     PageNumber = 0,
                     PageWidth = 0,
+                    ParseConcerns = [new() { Details = "details", Type = "type" }],
                     Revisions =
                     [
                         new()
@@ -7857,6 +7862,7 @@ public class ParsingGetResponseTest : TestBase
                         PageHeight = 0,
                         PageNumber = 0,
                         PageWidth = 0,
+                        ParseConcerns = [new() { Details = "details", Type = "type" }],
                         Revisions =
                         [
                             new()
@@ -9355,6 +9361,7 @@ public class ParsingGetResponseTest : TestBase
                         PageHeight = 0,
                         PageNumber = 0,
                         PageWidth = 0,
+                        ParseConcerns = [new() { Details = "details", Type = "type" }],
                         Revisions =
                         [
                             new()
@@ -32284,6 +32291,7 @@ public class ItemsTest : TestBase
                     PageHeight = 0,
                     PageNumber = 0,
                     PageWidth = 0,
+                    ParseConcerns = [new() { Details = "details", Type = "type" }],
                     Revisions =
                     [
                         new()
@@ -32363,6 +32371,7 @@ public class ItemsTest : TestBase
                 PageHeight = 0,
                 PageNumber = 0,
                 PageWidth = 0,
+                ParseConcerns = [new() { Details = "details", Type = "type" }],
                 Revisions =
                 [
                     new()
@@ -32453,6 +32462,7 @@ public class ItemsTest : TestBase
                     PageHeight = 0,
                     PageNumber = 0,
                     PageWidth = 0,
+                    ParseConcerns = [new() { Details = "details", Type = "type" }],
                     Revisions =
                     [
                         new()
@@ -32546,6 +32556,7 @@ public class ItemsTest : TestBase
                     PageHeight = 0,
                     PageNumber = 0,
                     PageWidth = 0,
+                    ParseConcerns = [new() { Details = "details", Type = "type" }],
                     Revisions =
                     [
                         new()
@@ -32632,6 +32643,7 @@ public class ItemsTest : TestBase
                 PageHeight = 0,
                 PageNumber = 0,
                 PageWidth = 0,
+                ParseConcerns = [new() { Details = "details", Type = "type" }],
                 Revisions =
                 [
                     new()
@@ -32722,6 +32734,7 @@ public class ItemsTest : TestBase
                     PageHeight = 0,
                     PageNumber = 0,
                     PageWidth = 0,
+                    ParseConcerns = [new() { Details = "details", Type = "type" }],
                     Revisions =
                     [
                         new()
@@ -32809,6 +32822,7 @@ public class ItemsTest : TestBase
                     PageHeight = 0,
                     PageNumber = 0,
                     PageWidth = 0,
+                    ParseConcerns = [new() { Details = "details", Type = "type" }],
                     Revisions =
                     [
                         new()
@@ -32897,6 +32911,7 @@ public class ItemsPageTest : TestBase
             PageHeight = 0,
             PageNumber = 0,
             PageWidth = 0,
+            ParseConcerns = [new() { Details = "details", Type = "type" }],
             Revisions =
             [
                 new()
@@ -32988,6 +33003,7 @@ public class ItemsPageTest : TestBase
             PageHeight = 0,
             PageNumber = 0,
             PageWidth = 0,
+            ParseConcerns = [new() { Details = "details", Type = "type" }],
             Revisions =
             [
                 new()
@@ -33094,6 +33110,7 @@ public class StructuredResultPageTest : TestBase
             PageHeight = 0,
             PageNumber = 0,
             PageWidth = 0,
+            ParseConcerns = [new() { Details = "details", Type = "type" }],
             Revisions =
             [
                 new()
@@ -33168,6 +33185,10 @@ public class StructuredResultPageTest : TestBase
         long expectedPageNumber = 0;
         double expectedPageWidth = 0;
         JsonElement expectedSuccess = JsonSerializer.SerializeToElement(true);
+        List<Parsing::StructuredResultPageParseConcern> expectedParseConcerns =
+        [
+            new() { Details = "details", Type = "type" },
+        ];
         List<Parsing::Revision> expectedRevisions =
         [
             new()
@@ -33220,6 +33241,12 @@ public class StructuredResultPageTest : TestBase
         Assert.Equal(expectedPageNumber, model.PageNumber);
         Assert.Equal(expectedPageWidth, model.PageWidth);
         Assert.True(JsonElement.DeepEquals(expectedSuccess, model.Success));
+        Assert.NotNull(model.ParseConcerns);
+        Assert.Equal(expectedParseConcerns.Count, model.ParseConcerns.Count);
+        for (int i = 0; i < expectedParseConcerns.Count; i++)
+        {
+            Assert.Equal(expectedParseConcerns[i], model.ParseConcerns[i]);
+        }
         Assert.NotNull(model.Revisions);
         Assert.Equal(expectedRevisions.Count, model.Revisions.Count);
         for (int i = 0; i < expectedRevisions.Count; i++)
@@ -33262,6 +33289,7 @@ public class StructuredResultPageTest : TestBase
             PageHeight = 0,
             PageNumber = 0,
             PageWidth = 0,
+            ParseConcerns = [new() { Details = "details", Type = "type" }],
             Revisions =
             [
                 new()
@@ -33349,6 +33377,7 @@ public class StructuredResultPageTest : TestBase
             PageHeight = 0,
             PageNumber = 0,
             PageWidth = 0,
+            ParseConcerns = [new() { Details = "details", Type = "type" }],
             Revisions =
             [
                 new()
@@ -33430,6 +33459,10 @@ public class StructuredResultPageTest : TestBase
         long expectedPageNumber = 0;
         double expectedPageWidth = 0;
         JsonElement expectedSuccess = JsonSerializer.SerializeToElement(true);
+        List<Parsing::StructuredResultPageParseConcern> expectedParseConcerns =
+        [
+            new() { Details = "details", Type = "type" },
+        ];
         List<Parsing::Revision> expectedRevisions =
         [
             new()
@@ -33482,6 +33515,12 @@ public class StructuredResultPageTest : TestBase
         Assert.Equal(expectedPageNumber, deserialized.PageNumber);
         Assert.Equal(expectedPageWidth, deserialized.PageWidth);
         Assert.True(JsonElement.DeepEquals(expectedSuccess, deserialized.Success));
+        Assert.NotNull(deserialized.ParseConcerns);
+        Assert.Equal(expectedParseConcerns.Count, deserialized.ParseConcerns.Count);
+        for (int i = 0; i < expectedParseConcerns.Count; i++)
+        {
+            Assert.Equal(expectedParseConcerns[i], deserialized.ParseConcerns[i]);
+        }
         Assert.NotNull(deserialized.Revisions);
         Assert.Equal(expectedRevisions.Count, deserialized.Revisions.Count);
         for (int i = 0; i < expectedRevisions.Count; i++)
@@ -33524,6 +33563,7 @@ public class StructuredResultPageTest : TestBase
             PageHeight = 0,
             PageNumber = 0,
             PageWidth = 0,
+            ParseConcerns = [new() { Details = "details", Type = "type" }],
             Revisions =
             [
                 new()
@@ -33607,6 +33647,8 @@ public class StructuredResultPageTest : TestBase
             PageWidth = 0,
         };
 
+        Assert.Null(model.ParseConcerns);
+        Assert.False(model.RawData.ContainsKey("parse_concerns"));
         Assert.Null(model.Revisions);
         Assert.False(model.RawData.ContainsKey("revisions"));
     }
@@ -33685,9 +33727,12 @@ public class StructuredResultPageTest : TestBase
             PageNumber = 0,
             PageWidth = 0,
 
+            ParseConcerns = null,
             Revisions = null,
         };
 
+        Assert.Null(model.ParseConcerns);
+        Assert.True(model.RawData.ContainsKey("parse_concerns"));
         Assert.Null(model.Revisions);
         Assert.True(model.RawData.ContainsKey("revisions"));
     }
@@ -33727,6 +33772,7 @@ public class StructuredResultPageTest : TestBase
             PageNumber = 0,
             PageWidth = 0,
 
+            ParseConcerns = null,
             Revisions = null,
         };
 
@@ -33767,6 +33813,7 @@ public class StructuredResultPageTest : TestBase
             PageHeight = 0,
             PageNumber = 0,
             PageWidth = 0,
+            ParseConcerns = [new() { Details = "details", Type = "type" }],
             Revisions =
             [
                 new()
@@ -34549,6 +34596,92 @@ public class StructuredResultPageItemTest : TestBase
         );
 
         Assert.Equal(value, deserialized);
+    }
+}
+
+public class StructuredResultPageParseConcernTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new Parsing::StructuredResultPageParseConcern
+        {
+            Details = "details",
+            Type = "type",
+        };
+
+        string expectedDetails = "details";
+        string expectedType = "type";
+
+        Assert.Equal(expectedDetails, model.Details);
+        Assert.Equal(expectedType, model.Type);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new Parsing::StructuredResultPageParseConcern
+        {
+            Details = "details",
+            Type = "type",
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Parsing::StructuredResultPageParseConcern>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new Parsing::StructuredResultPageParseConcern
+        {
+            Details = "details",
+            Type = "type",
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Parsing::StructuredResultPageParseConcern>(
+            element,
+            ModelBase.SerializerOptions
+        );
+        Assert.NotNull(deserialized);
+
+        string expectedDetails = "details";
+        string expectedType = "type";
+
+        Assert.Equal(expectedDetails, deserialized.Details);
+        Assert.Equal(expectedType, deserialized.Type);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new Parsing::StructuredResultPageParseConcern
+        {
+            Details = "details",
+            Type = "type",
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new Parsing::StructuredResultPageParseConcern
+        {
+            Details = "details",
+            Type = "type",
+        };
+
+        Parsing::StructuredResultPageParseConcern copied = new(model);
+
+        Assert.Equal(model, copied);
     }
 }
 
