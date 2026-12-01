@@ -13,9 +13,9 @@ public class ParsingListVersionsResponseTest : TestBase
     {
         var model = new ParsingListVersionsResponse
         {
-            Agentic = [Agentic.V2026_11_22],
+            Agentic = [Agentic.V2026_11_30],
             AgenticPlus = [AgenticPlus.V2026_11_30],
-            CostEffective = [CostEffective.V2026_11_24],
+            CostEffective = [CostEffective.V2026_11_30],
             Fast = [Fast.V2026_11_12],
             Latest = new()
             {
@@ -26,9 +26,9 @@ public class ParsingListVersionsResponseTest : TestBase
             },
         };
 
-        List<ApiEnum<string, Agentic>> expectedAgentic = [Agentic.V2026_11_22];
+        List<ApiEnum<string, Agentic>> expectedAgentic = [Agentic.V2026_11_30];
         List<ApiEnum<string, AgenticPlus>> expectedAgenticPlus = [AgenticPlus.V2026_11_30];
-        List<ApiEnum<string, CostEffective>> expectedCostEffective = [CostEffective.V2026_11_24];
+        List<ApiEnum<string, CostEffective>> expectedCostEffective = [CostEffective.V2026_11_30];
         List<ApiEnum<string, Fast>> expectedFast = [Fast.V2026_11_12];
         Latest expectedLatest = new()
         {
@@ -66,9 +66,9 @@ public class ParsingListVersionsResponseTest : TestBase
     {
         var model = new ParsingListVersionsResponse
         {
-            Agentic = [Agentic.V2026_11_22],
+            Agentic = [Agentic.V2026_11_30],
             AgenticPlus = [AgenticPlus.V2026_11_30],
-            CostEffective = [CostEffective.V2026_11_24],
+            CostEffective = [CostEffective.V2026_11_30],
             Fast = [Fast.V2026_11_12],
             Latest = new()
             {
@@ -93,9 +93,9 @@ public class ParsingListVersionsResponseTest : TestBase
     {
         var model = new ParsingListVersionsResponse
         {
-            Agentic = [Agentic.V2026_11_22],
+            Agentic = [Agentic.V2026_11_30],
             AgenticPlus = [AgenticPlus.V2026_11_30],
-            CostEffective = [CostEffective.V2026_11_24],
+            CostEffective = [CostEffective.V2026_11_30],
             Fast = [Fast.V2026_11_12],
             Latest = new()
             {
@@ -113,9 +113,9 @@ public class ParsingListVersionsResponseTest : TestBase
         );
         Assert.NotNull(deserialized);
 
-        List<ApiEnum<string, Agentic>> expectedAgentic = [Agentic.V2026_11_22];
+        List<ApiEnum<string, Agentic>> expectedAgentic = [Agentic.V2026_11_30];
         List<ApiEnum<string, AgenticPlus>> expectedAgenticPlus = [AgenticPlus.V2026_11_30];
-        List<ApiEnum<string, CostEffective>> expectedCostEffective = [CostEffective.V2026_11_24];
+        List<ApiEnum<string, CostEffective>> expectedCostEffective = [CostEffective.V2026_11_30];
         List<ApiEnum<string, Fast>> expectedFast = [Fast.V2026_11_12];
         Latest expectedLatest = new()
         {
@@ -153,9 +153,9 @@ public class ParsingListVersionsResponseTest : TestBase
     {
         var model = new ParsingListVersionsResponse
         {
-            Agentic = [Agentic.V2026_11_22],
+            Agentic = [Agentic.V2026_11_30],
             AgenticPlus = [AgenticPlus.V2026_11_30],
-            CostEffective = [CostEffective.V2026_11_24],
+            CostEffective = [CostEffective.V2026_11_30],
             Fast = [Fast.V2026_11_12],
             Latest = new()
             {
@@ -174,9 +174,9 @@ public class ParsingListVersionsResponseTest : TestBase
     {
         var model = new ParsingListVersionsResponse
         {
-            Agentic = [Agentic.V2026_11_22],
+            Agentic = [Agentic.V2026_11_30],
             AgenticPlus = [AgenticPlus.V2026_11_30],
-            CostEffective = [CostEffective.V2026_11_24],
+            CostEffective = [CostEffective.V2026_11_30],
             Fast = [Fast.V2026_11_12],
             Latest = new()
             {
@@ -196,6 +196,7 @@ public class ParsingListVersionsResponseTest : TestBase
 public class AgenticTest : TestBase
 {
     [Theory]
+    [InlineData(Agentic.V2026_11_30)]
     [InlineData(Agentic.V2026_11_22)]
     [InlineData(Agentic.V2026_11_09)]
     [InlineData(Agentic.V2026_11_05)]
@@ -271,6 +272,7 @@ public class AgenticTest : TestBase
     }
 
     [Theory]
+    [InlineData(Agentic.V2026_11_30)]
     [InlineData(Agentic.V2026_11_22)]
     [InlineData(Agentic.V2026_11_09)]
     [InlineData(Agentic.V2026_11_05)]
@@ -528,6 +530,7 @@ public class AgenticPlusTest : TestBase
 public class CostEffectiveTest : TestBase
 {
     [Theory]
+    [InlineData(CostEffective.V2026_11_30)]
     [InlineData(CostEffective.V2026_11_24)]
     [InlineData(CostEffective.V2026_11_22)]
     [InlineData(CostEffective.V2026_11_09)]
@@ -569,6 +572,7 @@ public class CostEffectiveTest : TestBase
     }
 
     [Theory]
+    [InlineData(CostEffective.V2026_11_30)]
     [InlineData(CostEffective.V2026_11_24)]
     [InlineData(CostEffective.V2026_11_22)]
     [InlineData(CostEffective.V2026_11_09)]
