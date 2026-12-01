@@ -309,6 +309,7 @@ public class ParametersTest : TestBase
                     DetectSubTablesInSheets = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
+                    MaxRowsPerTable = 50,
                 },
             },
             OutputOptions = new()
@@ -631,6 +632,7 @@ public class ParametersTest : TestBase
                     DetectSubTablesInSheets = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
+                    MaxRowsPerTable = 50,
                 },
             },
             OutputOptions = new()

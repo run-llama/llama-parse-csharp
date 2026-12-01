@@ -1235,12 +1235,30 @@ public sealed record class Spreadsheet : JsonModel
         init { this._rawData.Set("include_hidden_sheets", value); }
     }
 
+    /// <summary>
+    /// Split the table of a sheet that has more rows than this number. The sheet
+    /// then comes back as several consecutive result pages, in row order. Each page
+    /// holds a table of at most this many rows, and each page after the first starts
+    /// with the sheet's first row again as its header, which counts as one of the
+    /// rows. Unset leaves a sheet on one page unless it is very long
+    /// </summary>
+    public long? MaxRowsPerTable
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<long>("max_rows_per_table");
+        }
+        init { this._rawData.Set("max_rows_per_table", value); }
+    }
+
     /// <inheritdoc/>
     public override void Validate()
     {
         _ = this.DetectSubTablesInSheets;
         _ = this.ForceFormulaComputationInSheets;
         _ = this.IncludeHiddenSheets;
+        _ = this.MaxRowsPerTable;
     }
 
     public Spreadsheet() { }

@@ -53,6 +53,7 @@ public class ParsingCreateParamsTest : TestBase
                     DetectSubTablesInSheets = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
+                    MaxRowsPerTable = 50,
                 },
             },
             OutputOptions = new()
@@ -257,6 +258,7 @@ public class ParsingCreateParamsTest : TestBase
                 DetectSubTablesInSheets = true,
                 ForceFormulaComputationInSheets = true,
                 IncludeHiddenSheets = true,
+                MaxRowsPerTable = 50,
             },
         };
         Parsing::OutputOptions expectedOutputOptions = new()
@@ -591,6 +593,7 @@ public class ParsingCreateParamsTest : TestBase
                     DetectSubTablesInSheets = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
+                    MaxRowsPerTable = 50,
                 },
             },
             OutputOptions = new()
@@ -810,6 +813,7 @@ public class ParsingCreateParamsTest : TestBase
                     DetectSubTablesInSheets = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
+                    MaxRowsPerTable = 50,
                 },
             },
             OutputOptions = new()
@@ -1074,6 +1078,7 @@ public class ParsingCreateParamsTest : TestBase
                     DetectSubTablesInSheets = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
+                    MaxRowsPerTable = 50,
                 },
             },
             OutputOptions = new()
@@ -1649,6 +1654,7 @@ public class InputOptionsTest : TestBase
                 DetectSubTablesInSheets = true,
                 ForceFormulaComputationInSheets = true,
                 IncludeHiddenSheets = true,
+                MaxRowsPerTable = 50,
             },
         };
 
@@ -1671,6 +1677,7 @@ public class InputOptionsTest : TestBase
             DetectSubTablesInSheets = true,
             ForceFormulaComputationInSheets = true,
             IncludeHiddenSheets = true,
+            MaxRowsPerTable = 50,
         };
 
         Assert.Equal(expectedHtml, model.Html);
@@ -1705,6 +1712,7 @@ public class InputOptionsTest : TestBase
                 DetectSubTablesInSheets = true,
                 ForceFormulaComputationInSheets = true,
                 IncludeHiddenSheets = true,
+                MaxRowsPerTable = 50,
             },
         };
 
@@ -1741,6 +1749,7 @@ public class InputOptionsTest : TestBase
                 DetectSubTablesInSheets = true,
                 ForceFormulaComputationInSheets = true,
                 IncludeHiddenSheets = true,
+                MaxRowsPerTable = 50,
             },
         };
 
@@ -1770,6 +1779,7 @@ public class InputOptionsTest : TestBase
             DetectSubTablesInSheets = true,
             ForceFormulaComputationInSheets = true,
             IncludeHiddenSheets = true,
+            MaxRowsPerTable = 50,
         };
 
         Assert.Equal(expectedHtml, deserialized.Html);
@@ -1804,6 +1814,7 @@ public class InputOptionsTest : TestBase
                 DetectSubTablesInSheets = true,
                 ForceFormulaComputationInSheets = true,
                 IncludeHiddenSheets = true,
+                MaxRowsPerTable = 50,
             },
         };
 
@@ -1900,6 +1911,7 @@ public class InputOptionsTest : TestBase
                 DetectSubTablesInSheets = true,
                 ForceFormulaComputationInSheets = true,
                 IncludeHiddenSheets = true,
+                MaxRowsPerTable = 50,
             },
         };
 
@@ -2309,11 +2321,13 @@ public class SpreadsheetTest : TestBase
             DetectSubTablesInSheets = true,
             ForceFormulaComputationInSheets = true,
             IncludeHiddenSheets = true,
+            MaxRowsPerTable = 50,
         };
 
         bool expectedDetectSubTablesInSheets = true;
         bool expectedForceFormulaComputationInSheets = true;
         bool expectedIncludeHiddenSheets = true;
+        long expectedMaxRowsPerTable = 50;
 
         Assert.Equal(expectedDetectSubTablesInSheets, model.DetectSubTablesInSheets);
         Assert.Equal(
@@ -2321,6 +2335,7 @@ public class SpreadsheetTest : TestBase
             model.ForceFormulaComputationInSheets
         );
         Assert.Equal(expectedIncludeHiddenSheets, model.IncludeHiddenSheets);
+        Assert.Equal(expectedMaxRowsPerTable, model.MaxRowsPerTable);
     }
 
     [Fact]
@@ -2331,6 +2346,7 @@ public class SpreadsheetTest : TestBase
             DetectSubTablesInSheets = true,
             ForceFormulaComputationInSheets = true,
             IncludeHiddenSheets = true,
+            MaxRowsPerTable = 50,
         };
 
         string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -2350,6 +2366,7 @@ public class SpreadsheetTest : TestBase
             DetectSubTablesInSheets = true,
             ForceFormulaComputationInSheets = true,
             IncludeHiddenSheets = true,
+            MaxRowsPerTable = 50,
         };
 
         string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -2362,6 +2379,7 @@ public class SpreadsheetTest : TestBase
         bool expectedDetectSubTablesInSheets = true;
         bool expectedForceFormulaComputationInSheets = true;
         bool expectedIncludeHiddenSheets = true;
+        long expectedMaxRowsPerTable = 50;
 
         Assert.Equal(expectedDetectSubTablesInSheets, deserialized.DetectSubTablesInSheets);
         Assert.Equal(
@@ -2369,6 +2387,7 @@ public class SpreadsheetTest : TestBase
             deserialized.ForceFormulaComputationInSheets
         );
         Assert.Equal(expectedIncludeHiddenSheets, deserialized.IncludeHiddenSheets);
+        Assert.Equal(expectedMaxRowsPerTable, deserialized.MaxRowsPerTable);
     }
 
     [Fact]
@@ -2379,6 +2398,7 @@ public class SpreadsheetTest : TestBase
             DetectSubTablesInSheets = true,
             ForceFormulaComputationInSheets = true,
             IncludeHiddenSheets = true,
+            MaxRowsPerTable = 50,
         };
 
         model.Validate();
@@ -2395,6 +2415,8 @@ public class SpreadsheetTest : TestBase
         Assert.False(model.RawData.ContainsKey("force_formula_computation_in_sheets"));
         Assert.Null(model.IncludeHiddenSheets);
         Assert.False(model.RawData.ContainsKey("include_hidden_sheets"));
+        Assert.Null(model.MaxRowsPerTable);
+        Assert.False(model.RawData.ContainsKey("max_rows_per_table"));
     }
 
     [Fact]
@@ -2413,6 +2435,7 @@ public class SpreadsheetTest : TestBase
             DetectSubTablesInSheets = null,
             ForceFormulaComputationInSheets = null,
             IncludeHiddenSheets = null,
+            MaxRowsPerTable = null,
         };
 
         Assert.Null(model.DetectSubTablesInSheets);
@@ -2421,6 +2444,8 @@ public class SpreadsheetTest : TestBase
         Assert.True(model.RawData.ContainsKey("force_formula_computation_in_sheets"));
         Assert.Null(model.IncludeHiddenSheets);
         Assert.True(model.RawData.ContainsKey("include_hidden_sheets"));
+        Assert.Null(model.MaxRowsPerTable);
+        Assert.True(model.RawData.ContainsKey("max_rows_per_table"));
     }
 
     [Fact]
@@ -2431,6 +2456,7 @@ public class SpreadsheetTest : TestBase
             DetectSubTablesInSheets = null,
             ForceFormulaComputationInSheets = null,
             IncludeHiddenSheets = null,
+            MaxRowsPerTable = null,
         };
 
         model.Validate();
@@ -2444,6 +2470,7 @@ public class SpreadsheetTest : TestBase
             DetectSubTablesInSheets = true,
             ForceFormulaComputationInSheets = true,
             IncludeHiddenSheets = true,
+            MaxRowsPerTable = 50,
         };
 
         Parsing::Spreadsheet copied = new(model);
