@@ -507,7 +507,6 @@ public class ConfigurationResponseParametersTest : TestBase
                         DetectSubTablesInSheets = true,
                         ForceFormulaComputationInSheets = true,
                         IncludeHiddenSheets = true,
-                        MaxRowsPerTable = 50,
                     },
                 },
                 OutputOptions = new()
@@ -535,6 +534,7 @@ public class ConfigurationResponseParametersTest : TestBase
                             OutputTablesAsMarkdown = true,
                         },
                     },
+                    MaxRowsPerTable = 50,
                     SaveOutputPdf = true,
                     SpatialText = new()
                     {
@@ -843,7 +843,6 @@ public class ConfigurationResponseParametersTest : TestBase
                         DetectSubTablesInSheets = true,
                         ForceFormulaComputationInSheets = true,
                         IncludeHiddenSheets = true,
-                        MaxRowsPerTable = 50,
                     },
                 },
                 OutputOptions = new()
@@ -871,6 +870,7 @@ public class ConfigurationResponseParametersTest : TestBase
                             OutputTablesAsMarkdown = true,
                         },
                     },
+                    MaxRowsPerTable = 50,
                     SaveOutputPdf = true,
                     SpatialText = new()
                     {

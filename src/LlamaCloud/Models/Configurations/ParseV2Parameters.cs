@@ -1105,30 +1105,12 @@ public sealed record class Spreadsheet : JsonModel
         init { this._rawData.Set("include_hidden_sheets", value); }
     }
 
-    /// <summary>
-    /// Split the table of a sheet that has more rows than this number. The sheet
-    /// then comes back as several consecutive result pages, in row order. Each page
-    /// holds a table of at most this many rows, and each page after the first starts
-    /// with the sheet's first row again as its header, which counts as one of the
-    /// rows. Unset leaves a sheet on one page unless it is very long
-    /// </summary>
-    public long? MaxRowsPerTable
-    {
-        get
-        {
-            this._rawData.Freeze();
-            return this._rawData.GetNullableStruct<long>("max_rows_per_table");
-        }
-        init { this._rawData.Set("max_rows_per_table", value); }
-    }
-
     /// <inheritdoc/>
     public override void Validate()
     {
         _ = this.DetectSubTablesInSheets;
         _ = this.ForceFormulaComputationInSheets;
         _ = this.IncludeHiddenSheets;
-        _ = this.MaxRowsPerTable;
     }
 
     public Spreadsheet() { }
@@ -1300,6 +1282,21 @@ public sealed record class OutputOptions : JsonModel
     }
 
     /// <summary>
+    /// Most rows in one table of a sheet, its repeated header row included. A longer
+    /// sheet comes back split across consecutive pages, each starting with the sheet's
+    /// first row as its header. Applies to spreadsheet inputs (CSV, TSV, XLSX)
+    /// </summary>
+    public long? MaxRowsPerTable
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<long>("max_rows_per_table");
+        }
+        init { this._rawData.Set("max_rows_per_table", value); }
+    }
+
+    /// <summary>
     /// Save a PDF copy of the parsed document, retrievable via `expand=output_pdf_content_metadata`.
     /// Not produced for spreadsheet, plain-text, or audio inputs
     /// </summary>
@@ -1390,6 +1387,7 @@ public sealed record class OutputOptions : JsonModel
             item.Validate();
         }
         this.Markdown?.Validate();
+        _ = this.MaxRowsPerTable;
         _ = this.SaveOutputPdf;
         this.SpatialText?.Validate();
         this.TablesAsSpreadsheet?.Validate();

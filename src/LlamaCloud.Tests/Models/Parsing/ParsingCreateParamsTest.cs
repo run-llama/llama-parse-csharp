@@ -53,7 +53,6 @@ public class ParsingCreateParamsTest : TestBase
                     DetectSubTablesInSheets = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
-                    MaxRowsPerTable = 50,
                 },
             },
             OutputOptions = new()
@@ -81,6 +80,7 @@ public class ParsingCreateParamsTest : TestBase
                         OutputTablesAsMarkdown = true,
                     },
                 },
+                MaxRowsPerTable = 50,
                 SaveOutputPdf = true,
                 SpatialText = new()
                 {
@@ -258,7 +258,6 @@ public class ParsingCreateParamsTest : TestBase
                 DetectSubTablesInSheets = true,
                 ForceFormulaComputationInSheets = true,
                 IncludeHiddenSheets = true,
-                MaxRowsPerTable = 50,
             },
         };
         Parsing::OutputOptions expectedOutputOptions = new()
@@ -286,6 +285,7 @@ public class ParsingCreateParamsTest : TestBase
                     OutputTablesAsMarkdown = true,
                 },
             },
+            MaxRowsPerTable = 50,
             SaveOutputPdf = true,
             SpatialText = new()
             {
@@ -593,7 +593,6 @@ public class ParsingCreateParamsTest : TestBase
                     DetectSubTablesInSheets = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
-                    MaxRowsPerTable = 50,
                 },
             },
             OutputOptions = new()
@@ -621,6 +620,7 @@ public class ParsingCreateParamsTest : TestBase
                         OutputTablesAsMarkdown = true,
                     },
                 },
+                MaxRowsPerTable = 50,
                 SaveOutputPdf = true,
                 SpatialText = new()
                 {
@@ -813,7 +813,6 @@ public class ParsingCreateParamsTest : TestBase
                     DetectSubTablesInSheets = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
-                    MaxRowsPerTable = 50,
                 },
             },
             OutputOptions = new()
@@ -841,6 +840,7 @@ public class ParsingCreateParamsTest : TestBase
                         OutputTablesAsMarkdown = true,
                     },
                 },
+                MaxRowsPerTable = 50,
                 SaveOutputPdf = true,
                 SpatialText = new()
                 {
@@ -1078,7 +1078,6 @@ public class ParsingCreateParamsTest : TestBase
                     DetectSubTablesInSheets = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
-                    MaxRowsPerTable = 50,
                 },
             },
             OutputOptions = new()
@@ -1106,6 +1105,7 @@ public class ParsingCreateParamsTest : TestBase
                         OutputTablesAsMarkdown = true,
                     },
                 },
+                MaxRowsPerTable = 50,
                 SaveOutputPdf = true,
                 SpatialText = new()
                 {
@@ -1656,7 +1656,6 @@ public class InputOptionsTest : TestBase
                 DetectSubTablesInSheets = true,
                 ForceFormulaComputationInSheets = true,
                 IncludeHiddenSheets = true,
-                MaxRowsPerTable = 50,
             },
         };
 
@@ -1679,7 +1678,6 @@ public class InputOptionsTest : TestBase
             DetectSubTablesInSheets = true,
             ForceFormulaComputationInSheets = true,
             IncludeHiddenSheets = true,
-            MaxRowsPerTable = 50,
         };
 
         Assert.Equal(expectedHtml, model.Html);
@@ -1714,7 +1712,6 @@ public class InputOptionsTest : TestBase
                 DetectSubTablesInSheets = true,
                 ForceFormulaComputationInSheets = true,
                 IncludeHiddenSheets = true,
-                MaxRowsPerTable = 50,
             },
         };
 
@@ -1751,7 +1748,6 @@ public class InputOptionsTest : TestBase
                 DetectSubTablesInSheets = true,
                 ForceFormulaComputationInSheets = true,
                 IncludeHiddenSheets = true,
-                MaxRowsPerTable = 50,
             },
         };
 
@@ -1781,7 +1777,6 @@ public class InputOptionsTest : TestBase
             DetectSubTablesInSheets = true,
             ForceFormulaComputationInSheets = true,
             IncludeHiddenSheets = true,
-            MaxRowsPerTable = 50,
         };
 
         Assert.Equal(expectedHtml, deserialized.Html);
@@ -1816,7 +1811,6 @@ public class InputOptionsTest : TestBase
                 DetectSubTablesInSheets = true,
                 ForceFormulaComputationInSheets = true,
                 IncludeHiddenSheets = true,
-                MaxRowsPerTable = 50,
             },
         };
 
@@ -1913,7 +1907,6 @@ public class InputOptionsTest : TestBase
                 DetectSubTablesInSheets = true,
                 ForceFormulaComputationInSheets = true,
                 IncludeHiddenSheets = true,
-                MaxRowsPerTable = 50,
             },
         };
 
@@ -2323,13 +2316,11 @@ public class SpreadsheetTest : TestBase
             DetectSubTablesInSheets = true,
             ForceFormulaComputationInSheets = true,
             IncludeHiddenSheets = true,
-            MaxRowsPerTable = 50,
         };
 
         bool expectedDetectSubTablesInSheets = true;
         bool expectedForceFormulaComputationInSheets = true;
         bool expectedIncludeHiddenSheets = true;
-        long expectedMaxRowsPerTable = 50;
 
         Assert.Equal(expectedDetectSubTablesInSheets, model.DetectSubTablesInSheets);
         Assert.Equal(
@@ -2337,7 +2328,6 @@ public class SpreadsheetTest : TestBase
             model.ForceFormulaComputationInSheets
         );
         Assert.Equal(expectedIncludeHiddenSheets, model.IncludeHiddenSheets);
-        Assert.Equal(expectedMaxRowsPerTable, model.MaxRowsPerTable);
     }
 
     [Fact]
@@ -2348,7 +2338,6 @@ public class SpreadsheetTest : TestBase
             DetectSubTablesInSheets = true,
             ForceFormulaComputationInSheets = true,
             IncludeHiddenSheets = true,
-            MaxRowsPerTable = 50,
         };
 
         string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -2368,7 +2357,6 @@ public class SpreadsheetTest : TestBase
             DetectSubTablesInSheets = true,
             ForceFormulaComputationInSheets = true,
             IncludeHiddenSheets = true,
-            MaxRowsPerTable = 50,
         };
 
         string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -2381,7 +2369,6 @@ public class SpreadsheetTest : TestBase
         bool expectedDetectSubTablesInSheets = true;
         bool expectedForceFormulaComputationInSheets = true;
         bool expectedIncludeHiddenSheets = true;
-        long expectedMaxRowsPerTable = 50;
 
         Assert.Equal(expectedDetectSubTablesInSheets, deserialized.DetectSubTablesInSheets);
         Assert.Equal(
@@ -2389,7 +2376,6 @@ public class SpreadsheetTest : TestBase
             deserialized.ForceFormulaComputationInSheets
         );
         Assert.Equal(expectedIncludeHiddenSheets, deserialized.IncludeHiddenSheets);
-        Assert.Equal(expectedMaxRowsPerTable, deserialized.MaxRowsPerTable);
     }
 
     [Fact]
@@ -2400,7 +2386,6 @@ public class SpreadsheetTest : TestBase
             DetectSubTablesInSheets = true,
             ForceFormulaComputationInSheets = true,
             IncludeHiddenSheets = true,
-            MaxRowsPerTable = 50,
         };
 
         model.Validate();
@@ -2417,8 +2402,6 @@ public class SpreadsheetTest : TestBase
         Assert.False(model.RawData.ContainsKey("force_formula_computation_in_sheets"));
         Assert.Null(model.IncludeHiddenSheets);
         Assert.False(model.RawData.ContainsKey("include_hidden_sheets"));
-        Assert.Null(model.MaxRowsPerTable);
-        Assert.False(model.RawData.ContainsKey("max_rows_per_table"));
     }
 
     [Fact]
@@ -2437,7 +2420,6 @@ public class SpreadsheetTest : TestBase
             DetectSubTablesInSheets = null,
             ForceFormulaComputationInSheets = null,
             IncludeHiddenSheets = null,
-            MaxRowsPerTable = null,
         };
 
         Assert.Null(model.DetectSubTablesInSheets);
@@ -2446,8 +2428,6 @@ public class SpreadsheetTest : TestBase
         Assert.True(model.RawData.ContainsKey("force_formula_computation_in_sheets"));
         Assert.Null(model.IncludeHiddenSheets);
         Assert.True(model.RawData.ContainsKey("include_hidden_sheets"));
-        Assert.Null(model.MaxRowsPerTable);
-        Assert.True(model.RawData.ContainsKey("max_rows_per_table"));
     }
 
     [Fact]
@@ -2458,7 +2438,6 @@ public class SpreadsheetTest : TestBase
             DetectSubTablesInSheets = null,
             ForceFormulaComputationInSheets = null,
             IncludeHiddenSheets = null,
-            MaxRowsPerTable = null,
         };
 
         model.Validate();
@@ -2472,7 +2451,6 @@ public class SpreadsheetTest : TestBase
             DetectSubTablesInSheets = true,
             ForceFormulaComputationInSheets = true,
             IncludeHiddenSheets = true,
-            MaxRowsPerTable = 50,
         };
 
         Parsing::Spreadsheet copied = new(model);
@@ -2511,6 +2489,7 @@ public class OutputOptionsTest : TestBase
                     OutputTablesAsMarkdown = true,
                 },
             },
+            MaxRowsPerTable = 50,
             SaveOutputPdf = true,
             SpatialText = new()
             {
@@ -2553,6 +2532,7 @@ public class OutputOptionsTest : TestBase
                 OutputTablesAsMarkdown = true,
             },
         };
+        long expectedMaxRowsPerTable = 50;
         bool expectedSaveOutputPdf = true;
         Parsing::SpatialText expectedSpatialText = new()
         {
@@ -2588,6 +2568,7 @@ public class OutputOptionsTest : TestBase
             Assert.Equal(expectedImagesToSave[i], model.ImagesToSave[i]);
         }
         Assert.Equal(expectedMarkdown, model.Markdown);
+        Assert.Equal(expectedMaxRowsPerTable, model.MaxRowsPerTable);
         Assert.Equal(expectedSaveOutputPdf, model.SaveOutputPdf);
         Assert.Equal(expectedSpatialText, model.SpatialText);
         Assert.Equal(expectedTablesAsSpreadsheet, model.TablesAsSpreadsheet);
@@ -2622,6 +2603,7 @@ public class OutputOptionsTest : TestBase
                     OutputTablesAsMarkdown = true,
                 },
             },
+            MaxRowsPerTable = 50,
             SaveOutputPdf = true,
             SpatialText = new()
             {
@@ -2670,6 +2652,7 @@ public class OutputOptionsTest : TestBase
                     OutputTablesAsMarkdown = true,
                 },
             },
+            MaxRowsPerTable = 50,
             SaveOutputPdf = true,
             SpatialText = new()
             {
@@ -2719,6 +2702,7 @@ public class OutputOptionsTest : TestBase
                 OutputTablesAsMarkdown = true,
             },
         };
+        long expectedMaxRowsPerTable = 50;
         bool expectedSaveOutputPdf = true;
         Parsing::SpatialText expectedSpatialText = new()
         {
@@ -2754,6 +2738,7 @@ public class OutputOptionsTest : TestBase
             Assert.Equal(expectedImagesToSave[i], deserialized.ImagesToSave[i]);
         }
         Assert.Equal(expectedMarkdown, deserialized.Markdown);
+        Assert.Equal(expectedMaxRowsPerTable, deserialized.MaxRowsPerTable);
         Assert.Equal(expectedSaveOutputPdf, deserialized.SaveOutputPdf);
         Assert.Equal(expectedSpatialText, deserialized.SpatialText);
         Assert.Equal(expectedTablesAsSpreadsheet, deserialized.TablesAsSpreadsheet);
@@ -2788,6 +2773,7 @@ public class OutputOptionsTest : TestBase
                     OutputTablesAsMarkdown = true,
                 },
             },
+            MaxRowsPerTable = 50,
             SaveOutputPdf = true,
             SpatialText = new()
             {
@@ -2809,6 +2795,7 @@ public class OutputOptionsTest : TestBase
         {
             ExtractPrintedPageNumber = true,
             ImagesToSave = [Parsing::ImagesToSave.Embedded],
+            MaxRowsPerTable = 50,
             SaveOutputPdf = true,
             WatermarkHandling = Parsing::WatermarkHandling.Remove,
         };
@@ -2832,6 +2819,7 @@ public class OutputOptionsTest : TestBase
         {
             ExtractPrintedPageNumber = true,
             ImagesToSave = [Parsing::ImagesToSave.Embedded],
+            MaxRowsPerTable = 50,
             SaveOutputPdf = true,
             WatermarkHandling = Parsing::WatermarkHandling.Remove,
         };
@@ -2846,6 +2834,7 @@ public class OutputOptionsTest : TestBase
         {
             ExtractPrintedPageNumber = true,
             ImagesToSave = [Parsing::ImagesToSave.Embedded],
+            MaxRowsPerTable = 50,
             SaveOutputPdf = true,
             WatermarkHandling = Parsing::WatermarkHandling.Remove,
 
@@ -2876,6 +2865,7 @@ public class OutputOptionsTest : TestBase
         {
             ExtractPrintedPageNumber = true,
             ImagesToSave = [Parsing::ImagesToSave.Embedded],
+            MaxRowsPerTable = 50,
             SaveOutputPdf = true,
             WatermarkHandling = Parsing::WatermarkHandling.Remove,
 
@@ -2929,6 +2919,8 @@ public class OutputOptionsTest : TestBase
         Assert.False(model.RawData.ContainsKey("extract_printed_page_number"));
         Assert.Null(model.ImagesToSave);
         Assert.False(model.RawData.ContainsKey("images_to_save"));
+        Assert.Null(model.MaxRowsPerTable);
+        Assert.False(model.RawData.ContainsKey("max_rows_per_table"));
         Assert.Null(model.SaveOutputPdf);
         Assert.False(model.RawData.ContainsKey("save_output_pdf"));
         Assert.Null(model.WatermarkHandling);
@@ -3009,6 +3001,7 @@ public class OutputOptionsTest : TestBase
 
             ExtractPrintedPageNumber = null,
             ImagesToSave = null,
+            MaxRowsPerTable = null,
             SaveOutputPdf = null,
             WatermarkHandling = null,
         };
@@ -3017,6 +3010,8 @@ public class OutputOptionsTest : TestBase
         Assert.True(model.RawData.ContainsKey("extract_printed_page_number"));
         Assert.Null(model.ImagesToSave);
         Assert.True(model.RawData.ContainsKey("images_to_save"));
+        Assert.Null(model.MaxRowsPerTable);
+        Assert.True(model.RawData.ContainsKey("max_rows_per_table"));
         Assert.Null(model.SaveOutputPdf);
         Assert.True(model.RawData.ContainsKey("save_output_pdf"));
         Assert.Null(model.WatermarkHandling);
@@ -3059,6 +3054,7 @@ public class OutputOptionsTest : TestBase
 
             ExtractPrintedPageNumber = null,
             ImagesToSave = null,
+            MaxRowsPerTable = null,
             SaveOutputPdf = null,
             WatermarkHandling = null,
         };
@@ -3094,6 +3090,7 @@ public class OutputOptionsTest : TestBase
                     OutputTablesAsMarkdown = true,
                 },
             },
+            MaxRowsPerTable = 50,
             SaveOutputPdf = true,
             SpatialText = new()
             {
