@@ -1316,6 +1316,7 @@ public class VersionTest : TestBase
 {
     [Theory]
     [InlineData(Parsing::Version.Latest)]
+    [InlineData(Parsing::Version.V2026_12_01)]
     [InlineData(Parsing::Version.V2026_11_30)]
     public void Validation_Works(Parsing::Version rawValue)
     {
@@ -1338,6 +1339,7 @@ public class VersionTest : TestBase
 
     [Theory]
     [InlineData(Parsing::Version.Latest)]
+    [InlineData(Parsing::Version.V2026_12_01)]
     [InlineData(Parsing::Version.V2026_11_30)]
     public void SerializationRoundtrip_Works(Parsing::Version rawValue)
     {
@@ -7969,6 +7971,7 @@ public class ParsingConfVersionTest : TestBase
 {
     [Theory]
     [InlineData(Parsing::ParsingConfVersion.Latest)]
+    [InlineData(Parsing::ParsingConfVersion.V2026_12_01)]
     [InlineData(Parsing::ParsingConfVersion.V2026_11_30)]
     public void Validation_Works(Parsing::ParsingConfVersion rawValue)
     {
@@ -7991,6 +7994,7 @@ public class ParsingConfVersionTest : TestBase
 
     [Theory]
     [InlineData(Parsing::ParsingConfVersion.Latest)]
+    [InlineData(Parsing::ParsingConfVersion.V2026_12_01)]
     [InlineData(Parsing::ParsingConfVersion.V2026_11_30)]
     public void SerializationRoundtrip_Works(Parsing::ParsingConfVersion rawValue)
     {
