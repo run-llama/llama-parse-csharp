@@ -34,7 +34,8 @@ public interface IDirectoryService
     ///
     /// <para>A connector subscription syncs into at most one directory. Creating a
     /// second one for the same subscription returns `409` with the existing directory's
-    /// id in `detail.directory_id`.</para>
+    /// id in `detail.directory_id`. A subscription that is not in the project returns
+    /// `404`.</para>
     /// </summary>
     Task<DirectoryCreateResponse> Create(
         DirectoryCreateParams parameters,
