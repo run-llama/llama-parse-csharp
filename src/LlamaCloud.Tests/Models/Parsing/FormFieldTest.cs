@@ -25,6 +25,7 @@ public class FormFieldTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -46,6 +47,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -67,6 +69,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -76,6 +79,7 @@ public class FormFieldTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = CharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -88,6 +92,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -111,6 +116,7 @@ public class FormFieldTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -130,6 +136,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -151,6 +158,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -160,6 +168,7 @@ public class FormFieldTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -172,6 +181,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -195,6 +205,7 @@ public class FormFieldTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -214,6 +225,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -235,6 +247,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -244,6 +257,7 @@ public class FormFieldTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -256,6 +270,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -279,6 +294,7 @@ public class FormFieldTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -315,6 +331,7 @@ public class FormFieldTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -336,6 +353,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -357,6 +375,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -366,6 +385,7 @@ public class FormFieldTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = CharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -378,6 +398,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -405,6 +426,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -424,6 +446,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -445,6 +468,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -454,6 +478,7 @@ public class FormFieldTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -466,6 +491,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -493,6 +519,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -512,6 +539,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -533,6 +561,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -542,6 +571,7 @@ public class FormFieldTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -554,6 +584,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -581,6 +612,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -624,6 +656,7 @@ public class FormFieldTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -646,6 +679,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -671,6 +705,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -684,6 +719,8 @@ public class FormFieldTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -696,6 +733,8 @@ public class FormFieldTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -723,6 +762,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -744,6 +784,7 @@ public class FormFieldTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -769,6 +810,8 @@ public class FormFieldTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -782,6 +825,8 @@ public class FormFieldTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    ColumnLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -794,6 +839,8 @@ public class FormFieldTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -821,6 +868,7 @@ public class FormFieldTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -841,6 +889,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -866,6 +915,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -879,6 +929,8 @@ public class FormFieldTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -891,6 +943,8 @@ public class FormFieldTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -918,6 +972,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -940,6 +995,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -965,6 +1021,8 @@ public class FormFieldTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -978,6 +1036,8 @@ public class FormFieldTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -990,6 +1050,8 @@ public class FormFieldTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -1017,6 +1079,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -1052,6 +1115,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -1073,6 +1137,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -1086,6 +1151,8 @@ public class FormFieldTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -1098,6 +1165,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -1125,6 +1193,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -1144,6 +1213,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -1165,6 +1235,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -1178,6 +1249,8 @@ public class FormFieldTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -1190,6 +1263,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -1217,6 +1291,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -1248,6 +1323,7 @@ public class FormFieldTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -1269,6 +1345,7 @@ public class FormFieldTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -1290,6 +1367,7 @@ public class FormFieldTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -1299,6 +1377,7 @@ public class FormFieldTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry = CharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -1311,6 +1390,7 @@ public class FormFieldTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -1334,6 +1414,7 @@ public class FormFieldTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -1353,6 +1434,7 @@ public class FormFieldTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -1374,6 +1456,7 @@ public class FormFieldTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -1383,6 +1466,7 @@ public class FormFieldTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -1395,6 +1479,7 @@ public class FormFieldTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -1418,6 +1503,7 @@ public class FormFieldTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -1437,6 +1523,7 @@ public class FormFieldTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -1458,6 +1545,7 @@ public class FormFieldTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -1467,6 +1555,7 @@ public class FormFieldTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -1479,6 +1568,7 @@ public class FormFieldTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -1502,6 +1592,7 @@ public class FormFieldTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -1538,6 +1629,7 @@ public class FormFieldTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -1559,6 +1651,7 @@ public class FormFieldTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -1580,6 +1673,7 @@ public class FormFieldTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -1589,6 +1683,7 @@ public class FormFieldTest : TestBase
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                         ],
+                                        CharGeometry = CharGeometry.GlyphAdvances,
                                         Chars =
                                         [
                                             new()
@@ -1601,6 +1696,7 @@ public class FormFieldTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -1624,6 +1720,7 @@ public class FormFieldTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -1643,6 +1740,7 @@ public class FormFieldTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -1664,6 +1762,7 @@ public class FormFieldTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -1673,6 +1772,7 @@ public class FormFieldTest : TestBase
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                         ],
+                                        CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                         Chars =
                                         [
                                             new()
@@ -1685,6 +1785,7 @@ public class FormFieldTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -1708,6 +1809,7 @@ public class FormFieldTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -1727,6 +1829,7 @@ public class FormFieldTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -1748,6 +1851,7 @@ public class FormFieldTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -1757,6 +1861,7 @@ public class FormFieldTest : TestBase
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                         ],
+                                        CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                         Chars =
                                         [
                                             new()
@@ -1769,6 +1874,7 @@ public class FormFieldTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -1792,6 +1898,7 @@ public class FormFieldTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -1835,6 +1942,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -1857,6 +1965,7 @@ public class FormFieldTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -1878,6 +1987,7 @@ public class FormFieldTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -1891,6 +2001,8 @@ public class FormFieldTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -1903,6 +2015,8 @@ public class FormFieldTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -1930,6 +2044,7 @@ public class FormFieldTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -1951,6 +2066,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -1976,6 +2092,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -1989,6 +2106,8 @@ public class FormFieldTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                ColumnLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -2001,6 +2120,8 @@ public class FormFieldTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -2028,6 +2149,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -2048,6 +2170,7 @@ public class FormFieldTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -2069,6 +2192,7 @@ public class FormFieldTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -2082,6 +2206,8 @@ public class FormFieldTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -2094,6 +2220,8 @@ public class FormFieldTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -2121,6 +2249,7 @@ public class FormFieldTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -2143,6 +2272,7 @@ public class FormFieldTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -2168,6 +2298,8 @@ public class FormFieldTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -2181,6 +2313,8 @@ public class FormFieldTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -2193,6 +2327,8 @@ public class FormFieldTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -2220,6 +2356,7 @@ public class FormFieldTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -2255,6 +2392,7 @@ public class FormFieldTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -2276,6 +2414,7 @@ public class FormFieldTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -2285,6 +2424,8 @@ public class FormFieldTest : TestBase
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 ],
+                                                CharGeometry =
+                                                    FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                 Chars =
                                                 [
                                                     new()
@@ -2297,6 +2438,7 @@ public class FormFieldTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -2324,6 +2466,7 @@ public class FormFieldTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -2343,6 +2486,7 @@ public class FormFieldTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -2364,6 +2508,7 @@ public class FormFieldTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -2373,6 +2518,8 @@ public class FormFieldTest : TestBase
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 ],
+                                                CharGeometry =
+                                                    FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                 Chars =
                                                 [
                                                     new()
@@ -2385,6 +2532,7 @@ public class FormFieldTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -2412,6 +2560,7 @@ public class FormFieldTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -2482,6 +2631,7 @@ public class FormFieldTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -2503,6 +2653,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -2524,6 +2675,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -2533,6 +2685,7 @@ public class FormFieldTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = CharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -2545,6 +2698,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -2568,6 +2722,7 @@ public class FormFieldTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -2587,6 +2742,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -2608,6 +2764,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -2617,6 +2774,7 @@ public class FormFieldTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -2629,6 +2787,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -2652,6 +2811,7 @@ public class FormFieldTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -2671,6 +2831,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -2692,6 +2853,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -2701,6 +2863,7 @@ public class FormFieldTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -2713,6 +2876,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -2736,6 +2900,7 @@ public class FormFieldTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -2772,6 +2937,7 @@ public class FormFieldTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -2793,6 +2959,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -2814,6 +2981,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -2823,6 +2991,7 @@ public class FormFieldTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = CharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -2835,6 +3004,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -2862,6 +3032,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -2881,6 +3052,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -2902,6 +3074,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -2911,6 +3084,7 @@ public class FormFieldTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -2923,6 +3097,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -2950,6 +3125,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -2969,6 +3145,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -2990,6 +3167,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -2999,6 +3177,7 @@ public class FormFieldTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -3011,6 +3190,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -3038,6 +3218,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -3081,6 +3262,7 @@ public class FormFieldTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -3103,6 +3285,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -3128,6 +3311,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -3141,6 +3325,8 @@ public class FormFieldTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -3153,6 +3339,8 @@ public class FormFieldTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -3180,6 +3368,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -3201,6 +3390,7 @@ public class FormFieldTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -3226,6 +3416,8 @@ public class FormFieldTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -3239,6 +3431,8 @@ public class FormFieldTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    ColumnLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -3251,6 +3445,8 @@ public class FormFieldTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -3278,6 +3474,7 @@ public class FormFieldTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -3298,6 +3495,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -3323,6 +3521,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -3336,6 +3535,8 @@ public class FormFieldTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -3348,6 +3549,8 @@ public class FormFieldTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -3375,6 +3578,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -3397,6 +3601,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -3422,6 +3627,8 @@ public class FormFieldTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -3435,6 +3642,8 @@ public class FormFieldTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -3447,6 +3656,8 @@ public class FormFieldTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -3474,6 +3685,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -3509,6 +3721,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -3530,6 +3743,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -3543,6 +3757,8 @@ public class FormFieldTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -3555,6 +3771,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -3582,6 +3799,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -3601,6 +3819,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -3622,6 +3841,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -3635,6 +3855,8 @@ public class FormFieldTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -3647,6 +3869,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -3674,6 +3897,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -3716,6 +3940,7 @@ public class FormFieldTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -3737,6 +3962,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -3758,6 +3984,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -3767,6 +3994,7 @@ public class FormFieldTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = CharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -3779,6 +4007,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -3802,6 +4031,7 @@ public class FormFieldTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -3821,6 +4051,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -3842,6 +4073,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -3851,6 +4083,7 @@ public class FormFieldTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -3863,6 +4096,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -3886,6 +4120,7 @@ public class FormFieldTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -3905,6 +4140,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -3926,6 +4162,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -3935,6 +4172,7 @@ public class FormFieldTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -3947,6 +4185,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -3970,6 +4209,7 @@ public class FormFieldTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -4006,6 +4246,7 @@ public class FormFieldTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -4027,6 +4268,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -4048,6 +4290,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -4057,6 +4300,7 @@ public class FormFieldTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = CharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -4069,6 +4313,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -4096,6 +4341,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -4115,6 +4361,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -4136,6 +4383,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -4145,6 +4393,7 @@ public class FormFieldTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -4157,6 +4406,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -4184,6 +4434,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -4203,6 +4454,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -4224,6 +4476,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -4233,6 +4486,7 @@ public class FormFieldTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -4245,6 +4499,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -4272,6 +4527,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -4315,6 +4571,7 @@ public class FormFieldTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -4337,6 +4594,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -4362,6 +4620,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -4375,6 +4634,8 @@ public class FormFieldTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -4387,6 +4648,8 @@ public class FormFieldTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -4414,6 +4677,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -4435,6 +4699,7 @@ public class FormFieldTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -4460,6 +4725,8 @@ public class FormFieldTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -4473,6 +4740,8 @@ public class FormFieldTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    ColumnLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -4485,6 +4754,8 @@ public class FormFieldTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -4512,6 +4783,7 @@ public class FormFieldTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -4532,6 +4804,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -4557,6 +4830,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -4570,6 +4844,8 @@ public class FormFieldTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -4582,6 +4858,8 @@ public class FormFieldTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -4609,6 +4887,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -4631,6 +4910,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -4656,6 +4936,8 @@ public class FormFieldTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -4669,6 +4951,8 @@ public class FormFieldTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -4681,6 +4965,8 @@ public class FormFieldTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -4708,6 +4994,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -4743,6 +5030,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -4764,6 +5052,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -4777,6 +5066,8 @@ public class FormFieldTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -4789,6 +5080,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -4816,6 +5108,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -4835,6 +5128,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -4856,6 +5150,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -4869,6 +5164,8 @@ public class FormFieldTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -4881,6 +5178,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -4908,6 +5206,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -4946,6 +5245,7 @@ public class FormFieldTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -4967,6 +5267,7 @@ public class FormFieldTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -4988,6 +5289,7 @@ public class FormFieldTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -4997,6 +5299,7 @@ public class FormFieldTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry = CharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -5009,6 +5312,7 @@ public class FormFieldTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -5032,6 +5336,7 @@ public class FormFieldTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -5051,6 +5356,7 @@ public class FormFieldTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -5072,6 +5378,7 @@ public class FormFieldTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -5081,6 +5388,7 @@ public class FormFieldTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -5093,6 +5401,7 @@ public class FormFieldTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -5116,6 +5425,7 @@ public class FormFieldTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -5135,6 +5445,7 @@ public class FormFieldTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -5156,6 +5467,7 @@ public class FormFieldTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -5165,6 +5477,7 @@ public class FormFieldTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -5177,6 +5490,7 @@ public class FormFieldTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -5200,6 +5514,7 @@ public class FormFieldTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -5236,6 +5551,7 @@ public class FormFieldTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -5257,6 +5573,7 @@ public class FormFieldTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -5278,6 +5595,7 @@ public class FormFieldTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -5287,6 +5605,7 @@ public class FormFieldTest : TestBase
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                         ],
+                                        CharGeometry = CharGeometry.GlyphAdvances,
                                         Chars =
                                         [
                                             new()
@@ -5299,6 +5618,7 @@ public class FormFieldTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -5322,6 +5642,7 @@ public class FormFieldTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -5341,6 +5662,7 @@ public class FormFieldTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -5362,6 +5684,7 @@ public class FormFieldTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -5371,6 +5694,7 @@ public class FormFieldTest : TestBase
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                         ],
+                                        CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                         Chars =
                                         [
                                             new()
@@ -5383,6 +5707,7 @@ public class FormFieldTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -5406,6 +5731,7 @@ public class FormFieldTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -5425,6 +5751,7 @@ public class FormFieldTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -5446,6 +5773,7 @@ public class FormFieldTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -5455,6 +5783,7 @@ public class FormFieldTest : TestBase
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                         ],
+                                        CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                         Chars =
                                         [
                                             new()
@@ -5467,6 +5796,7 @@ public class FormFieldTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -5490,6 +5820,7 @@ public class FormFieldTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -5533,6 +5864,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -5555,6 +5887,7 @@ public class FormFieldTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -5576,6 +5909,7 @@ public class FormFieldTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -5589,6 +5923,8 @@ public class FormFieldTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -5601,6 +5937,8 @@ public class FormFieldTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -5628,6 +5966,7 @@ public class FormFieldTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -5649,6 +5988,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -5674,6 +6014,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -5687,6 +6028,8 @@ public class FormFieldTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                ColumnLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -5699,6 +6042,8 @@ public class FormFieldTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -5726,6 +6071,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -5746,6 +6092,7 @@ public class FormFieldTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -5767,6 +6114,7 @@ public class FormFieldTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -5780,6 +6128,8 @@ public class FormFieldTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -5792,6 +6142,8 @@ public class FormFieldTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -5819,6 +6171,7 @@ public class FormFieldTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -5841,6 +6194,7 @@ public class FormFieldTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -5866,6 +6220,8 @@ public class FormFieldTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -5879,6 +6235,8 @@ public class FormFieldTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -5891,6 +6249,8 @@ public class FormFieldTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -5918,6 +6278,7 @@ public class FormFieldTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -5953,6 +6314,7 @@ public class FormFieldTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -5974,6 +6336,7 @@ public class FormFieldTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -5983,6 +6346,8 @@ public class FormFieldTest : TestBase
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 ],
+                                                CharGeometry =
+                                                    FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                 Chars =
                                                 [
                                                     new()
@@ -5995,6 +6360,7 @@ public class FormFieldTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -6022,6 +6388,7 @@ public class FormFieldTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -6041,6 +6408,7 @@ public class FormFieldTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -6062,6 +6430,7 @@ public class FormFieldTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -6071,6 +6440,8 @@ public class FormFieldTest : TestBase
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 ],
+                                                CharGeometry =
+                                                    FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                 Chars =
                                                 [
                                                     new()
@@ -6083,6 +6454,7 @@ public class FormFieldTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -6110,6 +6482,7 @@ public class FormFieldTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -6185,6 +6558,7 @@ public class FormFieldTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -6206,6 +6580,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -6227,6 +6602,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -6236,6 +6612,7 @@ public class FormFieldTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = CharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -6248,6 +6625,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -6271,6 +6649,7 @@ public class FormFieldTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -6290,6 +6669,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -6311,6 +6691,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -6320,6 +6701,7 @@ public class FormFieldTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -6332,6 +6714,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -6355,6 +6738,7 @@ public class FormFieldTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -6374,6 +6758,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -6395,6 +6780,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -6404,6 +6790,7 @@ public class FormFieldTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -6416,6 +6803,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -6439,6 +6827,7 @@ public class FormFieldTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -6475,6 +6864,7 @@ public class FormFieldTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -6496,6 +6886,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -6517,6 +6908,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -6526,6 +6918,7 @@ public class FormFieldTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = CharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -6538,6 +6931,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -6565,6 +6959,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -6584,6 +6979,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -6605,6 +7001,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -6614,6 +7011,7 @@ public class FormFieldTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -6626,6 +7024,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -6653,6 +7052,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -6672,6 +7072,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -6693,6 +7094,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -6702,6 +7104,7 @@ public class FormFieldTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -6714,6 +7117,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -6741,6 +7145,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -6784,6 +7189,7 @@ public class FormFieldTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -6806,6 +7212,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -6831,6 +7238,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -6844,6 +7252,8 @@ public class FormFieldTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -6856,6 +7266,8 @@ public class FormFieldTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -6883,6 +7295,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -6904,6 +7317,7 @@ public class FormFieldTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -6929,6 +7343,8 @@ public class FormFieldTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -6942,6 +7358,8 @@ public class FormFieldTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    ColumnLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -6954,6 +7372,8 @@ public class FormFieldTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -6981,6 +7401,7 @@ public class FormFieldTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -7001,6 +7422,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -7026,6 +7448,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -7039,6 +7462,8 @@ public class FormFieldTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -7051,6 +7476,8 @@ public class FormFieldTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -7078,6 +7505,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -7100,6 +7528,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -7125,6 +7554,8 @@ public class FormFieldTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -7138,6 +7569,8 @@ public class FormFieldTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -7150,6 +7583,8 @@ public class FormFieldTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -7177,6 +7612,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -7212,6 +7648,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -7233,6 +7670,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -7246,6 +7684,8 @@ public class FormFieldTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -7258,6 +7698,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -7285,6 +7726,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -7304,6 +7746,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -7325,6 +7768,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -7338,6 +7782,8 @@ public class FormFieldTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -7350,6 +7796,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -7377,6 +7824,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -7416,6 +7864,7 @@ public class FormFieldTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -7437,6 +7886,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -7458,6 +7908,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -7467,6 +7918,7 @@ public class FormFieldTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = CharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -7479,6 +7931,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -7502,6 +7955,7 @@ public class FormFieldTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -7521,6 +7975,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -7542,6 +7997,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -7551,6 +8007,7 @@ public class FormFieldTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -7563,6 +8020,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -7586,6 +8044,7 @@ public class FormFieldTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -7605,6 +8064,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -7626,6 +8086,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -7635,6 +8096,7 @@ public class FormFieldTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -7647,6 +8109,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -7670,6 +8133,7 @@ public class FormFieldTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -7705,6 +8169,7 @@ public class FormFieldTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -7726,6 +8191,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -7747,6 +8213,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -7756,6 +8223,7 @@ public class FormFieldTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = CharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -7768,6 +8236,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -7795,6 +8264,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -7814,6 +8284,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -7835,6 +8306,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -7844,6 +8316,7 @@ public class FormFieldTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -7856,6 +8329,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -7883,6 +8357,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -7902,6 +8377,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -7923,6 +8399,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -7932,6 +8409,7 @@ public class FormFieldTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -7944,6 +8422,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -7971,6 +8450,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -8014,6 +8494,7 @@ public class FormFieldTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -8036,6 +8517,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -8061,6 +8543,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -8074,6 +8557,8 @@ public class FormFieldTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -8086,6 +8571,8 @@ public class FormFieldTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -8113,6 +8600,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -8134,6 +8622,7 @@ public class FormFieldTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -8159,6 +8648,8 @@ public class FormFieldTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -8172,6 +8663,8 @@ public class FormFieldTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    ColumnLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -8184,6 +8677,8 @@ public class FormFieldTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -8211,6 +8706,7 @@ public class FormFieldTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -8231,6 +8727,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -8256,6 +8753,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -8269,6 +8767,8 @@ public class FormFieldTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -8281,6 +8781,8 @@ public class FormFieldTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -8308,6 +8810,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -8330,6 +8833,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -8355,6 +8859,8 @@ public class FormFieldTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -8368,6 +8874,8 @@ public class FormFieldTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -8380,6 +8888,8 @@ public class FormFieldTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -8407,6 +8917,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -8442,6 +8953,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -8463,6 +8975,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -8476,6 +8989,8 @@ public class FormFieldTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -8488,6 +9003,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -8515,6 +9031,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -8534,6 +9051,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -8555,6 +9073,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -8568,6 +9087,8 @@ public class FormFieldTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -8580,6 +9101,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -8607,6 +9129,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -8647,6 +9170,7 @@ public class FormFieldTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -8668,6 +9192,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -8689,6 +9214,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -8698,6 +9224,7 @@ public class FormFieldTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = CharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -8710,6 +9237,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -8733,6 +9261,7 @@ public class FormFieldTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -8752,6 +9281,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -8773,6 +9303,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -8782,6 +9313,7 @@ public class FormFieldTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -8794,6 +9326,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -8817,6 +9350,7 @@ public class FormFieldTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -8836,6 +9370,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -8857,6 +9392,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -8866,6 +9402,7 @@ public class FormFieldTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -8878,6 +9415,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -8901,6 +9439,7 @@ public class FormFieldTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -8936,6 +9475,7 @@ public class FormFieldTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -8957,6 +9497,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -8978,6 +9519,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -8987,6 +9529,7 @@ public class FormFieldTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = CharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -8999,6 +9542,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -9026,6 +9570,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -9045,6 +9590,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -9066,6 +9612,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -9075,6 +9622,7 @@ public class FormFieldTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -9087,6 +9635,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -9114,6 +9663,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -9133,6 +9683,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -9154,6 +9705,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -9163,6 +9715,7 @@ public class FormFieldTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -9175,6 +9728,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -9202,6 +9756,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -9245,6 +9800,7 @@ public class FormFieldTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -9267,6 +9823,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -9292,6 +9849,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -9305,6 +9863,8 @@ public class FormFieldTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -9317,6 +9877,8 @@ public class FormFieldTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -9344,6 +9906,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -9365,6 +9928,7 @@ public class FormFieldTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -9390,6 +9954,8 @@ public class FormFieldTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -9403,6 +9969,8 @@ public class FormFieldTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    ColumnLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -9415,6 +9983,8 @@ public class FormFieldTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -9442,6 +10012,7 @@ public class FormFieldTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -9462,6 +10033,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -9487,6 +10059,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -9500,6 +10073,8 @@ public class FormFieldTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -9512,6 +10087,8 @@ public class FormFieldTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -9539,6 +10116,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -9561,6 +10139,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -9586,6 +10165,8 @@ public class FormFieldTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -9599,6 +10180,8 @@ public class FormFieldTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -9611,6 +10194,8 @@ public class FormFieldTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -9638,6 +10223,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -9673,6 +10259,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -9694,6 +10281,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -9707,6 +10295,8 @@ public class FormFieldTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -9719,6 +10309,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -9746,6 +10337,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -9765,6 +10357,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -9786,6 +10379,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -9799,6 +10393,8 @@ public class FormFieldTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -9811,6 +10407,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -9838,6 +10435,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -9877,6 +10475,7 @@ public class FormFieldTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -9898,6 +10497,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -9919,6 +10519,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -9928,6 +10529,7 @@ public class FormFieldTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = CharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -9940,6 +10542,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -9963,6 +10566,7 @@ public class FormFieldTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -9982,6 +10586,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -10003,6 +10608,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -10012,6 +10618,7 @@ public class FormFieldTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -10024,6 +10631,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -10047,6 +10655,7 @@ public class FormFieldTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -10066,6 +10675,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -10087,6 +10697,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -10096,6 +10707,7 @@ public class FormFieldTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -10108,6 +10720,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -10131,6 +10744,7 @@ public class FormFieldTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -10166,6 +10780,7 @@ public class FormFieldTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -10187,6 +10802,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -10208,6 +10824,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -10217,6 +10834,7 @@ public class FormFieldTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = CharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -10229,6 +10847,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -10256,6 +10875,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -10275,6 +10895,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -10296,6 +10917,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -10305,6 +10927,7 @@ public class FormFieldTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -10317,6 +10940,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -10344,6 +10968,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -10363,6 +10988,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -10384,6 +11010,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -10393,6 +11020,7 @@ public class FormFieldTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -10405,6 +11033,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -10432,6 +11061,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -10475,6 +11105,7 @@ public class FormFieldTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -10497,6 +11128,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -10522,6 +11154,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -10535,6 +11168,8 @@ public class FormFieldTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -10547,6 +11182,8 @@ public class FormFieldTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -10574,6 +11211,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -10595,6 +11233,7 @@ public class FormFieldTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -10620,6 +11259,8 @@ public class FormFieldTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -10633,6 +11274,8 @@ public class FormFieldTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    ColumnLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -10645,6 +11288,8 @@ public class FormFieldTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -10672,6 +11317,7 @@ public class FormFieldTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -10692,6 +11338,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -10717,6 +11364,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -10730,6 +11378,8 @@ public class FormFieldTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -10742,6 +11392,8 @@ public class FormFieldTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -10769,6 +11421,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -10791,6 +11444,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -10816,6 +11470,8 @@ public class FormFieldTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -10829,6 +11485,8 @@ public class FormFieldTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -10841,6 +11499,8 @@ public class FormFieldTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -10868,6 +11528,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -10903,6 +11564,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -10924,6 +11586,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -10937,6 +11600,8 @@ public class FormFieldTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -10949,6 +11614,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -10976,6 +11642,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -10995,6 +11662,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -11016,6 +11684,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -11029,6 +11698,8 @@ public class FormFieldTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -11041,6 +11712,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -11068,6 +11740,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -11111,6 +11784,7 @@ public class FormFieldTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -11132,6 +11806,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -11153,6 +11828,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -11162,6 +11838,7 @@ public class FormFieldTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = CharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -11174,6 +11851,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -11197,6 +11875,7 @@ public class FormFieldTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -11216,6 +11895,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -11237,6 +11917,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -11246,6 +11927,7 @@ public class FormFieldTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -11258,6 +11940,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -11281,6 +11964,7 @@ public class FormFieldTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -11300,6 +11984,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -11321,6 +12006,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -11330,6 +12016,7 @@ public class FormFieldTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -11342,6 +12029,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -11365,6 +12053,7 @@ public class FormFieldTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -11400,6 +12089,7 @@ public class FormFieldTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -11421,6 +12111,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -11442,6 +12133,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -11451,6 +12143,7 @@ public class FormFieldTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = CharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -11463,6 +12156,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -11490,6 +12184,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -11509,6 +12204,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -11530,6 +12226,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -11539,6 +12236,7 @@ public class FormFieldTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -11551,6 +12249,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -11578,6 +12277,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -11597,6 +12297,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -11618,6 +12319,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -11627,6 +12329,7 @@ public class FormFieldTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -11639,6 +12342,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -11666,6 +12370,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -11709,6 +12414,7 @@ public class FormFieldTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -11731,6 +12437,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -11756,6 +12463,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -11769,6 +12477,8 @@ public class FormFieldTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -11781,6 +12491,8 @@ public class FormFieldTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -11808,6 +12520,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -11829,6 +12542,7 @@ public class FormFieldTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -11854,6 +12568,8 @@ public class FormFieldTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -11867,6 +12583,8 @@ public class FormFieldTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    ColumnLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -11879,6 +12597,8 @@ public class FormFieldTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -11906,6 +12626,7 @@ public class FormFieldTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -11926,6 +12647,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -11951,6 +12673,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -11964,6 +12687,8 @@ public class FormFieldTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -11976,6 +12701,8 @@ public class FormFieldTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -12003,6 +12730,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -12025,6 +12753,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -12050,6 +12779,8 @@ public class FormFieldTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -12063,6 +12794,8 @@ public class FormFieldTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -12075,6 +12808,8 @@ public class FormFieldTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -12102,6 +12837,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -12137,6 +12873,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -12158,6 +12895,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -12171,6 +12909,8 @@ public class FormFieldTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -12183,6 +12923,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -12210,6 +12951,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -12229,6 +12971,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -12250,6 +12993,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -12263,6 +13007,8 @@ public class FormFieldTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -12275,6 +13021,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -12302,6 +13049,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -12438,6 +13186,7 @@ public class FormFieldTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -12459,6 +13208,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -12480,6 +13230,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -12489,6 +13240,7 @@ public class FormFieldTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = CharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -12501,6 +13253,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -12524,6 +13277,7 @@ public class FormFieldTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -12543,6 +13297,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -12564,6 +13319,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -12573,6 +13329,7 @@ public class FormFieldTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -12585,6 +13342,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -12608,6 +13366,7 @@ public class FormFieldTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -12627,6 +13386,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -12648,6 +13408,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -12657,6 +13418,7 @@ public class FormFieldTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -12669,6 +13431,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -12692,6 +13455,7 @@ public class FormFieldTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -12728,6 +13492,7 @@ public class FormFieldTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -12749,6 +13514,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -12770,6 +13536,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -12779,6 +13546,7 @@ public class FormFieldTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = CharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -12791,6 +13559,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -12818,6 +13587,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -12837,6 +13607,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -12858,6 +13629,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -12867,6 +13639,7 @@ public class FormFieldTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -12879,6 +13652,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -12906,6 +13680,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -12925,6 +13700,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -12946,6 +13722,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -12955,6 +13732,7 @@ public class FormFieldTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -12967,6 +13745,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -12994,6 +13773,7 @@ public class FormFieldTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -13037,6 +13817,7 @@ public class FormFieldTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -13059,6 +13840,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -13084,6 +13866,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -13097,6 +13880,8 @@ public class FormFieldTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -13109,6 +13894,8 @@ public class FormFieldTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -13136,6 +13923,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -13157,6 +13945,7 @@ public class FormFieldTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -13182,6 +13971,8 @@ public class FormFieldTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -13195,6 +13986,8 @@ public class FormFieldTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    ColumnLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -13207,6 +14000,8 @@ public class FormFieldTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -13234,6 +14029,7 @@ public class FormFieldTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -13254,6 +14050,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -13279,6 +14076,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -13292,6 +14090,8 @@ public class FormFieldTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -13304,6 +14104,8 @@ public class FormFieldTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -13331,6 +14133,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -13353,6 +14156,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -13378,6 +14182,8 @@ public class FormFieldTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -13391,6 +14197,8 @@ public class FormFieldTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -13403,6 +14211,8 @@ public class FormFieldTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -13430,6 +14240,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -13465,6 +14276,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -13486,6 +14298,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -13499,6 +14312,8 @@ public class FormFieldTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -13511,6 +14326,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -13538,6 +14354,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -13557,6 +14374,7 @@ public class FormFieldTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -13578,6 +14396,7 @@ public class FormFieldTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -13591,6 +14410,8 @@ public class FormFieldTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -13603,6 +14424,7 @@ public class FormFieldTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -13630,6 +14452,7 @@ public class FormFieldTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -13740,6 +14563,7 @@ public class GroundingTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -13761,6 +14585,7 @@ public class GroundingTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -13770,6 +14595,7 @@ public class GroundingTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry = CharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -13782,6 +14608,7 @@ public class GroundingTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -13805,6 +14632,7 @@ public class GroundingTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -13824,6 +14652,7 @@ public class GroundingTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -13845,6 +14674,7 @@ public class GroundingTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -13854,6 +14684,7 @@ public class GroundingTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -13866,6 +14697,7 @@ public class GroundingTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -13889,6 +14721,7 @@ public class GroundingTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -13908,6 +14741,7 @@ public class GroundingTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -13929,6 +14763,7 @@ public class GroundingTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -13938,6 +14773,7 @@ public class GroundingTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -13950,6 +14786,7 @@ public class GroundingTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -13973,6 +14810,7 @@ public class GroundingTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -13994,6 +14832,7 @@ public class GroundingTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -14015,6 +14854,7 @@ public class GroundingTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -14024,6 +14864,7 @@ public class GroundingTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = CharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -14036,6 +14877,7 @@ public class GroundingTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -14059,6 +14901,7 @@ public class GroundingTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -14078,6 +14921,7 @@ public class GroundingTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -14099,6 +14943,7 @@ public class GroundingTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -14108,6 +14953,7 @@ public class GroundingTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -14120,6 +14966,7 @@ public class GroundingTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -14143,6 +14990,7 @@ public class GroundingTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -14162,6 +15010,7 @@ public class GroundingTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -14183,6 +15032,7 @@ public class GroundingTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -14192,6 +15042,7 @@ public class GroundingTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -14204,6 +15055,7 @@ public class GroundingTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -14227,6 +15079,7 @@ public class GroundingTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -14257,6 +15110,7 @@ public class GroundingTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -14278,6 +15132,7 @@ public class GroundingTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -14287,6 +15142,7 @@ public class GroundingTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry = CharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -14299,6 +15155,7 @@ public class GroundingTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -14322,6 +15179,7 @@ public class GroundingTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -14341,6 +15199,7 @@ public class GroundingTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -14362,6 +15221,7 @@ public class GroundingTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -14371,6 +15231,7 @@ public class GroundingTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -14383,6 +15244,7 @@ public class GroundingTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -14406,6 +15268,7 @@ public class GroundingTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -14425,6 +15288,7 @@ public class GroundingTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -14446,6 +15310,7 @@ public class GroundingTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -14455,6 +15320,7 @@ public class GroundingTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -14467,6 +15333,7 @@ public class GroundingTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -14490,6 +15357,7 @@ public class GroundingTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -14522,6 +15390,7 @@ public class GroundingTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -14543,6 +15412,7 @@ public class GroundingTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -14552,6 +15422,7 @@ public class GroundingTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry = CharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -14564,6 +15435,7 @@ public class GroundingTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -14587,6 +15459,7 @@ public class GroundingTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -14606,6 +15479,7 @@ public class GroundingTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -14627,6 +15501,7 @@ public class GroundingTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -14636,6 +15511,7 @@ public class GroundingTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -14648,6 +15524,7 @@ public class GroundingTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -14671,6 +15548,7 @@ public class GroundingTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -14690,6 +15568,7 @@ public class GroundingTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -14711,6 +15590,7 @@ public class GroundingTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -14720,6 +15600,7 @@ public class GroundingTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -14732,6 +15613,7 @@ public class GroundingTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -14755,6 +15637,7 @@ public class GroundingTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -14783,6 +15666,7 @@ public class GroundingTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -14804,6 +15688,7 @@ public class GroundingTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -14813,6 +15698,7 @@ public class GroundingTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = CharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -14825,6 +15711,7 @@ public class GroundingTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -14848,6 +15735,7 @@ public class GroundingTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -14867,6 +15755,7 @@ public class GroundingTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -14888,6 +15777,7 @@ public class GroundingTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -14897,6 +15787,7 @@ public class GroundingTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -14909,6 +15800,7 @@ public class GroundingTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -14932,6 +15824,7 @@ public class GroundingTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -14951,6 +15844,7 @@ public class GroundingTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -14972,6 +15866,7 @@ public class GroundingTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -14981,6 +15876,7 @@ public class GroundingTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -14993,6 +15889,7 @@ public class GroundingTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -15016,6 +15913,7 @@ public class GroundingTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -15046,6 +15944,7 @@ public class GroundingTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -15067,6 +15966,7 @@ public class GroundingTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -15076,6 +15976,7 @@ public class GroundingTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry = CharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -15088,6 +15989,7 @@ public class GroundingTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -15111,6 +16013,7 @@ public class GroundingTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -15130,6 +16033,7 @@ public class GroundingTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -15151,6 +16055,7 @@ public class GroundingTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -15160,6 +16065,7 @@ public class GroundingTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -15172,6 +16078,7 @@ public class GroundingTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -15195,6 +16102,7 @@ public class GroundingTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -15214,6 +16122,7 @@ public class GroundingTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -15235,6 +16144,7 @@ public class GroundingTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -15244,6 +16154,7 @@ public class GroundingTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -15256,6 +16167,7 @@ public class GroundingTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -15279,6 +16191,7 @@ public class GroundingTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -15360,6 +16273,7 @@ public class GroundingTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -15381,6 +16295,7 @@ public class GroundingTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -15390,6 +16305,7 @@ public class GroundingTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry = CharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -15402,6 +16318,7 @@ public class GroundingTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -15425,6 +16342,7 @@ public class GroundingTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -15444,6 +16362,7 @@ public class GroundingTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -15465,6 +16384,7 @@ public class GroundingTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -15474,6 +16394,7 @@ public class GroundingTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -15486,6 +16407,7 @@ public class GroundingTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -15509,6 +16431,7 @@ public class GroundingTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -15528,6 +16451,7 @@ public class GroundingTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -15549,6 +16473,7 @@ public class GroundingTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -15558,6 +16483,7 @@ public class GroundingTest : TestBase
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                 ],
+                                CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                 Chars =
                                 [
                                     new()
@@ -15570,6 +16496,7 @@ public class GroundingTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -15593,6 +16520,7 @@ public class GroundingTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -15625,6 +16553,7 @@ public class IDTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -15646,6 +16575,7 @@ public class IDTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -15655,6 +16585,7 @@ public class IDTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = CharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -15667,6 +16598,7 @@ public class IDTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -15690,6 +16622,7 @@ public class IDTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -15708,6 +16641,7 @@ public class IDTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -15729,6 +16663,7 @@ public class IDTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -15738,6 +16673,7 @@ public class IDTest : TestBase
                             JsonSerializer.Deserialize<JsonElement>("{}"),
                             JsonSerializer.Deserialize<JsonElement>("{}"),
                         ],
+                        CharGeometry = CharGeometry.GlyphAdvances,
                         Chars =
                         [
                             new()
@@ -15750,6 +16686,7 @@ public class IDTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -15773,6 +16710,7 @@ public class IDTest : TestBase
             Y = 0,
             Confidence = 0,
             EndIndex = 0,
+            ImageFilename = "image_filename",
             Label = "label",
             R = 0,
             StartIndex = 0,
@@ -15803,6 +16741,7 @@ public class IDTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -15824,6 +16763,7 @@ public class IDTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -15833,6 +16773,7 @@ public class IDTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = CharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -15845,6 +16786,7 @@ public class IDTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -15868,6 +16810,7 @@ public class IDTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -15897,6 +16840,7 @@ public class IDTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -15918,6 +16862,7 @@ public class IDTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -15927,6 +16872,7 @@ public class IDTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = CharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -15939,6 +16885,7 @@ public class IDTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -15962,6 +16909,7 @@ public class IDTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -15984,6 +16932,7 @@ public class IDTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -16005,6 +16954,7 @@ public class IDTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -16014,6 +16964,7 @@ public class IDTest : TestBase
                             JsonSerializer.Deserialize<JsonElement>("{}"),
                             JsonSerializer.Deserialize<JsonElement>("{}"),
                         ],
+                        CharGeometry = CharGeometry.GlyphAdvances,
                         Chars =
                         [
                             new()
@@ -16026,6 +16977,7 @@ public class IDTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -16049,6 +17001,7 @@ public class IDTest : TestBase
             Y = 0,
             Confidence = 0,
             EndIndex = 0,
+            ImageFilename = "image_filename",
             Label = "label",
             R = 0,
             StartIndex = 0,
@@ -16079,6 +17032,7 @@ public class IDTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -16100,6 +17054,7 @@ public class IDTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -16109,6 +17064,7 @@ public class IDTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = CharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -16121,6 +17077,7 @@ public class IDTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -16144,6 +17101,7 @@ public class IDTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -16170,6 +17128,7 @@ public class IDTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -16191,6 +17150,7 @@ public class IDTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -16200,6 +17160,7 @@ public class IDTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = CharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -16212,6 +17173,7 @@ public class IDTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -16250,6 +17212,7 @@ public class IDTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -16271,6 +17234,7 @@ public class IDTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -16280,6 +17244,7 @@ public class IDTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = CharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -16292,6 +17257,7 @@ public class IDTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -16329,6 +17295,7 @@ public class IDTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -16350,6 +17317,7 @@ public class IDTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -16359,6 +17327,7 @@ public class IDTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = CharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -16371,6 +17340,7 @@ public class IDTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -16411,6 +17381,7 @@ public class IDTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -16432,6 +17403,7 @@ public class IDTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -16441,6 +17413,7 @@ public class IDTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = CharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -16453,6 +17426,7 @@ public class IDTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -16492,6 +17466,7 @@ public class IDTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -16513,6 +17488,7 @@ public class IDTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -16522,6 +17498,7 @@ public class IDTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = CharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -16534,6 +17511,7 @@ public class IDTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -16557,6 +17535,7 @@ public class IDTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -16584,6 +17563,7 @@ public class LineTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -16605,6 +17585,7 @@ public class LineTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -16614,6 +17595,7 @@ public class LineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = CharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -16626,6 +17608,7 @@ public class LineTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -16649,6 +17632,7 @@ public class LineTest : TestBase
             Y = 0,
             Confidence = 0,
             EndIndex = 0,
+            ImageFilename = "image_filename",
             Label = "label",
             R = 0,
             StartIndex = 0,
@@ -16670,6 +17654,7 @@ public class LineTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -16679,6 +17664,7 @@ public class LineTest : TestBase
                     JsonSerializer.Deserialize<JsonElement>("{}"),
                     JsonSerializer.Deserialize<JsonElement>("{}"),
                 ],
+                CharGeometry = CharGeometry.GlyphAdvances,
                 Chars =
                 [
                     new()
@@ -16691,6 +17677,7 @@ public class LineTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -16732,6 +17719,7 @@ public class LineTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -16753,6 +17741,7 @@ public class LineTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -16762,6 +17751,7 @@ public class LineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = CharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -16774,6 +17764,7 @@ public class LineTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -16808,6 +17799,7 @@ public class LineTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -16829,6 +17821,7 @@ public class LineTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -16838,6 +17831,7 @@ public class LineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = CharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -16850,6 +17844,7 @@ public class LineTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -16877,6 +17872,7 @@ public class LineTest : TestBase
             Y = 0,
             Confidence = 0,
             EndIndex = 0,
+            ImageFilename = "image_filename",
             Label = "label",
             R = 0,
             StartIndex = 0,
@@ -16898,6 +17894,7 @@ public class LineTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -16907,6 +17904,7 @@ public class LineTest : TestBase
                     JsonSerializer.Deserialize<JsonElement>("{}"),
                     JsonSerializer.Deserialize<JsonElement>("{}"),
                 ],
+                CharGeometry = CharGeometry.GlyphAdvances,
                 Chars =
                 [
                     new()
@@ -16919,6 +17917,7 @@ public class LineTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -16960,6 +17959,7 @@ public class LineTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -16981,6 +17981,7 @@ public class LineTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -16990,6 +17991,7 @@ public class LineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = CharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -17002,6 +18004,7 @@ public class LineTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -17033,6 +18036,7 @@ public class LineTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -17061,6 +18065,7 @@ public class LineTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -17088,6 +18093,7 @@ public class LineTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -17118,6 +18124,7 @@ public class LineTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -17147,6 +18154,7 @@ public class LineTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -17168,6 +18176,7 @@ public class LineTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -17177,6 +18186,7 @@ public class LineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = CharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -17189,6 +18199,7 @@ public class LineTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -17225,6 +18236,7 @@ public class WordTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -17234,6 +18246,7 @@ public class WordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = CharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -17246,6 +18259,7 @@ public class WordTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -17267,6 +18281,7 @@ public class WordTest : TestBase
             Y = 0,
             Confidence = 0,
             EndIndex = 0,
+            ImageFilename = "image_filename",
             Label = "label",
             R = 0,
             StartIndex = 0,
@@ -17276,6 +18291,7 @@ public class WordTest : TestBase
             JsonSerializer.Deserialize<JsonElement>("{}"),
             JsonSerializer.Deserialize<JsonElement>("{}"),
         ];
+        ApiEnum<string, CharGeometry> expectedCharGeometry = CharGeometry.GlyphAdvances;
         List<Char> expectedChars =
         [
             new()
@@ -17288,6 +18304,7 @@ public class WordTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -17306,6 +18323,7 @@ public class WordTest : TestBase
         {
             Assert.True(JsonElement.DeepEquals(expectedSpan[i], model.Span[i]));
         }
+        Assert.Equal(expectedCharGeometry, model.CharGeometry);
         Assert.NotNull(model.Chars);
         Assert.Equal(expectedChars.Count, model.Chars.Count);
         for (int i = 0; i < expectedChars.Count; i++)
@@ -17327,6 +18345,7 @@ public class WordTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -17336,6 +18355,7 @@ public class WordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = CharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -17348,6 +18368,7 @@ public class WordTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -17380,6 +18401,7 @@ public class WordTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -17389,6 +18411,7 @@ public class WordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = CharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -17401,6 +18424,7 @@ public class WordTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -17426,6 +18450,7 @@ public class WordTest : TestBase
             Y = 0,
             Confidence = 0,
             EndIndex = 0,
+            ImageFilename = "image_filename",
             Label = "label",
             R = 0,
             StartIndex = 0,
@@ -17435,6 +18460,7 @@ public class WordTest : TestBase
             JsonSerializer.Deserialize<JsonElement>("{}"),
             JsonSerializer.Deserialize<JsonElement>("{}"),
         ];
+        ApiEnum<string, CharGeometry> expectedCharGeometry = CharGeometry.GlyphAdvances;
         List<Char> expectedChars =
         [
             new()
@@ -17447,6 +18473,7 @@ public class WordTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -17465,6 +18492,7 @@ public class WordTest : TestBase
         {
             Assert.True(JsonElement.DeepEquals(expectedSpan[i], deserialized.Span[i]));
         }
+        Assert.Equal(expectedCharGeometry, deserialized.CharGeometry);
         Assert.NotNull(deserialized.Chars);
         Assert.Equal(expectedChars.Count, deserialized.Chars.Count);
         for (int i = 0; i < expectedChars.Count; i++)
@@ -17486,6 +18514,7 @@ public class WordTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -17495,6 +18524,7 @@ public class WordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = CharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -17507,6 +18537,7 @@ public class WordTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -17536,6 +18567,7 @@ public class WordTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -17547,6 +18579,8 @@ public class WordTest : TestBase
             ],
         };
 
+        Assert.Null(model.CharGeometry);
+        Assert.False(model.RawData.ContainsKey("char_geometry"));
         Assert.Null(model.Chars);
         Assert.False(model.RawData.ContainsKey("chars"));
     }
@@ -17564,6 +18598,7 @@ public class WordTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -17591,6 +18626,7 @@ public class WordTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -17601,9 +18637,12 @@ public class WordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
 
+            CharGeometry = null,
             Chars = null,
         };
 
+        Assert.Null(model.CharGeometry);
+        Assert.True(model.RawData.ContainsKey("char_geometry"));
         Assert.Null(model.Chars);
         Assert.True(model.RawData.ContainsKey("chars"));
     }
@@ -17621,6 +18660,7 @@ public class WordTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -17631,6 +18671,7 @@ public class WordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
 
+            CharGeometry = null,
             Chars = null,
         };
 
@@ -17650,6 +18691,7 @@ public class WordTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -17659,6 +18701,7 @@ public class WordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = CharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -17671,6 +18714,7 @@ public class WordTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -17690,6 +18734,62 @@ public class WordTest : TestBase
     }
 }
 
+public class CharGeometryTest : TestBase
+{
+    [Theory]
+    [InlineData(CharGeometry.GlyphAdvances)]
+    public void Validation_Works(CharGeometry rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, CharGeometry> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, CharGeometry>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+
+        Assert.NotNull(value);
+        Assert.Throws<LlamaCloudInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(CharGeometry.GlyphAdvances)]
+    public void SerializationRoundtrip_Works(CharGeometry rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, CharGeometry> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, CharGeometry>>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, CharGeometry>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, CharGeometry>>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(value, deserialized);
+    }
+}
+
 public class CharTest : TestBase
 {
     [Fact]
@@ -17705,6 +18805,7 @@ public class CharTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -17724,6 +18825,7 @@ public class CharTest : TestBase
             Y = 0,
             Confidence = 0,
             EndIndex = 0,
+            ImageFilename = "image_filename",
             Label = "label",
             R = 0,
             StartIndex = 0,
@@ -17755,6 +18857,7 @@ public class CharTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -17785,6 +18888,7 @@ public class CharTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -17808,6 +18912,7 @@ public class CharTest : TestBase
             Y = 0,
             Confidence = 0,
             EndIndex = 0,
+            ImageFilename = "image_filename",
             Label = "label",
             R = 0,
             StartIndex = 0,
@@ -17839,6 +18944,7 @@ public class CharTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -17866,6 +18972,7 @@ public class CharTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -17902,6 +19009,7 @@ public class LabelTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -17923,6 +19031,7 @@ public class LabelTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -17932,6 +19041,7 @@ public class LabelTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -17944,6 +19054,7 @@ public class LabelTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -17967,6 +19078,7 @@ public class LabelTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -17985,6 +19097,7 @@ public class LabelTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -18006,6 +19119,7 @@ public class LabelTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -18015,6 +19129,7 @@ public class LabelTest : TestBase
                             JsonSerializer.Deserialize<JsonElement>("{}"),
                             JsonSerializer.Deserialize<JsonElement>("{}"),
                         ],
+                        CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                         Chars =
                         [
                             new()
@@ -18027,6 +19142,7 @@ public class LabelTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -18050,6 +19166,7 @@ public class LabelTest : TestBase
             Y = 0,
             Confidence = 0,
             EndIndex = 0,
+            ImageFilename = "image_filename",
             Label = "label",
             R = 0,
             StartIndex = 0,
@@ -18080,6 +19197,7 @@ public class LabelTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -18101,6 +19219,7 @@ public class LabelTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -18110,6 +19229,7 @@ public class LabelTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -18122,6 +19242,7 @@ public class LabelTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -18145,6 +19266,7 @@ public class LabelTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -18174,6 +19296,7 @@ public class LabelTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -18195,6 +19318,7 @@ public class LabelTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -18204,6 +19328,7 @@ public class LabelTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -18216,6 +19341,7 @@ public class LabelTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -18239,6 +19365,7 @@ public class LabelTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -18261,6 +19388,7 @@ public class LabelTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -18282,6 +19410,7 @@ public class LabelTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -18291,6 +19420,7 @@ public class LabelTest : TestBase
                             JsonSerializer.Deserialize<JsonElement>("{}"),
                             JsonSerializer.Deserialize<JsonElement>("{}"),
                         ],
+                        CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                         Chars =
                         [
                             new()
@@ -18303,6 +19433,7 @@ public class LabelTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -18326,6 +19457,7 @@ public class LabelTest : TestBase
             Y = 0,
             Confidence = 0,
             EndIndex = 0,
+            ImageFilename = "image_filename",
             Label = "label",
             R = 0,
             StartIndex = 0,
@@ -18356,6 +19488,7 @@ public class LabelTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -18377,6 +19510,7 @@ public class LabelTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -18386,6 +19520,7 @@ public class LabelTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -18398,6 +19533,7 @@ public class LabelTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -18421,6 +19557,7 @@ public class LabelTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -18447,6 +19584,7 @@ public class LabelTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -18468,6 +19606,7 @@ public class LabelTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -18477,6 +19616,7 @@ public class LabelTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -18489,6 +19629,7 @@ public class LabelTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -18527,6 +19668,7 @@ public class LabelTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -18548,6 +19690,7 @@ public class LabelTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -18557,6 +19700,7 @@ public class LabelTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -18569,6 +19713,7 @@ public class LabelTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -18606,6 +19751,7 @@ public class LabelTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -18627,6 +19773,7 @@ public class LabelTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -18636,6 +19783,7 @@ public class LabelTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -18648,6 +19796,7 @@ public class LabelTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -18688,6 +19837,7 @@ public class LabelTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -18709,6 +19859,7 @@ public class LabelTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -18718,6 +19869,7 @@ public class LabelTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -18730,6 +19882,7 @@ public class LabelTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -18769,6 +19922,7 @@ public class LabelTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -18790,6 +19944,7 @@ public class LabelTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -18799,6 +19954,7 @@ public class LabelTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -18811,6 +19967,7 @@ public class LabelTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -18834,6 +19991,7 @@ public class LabelTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -18861,6 +20019,7 @@ public class LabelLineTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -18882,6 +20041,7 @@ public class LabelLineTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -18891,6 +20051,7 @@ public class LabelLineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -18903,6 +20064,7 @@ public class LabelLineTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -18926,6 +20088,7 @@ public class LabelLineTest : TestBase
             Y = 0,
             Confidence = 0,
             EndIndex = 0,
+            ImageFilename = "image_filename",
             Label = "label",
             R = 0,
             StartIndex = 0,
@@ -18947,6 +20110,7 @@ public class LabelLineTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -18956,6 +20120,7 @@ public class LabelLineTest : TestBase
                     JsonSerializer.Deserialize<JsonElement>("{}"),
                     JsonSerializer.Deserialize<JsonElement>("{}"),
                 ],
+                CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                 Chars =
                 [
                     new()
@@ -18968,6 +20133,7 @@ public class LabelLineTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -19009,6 +20175,7 @@ public class LabelLineTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -19030,6 +20197,7 @@ public class LabelLineTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -19039,6 +20207,7 @@ public class LabelLineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -19051,6 +20220,7 @@ public class LabelLineTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -19085,6 +20255,7 @@ public class LabelLineTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -19106,6 +20277,7 @@ public class LabelLineTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -19115,6 +20287,7 @@ public class LabelLineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -19127,6 +20300,7 @@ public class LabelLineTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -19157,6 +20331,7 @@ public class LabelLineTest : TestBase
             Y = 0,
             Confidence = 0,
             EndIndex = 0,
+            ImageFilename = "image_filename",
             Label = "label",
             R = 0,
             StartIndex = 0,
@@ -19178,6 +20353,7 @@ public class LabelLineTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -19187,6 +20363,7 @@ public class LabelLineTest : TestBase
                     JsonSerializer.Deserialize<JsonElement>("{}"),
                     JsonSerializer.Deserialize<JsonElement>("{}"),
                 ],
+                CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                 Chars =
                 [
                     new()
@@ -19199,6 +20376,7 @@ public class LabelLineTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -19240,6 +20418,7 @@ public class LabelLineTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -19261,6 +20440,7 @@ public class LabelLineTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -19270,6 +20450,7 @@ public class LabelLineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -19282,6 +20463,7 @@ public class LabelLineTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -19313,6 +20495,7 @@ public class LabelLineTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -19341,6 +20524,7 @@ public class LabelLineTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -19368,6 +20552,7 @@ public class LabelLineTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -19398,6 +20583,7 @@ public class LabelLineTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -19427,6 +20613,7 @@ public class LabelLineTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -19448,6 +20635,7 @@ public class LabelLineTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -19457,6 +20645,7 @@ public class LabelLineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -19469,6 +20658,7 @@ public class LabelLineTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -19505,6 +20695,7 @@ public class LabelLineWordTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -19514,6 +20705,7 @@ public class LabelLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -19526,6 +20718,7 @@ public class LabelLineWordTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -19547,6 +20740,7 @@ public class LabelLineWordTest : TestBase
             Y = 0,
             Confidence = 0,
             EndIndex = 0,
+            ImageFilename = "image_filename",
             Label = "label",
             R = 0,
             StartIndex = 0,
@@ -19556,6 +20750,8 @@ public class LabelLineWordTest : TestBase
             JsonSerializer.Deserialize<JsonElement>("{}"),
             JsonSerializer.Deserialize<JsonElement>("{}"),
         ];
+        ApiEnum<string, LabelLineWordCharGeometry> expectedCharGeometry =
+            LabelLineWordCharGeometry.GlyphAdvances;
         List<LabelLineWordChar> expectedChars =
         [
             new()
@@ -19568,6 +20764,7 @@ public class LabelLineWordTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -19586,6 +20783,7 @@ public class LabelLineWordTest : TestBase
         {
             Assert.True(JsonElement.DeepEquals(expectedSpan[i], model.Span[i]));
         }
+        Assert.Equal(expectedCharGeometry, model.CharGeometry);
         Assert.NotNull(model.Chars);
         Assert.Equal(expectedChars.Count, model.Chars.Count);
         for (int i = 0; i < expectedChars.Count; i++)
@@ -19607,6 +20805,7 @@ public class LabelLineWordTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -19616,6 +20815,7 @@ public class LabelLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -19628,6 +20828,7 @@ public class LabelLineWordTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -19663,6 +20864,7 @@ public class LabelLineWordTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -19672,6 +20874,7 @@ public class LabelLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -19684,6 +20887,7 @@ public class LabelLineWordTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -19712,6 +20916,7 @@ public class LabelLineWordTest : TestBase
             Y = 0,
             Confidence = 0,
             EndIndex = 0,
+            ImageFilename = "image_filename",
             Label = "label",
             R = 0,
             StartIndex = 0,
@@ -19721,6 +20926,8 @@ public class LabelLineWordTest : TestBase
             JsonSerializer.Deserialize<JsonElement>("{}"),
             JsonSerializer.Deserialize<JsonElement>("{}"),
         ];
+        ApiEnum<string, LabelLineWordCharGeometry> expectedCharGeometry =
+            LabelLineWordCharGeometry.GlyphAdvances;
         List<LabelLineWordChar> expectedChars =
         [
             new()
@@ -19733,6 +20940,7 @@ public class LabelLineWordTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -19751,6 +20959,7 @@ public class LabelLineWordTest : TestBase
         {
             Assert.True(JsonElement.DeepEquals(expectedSpan[i], deserialized.Span[i]));
         }
+        Assert.Equal(expectedCharGeometry, deserialized.CharGeometry);
         Assert.NotNull(deserialized.Chars);
         Assert.Equal(expectedChars.Count, deserialized.Chars.Count);
         for (int i = 0; i < expectedChars.Count; i++)
@@ -19772,6 +20981,7 @@ public class LabelLineWordTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -19781,6 +20991,7 @@ public class LabelLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -19793,6 +21004,7 @@ public class LabelLineWordTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -19822,6 +21034,7 @@ public class LabelLineWordTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -19833,6 +21046,8 @@ public class LabelLineWordTest : TestBase
             ],
         };
 
+        Assert.Null(model.CharGeometry);
+        Assert.False(model.RawData.ContainsKey("char_geometry"));
         Assert.Null(model.Chars);
         Assert.False(model.RawData.ContainsKey("chars"));
     }
@@ -19850,6 +21065,7 @@ public class LabelLineWordTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -19877,6 +21093,7 @@ public class LabelLineWordTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -19887,9 +21104,12 @@ public class LabelLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
 
+            CharGeometry = null,
             Chars = null,
         };
 
+        Assert.Null(model.CharGeometry);
+        Assert.True(model.RawData.ContainsKey("char_geometry"));
         Assert.Null(model.Chars);
         Assert.True(model.RawData.ContainsKey("chars"));
     }
@@ -19907,6 +21127,7 @@ public class LabelLineWordTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -19917,6 +21138,7 @@ public class LabelLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
 
+            CharGeometry = null,
             Chars = null,
         };
 
@@ -19936,6 +21158,7 @@ public class LabelLineWordTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -19945,6 +21168,7 @@ public class LabelLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -19957,6 +21181,7 @@ public class LabelLineWordTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -19976,6 +21201,62 @@ public class LabelLineWordTest : TestBase
     }
 }
 
+public class LabelLineWordCharGeometryTest : TestBase
+{
+    [Theory]
+    [InlineData(LabelLineWordCharGeometry.GlyphAdvances)]
+    public void Validation_Works(LabelLineWordCharGeometry rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, LabelLineWordCharGeometry> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, LabelLineWordCharGeometry>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+
+        Assert.NotNull(value);
+        Assert.Throws<LlamaCloudInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(LabelLineWordCharGeometry.GlyphAdvances)]
+    public void SerializationRoundtrip_Works(LabelLineWordCharGeometry rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, LabelLineWordCharGeometry> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, LabelLineWordCharGeometry>>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, LabelLineWordCharGeometry>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, LabelLineWordCharGeometry>>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(value, deserialized);
+    }
+}
+
 public class LabelLineWordCharTest : TestBase
 {
     [Fact]
@@ -19991,6 +21272,7 @@ public class LabelLineWordCharTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -20010,6 +21292,7 @@ public class LabelLineWordCharTest : TestBase
             Y = 0,
             Confidence = 0,
             EndIndex = 0,
+            ImageFilename = "image_filename",
             Label = "label",
             R = 0,
             StartIndex = 0,
@@ -20041,6 +21324,7 @@ public class LabelLineWordCharTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -20074,6 +21358,7 @@ public class LabelLineWordCharTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -20100,6 +21385,7 @@ public class LabelLineWordCharTest : TestBase
             Y = 0,
             Confidence = 0,
             EndIndex = 0,
+            ImageFilename = "image_filename",
             Label = "label",
             R = 0,
             StartIndex = 0,
@@ -20131,6 +21417,7 @@ public class LabelLineWordCharTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -20158,6 +21445,7 @@ public class LabelLineWordCharTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -20194,6 +21482,7 @@ public class ValueTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -20215,6 +21504,7 @@ public class ValueTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -20224,6 +21514,7 @@ public class ValueTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -20236,6 +21527,7 @@ public class ValueTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -20259,6 +21551,7 @@ public class ValueTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -20277,6 +21570,7 @@ public class ValueTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -20298,6 +21592,7 @@ public class ValueTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -20307,6 +21602,7 @@ public class ValueTest : TestBase
                             JsonSerializer.Deserialize<JsonElement>("{}"),
                             JsonSerializer.Deserialize<JsonElement>("{}"),
                         ],
+                        CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                         Chars =
                         [
                             new()
@@ -20319,6 +21615,7 @@ public class ValueTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -20342,6 +21639,7 @@ public class ValueTest : TestBase
             Y = 0,
             Confidence = 0,
             EndIndex = 0,
+            ImageFilename = "image_filename",
             Label = "label",
             R = 0,
             StartIndex = 0,
@@ -20372,6 +21670,7 @@ public class ValueTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -20393,6 +21692,7 @@ public class ValueTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -20402,6 +21702,7 @@ public class ValueTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -20414,6 +21715,7 @@ public class ValueTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -20437,6 +21739,7 @@ public class ValueTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -20466,6 +21769,7 @@ public class ValueTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -20487,6 +21791,7 @@ public class ValueTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -20496,6 +21801,7 @@ public class ValueTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -20508,6 +21814,7 @@ public class ValueTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -20531,6 +21838,7 @@ public class ValueTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -20553,6 +21861,7 @@ public class ValueTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -20574,6 +21883,7 @@ public class ValueTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -20583,6 +21893,7 @@ public class ValueTest : TestBase
                             JsonSerializer.Deserialize<JsonElement>("{}"),
                             JsonSerializer.Deserialize<JsonElement>("{}"),
                         ],
+                        CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                         Chars =
                         [
                             new()
@@ -20595,6 +21906,7 @@ public class ValueTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -20618,6 +21930,7 @@ public class ValueTest : TestBase
             Y = 0,
             Confidence = 0,
             EndIndex = 0,
+            ImageFilename = "image_filename",
             Label = "label",
             R = 0,
             StartIndex = 0,
@@ -20648,6 +21961,7 @@ public class ValueTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -20669,6 +21983,7 @@ public class ValueTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -20678,6 +21993,7 @@ public class ValueTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -20690,6 +22006,7 @@ public class ValueTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -20713,6 +22030,7 @@ public class ValueTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -20739,6 +22057,7 @@ public class ValueTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -20760,6 +22079,7 @@ public class ValueTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -20769,6 +22089,7 @@ public class ValueTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -20781,6 +22102,7 @@ public class ValueTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -20819,6 +22141,7 @@ public class ValueTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -20840,6 +22163,7 @@ public class ValueTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -20849,6 +22173,7 @@ public class ValueTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -20861,6 +22186,7 @@ public class ValueTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -20898,6 +22224,7 @@ public class ValueTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -20919,6 +22246,7 @@ public class ValueTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -20928,6 +22256,7 @@ public class ValueTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -20940,6 +22269,7 @@ public class ValueTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -20980,6 +22310,7 @@ public class ValueTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -21001,6 +22332,7 @@ public class ValueTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -21010,6 +22342,7 @@ public class ValueTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -21022,6 +22355,7 @@ public class ValueTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -21061,6 +22395,7 @@ public class ValueTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -21082,6 +22417,7 @@ public class ValueTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -21091,6 +22427,7 @@ public class ValueTest : TestBase
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                             ],
+                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                             Chars =
                             [
                                 new()
@@ -21103,6 +22440,7 @@ public class ValueTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -21126,6 +22464,7 @@ public class ValueTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -21153,6 +22492,7 @@ public class ValueLineTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -21174,6 +22514,7 @@ public class ValueLineTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -21183,6 +22524,7 @@ public class ValueLineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -21195,6 +22537,7 @@ public class ValueLineTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -21218,6 +22561,7 @@ public class ValueLineTest : TestBase
             Y = 0,
             Confidence = 0,
             EndIndex = 0,
+            ImageFilename = "image_filename",
             Label = "label",
             R = 0,
             StartIndex = 0,
@@ -21239,6 +22583,7 @@ public class ValueLineTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -21248,6 +22593,7 @@ public class ValueLineTest : TestBase
                     JsonSerializer.Deserialize<JsonElement>("{}"),
                     JsonSerializer.Deserialize<JsonElement>("{}"),
                 ],
+                CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                 Chars =
                 [
                     new()
@@ -21260,6 +22606,7 @@ public class ValueLineTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -21301,6 +22648,7 @@ public class ValueLineTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -21322,6 +22670,7 @@ public class ValueLineTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -21331,6 +22680,7 @@ public class ValueLineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -21343,6 +22693,7 @@ public class ValueLineTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -21377,6 +22728,7 @@ public class ValueLineTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -21398,6 +22750,7 @@ public class ValueLineTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -21407,6 +22760,7 @@ public class ValueLineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -21419,6 +22773,7 @@ public class ValueLineTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -21449,6 +22804,7 @@ public class ValueLineTest : TestBase
             Y = 0,
             Confidence = 0,
             EndIndex = 0,
+            ImageFilename = "image_filename",
             Label = "label",
             R = 0,
             StartIndex = 0,
@@ -21470,6 +22826,7 @@ public class ValueLineTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -21479,6 +22836,7 @@ public class ValueLineTest : TestBase
                     JsonSerializer.Deserialize<JsonElement>("{}"),
                     JsonSerializer.Deserialize<JsonElement>("{}"),
                 ],
+                CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                 Chars =
                 [
                     new()
@@ -21491,6 +22849,7 @@ public class ValueLineTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -21532,6 +22891,7 @@ public class ValueLineTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -21553,6 +22913,7 @@ public class ValueLineTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -21562,6 +22923,7 @@ public class ValueLineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -21574,6 +22936,7 @@ public class ValueLineTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -21605,6 +22968,7 @@ public class ValueLineTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -21633,6 +22997,7 @@ public class ValueLineTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -21660,6 +23025,7 @@ public class ValueLineTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -21690,6 +23056,7 @@ public class ValueLineTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -21719,6 +23086,7 @@ public class ValueLineTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -21740,6 +23108,7 @@ public class ValueLineTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -21749,6 +23118,7 @@ public class ValueLineTest : TestBase
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                         JsonSerializer.Deserialize<JsonElement>("{}"),
                     ],
+                    CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                     Chars =
                     [
                         new()
@@ -21761,6 +23131,7 @@ public class ValueLineTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -21797,6 +23168,7 @@ public class ValueLineWordTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -21806,6 +23178,7 @@ public class ValueLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -21818,6 +23191,7 @@ public class ValueLineWordTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -21839,6 +23213,7 @@ public class ValueLineWordTest : TestBase
             Y = 0,
             Confidence = 0,
             EndIndex = 0,
+            ImageFilename = "image_filename",
             Label = "label",
             R = 0,
             StartIndex = 0,
@@ -21848,6 +23223,8 @@ public class ValueLineWordTest : TestBase
             JsonSerializer.Deserialize<JsonElement>("{}"),
             JsonSerializer.Deserialize<JsonElement>("{}"),
         ];
+        ApiEnum<string, ValueLineWordCharGeometry> expectedCharGeometry =
+            ValueLineWordCharGeometry.GlyphAdvances;
         List<ValueLineWordChar> expectedChars =
         [
             new()
@@ -21860,6 +23237,7 @@ public class ValueLineWordTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -21878,6 +23256,7 @@ public class ValueLineWordTest : TestBase
         {
             Assert.True(JsonElement.DeepEquals(expectedSpan[i], model.Span[i]));
         }
+        Assert.Equal(expectedCharGeometry, model.CharGeometry);
         Assert.NotNull(model.Chars);
         Assert.Equal(expectedChars.Count, model.Chars.Count);
         for (int i = 0; i < expectedChars.Count; i++)
@@ -21899,6 +23278,7 @@ public class ValueLineWordTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -21908,6 +23288,7 @@ public class ValueLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -21920,6 +23301,7 @@ public class ValueLineWordTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -21955,6 +23337,7 @@ public class ValueLineWordTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -21964,6 +23347,7 @@ public class ValueLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -21976,6 +23360,7 @@ public class ValueLineWordTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -22004,6 +23389,7 @@ public class ValueLineWordTest : TestBase
             Y = 0,
             Confidence = 0,
             EndIndex = 0,
+            ImageFilename = "image_filename",
             Label = "label",
             R = 0,
             StartIndex = 0,
@@ -22013,6 +23399,8 @@ public class ValueLineWordTest : TestBase
             JsonSerializer.Deserialize<JsonElement>("{}"),
             JsonSerializer.Deserialize<JsonElement>("{}"),
         ];
+        ApiEnum<string, ValueLineWordCharGeometry> expectedCharGeometry =
+            ValueLineWordCharGeometry.GlyphAdvances;
         List<ValueLineWordChar> expectedChars =
         [
             new()
@@ -22025,6 +23413,7 @@ public class ValueLineWordTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -22043,6 +23432,7 @@ public class ValueLineWordTest : TestBase
         {
             Assert.True(JsonElement.DeepEquals(expectedSpan[i], deserialized.Span[i]));
         }
+        Assert.Equal(expectedCharGeometry, deserialized.CharGeometry);
         Assert.NotNull(deserialized.Chars);
         Assert.Equal(expectedChars.Count, deserialized.Chars.Count);
         for (int i = 0; i < expectedChars.Count; i++)
@@ -22064,6 +23454,7 @@ public class ValueLineWordTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -22073,6 +23464,7 @@ public class ValueLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -22085,6 +23477,7 @@ public class ValueLineWordTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -22114,6 +23507,7 @@ public class ValueLineWordTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -22125,6 +23519,8 @@ public class ValueLineWordTest : TestBase
             ],
         };
 
+        Assert.Null(model.CharGeometry);
+        Assert.False(model.RawData.ContainsKey("char_geometry"));
         Assert.Null(model.Chars);
         Assert.False(model.RawData.ContainsKey("chars"));
     }
@@ -22142,6 +23538,7 @@ public class ValueLineWordTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -22169,6 +23566,7 @@ public class ValueLineWordTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -22179,9 +23577,12 @@ public class ValueLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
 
+            CharGeometry = null,
             Chars = null,
         };
 
+        Assert.Null(model.CharGeometry);
+        Assert.True(model.RawData.ContainsKey("char_geometry"));
         Assert.Null(model.Chars);
         Assert.True(model.RawData.ContainsKey("chars"));
     }
@@ -22199,6 +23600,7 @@ public class ValueLineWordTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -22209,6 +23611,7 @@ public class ValueLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
 
+            CharGeometry = null,
             Chars = null,
         };
 
@@ -22228,6 +23631,7 @@ public class ValueLineWordTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -22237,6 +23641,7 @@ public class ValueLineWordTest : TestBase
                 JsonSerializer.Deserialize<JsonElement>("{}"),
                 JsonSerializer.Deserialize<JsonElement>("{}"),
             ],
+            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
             Chars =
             [
                 new()
@@ -22249,6 +23654,7 @@ public class ValueLineWordTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -22268,6 +23674,62 @@ public class ValueLineWordTest : TestBase
     }
 }
 
+public class ValueLineWordCharGeometryTest : TestBase
+{
+    [Theory]
+    [InlineData(ValueLineWordCharGeometry.GlyphAdvances)]
+    public void Validation_Works(ValueLineWordCharGeometry rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, ValueLineWordCharGeometry> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, ValueLineWordCharGeometry>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+
+        Assert.NotNull(value);
+        Assert.Throws<LlamaCloudInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(ValueLineWordCharGeometry.GlyphAdvances)]
+    public void SerializationRoundtrip_Works(ValueLineWordCharGeometry rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, ValueLineWordCharGeometry> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, ValueLineWordCharGeometry>>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, ValueLineWordCharGeometry>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, ValueLineWordCharGeometry>>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(value, deserialized);
+    }
+}
+
 public class ValueLineWordCharTest : TestBase
 {
     [Fact]
@@ -22283,6 +23745,7 @@ public class ValueLineWordCharTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -22302,6 +23765,7 @@ public class ValueLineWordCharTest : TestBase
             Y = 0,
             Confidence = 0,
             EndIndex = 0,
+            ImageFilename = "image_filename",
             Label = "label",
             R = 0,
             StartIndex = 0,
@@ -22333,6 +23797,7 @@ public class ValueLineWordCharTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -22366,6 +23831,7 @@ public class ValueLineWordCharTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -22392,6 +23858,7 @@ public class ValueLineWordCharTest : TestBase
             Y = 0,
             Confidence = 0,
             EndIndex = 0,
+            ImageFilename = "image_filename",
             Label = "label",
             R = 0,
             StartIndex = 0,
@@ -22423,6 +23890,7 @@ public class ValueLineWordCharTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -22450,6 +23918,7 @@ public class ValueLineWordCharTest : TestBase
                 Y = 0,
                 Confidence = 0,
                 EndIndex = 0,
+                ImageFilename = "image_filename",
                 Label = "label",
                 R = 0,
                 StartIndex = 0,
@@ -22585,6 +24054,7 @@ public class ValueItemTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -22606,6 +24076,7 @@ public class ValueItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -22627,6 +24098,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -22636,6 +24108,7 @@ public class ValueItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = CharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -22648,6 +24121,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -22671,6 +24145,7 @@ public class ValueItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -22690,6 +24165,7 @@ public class ValueItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -22711,6 +24187,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -22720,6 +24197,7 @@ public class ValueItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -22732,6 +24210,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -22755,6 +24234,7 @@ public class ValueItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -22774,6 +24254,7 @@ public class ValueItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -22795,6 +24276,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -22804,6 +24286,7 @@ public class ValueItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -22816,6 +24299,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -22839,6 +24323,7 @@ public class ValueItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -22882,6 +24367,7 @@ public class ValueItemTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -22904,6 +24390,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -22925,6 +24412,7 @@ public class ValueItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -22938,6 +24426,8 @@ public class ValueItemTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -22950,6 +24440,7 @@ public class ValueItemTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -22977,6 +24468,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -22998,6 +24490,7 @@ public class ValueItemTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -23019,6 +24512,7 @@ public class ValueItemTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -23032,6 +24526,8 @@ public class ValueItemTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            ColumnLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -23044,6 +24540,8 @@ public class ValueItemTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -23071,6 +24569,7 @@ public class ValueItemTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -23091,6 +24590,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -23112,6 +24612,7 @@ public class ValueItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -23125,6 +24626,8 @@ public class ValueItemTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -23137,6 +24640,7 @@ public class ValueItemTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -23164,6 +24668,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -23186,6 +24691,7 @@ public class ValueItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -23211,6 +24717,7 @@ public class ValueItemTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -23224,6 +24731,8 @@ public class ValueItemTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -23236,6 +24745,8 @@ public class ValueItemTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -23263,6 +24774,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -23298,6 +24810,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -23319,6 +24832,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -23328,6 +24842,8 @@ public class ValueItemTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry =
+                                                FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -23340,6 +24856,7 @@ public class ValueItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -23367,6 +24884,7 @@ public class ValueItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -23386,6 +24904,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -23407,6 +24926,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -23416,6 +24936,8 @@ public class ValueItemTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry =
+                                                FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -23428,6 +24950,7 @@ public class ValueItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -23455,6 +24978,7 @@ public class ValueItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -23495,6 +25019,7 @@ public class ValueItemTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -23516,6 +25041,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -23537,6 +25063,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -23546,6 +25073,7 @@ public class ValueItemTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = CharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -23558,6 +25086,7 @@ public class ValueItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -23585,6 +25114,7 @@ public class ValueItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -23604,6 +25134,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -23625,6 +25156,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -23634,6 +25166,7 @@ public class ValueItemTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -23646,6 +25179,7 @@ public class ValueItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -23673,6 +25207,7 @@ public class ValueItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -23692,6 +25227,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -23713,6 +25249,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -23722,6 +25259,7 @@ public class ValueItemTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -23734,6 +25272,7 @@ public class ValueItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -23761,6 +25300,7 @@ public class ValueItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -23800,6 +25340,7 @@ public class ValueItemTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -23822,6 +25363,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -23843,6 +25385,7 @@ public class ValueItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -23856,6 +25399,8 @@ public class ValueItemTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -23868,6 +25413,7 @@ public class ValueItemTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -23895,6 +25441,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -23916,6 +25463,7 @@ public class ValueItemTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -23937,6 +25485,7 @@ public class ValueItemTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -23950,6 +25499,8 @@ public class ValueItemTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            ColumnLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -23962,6 +25513,8 @@ public class ValueItemTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -23989,6 +25542,7 @@ public class ValueItemTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -24009,6 +25563,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -24030,6 +25585,7 @@ public class ValueItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -24043,6 +25599,8 @@ public class ValueItemTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -24055,6 +25613,7 @@ public class ValueItemTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -24082,6 +25641,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -24104,6 +25664,7 @@ public class ValueItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -24129,6 +25690,7 @@ public class ValueItemTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -24142,6 +25704,8 @@ public class ValueItemTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -24154,6 +25718,8 @@ public class ValueItemTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -24181,6 +25747,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -24218,6 +25785,7 @@ public class ValueItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -24239,6 +25807,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -24248,6 +25817,8 @@ public class ValueItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -24260,6 +25831,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -24283,6 +25855,7 @@ public class ValueItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -24302,6 +25875,7 @@ public class ValueItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -24323,6 +25897,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -24332,6 +25907,8 @@ public class ValueItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -24344,6 +25921,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -24367,6 +25945,7 @@ public class ValueItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -24404,6 +25983,7 @@ public class ValueItemTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -24426,6 +26006,7 @@ public class ValueItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -24447,6 +26028,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -24456,6 +26038,8 @@ public class ValueItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -24468,6 +26052,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -24491,6 +26076,7 @@ public class ValueItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -24512,6 +26098,7 @@ public class ValueItemTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -24533,6 +26120,7 @@ public class ValueItemTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -24542,6 +26130,7 @@ public class ValueItemTest : TestBase
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                         ],
+                                        CharGeometry = ColumnLineWordCharGeometry.GlyphAdvances,
                                         Chars =
                                         [
                                             new()
@@ -24554,6 +26143,7 @@ public class ValueItemTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -24577,6 +26167,7 @@ public class ValueItemTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -24597,6 +26188,7 @@ public class ValueItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -24618,6 +26210,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -24627,6 +26220,8 @@ public class ValueItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -24639,6 +26234,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -24662,6 +26258,7 @@ public class ValueItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -24684,6 +26281,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -24705,6 +26303,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -24714,6 +26313,8 @@ public class ValueItemTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry =
+                                                FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -24726,6 +26327,7 @@ public class ValueItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -24753,6 +26355,7 @@ public class ValueItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -24789,6 +26392,7 @@ public class ValueItemTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -24810,6 +26414,7 @@ public class ValueItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -24831,6 +26436,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -24840,6 +26446,8 @@ public class ValueItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -24852,6 +26460,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -24875,6 +26484,7 @@ public class ValueItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -24894,6 +26504,7 @@ public class ValueItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -24915,6 +26526,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -24924,6 +26536,8 @@ public class ValueItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -24936,6 +26550,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -24959,6 +26574,7 @@ public class ValueItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -24978,6 +26594,7 @@ public class ValueItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -24999,6 +26616,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -25008,6 +26626,8 @@ public class ValueItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -25020,6 +26640,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -25043,6 +26664,7 @@ public class ValueItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -25071,6 +26693,7 @@ public class ValueItemTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -25092,6 +26715,7 @@ public class ValueItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -25113,6 +26737,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -25122,6 +26747,7 @@ public class ValueItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = CharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -25134,6 +26760,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -25157,6 +26784,7 @@ public class ValueItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -25176,6 +26804,7 @@ public class ValueItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -25197,6 +26826,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -25206,6 +26836,7 @@ public class ValueItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -25218,6 +26849,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -25241,6 +26873,7 @@ public class ValueItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -25260,6 +26893,7 @@ public class ValueItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -25281,6 +26915,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -25290,6 +26925,7 @@ public class ValueItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -25302,6 +26938,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -25325,6 +26962,7 @@ public class ValueItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -25368,6 +27006,7 @@ public class ValueItemTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -25390,6 +27029,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -25411,6 +27051,7 @@ public class ValueItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -25424,6 +27065,8 @@ public class ValueItemTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -25436,6 +27079,7 @@ public class ValueItemTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -25463,6 +27107,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -25484,6 +27129,7 @@ public class ValueItemTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -25505,6 +27151,7 @@ public class ValueItemTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -25518,6 +27165,8 @@ public class ValueItemTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            ColumnLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -25530,6 +27179,8 @@ public class ValueItemTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -25557,6 +27208,7 @@ public class ValueItemTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -25577,6 +27229,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -25598,6 +27251,7 @@ public class ValueItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -25611,6 +27265,8 @@ public class ValueItemTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -25623,6 +27279,7 @@ public class ValueItemTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -25650,6 +27307,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -25672,6 +27330,7 @@ public class ValueItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -25697,6 +27356,7 @@ public class ValueItemTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -25710,6 +27370,8 @@ public class ValueItemTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -25722,6 +27384,8 @@ public class ValueItemTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -25749,6 +27413,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -25784,6 +27449,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -25805,6 +27471,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -25814,6 +27481,8 @@ public class ValueItemTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry =
+                                                FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -25826,6 +27495,7 @@ public class ValueItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -25853,6 +27523,7 @@ public class ValueItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -25872,6 +27543,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -25893,6 +27565,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -25902,6 +27575,8 @@ public class ValueItemTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry =
+                                                FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -25914,6 +27589,7 @@ public class ValueItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -25941,6 +27617,7 @@ public class ValueItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -25987,6 +27664,7 @@ public class ValueItemTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -26008,6 +27686,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -26029,6 +27708,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -26038,6 +27718,7 @@ public class ValueItemTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = CharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -26050,6 +27731,7 @@ public class ValueItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -26077,6 +27759,7 @@ public class ValueItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -26096,6 +27779,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -26117,6 +27801,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -26126,6 +27811,7 @@ public class ValueItemTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -26138,6 +27824,7 @@ public class ValueItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -26165,6 +27852,7 @@ public class ValueItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -26184,6 +27872,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -26205,6 +27894,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -26214,6 +27904,7 @@ public class ValueItemTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -26226,6 +27917,7 @@ public class ValueItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -26253,6 +27945,7 @@ public class ValueItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -26292,6 +27985,7 @@ public class ValueItemTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -26314,6 +28008,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -26335,6 +28030,7 @@ public class ValueItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -26348,6 +28044,8 @@ public class ValueItemTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -26360,6 +28058,7 @@ public class ValueItemTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -26387,6 +28086,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -26408,6 +28108,7 @@ public class ValueItemTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -26429,6 +28130,7 @@ public class ValueItemTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -26442,6 +28144,8 @@ public class ValueItemTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            ColumnLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -26454,6 +28158,8 @@ public class ValueItemTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -26481,6 +28187,7 @@ public class ValueItemTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -26501,6 +28208,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -26522,6 +28230,7 @@ public class ValueItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -26535,6 +28244,8 @@ public class ValueItemTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -26547,6 +28258,7 @@ public class ValueItemTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -26574,6 +28286,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -26596,6 +28309,7 @@ public class ValueItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -26621,6 +28335,7 @@ public class ValueItemTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -26634,6 +28349,8 @@ public class ValueItemTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -26646,6 +28363,8 @@ public class ValueItemTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -26673,6 +28392,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -26710,6 +28430,7 @@ public class ValueItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -26731,6 +28452,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -26740,6 +28462,8 @@ public class ValueItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -26752,6 +28476,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -26775,6 +28500,7 @@ public class ValueItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -26794,6 +28520,7 @@ public class ValueItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -26815,6 +28542,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -26824,6 +28552,8 @@ public class ValueItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -26836,6 +28566,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -26859,6 +28590,7 @@ public class ValueItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -26902,6 +28634,7 @@ public class ValueItemTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -26924,6 +28657,7 @@ public class ValueItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -26945,6 +28679,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -26954,6 +28689,8 @@ public class ValueItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -26966,6 +28703,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -26989,6 +28727,7 @@ public class ValueItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -27010,6 +28749,7 @@ public class ValueItemTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -27031,6 +28771,7 @@ public class ValueItemTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -27040,6 +28781,7 @@ public class ValueItemTest : TestBase
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                         ],
+                                        CharGeometry = ColumnLineWordCharGeometry.GlyphAdvances,
                                         Chars =
                                         [
                                             new()
@@ -27052,6 +28794,7 @@ public class ValueItemTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -27075,6 +28818,7 @@ public class ValueItemTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -27095,6 +28839,7 @@ public class ValueItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -27116,6 +28861,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -27125,6 +28871,8 @@ public class ValueItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -27137,6 +28885,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -27160,6 +28909,7 @@ public class ValueItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -27182,6 +28932,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -27203,6 +28954,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -27212,6 +28964,8 @@ public class ValueItemTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry =
+                                                FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -27224,6 +28978,7 @@ public class ValueItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -27251,6 +29006,7 @@ public class ValueItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -27293,6 +29049,7 @@ public class ValueItemTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -27314,6 +29071,7 @@ public class ValueItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -27335,6 +29093,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -27344,6 +29103,8 @@ public class ValueItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -27356,6 +29117,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -27379,6 +29141,7 @@ public class ValueItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -27398,6 +29161,7 @@ public class ValueItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -27419,6 +29183,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -27428,6 +29193,8 @@ public class ValueItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -27440,6 +29207,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -27463,6 +29231,7 @@ public class ValueItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -27482,6 +29251,7 @@ public class ValueItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -27503,6 +29273,7 @@ public class ValueItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -27512,6 +29283,8 @@ public class ValueItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -27524,6 +29297,7 @@ public class ValueItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -27547,6 +29321,7 @@ public class ValueItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,

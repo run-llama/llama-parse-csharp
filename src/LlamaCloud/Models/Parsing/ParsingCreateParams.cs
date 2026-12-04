@@ -58,8 +58,8 @@ public record class ParsingCreateParams : ParamsBase
     /// <summary>
     /// Version for the selected tier. Use `latest`, or pin one of that tier's dated versions.
     ///
-    /// <para>Current `latest` by tier: - `fast`: `2026-11-12` - `cost_effective`:
-    /// `2026-11-09` - `agentic`: `2026-11-09` - `agentic_plus`: `2026-11-19`</para>
+    /// <para>Current `latest` by tier: - `fast`: `2026-11-30` - `cost_effective`:
+    /// `2026-12-01` - `agentic`: `2026-12-01` - `agentic_plus`: `2026-11-30`</para>
     ///
     /// <para>Full list: `GET /api/v2/parse/versions`.</para>
     /// </summary>
@@ -569,8 +569,8 @@ sealed class TierConverter : JsonConverter<Tier>
 /// <summary>
 /// Version for the selected tier. Use `latest`, or pin one of that tier's dated versions.
 ///
-/// <para>Current `latest` by tier: - `fast`: `2026-11-12` - `cost_effective`: `2026-11-09`
-/// - `agentic`: `2026-11-09` - `agentic_plus`: `2026-11-19`</para>
+/// <para>Current `latest` by tier: - `fast`: `2026-11-30` - `cost_effective`: `2026-12-01`
+/// - `agentic`: `2026-12-01` - `agentic_plus`: `2026-11-30`</para>
 ///
 /// <para>Full list: `GET /api/v2/parse/versions`.</para>
 /// </summary>
@@ -578,9 +578,8 @@ sealed class TierConverter : JsonConverter<Tier>
 public enum Version
 {
     Latest,
-    V2026_11_19,
-    V2026_11_12,
-    V2026_11_09,
+    V2026_12_01,
+    V2026_11_30,
 }
 
 sealed class VersionConverter : JsonConverter<Version>
@@ -594,9 +593,8 @@ sealed class VersionConverter : JsonConverter<Version>
         return JsonSerializer.Deserialize<string>(ref reader, options) switch
         {
             "latest" => Version.Latest,
-            "2026-11-19" => Version.V2026_11_19,
-            "2026-11-12" => Version.V2026_11_12,
-            "2026-11-09" => Version.V2026_11_09,
+            "2026-12-01" => Version.V2026_12_01,
+            "2026-11-30" => Version.V2026_11_30,
             _ => (Version)(-1),
         };
     }
@@ -608,9 +606,8 @@ sealed class VersionConverter : JsonConverter<Version>
             value switch
             {
                 Version.Latest => "latest",
-                Version.V2026_11_19 => "2026-11-19",
-                Version.V2026_11_12 => "2026-11-12",
-                Version.V2026_11_09 => "2026-11-09",
+                Version.V2026_12_01 => "2026-12-01",
+                Version.V2026_11_30 => "2026-11-30",
                 _ => throw new LlamaCloudInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))
                 ),
@@ -1418,6 +1415,21 @@ public sealed record class OutputOptions : JsonModel
     }
 
     /// <summary>
+    /// Most rows in one table of a sheet, its repeated header row included. A longer
+    /// sheet comes back split across consecutive pages, each starting with the sheet's
+    /// first row as its header. Applies to spreadsheet inputs (CSV, TSV, XLSX)
+    /// </summary>
+    public long? MaxRowsPerTable
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<long>("max_rows_per_table");
+        }
+        init { this._rawData.Set("max_rows_per_table", value); }
+    }
+
+    /// <summary>
     /// Save a PDF copy of the parsed document, retrievable via `expand=output_pdf_content_metadata`.
     /// Not produced for spreadsheet, plain-text, or audio inputs
     /// </summary>
@@ -1508,6 +1520,7 @@ public sealed record class OutputOptions : JsonModel
             item.Validate();
         }
         this.Markdown?.Validate();
+        _ = this.MaxRowsPerTable;
         _ = this.SaveOutputPdf;
         this.SpatialText?.Validate();
         this.TablesAsSpreadsheet?.Validate();
@@ -3541,8 +3554,8 @@ public sealed record class ParsingConf : JsonModel
     /// Version for the override tier. Required when `tier` is set. Use `latest`,
     /// or pin one of that tier's dated versions.
     ///
-    /// <para>Current `latest` by tier: - `fast`: `2026-11-12` - `cost_effective`:
-    /// `2026-11-09` - `agentic`: `2026-11-09` - `agentic_plus`: `2026-11-19`</para>
+    /// <para>Current `latest` by tier: - `fast`: `2026-11-30` - `cost_effective`:
+    /// `2026-12-01` - `agentic`: `2026-12-01` - `agentic_plus`: `2026-11-30`</para>
     ///
     /// <para>Full list: `GET /api/v2/parse/versions`.</para>
     /// </summary>
@@ -4063,8 +4076,8 @@ sealed class ParsingConfTierConverter : JsonConverter<ParsingConfTier>
 /// Version for the override tier. Required when `tier` is set. Use `latest`, or pin
 /// one of that tier's dated versions.
 ///
-/// <para>Current `latest` by tier: - `fast`: `2026-11-12` - `cost_effective`: `2026-11-09`
-/// - `agentic`: `2026-11-09` - `agentic_plus`: `2026-11-19`</para>
+/// <para>Current `latest` by tier: - `fast`: `2026-11-30` - `cost_effective`: `2026-12-01`
+/// - `agentic`: `2026-12-01` - `agentic_plus`: `2026-11-30`</para>
 ///
 /// <para>Full list: `GET /api/v2/parse/versions`.</para>
 /// </summary>
@@ -4072,9 +4085,8 @@ sealed class ParsingConfTierConverter : JsonConverter<ParsingConfTier>
 public enum ParsingConfVersion
 {
     Latest,
-    V2026_11_19,
-    V2026_11_12,
-    V2026_11_09,
+    V2026_12_01,
+    V2026_11_30,
 }
 
 sealed class ParsingConfVersionConverter : JsonConverter<ParsingConfVersion>
@@ -4088,9 +4100,8 @@ sealed class ParsingConfVersionConverter : JsonConverter<ParsingConfVersion>
         return JsonSerializer.Deserialize<string>(ref reader, options) switch
         {
             "latest" => ParsingConfVersion.Latest,
-            "2026-11-19" => ParsingConfVersion.V2026_11_19,
-            "2026-11-12" => ParsingConfVersion.V2026_11_12,
-            "2026-11-09" => ParsingConfVersion.V2026_11_09,
+            "2026-12-01" => ParsingConfVersion.V2026_12_01,
+            "2026-11-30" => ParsingConfVersion.V2026_11_30,
             _ => (ParsingConfVersion)(-1),
         };
     }
@@ -4106,9 +4117,8 @@ sealed class ParsingConfVersionConverter : JsonConverter<ParsingConfVersion>
             value switch
             {
                 ParsingConfVersion.Latest => "latest",
-                ParsingConfVersion.V2026_11_19 => "2026-11-19",
-                ParsingConfVersion.V2026_11_12 => "2026-11-12",
-                ParsingConfVersion.V2026_11_09 => "2026-11-09",
+                ParsingConfVersion.V2026_12_01 => "2026-12-01",
+                ParsingConfVersion.V2026_11_30 => "2026-11-30",
                 _ => throw new LlamaCloudInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))
                 ),

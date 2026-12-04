@@ -16,7 +16,7 @@ namespace LlamaCloud.Models.Beta.Directories;
 ///
 /// <para>A connector subscription syncs into at most one directory. Creating a second
 /// one for the same subscription returns `409` with the existing directory's id
-/// in `detail.directory_id`.</para>
+/// in `detail.directory_id`. A subscription that is not in the project returns `404`.</para>
 ///
 /// <para>NOTE: Do not inherit from this type outside the SDK unless you're okay with
 /// breaking changes in non-major versions. We may add new methods in the future that

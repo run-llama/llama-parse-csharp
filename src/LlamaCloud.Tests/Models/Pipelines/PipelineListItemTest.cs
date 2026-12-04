@@ -3725,7 +3725,7 @@ public class PipelineListItemEmbeddingConfigTest : TestBase
             {
                 Component = new()
                 {
-                    Token = "string",
+                    Token = true,
                     ClassName = "class_name",
                     Cookies = new Dictionary<string, string>() { { "foo", "string" } },
                     EmbedBatchSize = 1,
@@ -3957,7 +3957,7 @@ public class PipelineListItemEmbeddingConfigTest : TestBase
             {
                 Component = new()
                 {
-                    Token = "string",
+                    Token = true,
                     ClassName = "class_name",
                     Cookies = new Dictionary<string, string>() { { "foo", "string" } },
                     EmbedBatchSize = 1,
@@ -5391,7 +5391,7 @@ public class PipelineListItemEmbeddingModelConfigEmbeddingConfigTest : TestBase
             {
                 Component = new()
                 {
-                    Token = "string",
+                    Token = true,
                     ClassName = "class_name",
                     Cookies = new Dictionary<string, string>() { { "foo", "string" } },
                     EmbedBatchSize = 1,
@@ -5612,7 +5612,7 @@ public class PipelineListItemEmbeddingModelConfigEmbeddingConfigTest : TestBase
             {
                 Component = new()
                 {
-                    Token = "string",
+                    Token = true,
                     ClassName = "class_name",
                     Cookies = new Dictionary<string, string>() { { "foo", "string" } },
                     EmbedBatchSize = 1,

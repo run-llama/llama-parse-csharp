@@ -283,13 +283,13 @@ public record class Token : ModelBase
         }
     }
 
-    public Token(string value, JsonElement? element = null)
+    public Token(bool value, JsonElement? element = null)
     {
         this.Value = value;
         this._element = element;
     }
 
-    public Token(bool value, JsonElement? element = null)
+    public Token(string value, JsonElement? element = null)
     {
         this.Value = value;
         this._element = element;
@@ -298,27 +298,6 @@ public record class Token : ModelBase
     public Token(JsonElement element)
     {
         this._element = element;
-    }
-
-    /// <summary>
-    /// Returns true and sets the <c>out</c> parameter if the instance was constructed with a variant of
-    /// type <see cref="string"/>.
-    ///
-    /// <para>Consider using <see cref="Switch"/> or <see cref="Match"/> if you need to handle every variant.</para>
-    ///
-    /// <example>
-    /// <code>
-    /// if (instance.TryPickString(out var value)) {
-    ///     // `value` is of type `string`
-    ///     Console.WriteLine(value);
-    /// }
-    /// </code>
-    /// </example>
-    /// </summary>
-    public bool TryPickString([NotNullWhen(true)] out string? value)
-    {
-        value = this.Value as string;
-        return value != null;
     }
 
     /// <summary>
@@ -343,6 +322,27 @@ public record class Token : ModelBase
     }
 
     /// <summary>
+    /// Returns true and sets the <c>out</c> parameter if the instance was constructed with a variant of
+    /// type <see cref="string"/>.
+    ///
+    /// <para>Consider using <see cref="Switch"/> or <see cref="Match"/> if you need to handle every variant.</para>
+    ///
+    /// <example>
+    /// <code>
+    /// if (instance.TryPickString(out var value)) {
+    ///     // `value` is of type `string`
+    ///     Console.WriteLine(value);
+    /// }
+    /// </code>
+    /// </example>
+    /// </summary>
+    public bool TryPickString([NotNullWhen(true)] out string? value)
+    {
+        value = this.Value as string;
+        return value != null;
+    }
+
+    /// <summary>
     /// Calls the function parameter corresponding to the variant the instance was constructed with.
     ///
     /// <para>Use the <c>TryPick</c> method(s) if you don't need to handle every variant, or <see cref="Match"/>
@@ -356,21 +356,21 @@ public record class Token : ModelBase
     /// <example>
     /// <code>
     /// instance.Switch(
-    ///     (string value) =&gt; {...},
-    ///     (bool value) =&gt; {...}
+    ///     (bool value) =&gt; {...},
+    ///     (string value) =&gt; {...}
     /// );
     /// </code>
     /// </example>
     /// </summary>
-    public void Switch(System::Action<string> @string, System::Action<bool> @bool)
+    public void Switch(System::Action<bool> @bool, System::Action<string> @string)
     {
         switch (this.Value)
         {
-            case string value:
-                @string(value);
-                break;
             case bool value:
                 @bool(value);
+                break;
+            case string value:
+                @string(value);
                 break;
             default:
                 throw new LlamaCloudInvalidDataException("Data did not match any variant of Token");
@@ -392,27 +392,27 @@ public record class Token : ModelBase
     /// <example>
     /// <code>
     /// var result = instance.Match(
-    ///     (string value) =&gt; {...},
-    ///     (bool value) =&gt; {...}
+    ///     (bool value) =&gt; {...},
+    ///     (string value) =&gt; {...}
     /// );
     /// </code>
     /// </example>
     /// </summary>
-    public T Match<T>(System::Func<string, T> @string, System::Func<bool, T> @bool)
+    public T Match<T>(System::Func<bool, T> @bool, System::Func<string, T> @string)
     {
         return this.Value switch
         {
-            string value => @string(value),
             bool value => @bool(value),
+            string value => @string(value),
             _ => throw new LlamaCloudInvalidDataException(
                 "Data did not match any variant of Token"
             ),
         };
     }
 
-    public static implicit operator Token(string value) => new(value);
-
     public static implicit operator Token(bool value) => new(value);
+
+    public static implicit operator Token(string value) => new(value);
 
     /// <summary>
     /// Validates that the instance was constructed with a known variant and that this variant is valid
@@ -452,8 +452,8 @@ public record class Token : ModelBase
     {
         return this.Value switch
         {
-            string _ => 0,
-            bool _ => 1,
+            bool _ => 0,
+            string _ => 1,
             _ => -1,
         };
     }
@@ -470,11 +470,7 @@ sealed class TokenConverter : JsonConverter<Token?>
         var element = JsonSerializer.Deserialize<JsonElement>(ref reader, options);
         try
         {
-            var deserialized = JsonSerializer.Deserialize<string>(element, options);
-            if (deserialized != null)
-            {
-                return new(deserialized, element);
-            }
+            return new(JsonSerializer.Deserialize<bool>(element, options), element);
         }
         catch (System::Exception e) when (e is JsonException || e is LlamaCloudInvalidDataException)
         {
@@ -483,7 +479,11 @@ sealed class TokenConverter : JsonConverter<Token?>
 
         try
         {
-            return new(JsonSerializer.Deserialize<bool>(element, options), element);
+            var deserialized = JsonSerializer.Deserialize<string>(element, options);
+            if (deserialized != null)
+            {
+                return new(deserialized, element);
+            }
         }
         catch (System::Exception e) when (e is JsonException || e is LlamaCloudInvalidDataException)
         {

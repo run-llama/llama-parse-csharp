@@ -9,12 +9,13 @@ using LlamaCloud.Core;
 namespace LlamaCloud.Models.Projects;
 
 /// <summary>
-/// List projects or get one by name
+/// List projects or get one by name. Deprecated: use `GET /api/v2/projects`.
 ///
 /// <para>NOTE: Do not inherit from this type outside the SDK unless you're okay with
 /// breaking changes in non-major versions. We may add new methods in the future that
 /// cause existing derived classes to break.</para>
 /// </summary>
+[Obsolete("deprecated")]
 public record class ProjectListParams : ParamsBase
 {
     public string? OrganizationID

@@ -28,6 +28,7 @@ public class FormTableCellItemsTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -49,6 +50,7 @@ public class FormTableCellItemsTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -70,6 +72,7 @@ public class FormTableCellItemsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -79,6 +82,7 @@ public class FormTableCellItemsTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = CharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -91,6 +95,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -118,6 +123,7 @@ public class FormTableCellItemsTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -137,6 +143,7 @@ public class FormTableCellItemsTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -158,6 +165,7 @@ public class FormTableCellItemsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -167,6 +175,7 @@ public class FormTableCellItemsTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -179,6 +188,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -206,6 +216,7 @@ public class FormTableCellItemsTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -225,6 +236,7 @@ public class FormTableCellItemsTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -246,6 +258,7 @@ public class FormTableCellItemsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -255,6 +268,7 @@ public class FormTableCellItemsTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -267,6 +281,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -294,6 +309,7 @@ public class FormTableCellItemsTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -337,6 +353,7 @@ public class FormTableCellItemsTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -359,6 +376,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -384,6 +402,7 @@ public class FormTableCellItemsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -397,6 +416,8 @@ public class FormTableCellItemsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -409,6 +430,8 @@ public class FormTableCellItemsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -436,6 +459,7 @@ public class FormTableCellItemsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -457,6 +481,7 @@ public class FormTableCellItemsTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -482,6 +507,8 @@ public class FormTableCellItemsTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -495,6 +522,8 @@ public class FormTableCellItemsTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    ColumnLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -507,6 +536,8 @@ public class FormTableCellItemsTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -534,6 +565,7 @@ public class FormTableCellItemsTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -554,6 +586,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -579,6 +612,7 @@ public class FormTableCellItemsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -592,6 +626,8 @@ public class FormTableCellItemsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -604,6 +640,8 @@ public class FormTableCellItemsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -631,6 +669,7 @@ public class FormTableCellItemsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -653,6 +692,7 @@ public class FormTableCellItemsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -678,6 +718,8 @@ public class FormTableCellItemsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -691,6 +733,8 @@ public class FormTableCellItemsTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -703,6 +747,8 @@ public class FormTableCellItemsTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -730,6 +776,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -765,6 +812,7 @@ public class FormTableCellItemsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -786,6 +834,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -799,6 +848,8 @@ public class FormTableCellItemsTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -811,6 +862,7 @@ public class FormTableCellItemsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -838,6 +890,7 @@ public class FormTableCellItemsTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -857,6 +910,7 @@ public class FormTableCellItemsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -878,6 +932,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -891,6 +946,8 @@ public class FormTableCellItemsTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -903,6 +960,7 @@ public class FormTableCellItemsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -930,6 +988,7 @@ public class FormTableCellItemsTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -965,6 +1024,7 @@ public class FormTableCellItemsTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -986,6 +1046,7 @@ public class FormTableCellItemsTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -1007,6 +1068,7 @@ public class FormTableCellItemsTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -1016,6 +1078,7 @@ public class FormTableCellItemsTest : TestBase
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                         ],
+                                        CharGeometry = CharGeometry.GlyphAdvances,
                                         Chars =
                                         [
                                             new()
@@ -1028,6 +1091,7 @@ public class FormTableCellItemsTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -1051,6 +1115,7 @@ public class FormTableCellItemsTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -1070,6 +1135,7 @@ public class FormTableCellItemsTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -1091,6 +1157,7 @@ public class FormTableCellItemsTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -1100,6 +1167,7 @@ public class FormTableCellItemsTest : TestBase
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                         ],
+                                        CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                         Chars =
                                         [
                                             new()
@@ -1112,6 +1180,7 @@ public class FormTableCellItemsTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -1135,6 +1204,7 @@ public class FormTableCellItemsTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -1154,6 +1224,7 @@ public class FormTableCellItemsTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -1175,6 +1246,7 @@ public class FormTableCellItemsTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -1184,6 +1256,7 @@ public class FormTableCellItemsTest : TestBase
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                         ],
+                                        CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                         Chars =
                                         [
                                             new()
@@ -1196,6 +1269,7 @@ public class FormTableCellItemsTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -1219,6 +1293,7 @@ public class FormTableCellItemsTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -1262,6 +1337,7 @@ public class FormTableCellItemsTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -1284,6 +1360,7 @@ public class FormTableCellItemsTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -1305,6 +1382,7 @@ public class FormTableCellItemsTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -1318,6 +1396,8 @@ public class FormTableCellItemsTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -1330,6 +1410,8 @@ public class FormTableCellItemsTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -1357,6 +1439,7 @@ public class FormTableCellItemsTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -1378,6 +1461,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -1403,6 +1487,7 @@ public class FormTableCellItemsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -1416,6 +1501,8 @@ public class FormTableCellItemsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                ColumnLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -1428,6 +1515,8 @@ public class FormTableCellItemsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -1455,6 +1544,7 @@ public class FormTableCellItemsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -1475,6 +1565,7 @@ public class FormTableCellItemsTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -1496,6 +1587,7 @@ public class FormTableCellItemsTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -1509,6 +1601,8 @@ public class FormTableCellItemsTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -1521,6 +1615,8 @@ public class FormTableCellItemsTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -1548,6 +1644,7 @@ public class FormTableCellItemsTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -1570,6 +1667,7 @@ public class FormTableCellItemsTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -1595,6 +1693,8 @@ public class FormTableCellItemsTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -1608,6 +1708,8 @@ public class FormTableCellItemsTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -1620,6 +1722,8 @@ public class FormTableCellItemsTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -1647,6 +1751,7 @@ public class FormTableCellItemsTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -1682,6 +1787,7 @@ public class FormTableCellItemsTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -1703,6 +1809,7 @@ public class FormTableCellItemsTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -1712,6 +1819,8 @@ public class FormTableCellItemsTest : TestBase
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 ],
+                                                CharGeometry =
+                                                    FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                 Chars =
                                                 [
                                                     new()
@@ -1724,6 +1833,7 @@ public class FormTableCellItemsTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -1751,6 +1861,7 @@ public class FormTableCellItemsTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -1770,6 +1881,7 @@ public class FormTableCellItemsTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -1791,6 +1903,7 @@ public class FormTableCellItemsTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -1800,6 +1913,8 @@ public class FormTableCellItemsTest : TestBase
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 ],
+                                                CharGeometry =
+                                                    FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                 Chars =
                                                 [
                                                     new()
@@ -1812,6 +1927,7 @@ public class FormTableCellItemsTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -1839,6 +1955,7 @@ public class FormTableCellItemsTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -1885,6 +2002,7 @@ public class FormTableCellItemsTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -1906,6 +2024,7 @@ public class FormTableCellItemsTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -1927,6 +2046,7 @@ public class FormTableCellItemsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -1936,6 +2056,7 @@ public class FormTableCellItemsTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = CharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -1948,6 +2069,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -1975,6 +2097,7 @@ public class FormTableCellItemsTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -1994,6 +2117,7 @@ public class FormTableCellItemsTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -2015,6 +2139,7 @@ public class FormTableCellItemsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -2024,6 +2149,7 @@ public class FormTableCellItemsTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -2036,6 +2162,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -2063,6 +2190,7 @@ public class FormTableCellItemsTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -2082,6 +2210,7 @@ public class FormTableCellItemsTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -2103,6 +2232,7 @@ public class FormTableCellItemsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -2112,6 +2242,7 @@ public class FormTableCellItemsTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -2124,6 +2255,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -2151,6 +2283,7 @@ public class FormTableCellItemsTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -2194,6 +2327,7 @@ public class FormTableCellItemsTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -2216,6 +2350,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -2241,6 +2376,7 @@ public class FormTableCellItemsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -2254,6 +2390,8 @@ public class FormTableCellItemsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -2266,6 +2404,8 @@ public class FormTableCellItemsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -2293,6 +2433,7 @@ public class FormTableCellItemsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -2314,6 +2455,7 @@ public class FormTableCellItemsTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -2339,6 +2481,8 @@ public class FormTableCellItemsTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -2352,6 +2496,8 @@ public class FormTableCellItemsTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    ColumnLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -2364,6 +2510,8 @@ public class FormTableCellItemsTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -2391,6 +2539,7 @@ public class FormTableCellItemsTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -2411,6 +2560,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -2436,6 +2586,7 @@ public class FormTableCellItemsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -2449,6 +2600,8 @@ public class FormTableCellItemsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -2461,6 +2614,8 @@ public class FormTableCellItemsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -2488,6 +2643,7 @@ public class FormTableCellItemsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -2510,6 +2666,7 @@ public class FormTableCellItemsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -2535,6 +2692,8 @@ public class FormTableCellItemsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -2548,6 +2707,8 @@ public class FormTableCellItemsTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -2560,6 +2721,8 @@ public class FormTableCellItemsTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -2587,6 +2750,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -2622,6 +2786,7 @@ public class FormTableCellItemsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -2643,6 +2808,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -2656,6 +2822,8 @@ public class FormTableCellItemsTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -2668,6 +2836,7 @@ public class FormTableCellItemsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -2695,6 +2864,7 @@ public class FormTableCellItemsTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -2714,6 +2884,7 @@ public class FormTableCellItemsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -2735,6 +2906,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -2748,6 +2920,8 @@ public class FormTableCellItemsTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -2760,6 +2934,7 @@ public class FormTableCellItemsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -2787,6 +2962,7 @@ public class FormTableCellItemsTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -2836,6 +3012,7 @@ public class FormTableCellItemsTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -2857,6 +3034,7 @@ public class FormTableCellItemsTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -2878,6 +3056,7 @@ public class FormTableCellItemsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -2887,6 +3066,7 @@ public class FormTableCellItemsTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = CharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -2899,6 +3079,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -2926,6 +3107,7 @@ public class FormTableCellItemsTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -2945,6 +3127,7 @@ public class FormTableCellItemsTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -2966,6 +3149,7 @@ public class FormTableCellItemsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -2975,6 +3159,7 @@ public class FormTableCellItemsTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -2987,6 +3172,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -3014,6 +3200,7 @@ public class FormTableCellItemsTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -3033,6 +3220,7 @@ public class FormTableCellItemsTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -3054,6 +3242,7 @@ public class FormTableCellItemsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -3063,6 +3252,7 @@ public class FormTableCellItemsTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -3075,6 +3265,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -3102,6 +3293,7 @@ public class FormTableCellItemsTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -3145,6 +3337,7 @@ public class FormTableCellItemsTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -3167,6 +3360,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -3192,6 +3386,7 @@ public class FormTableCellItemsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -3205,6 +3400,8 @@ public class FormTableCellItemsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -3217,6 +3414,8 @@ public class FormTableCellItemsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -3244,6 +3443,7 @@ public class FormTableCellItemsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -3265,6 +3465,7 @@ public class FormTableCellItemsTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -3290,6 +3491,8 @@ public class FormTableCellItemsTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -3303,6 +3506,8 @@ public class FormTableCellItemsTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    ColumnLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -3315,6 +3520,8 @@ public class FormTableCellItemsTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -3342,6 +3549,7 @@ public class FormTableCellItemsTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -3362,6 +3570,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -3387,6 +3596,7 @@ public class FormTableCellItemsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -3400,6 +3610,8 @@ public class FormTableCellItemsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -3412,6 +3624,8 @@ public class FormTableCellItemsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -3439,6 +3653,7 @@ public class FormTableCellItemsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -3461,6 +3676,7 @@ public class FormTableCellItemsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -3486,6 +3702,8 @@ public class FormTableCellItemsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -3499,6 +3717,8 @@ public class FormTableCellItemsTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -3511,6 +3731,8 @@ public class FormTableCellItemsTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -3538,6 +3760,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -3573,6 +3796,7 @@ public class FormTableCellItemsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -3594,6 +3818,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -3607,6 +3832,8 @@ public class FormTableCellItemsTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -3619,6 +3846,7 @@ public class FormTableCellItemsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -3646,6 +3874,7 @@ public class FormTableCellItemsTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -3665,6 +3894,7 @@ public class FormTableCellItemsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -3686,6 +3916,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -3699,6 +3930,8 @@ public class FormTableCellItemsTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -3711,6 +3944,7 @@ public class FormTableCellItemsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -3738,6 +3972,7 @@ public class FormTableCellItemsTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -3780,6 +4015,7 @@ public class FormTableCellItemsTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -3801,6 +4037,7 @@ public class FormTableCellItemsTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -3822,6 +4059,7 @@ public class FormTableCellItemsTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -3831,6 +4069,7 @@ public class FormTableCellItemsTest : TestBase
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                         ],
+                                        CharGeometry = CharGeometry.GlyphAdvances,
                                         Chars =
                                         [
                                             new()
@@ -3843,6 +4082,7 @@ public class FormTableCellItemsTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -3866,6 +4106,7 @@ public class FormTableCellItemsTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -3885,6 +4126,7 @@ public class FormTableCellItemsTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -3906,6 +4148,7 @@ public class FormTableCellItemsTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -3915,6 +4158,7 @@ public class FormTableCellItemsTest : TestBase
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                         ],
+                                        CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                         Chars =
                                         [
                                             new()
@@ -3927,6 +4171,7 @@ public class FormTableCellItemsTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -3950,6 +4195,7 @@ public class FormTableCellItemsTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -3969,6 +4215,7 @@ public class FormTableCellItemsTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -3990,6 +4237,7 @@ public class FormTableCellItemsTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -3999,6 +4247,7 @@ public class FormTableCellItemsTest : TestBase
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                         ],
+                                        CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                         Chars =
                                         [
                                             new()
@@ -4011,6 +4260,7 @@ public class FormTableCellItemsTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -4034,6 +4284,7 @@ public class FormTableCellItemsTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -4077,6 +4328,7 @@ public class FormTableCellItemsTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -4099,6 +4351,7 @@ public class FormTableCellItemsTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -4120,6 +4373,7 @@ public class FormTableCellItemsTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -4133,6 +4387,8 @@ public class FormTableCellItemsTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -4145,6 +4401,8 @@ public class FormTableCellItemsTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -4172,6 +4430,7 @@ public class FormTableCellItemsTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -4193,6 +4452,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -4218,6 +4478,7 @@ public class FormTableCellItemsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -4231,6 +4492,8 @@ public class FormTableCellItemsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                ColumnLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -4243,6 +4506,8 @@ public class FormTableCellItemsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -4270,6 +4535,7 @@ public class FormTableCellItemsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -4290,6 +4556,7 @@ public class FormTableCellItemsTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -4311,6 +4578,7 @@ public class FormTableCellItemsTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -4324,6 +4592,8 @@ public class FormTableCellItemsTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -4336,6 +4606,8 @@ public class FormTableCellItemsTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -4363,6 +4635,7 @@ public class FormTableCellItemsTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -4385,6 +4658,7 @@ public class FormTableCellItemsTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -4410,6 +4684,8 @@ public class FormTableCellItemsTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -4423,6 +4699,8 @@ public class FormTableCellItemsTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -4435,6 +4713,8 @@ public class FormTableCellItemsTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -4462,6 +4742,7 @@ public class FormTableCellItemsTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -4497,6 +4778,7 @@ public class FormTableCellItemsTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -4518,6 +4800,7 @@ public class FormTableCellItemsTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -4527,6 +4810,8 @@ public class FormTableCellItemsTest : TestBase
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 ],
+                                                CharGeometry =
+                                                    FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                 Chars =
                                                 [
                                                     new()
@@ -4539,6 +4824,7 @@ public class FormTableCellItemsTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -4566,6 +4852,7 @@ public class FormTableCellItemsTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -4585,6 +4872,7 @@ public class FormTableCellItemsTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -4606,6 +4894,7 @@ public class FormTableCellItemsTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -4615,6 +4904,8 @@ public class FormTableCellItemsTest : TestBase
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 ],
+                                                CharGeometry =
+                                                    FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                 Chars =
                                                 [
                                                     new()
@@ -4627,6 +4918,7 @@ public class FormTableCellItemsTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -4654,6 +4946,7 @@ public class FormTableCellItemsTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -4700,6 +4993,7 @@ public class FormTableCellItemsTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -4721,6 +5015,7 @@ public class FormTableCellItemsTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -4742,6 +5037,7 @@ public class FormTableCellItemsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -4751,6 +5047,7 @@ public class FormTableCellItemsTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = CharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -4763,6 +5060,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -4790,6 +5088,7 @@ public class FormTableCellItemsTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -4809,6 +5108,7 @@ public class FormTableCellItemsTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -4830,6 +5130,7 @@ public class FormTableCellItemsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -4839,6 +5140,7 @@ public class FormTableCellItemsTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -4851,6 +5153,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -4878,6 +5181,7 @@ public class FormTableCellItemsTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -4897,6 +5201,7 @@ public class FormTableCellItemsTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -4918,6 +5223,7 @@ public class FormTableCellItemsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -4927,6 +5233,7 @@ public class FormTableCellItemsTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -4939,6 +5246,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -4966,6 +5274,7 @@ public class FormTableCellItemsTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -5009,6 +5318,7 @@ public class FormTableCellItemsTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -5031,6 +5341,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -5056,6 +5367,7 @@ public class FormTableCellItemsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -5069,6 +5381,8 @@ public class FormTableCellItemsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -5081,6 +5395,8 @@ public class FormTableCellItemsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -5108,6 +5424,7 @@ public class FormTableCellItemsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -5129,6 +5446,7 @@ public class FormTableCellItemsTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -5154,6 +5472,8 @@ public class FormTableCellItemsTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -5167,6 +5487,8 @@ public class FormTableCellItemsTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    ColumnLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -5179,6 +5501,8 @@ public class FormTableCellItemsTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -5206,6 +5530,7 @@ public class FormTableCellItemsTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -5226,6 +5551,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -5251,6 +5577,7 @@ public class FormTableCellItemsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -5264,6 +5591,8 @@ public class FormTableCellItemsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -5276,6 +5605,8 @@ public class FormTableCellItemsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -5303,6 +5634,7 @@ public class FormTableCellItemsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -5325,6 +5657,7 @@ public class FormTableCellItemsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -5350,6 +5683,8 @@ public class FormTableCellItemsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -5363,6 +5698,8 @@ public class FormTableCellItemsTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -5375,6 +5712,8 @@ public class FormTableCellItemsTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -5402,6 +5741,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -5437,6 +5777,7 @@ public class FormTableCellItemsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -5458,6 +5799,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -5471,6 +5813,8 @@ public class FormTableCellItemsTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -5483,6 +5827,7 @@ public class FormTableCellItemsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -5510,6 +5855,7 @@ public class FormTableCellItemsTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -5529,6 +5875,7 @@ public class FormTableCellItemsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -5550,6 +5897,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -5563,6 +5911,8 @@ public class FormTableCellItemsTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -5575,6 +5925,7 @@ public class FormTableCellItemsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -5602,6 +5953,7 @@ public class FormTableCellItemsTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -5645,6 +5997,7 @@ public class FormTableCellItemsTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -5666,6 +6019,7 @@ public class FormTableCellItemsTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -5687,6 +6041,7 @@ public class FormTableCellItemsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -5696,6 +6051,7 @@ public class FormTableCellItemsTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = CharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -5708,6 +6064,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -5735,6 +6092,7 @@ public class FormTableCellItemsTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -5754,6 +6112,7 @@ public class FormTableCellItemsTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -5775,6 +6134,7 @@ public class FormTableCellItemsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -5784,6 +6144,7 @@ public class FormTableCellItemsTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -5796,6 +6157,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -5823,6 +6185,7 @@ public class FormTableCellItemsTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -5842,6 +6205,7 @@ public class FormTableCellItemsTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -5863,6 +6227,7 @@ public class FormTableCellItemsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -5872,6 +6237,7 @@ public class FormTableCellItemsTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -5884,6 +6250,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -5911,6 +6278,7 @@ public class FormTableCellItemsTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -5954,6 +6322,7 @@ public class FormTableCellItemsTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -5976,6 +6345,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -6001,6 +6371,7 @@ public class FormTableCellItemsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -6014,6 +6385,8 @@ public class FormTableCellItemsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -6026,6 +6399,8 @@ public class FormTableCellItemsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -6053,6 +6428,7 @@ public class FormTableCellItemsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -6074,6 +6450,7 @@ public class FormTableCellItemsTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -6099,6 +6476,8 @@ public class FormTableCellItemsTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -6112,6 +6491,8 @@ public class FormTableCellItemsTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    ColumnLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -6124,6 +6505,8 @@ public class FormTableCellItemsTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -6151,6 +6534,7 @@ public class FormTableCellItemsTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -6171,6 +6555,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -6196,6 +6581,7 @@ public class FormTableCellItemsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -6209,6 +6595,8 @@ public class FormTableCellItemsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -6221,6 +6609,8 @@ public class FormTableCellItemsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -6248,6 +6638,7 @@ public class FormTableCellItemsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -6270,6 +6661,7 @@ public class FormTableCellItemsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -6295,6 +6687,8 @@ public class FormTableCellItemsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -6308,6 +6702,8 @@ public class FormTableCellItemsTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -6320,6 +6716,8 @@ public class FormTableCellItemsTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -6347,6 +6745,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -6382,6 +6781,7 @@ public class FormTableCellItemsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -6403,6 +6803,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -6416,6 +6817,8 @@ public class FormTableCellItemsTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -6428,6 +6831,7 @@ public class FormTableCellItemsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -6455,6 +6859,7 @@ public class FormTableCellItemsTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -6474,6 +6879,7 @@ public class FormTableCellItemsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -6495,6 +6901,7 @@ public class FormTableCellItemsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -6508,6 +6915,8 @@ public class FormTableCellItemsTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -6520,6 +6929,7 @@ public class FormTableCellItemsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -6547,6 +6957,7 @@ public class FormTableCellItemsTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -6591,6 +7002,7 @@ public class FormTableCellItemsItemTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -6612,6 +7024,7 @@ public class FormTableCellItemsItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -6633,6 +7046,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -6642,6 +7056,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = CharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -6654,6 +7069,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -6677,6 +7093,7 @@ public class FormTableCellItemsItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -6696,6 +7113,7 @@ public class FormTableCellItemsItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -6717,6 +7135,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -6726,6 +7145,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -6738,6 +7158,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -6761,6 +7182,7 @@ public class FormTableCellItemsItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -6780,6 +7202,7 @@ public class FormTableCellItemsItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -6801,6 +7224,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -6810,6 +7234,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -6822,6 +7247,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -6845,6 +7271,7 @@ public class FormTableCellItemsItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -6888,6 +7315,7 @@ public class FormTableCellItemsItemTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -6910,6 +7338,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -6931,6 +7360,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -6944,6 +7374,8 @@ public class FormTableCellItemsItemTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -6956,6 +7388,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -6983,6 +7416,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -7004,6 +7438,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -7025,6 +7460,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -7038,6 +7474,8 @@ public class FormTableCellItemsItemTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            ColumnLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -7050,6 +7488,8 @@ public class FormTableCellItemsItemTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -7077,6 +7517,7 @@ public class FormTableCellItemsItemTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -7097,6 +7538,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -7118,6 +7560,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -7131,6 +7574,8 @@ public class FormTableCellItemsItemTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -7143,6 +7588,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -7170,6 +7616,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -7192,6 +7639,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -7217,6 +7665,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -7230,6 +7679,8 @@ public class FormTableCellItemsItemTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -7242,6 +7693,8 @@ public class FormTableCellItemsItemTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -7269,6 +7722,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -7304,6 +7758,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -7325,6 +7780,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -7334,6 +7790,8 @@ public class FormTableCellItemsItemTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry =
+                                                FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -7346,6 +7804,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -7373,6 +7832,7 @@ public class FormTableCellItemsItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -7392,6 +7852,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -7413,6 +7874,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -7422,6 +7884,8 @@ public class FormTableCellItemsItemTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry =
+                                                FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -7434,6 +7898,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -7461,6 +7926,7 @@ public class FormTableCellItemsItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -7501,6 +7967,7 @@ public class FormTableCellItemsItemTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -7522,6 +7989,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -7543,6 +8011,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -7552,6 +8021,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = CharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -7564,6 +8034,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -7591,6 +8062,7 @@ public class FormTableCellItemsItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -7610,6 +8082,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -7631,6 +8104,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -7640,6 +8114,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -7652,6 +8127,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -7679,6 +8155,7 @@ public class FormTableCellItemsItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -7698,6 +8175,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -7719,6 +8197,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -7728,6 +8207,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -7740,6 +8220,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -7767,6 +8248,7 @@ public class FormTableCellItemsItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -7806,6 +8288,7 @@ public class FormTableCellItemsItemTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -7828,6 +8311,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -7849,6 +8333,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -7862,6 +8347,8 @@ public class FormTableCellItemsItemTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -7874,6 +8361,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -7901,6 +8389,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -7922,6 +8411,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -7943,6 +8433,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -7956,6 +8447,8 @@ public class FormTableCellItemsItemTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            ColumnLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -7968,6 +8461,8 @@ public class FormTableCellItemsItemTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -7995,6 +8490,7 @@ public class FormTableCellItemsItemTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -8015,6 +8511,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -8036,6 +8533,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -8049,6 +8547,8 @@ public class FormTableCellItemsItemTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -8061,6 +8561,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -8088,6 +8589,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -8110,6 +8612,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -8135,6 +8638,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -8148,6 +8652,8 @@ public class FormTableCellItemsItemTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -8160,6 +8666,8 @@ public class FormTableCellItemsItemTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -8187,6 +8695,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -8224,6 +8733,7 @@ public class FormTableCellItemsItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -8245,6 +8755,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -8254,6 +8765,8 @@ public class FormTableCellItemsItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -8266,6 +8779,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -8289,6 +8803,7 @@ public class FormTableCellItemsItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -8308,6 +8823,7 @@ public class FormTableCellItemsItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -8329,6 +8845,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -8338,6 +8855,8 @@ public class FormTableCellItemsItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -8350,6 +8869,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -8373,6 +8893,7 @@ public class FormTableCellItemsItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -8410,6 +8931,7 @@ public class FormTableCellItemsItemTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -8432,6 +8954,7 @@ public class FormTableCellItemsItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -8453,6 +8976,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -8462,6 +8986,8 @@ public class FormTableCellItemsItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -8474,6 +9000,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -8497,6 +9024,7 @@ public class FormTableCellItemsItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -8518,6 +9046,7 @@ public class FormTableCellItemsItemTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -8539,6 +9068,7 @@ public class FormTableCellItemsItemTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -8548,6 +9078,7 @@ public class FormTableCellItemsItemTest : TestBase
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                         ],
+                                        CharGeometry = ColumnLineWordCharGeometry.GlyphAdvances,
                                         Chars =
                                         [
                                             new()
@@ -8560,6 +9091,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -8583,6 +9115,7 @@ public class FormTableCellItemsItemTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -8603,6 +9136,7 @@ public class FormTableCellItemsItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -8624,6 +9158,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -8633,6 +9168,8 @@ public class FormTableCellItemsItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -8645,6 +9182,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -8668,6 +9206,7 @@ public class FormTableCellItemsItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -8690,6 +9229,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -8711,6 +9251,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -8720,6 +9261,8 @@ public class FormTableCellItemsItemTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry =
+                                                FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -8732,6 +9275,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -8759,6 +9303,7 @@ public class FormTableCellItemsItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -8795,6 +9340,7 @@ public class FormTableCellItemsItemTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -8816,6 +9362,7 @@ public class FormTableCellItemsItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -8837,6 +9384,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -8846,6 +9394,8 @@ public class FormTableCellItemsItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -8858,6 +9408,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -8881,6 +9432,7 @@ public class FormTableCellItemsItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -8900,6 +9452,7 @@ public class FormTableCellItemsItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -8921,6 +9474,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -8930,6 +9484,8 @@ public class FormTableCellItemsItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -8942,6 +9498,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -8965,6 +9522,7 @@ public class FormTableCellItemsItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -8984,6 +9542,7 @@ public class FormTableCellItemsItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -9005,6 +9564,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -9014,6 +9574,8 @@ public class FormTableCellItemsItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -9026,6 +9588,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -9049,6 +9612,7 @@ public class FormTableCellItemsItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -9077,6 +9641,7 @@ public class FormTableCellItemsItemTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -9098,6 +9663,7 @@ public class FormTableCellItemsItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -9119,6 +9685,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -9128,6 +9695,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = CharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -9140,6 +9708,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -9163,6 +9732,7 @@ public class FormTableCellItemsItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -9182,6 +9752,7 @@ public class FormTableCellItemsItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -9203,6 +9774,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -9212,6 +9784,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -9224,6 +9797,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -9247,6 +9821,7 @@ public class FormTableCellItemsItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -9266,6 +9841,7 @@ public class FormTableCellItemsItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -9287,6 +9863,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -9296,6 +9873,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -9308,6 +9886,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -9331,6 +9910,7 @@ public class FormTableCellItemsItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -9374,6 +9954,7 @@ public class FormTableCellItemsItemTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -9396,6 +9977,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -9417,6 +9999,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -9430,6 +10013,8 @@ public class FormTableCellItemsItemTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -9442,6 +10027,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -9469,6 +10055,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -9490,6 +10077,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -9511,6 +10099,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -9524,6 +10113,8 @@ public class FormTableCellItemsItemTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            ColumnLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -9536,6 +10127,8 @@ public class FormTableCellItemsItemTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -9563,6 +10156,7 @@ public class FormTableCellItemsItemTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -9583,6 +10177,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -9604,6 +10199,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -9617,6 +10213,8 @@ public class FormTableCellItemsItemTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -9629,6 +10227,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -9656,6 +10255,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -9678,6 +10278,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -9703,6 +10304,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -9716,6 +10318,8 @@ public class FormTableCellItemsItemTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -9728,6 +10332,8 @@ public class FormTableCellItemsItemTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -9755,6 +10361,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -9790,6 +10397,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -9811,6 +10419,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -9820,6 +10429,8 @@ public class FormTableCellItemsItemTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry =
+                                                FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -9832,6 +10443,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -9859,6 +10471,7 @@ public class FormTableCellItemsItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -9878,6 +10491,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -9899,6 +10513,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -9908,6 +10523,8 @@ public class FormTableCellItemsItemTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry =
+                                                FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -9920,6 +10537,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -9947,6 +10565,7 @@ public class FormTableCellItemsItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -9993,6 +10612,7 @@ public class FormTableCellItemsItemTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -10014,6 +10634,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -10035,6 +10656,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -10044,6 +10666,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = CharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -10056,6 +10679,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -10083,6 +10707,7 @@ public class FormTableCellItemsItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -10102,6 +10727,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -10123,6 +10749,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -10132,6 +10759,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = LabelLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -10144,6 +10772,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -10171,6 +10800,7 @@ public class FormTableCellItemsItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -10190,6 +10820,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -10211,6 +10842,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -10220,6 +10852,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry = ValueLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -10232,6 +10865,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -10259,6 +10893,7 @@ public class FormTableCellItemsItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -10298,6 +10933,7 @@ public class FormTableCellItemsItemTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -10320,6 +10956,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -10341,6 +10978,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -10354,6 +10992,8 @@ public class FormTableCellItemsItemTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -10366,6 +11006,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -10393,6 +11034,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -10414,6 +11056,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -10435,6 +11078,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -10448,6 +11092,8 @@ public class FormTableCellItemsItemTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            ColumnLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -10460,6 +11106,8 @@ public class FormTableCellItemsItemTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -10487,6 +11135,7 @@ public class FormTableCellItemsItemTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -10507,6 +11156,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -10528,6 +11178,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -10541,6 +11192,8 @@ public class FormTableCellItemsItemTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -10553,6 +11206,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -10580,6 +11234,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -10602,6 +11257,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -10627,6 +11283,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -10640,6 +11297,8 @@ public class FormTableCellItemsItemTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -10652,6 +11311,8 @@ public class FormTableCellItemsItemTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -10679,6 +11340,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -10716,6 +11378,7 @@ public class FormTableCellItemsItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -10737,6 +11400,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -10746,6 +11410,8 @@ public class FormTableCellItemsItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -10758,6 +11424,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -10781,6 +11448,7 @@ public class FormTableCellItemsItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -10800,6 +11468,7 @@ public class FormTableCellItemsItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -10821,6 +11490,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -10830,6 +11500,8 @@ public class FormTableCellItemsItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -10842,6 +11514,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -10865,6 +11538,7 @@ public class FormTableCellItemsItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -10908,6 +11582,7 @@ public class FormTableCellItemsItemTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -10930,6 +11605,7 @@ public class FormTableCellItemsItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -10951,6 +11627,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -10960,6 +11637,8 @@ public class FormTableCellItemsItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -10972,6 +11651,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -10995,6 +11675,7 @@ public class FormTableCellItemsItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -11016,6 +11697,7 @@ public class FormTableCellItemsItemTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -11037,6 +11719,7 @@ public class FormTableCellItemsItemTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -11046,6 +11729,7 @@ public class FormTableCellItemsItemTest : TestBase
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                             JsonSerializer.Deserialize<JsonElement>("{}"),
                                         ],
+                                        CharGeometry = ColumnLineWordCharGeometry.GlyphAdvances,
                                         Chars =
                                         [
                                             new()
@@ -11058,6 +11742,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -11081,6 +11766,7 @@ public class FormTableCellItemsItemTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -11101,6 +11787,7 @@ public class FormTableCellItemsItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -11122,6 +11809,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -11131,6 +11819,8 @@ public class FormTableCellItemsItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -11143,6 +11833,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -11166,6 +11857,7 @@ public class FormTableCellItemsItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -11188,6 +11880,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -11209,6 +11902,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -11218,6 +11912,8 @@ public class FormTableCellItemsItemTest : TestBase
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 JsonSerializer.Deserialize<JsonElement>("{}"),
                                             ],
+                                            CharGeometry =
+                                                FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                             Chars =
                                             [
                                                 new()
@@ -11230,6 +11926,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -11257,6 +11954,7 @@ public class FormTableCellItemsItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -11299,6 +11997,7 @@ public class FormTableCellItemsItemTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -11320,6 +12019,7 @@ public class FormTableCellItemsItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -11341,6 +12041,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -11350,6 +12051,8 @@ public class FormTableCellItemsItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelIDLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -11362,6 +12065,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -11385,6 +12089,7 @@ public class FormTableCellItemsItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -11404,6 +12109,7 @@ public class FormTableCellItemsItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -11425,6 +12131,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -11434,6 +12141,8 @@ public class FormTableCellItemsItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelLabelLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -11446,6 +12155,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -11469,6 +12179,7 @@ public class FormTableCellItemsItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -11488,6 +12199,7 @@ public class FormTableCellItemsItemTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -11509,6 +12221,7 @@ public class FormTableCellItemsItemTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -11518,6 +12231,8 @@ public class FormTableCellItemsItemTest : TestBase
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                         JsonSerializer.Deserialize<JsonElement>("{}"),
                                     ],
+                                    CharGeometry =
+                                        GroundingModelValueLineWordCharGeometry.GlyphAdvances,
                                     Chars =
                                     [
                                         new()
@@ -11530,6 +12245,7 @@ public class FormTableCellItemsItemTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -11553,6 +12269,7 @@ public class FormTableCellItemsItemTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,

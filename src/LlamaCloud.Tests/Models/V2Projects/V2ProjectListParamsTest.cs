@@ -10,17 +10,20 @@ public class V2ProjectListParamsTest : TestBase
     {
         var parameters = new V2ProjectListParams
         {
+            ExternalID = "external_id",
             Name = "name",
             OrganizationID = "organization_id",
             PageSize = 1,
             PageToken = "page_token",
         };
 
+        string expectedExternalID = "external_id";
         string expectedName = "name";
         string expectedOrganizationID = "organization_id";
         long expectedPageSize = 1;
         string expectedPageToken = "page_token";
 
+        Assert.Equal(expectedExternalID, parameters.ExternalID);
         Assert.Equal(expectedName, parameters.Name);
         Assert.Equal(expectedOrganizationID, parameters.OrganizationID);
         Assert.Equal(expectedPageSize, parameters.PageSize);
@@ -32,6 +35,8 @@ public class V2ProjectListParamsTest : TestBase
     {
         var parameters = new V2ProjectListParams { };
 
+        Assert.Null(parameters.ExternalID);
+        Assert.False(parameters.RawQueryData.ContainsKey("external_id"));
         Assert.Null(parameters.Name);
         Assert.False(parameters.RawQueryData.ContainsKey("name"));
         Assert.Null(parameters.OrganizationID);
@@ -47,12 +52,15 @@ public class V2ProjectListParamsTest : TestBase
     {
         var parameters = new V2ProjectListParams
         {
+            ExternalID = null,
             Name = null,
             OrganizationID = null,
             PageSize = null,
             PageToken = null,
         };
 
+        Assert.Null(parameters.ExternalID);
+        Assert.True(parameters.RawQueryData.ContainsKey("external_id"));
         Assert.Null(parameters.Name);
         Assert.True(parameters.RawQueryData.ContainsKey("name"));
         Assert.Null(parameters.OrganizationID);
@@ -68,6 +76,7 @@ public class V2ProjectListParamsTest : TestBase
     {
         V2ProjectListParams parameters = new()
         {
+            ExternalID = "external_id",
             Name = "name",
             OrganizationID = "organization_id",
             PageSize = 1,
@@ -79,7 +88,7 @@ public class V2ProjectListParamsTest : TestBase
         Assert.True(
             TestBase.UrisEqual(
                 new Uri(
-                    "https://api.cloud.llamaindex.ai/api/v2/projects?name=name&organization_id=organization_id&page_size=1&page_token=page_token"
+                    "https://api.cloud.llamaindex.ai/api/v2/projects?external_id=external_id&name=name&organization_id=organization_id&page_size=1&page_token=page_token"
                 ),
                 url
             )
@@ -91,6 +100,7 @@ public class V2ProjectListParamsTest : TestBase
     {
         var parameters = new V2ProjectListParams
         {
+            ExternalID = "external_id",
             Name = "name",
             OrganizationID = "organization_id",
             PageSize = 1,

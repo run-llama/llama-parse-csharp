@@ -28,8 +28,9 @@ public interface IProjectService
     IProjectService WithOptions(Func<ClientOptions, ClientOptions> modifier);
 
     /// <summary>
-    /// List projects or get one by name
+    /// List projects or get one by name. Deprecated: use `GET /api/v2/projects`.
     /// </summary>
+    [Obsolete("deprecated")]
     Task<List<Project>> List(
         ProjectListParams? parameters = null,
         CancellationToken cancellationToken = default
@@ -65,6 +66,7 @@ public interface IProjectServiceWithRawResponse
     /// Returns a raw HTTP response for <c>get /api/v1/projects</c>, but is otherwise the
     /// same as <see cref="IProjectService.List(ProjectListParams?, CancellationToken)"/>.
     /// </summary>
+    [Obsolete("deprecated")]
     Task<HttpResponse<List<Project>>> List(
         ProjectListParams? parameters = null,
         CancellationToken cancellationToken = default

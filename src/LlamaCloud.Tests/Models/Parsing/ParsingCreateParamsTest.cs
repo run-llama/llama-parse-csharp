@@ -80,6 +80,7 @@ public class ParsingCreateParamsTest : TestBase
                         OutputTablesAsMarkdown = true,
                     },
                 },
+                MaxRowsPerTable = 50,
                 SaveOutputPdf = true,
                 SpatialText = new()
                 {
@@ -284,6 +285,7 @@ public class ParsingCreateParamsTest : TestBase
                     OutputTablesAsMarkdown = true,
                 },
             },
+            MaxRowsPerTable = 50,
             SaveOutputPdf = true,
             SpatialText = new()
             {
@@ -618,6 +620,7 @@ public class ParsingCreateParamsTest : TestBase
                         OutputTablesAsMarkdown = true,
                     },
                 },
+                MaxRowsPerTable = 50,
                 SaveOutputPdf = true,
                 SpatialText = new()
                 {
@@ -837,6 +840,7 @@ public class ParsingCreateParamsTest : TestBase
                         OutputTablesAsMarkdown = true,
                     },
                 },
+                MaxRowsPerTable = 50,
                 SaveOutputPdf = true,
                 SpatialText = new()
                 {
@@ -1101,6 +1105,7 @@ public class ParsingCreateParamsTest : TestBase
                         OutputTablesAsMarkdown = true,
                     },
                 },
+                MaxRowsPerTable = 50,
                 SaveOutputPdf = true,
                 SpatialText = new()
                 {
@@ -1311,9 +1316,8 @@ public class VersionTest : TestBase
 {
     [Theory]
     [InlineData(Parsing::Version.Latest)]
-    [InlineData(Parsing::Version.V2026_11_19)]
-    [InlineData(Parsing::Version.V2026_11_12)]
-    [InlineData(Parsing::Version.V2026_11_09)]
+    [InlineData(Parsing::Version.V2026_12_01)]
+    [InlineData(Parsing::Version.V2026_11_30)]
     public void Validation_Works(Parsing::Version rawValue)
     {
         // force implicit conversion because Theory can't do that for us
@@ -1335,9 +1339,8 @@ public class VersionTest : TestBase
 
     [Theory]
     [InlineData(Parsing::Version.Latest)]
-    [InlineData(Parsing::Version.V2026_11_19)]
-    [InlineData(Parsing::Version.V2026_11_12)]
-    [InlineData(Parsing::Version.V2026_11_09)]
+    [InlineData(Parsing::Version.V2026_12_01)]
+    [InlineData(Parsing::Version.V2026_11_30)]
     public void SerializationRoundtrip_Works(Parsing::Version rawValue)
     {
         // force implicit conversion because Theory can't do that for us
@@ -2486,6 +2489,7 @@ public class OutputOptionsTest : TestBase
                     OutputTablesAsMarkdown = true,
                 },
             },
+            MaxRowsPerTable = 50,
             SaveOutputPdf = true,
             SpatialText = new()
             {
@@ -2528,6 +2532,7 @@ public class OutputOptionsTest : TestBase
                 OutputTablesAsMarkdown = true,
             },
         };
+        long expectedMaxRowsPerTable = 50;
         bool expectedSaveOutputPdf = true;
         Parsing::SpatialText expectedSpatialText = new()
         {
@@ -2563,6 +2568,7 @@ public class OutputOptionsTest : TestBase
             Assert.Equal(expectedImagesToSave[i], model.ImagesToSave[i]);
         }
         Assert.Equal(expectedMarkdown, model.Markdown);
+        Assert.Equal(expectedMaxRowsPerTable, model.MaxRowsPerTable);
         Assert.Equal(expectedSaveOutputPdf, model.SaveOutputPdf);
         Assert.Equal(expectedSpatialText, model.SpatialText);
         Assert.Equal(expectedTablesAsSpreadsheet, model.TablesAsSpreadsheet);
@@ -2597,6 +2603,7 @@ public class OutputOptionsTest : TestBase
                     OutputTablesAsMarkdown = true,
                 },
             },
+            MaxRowsPerTable = 50,
             SaveOutputPdf = true,
             SpatialText = new()
             {
@@ -2645,6 +2652,7 @@ public class OutputOptionsTest : TestBase
                     OutputTablesAsMarkdown = true,
                 },
             },
+            MaxRowsPerTable = 50,
             SaveOutputPdf = true,
             SpatialText = new()
             {
@@ -2694,6 +2702,7 @@ public class OutputOptionsTest : TestBase
                 OutputTablesAsMarkdown = true,
             },
         };
+        long expectedMaxRowsPerTable = 50;
         bool expectedSaveOutputPdf = true;
         Parsing::SpatialText expectedSpatialText = new()
         {
@@ -2729,6 +2738,7 @@ public class OutputOptionsTest : TestBase
             Assert.Equal(expectedImagesToSave[i], deserialized.ImagesToSave[i]);
         }
         Assert.Equal(expectedMarkdown, deserialized.Markdown);
+        Assert.Equal(expectedMaxRowsPerTable, deserialized.MaxRowsPerTable);
         Assert.Equal(expectedSaveOutputPdf, deserialized.SaveOutputPdf);
         Assert.Equal(expectedSpatialText, deserialized.SpatialText);
         Assert.Equal(expectedTablesAsSpreadsheet, deserialized.TablesAsSpreadsheet);
@@ -2763,6 +2773,7 @@ public class OutputOptionsTest : TestBase
                     OutputTablesAsMarkdown = true,
                 },
             },
+            MaxRowsPerTable = 50,
             SaveOutputPdf = true,
             SpatialText = new()
             {
@@ -2784,6 +2795,7 @@ public class OutputOptionsTest : TestBase
         {
             ExtractPrintedPageNumber = true,
             ImagesToSave = [Parsing::ImagesToSave.Embedded],
+            MaxRowsPerTable = 50,
             SaveOutputPdf = true,
             WatermarkHandling = Parsing::WatermarkHandling.Remove,
         };
@@ -2807,6 +2819,7 @@ public class OutputOptionsTest : TestBase
         {
             ExtractPrintedPageNumber = true,
             ImagesToSave = [Parsing::ImagesToSave.Embedded],
+            MaxRowsPerTable = 50,
             SaveOutputPdf = true,
             WatermarkHandling = Parsing::WatermarkHandling.Remove,
         };
@@ -2821,6 +2834,7 @@ public class OutputOptionsTest : TestBase
         {
             ExtractPrintedPageNumber = true,
             ImagesToSave = [Parsing::ImagesToSave.Embedded],
+            MaxRowsPerTable = 50,
             SaveOutputPdf = true,
             WatermarkHandling = Parsing::WatermarkHandling.Remove,
 
@@ -2851,6 +2865,7 @@ public class OutputOptionsTest : TestBase
         {
             ExtractPrintedPageNumber = true,
             ImagesToSave = [Parsing::ImagesToSave.Embedded],
+            MaxRowsPerTable = 50,
             SaveOutputPdf = true,
             WatermarkHandling = Parsing::WatermarkHandling.Remove,
 
@@ -2904,6 +2919,8 @@ public class OutputOptionsTest : TestBase
         Assert.False(model.RawData.ContainsKey("extract_printed_page_number"));
         Assert.Null(model.ImagesToSave);
         Assert.False(model.RawData.ContainsKey("images_to_save"));
+        Assert.Null(model.MaxRowsPerTable);
+        Assert.False(model.RawData.ContainsKey("max_rows_per_table"));
         Assert.Null(model.SaveOutputPdf);
         Assert.False(model.RawData.ContainsKey("save_output_pdf"));
         Assert.Null(model.WatermarkHandling);
@@ -2984,6 +3001,7 @@ public class OutputOptionsTest : TestBase
 
             ExtractPrintedPageNumber = null,
             ImagesToSave = null,
+            MaxRowsPerTable = null,
             SaveOutputPdf = null,
             WatermarkHandling = null,
         };
@@ -2992,6 +3010,8 @@ public class OutputOptionsTest : TestBase
         Assert.True(model.RawData.ContainsKey("extract_printed_page_number"));
         Assert.Null(model.ImagesToSave);
         Assert.True(model.RawData.ContainsKey("images_to_save"));
+        Assert.Null(model.MaxRowsPerTable);
+        Assert.True(model.RawData.ContainsKey("max_rows_per_table"));
         Assert.Null(model.SaveOutputPdf);
         Assert.True(model.RawData.ContainsKey("save_output_pdf"));
         Assert.Null(model.WatermarkHandling);
@@ -3034,6 +3054,7 @@ public class OutputOptionsTest : TestBase
 
             ExtractPrintedPageNumber = null,
             ImagesToSave = null,
+            MaxRowsPerTable = null,
             SaveOutputPdf = null,
             WatermarkHandling = null,
         };
@@ -3069,6 +3090,7 @@ public class OutputOptionsTest : TestBase
                     OutputTablesAsMarkdown = true,
                 },
             },
+            MaxRowsPerTable = 50,
             SaveOutputPdf = true,
             SpatialText = new()
             {
@@ -7946,9 +7968,8 @@ public class ParsingConfVersionTest : TestBase
 {
     [Theory]
     [InlineData(Parsing::ParsingConfVersion.Latest)]
-    [InlineData(Parsing::ParsingConfVersion.V2026_11_19)]
-    [InlineData(Parsing::ParsingConfVersion.V2026_11_12)]
-    [InlineData(Parsing::ParsingConfVersion.V2026_11_09)]
+    [InlineData(Parsing::ParsingConfVersion.V2026_12_01)]
+    [InlineData(Parsing::ParsingConfVersion.V2026_11_30)]
     public void Validation_Works(Parsing::ParsingConfVersion rawValue)
     {
         // force implicit conversion because Theory can't do that for us
@@ -7970,9 +7991,8 @@ public class ParsingConfVersionTest : TestBase
 
     [Theory]
     [InlineData(Parsing::ParsingConfVersion.Latest)]
-    [InlineData(Parsing::ParsingConfVersion.V2026_11_19)]
-    [InlineData(Parsing::ParsingConfVersion.V2026_11_12)]
-    [InlineData(Parsing::ParsingConfVersion.V2026_11_09)]
+    [InlineData(Parsing::ParsingConfVersion.V2026_12_01)]
+    [InlineData(Parsing::ParsingConfVersion.V2026_11_30)]
     public void SerializationRoundtrip_Works(Parsing::ParsingConfVersion rawValue)
     {
         // force implicit conversion because Theory can't do that for us

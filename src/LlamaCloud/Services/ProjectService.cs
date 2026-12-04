@@ -36,6 +36,7 @@ public sealed class ProjectService : IProjectService
     }
 
     /// <inheritdoc/>
+    [Obsolete("deprecated")]
     public async Task<List<Project>> List(
         ProjectListParams? parameters = null,
         CancellationToken cancellationToken = default
@@ -89,6 +90,7 @@ public sealed class ProjectServiceWithRawResponse : IProjectServiceWithRawRespon
     }
 
     /// <inheritdoc/>
+    [Obsolete("deprecated")]
     public async Task<HttpResponse<List<Project>>> List(
         ProjectListParams? parameters = null,
         CancellationToken cancellationToken = default

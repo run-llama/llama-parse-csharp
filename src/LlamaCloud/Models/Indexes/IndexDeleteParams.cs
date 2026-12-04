@@ -11,6 +11,9 @@ namespace LlamaCloud.Models.Indexes;
 /// <summary>
 /// Delete an index.
 ///
+/// <para>Also deletes the data the index exported to its destination store. Answers
+/// 409 when that store is not available; the index and its exported data are then kept.</para>
+///
 /// <para>NOTE: Do not inherit from this type outside the SDK unless you're okay with
 /// breaking changes in non-major versions. We may add new methods in the future that
 /// cause existing derived classes to break.</para>
