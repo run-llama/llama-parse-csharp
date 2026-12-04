@@ -18,6 +18,16 @@ namespace LlamaCloud.Models.V2Projects;
 /// </summary>
 public record class V2ProjectListParams : ParamsBase
 {
+    public string? ExternalID
+    {
+        get
+        {
+            this._rawQueryData.Freeze();
+            return this._rawQueryData.GetNullableClass<string>("external_id");
+        }
+        init { this._rawQueryData.Set("external_id", value); }
+    }
+
     public string? Name
     {
         get

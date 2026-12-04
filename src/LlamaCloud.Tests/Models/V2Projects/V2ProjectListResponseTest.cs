@@ -16,6 +16,7 @@ public class V2ProjectListResponseTest : TestBase
             Name = "name",
             OrganizationID = "organization_id",
             CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            ExternalID = "external_id",
             IsDefault = true,
             UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
         };
@@ -24,6 +25,7 @@ public class V2ProjectListResponseTest : TestBase
         string expectedName = "name";
         string expectedOrganizationID = "organization_id";
         DateTimeOffset expectedCreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z");
+        string expectedExternalID = "external_id";
         bool expectedIsDefault = true;
         DateTimeOffset expectedUpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z");
 
@@ -31,6 +33,7 @@ public class V2ProjectListResponseTest : TestBase
         Assert.Equal(expectedName, model.Name);
         Assert.Equal(expectedOrganizationID, model.OrganizationID);
         Assert.Equal(expectedCreatedAt, model.CreatedAt);
+        Assert.Equal(expectedExternalID, model.ExternalID);
         Assert.Equal(expectedIsDefault, model.IsDefault);
         Assert.Equal(expectedUpdatedAt, model.UpdatedAt);
     }
@@ -44,6 +47,7 @@ public class V2ProjectListResponseTest : TestBase
             Name = "name",
             OrganizationID = "organization_id",
             CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            ExternalID = "external_id",
             IsDefault = true,
             UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
         };
@@ -66,6 +70,7 @@ public class V2ProjectListResponseTest : TestBase
             Name = "name",
             OrganizationID = "organization_id",
             CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            ExternalID = "external_id",
             IsDefault = true,
             UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
         };
@@ -81,6 +86,7 @@ public class V2ProjectListResponseTest : TestBase
         string expectedName = "name";
         string expectedOrganizationID = "organization_id";
         DateTimeOffset expectedCreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z");
+        string expectedExternalID = "external_id";
         bool expectedIsDefault = true;
         DateTimeOffset expectedUpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z");
 
@@ -88,6 +94,7 @@ public class V2ProjectListResponseTest : TestBase
         Assert.Equal(expectedName, deserialized.Name);
         Assert.Equal(expectedOrganizationID, deserialized.OrganizationID);
         Assert.Equal(expectedCreatedAt, deserialized.CreatedAt);
+        Assert.Equal(expectedExternalID, deserialized.ExternalID);
         Assert.Equal(expectedIsDefault, deserialized.IsDefault);
         Assert.Equal(expectedUpdatedAt, deserialized.UpdatedAt);
     }
@@ -101,6 +108,7 @@ public class V2ProjectListResponseTest : TestBase
             Name = "name",
             OrganizationID = "organization_id",
             CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            ExternalID = "external_id",
             IsDefault = true,
             UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
         };
@@ -117,6 +125,7 @@ public class V2ProjectListResponseTest : TestBase
             Name = "name",
             OrganizationID = "organization_id",
             CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            ExternalID = "external_id",
             UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
         };
 
@@ -133,6 +142,7 @@ public class V2ProjectListResponseTest : TestBase
             Name = "name",
             OrganizationID = "organization_id",
             CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            ExternalID = "external_id",
             UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
         };
 
@@ -148,6 +158,7 @@ public class V2ProjectListResponseTest : TestBase
             Name = "name",
             OrganizationID = "organization_id",
             CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            ExternalID = "external_id",
             UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
 
             // Null should be interpreted as omitted for these properties
@@ -167,6 +178,7 @@ public class V2ProjectListResponseTest : TestBase
             Name = "name",
             OrganizationID = "organization_id",
             CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            ExternalID = "external_id",
             UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
 
             // Null should be interpreted as omitted for these properties
@@ -189,6 +201,8 @@ public class V2ProjectListResponseTest : TestBase
 
         Assert.Null(model.CreatedAt);
         Assert.False(model.RawData.ContainsKey("created_at"));
+        Assert.Null(model.ExternalID);
+        Assert.False(model.RawData.ContainsKey("external_id"));
         Assert.Null(model.UpdatedAt);
         Assert.False(model.RawData.ContainsKey("updated_at"));
     }
@@ -218,11 +232,14 @@ public class V2ProjectListResponseTest : TestBase
             IsDefault = true,
 
             CreatedAt = null,
+            ExternalID = null,
             UpdatedAt = null,
         };
 
         Assert.Null(model.CreatedAt);
         Assert.True(model.RawData.ContainsKey("created_at"));
+        Assert.Null(model.ExternalID);
+        Assert.True(model.RawData.ContainsKey("external_id"));
         Assert.Null(model.UpdatedAt);
         Assert.True(model.RawData.ContainsKey("updated_at"));
     }
@@ -238,6 +255,7 @@ public class V2ProjectListResponseTest : TestBase
             IsDefault = true,
 
             CreatedAt = null,
+            ExternalID = null,
             UpdatedAt = null,
         };
 
@@ -253,6 +271,7 @@ public class V2ProjectListResponseTest : TestBase
             Name = "name",
             OrganizationID = "organization_id",
             CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            ExternalID = "external_id",
             IsDefault = true,
             UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
         };

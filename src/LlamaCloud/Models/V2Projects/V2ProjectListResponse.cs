@@ -67,6 +67,19 @@ public sealed record class V2ProjectListResponse : JsonModel
     }
 
     /// <summary>
+    /// Caller-assigned external tenant ID, unique within the organization.
+    /// </summary>
+    public string? ExternalID
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("external_id");
+        }
+        init { this._rawData.Set("external_id", value); }
+    }
+
+    /// <summary>
     /// Whether this project is the default project for its organization.
     /// </summary>
     public bool? IsDefault
@@ -107,6 +120,7 @@ public sealed record class V2ProjectListResponse : JsonModel
         _ = this.Name;
         _ = this.OrganizationID;
         _ = this.CreatedAt;
+        _ = this.ExternalID;
         _ = this.IsDefault;
         _ = this.UpdatedAt;
     }
