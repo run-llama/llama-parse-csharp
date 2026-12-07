@@ -46,6 +46,7 @@ public class ParseV2ParametersTest : TestBase
                 Spreadsheet = new()
                 {
                     DetectSubTablesInSheets = true,
+                    ExtractCellStyles = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
                 },
@@ -237,6 +238,7 @@ public class ParseV2ParametersTest : TestBase
             Spreadsheet = new()
             {
                 DetectSubTablesInSheets = true,
+                ExtractCellStyles = true,
                 ForceFormulaComputationInSheets = true,
                 IncludeHiddenSheets = true,
             },
@@ -455,6 +457,7 @@ public class ParseV2ParametersTest : TestBase
                 Spreadsheet = new()
                 {
                     DetectSubTablesInSheets = true,
+                    ExtractCellStyles = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
                 },
@@ -659,6 +662,7 @@ public class ParseV2ParametersTest : TestBase
                 Spreadsheet = new()
                 {
                     DetectSubTablesInSheets = true,
+                    ExtractCellStyles = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
                 },
@@ -857,6 +861,7 @@ public class ParseV2ParametersTest : TestBase
             Spreadsheet = new()
             {
                 DetectSubTablesInSheets = true,
+                ExtractCellStyles = true,
                 ForceFormulaComputationInSheets = true,
                 IncludeHiddenSheets = true,
             },
@@ -1081,6 +1086,7 @@ public class ParseV2ParametersTest : TestBase
                 Spreadsheet = new()
                 {
                     DetectSubTablesInSheets = true,
+                    ExtractCellStyles = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
                 },
@@ -1387,6 +1393,7 @@ public class ParseV2ParametersTest : TestBase
                 Spreadsheet = new()
                 {
                     DetectSubTablesInSheets = true,
+                    ExtractCellStyles = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
                 },
@@ -1589,6 +1596,7 @@ public class ParseV2ParametersTest : TestBase
                 Spreadsheet = new()
                 {
                     DetectSubTablesInSheets = true,
+                    ExtractCellStyles = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
                 },
@@ -1782,6 +1790,7 @@ public class ParseV2ParametersTest : TestBase
                 Spreadsheet = new()
                 {
                     DetectSubTablesInSheets = true,
+                    ExtractCellStyles = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
                 },
@@ -1990,6 +1999,7 @@ public class ParseV2ParametersTest : TestBase
                 Spreadsheet = new()
                 {
                     DetectSubTablesInSheets = true,
+                    ExtractCellStyles = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
                 },
@@ -2193,6 +2203,7 @@ public class ParseV2ParametersTest : TestBase
                 Spreadsheet = new()
                 {
                     DetectSubTablesInSheets = true,
+                    ExtractCellStyles = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
                 },
@@ -2423,7 +2434,7 @@ public class VersionTest : TestBase
 {
     [Theory]
     [InlineData(Version.Latest)]
-    [InlineData(Version.V2026_12_01)]
+    [InlineData(Version.V2026_12_07)]
     [InlineData(Version.V2026_11_30)]
     public void Validation_Works(Version rawValue)
     {
@@ -2446,7 +2457,7 @@ public class VersionTest : TestBase
 
     [Theory]
     [InlineData(Version.Latest)]
-    [InlineData(Version.V2026_12_01)]
+    [InlineData(Version.V2026_12_07)]
     [InlineData(Version.V2026_11_30)]
     public void SerializationRoundtrip_Works(Version rawValue)
     {
@@ -2758,6 +2769,7 @@ public class InputOptionsTest : TestBase
             Spreadsheet = new()
             {
                 DetectSubTablesInSheets = true,
+                ExtractCellStyles = true,
                 ForceFormulaComputationInSheets = true,
                 IncludeHiddenSheets = true,
             },
@@ -2780,6 +2792,7 @@ public class InputOptionsTest : TestBase
         Spreadsheet expectedSpreadsheet = new()
         {
             DetectSubTablesInSheets = true,
+            ExtractCellStyles = true,
             ForceFormulaComputationInSheets = true,
             IncludeHiddenSheets = true,
         };
@@ -2814,6 +2827,7 @@ public class InputOptionsTest : TestBase
             Spreadsheet = new()
             {
                 DetectSubTablesInSheets = true,
+                ExtractCellStyles = true,
                 ForceFormulaComputationInSheets = true,
                 IncludeHiddenSheets = true,
             },
@@ -2850,6 +2864,7 @@ public class InputOptionsTest : TestBase
             Spreadsheet = new()
             {
                 DetectSubTablesInSheets = true,
+                ExtractCellStyles = true,
                 ForceFormulaComputationInSheets = true,
                 IncludeHiddenSheets = true,
             },
@@ -2879,6 +2894,7 @@ public class InputOptionsTest : TestBase
         Spreadsheet expectedSpreadsheet = new()
         {
             DetectSubTablesInSheets = true,
+            ExtractCellStyles = true,
             ForceFormulaComputationInSheets = true,
             IncludeHiddenSheets = true,
         };
@@ -2913,6 +2929,7 @@ public class InputOptionsTest : TestBase
             Spreadsheet = new()
             {
                 DetectSubTablesInSheets = true,
+                ExtractCellStyles = true,
                 ForceFormulaComputationInSheets = true,
                 IncludeHiddenSheets = true,
             },
@@ -3009,6 +3026,7 @@ public class InputOptionsTest : TestBase
             Spreadsheet = new()
             {
                 DetectSubTablesInSheets = true,
+                ExtractCellStyles = true,
                 ForceFormulaComputationInSheets = true,
                 IncludeHiddenSheets = true,
             },
@@ -3406,15 +3424,18 @@ public class SpreadsheetTest : TestBase
         var model = new Spreadsheet
         {
             DetectSubTablesInSheets = true,
+            ExtractCellStyles = true,
             ForceFormulaComputationInSheets = true,
             IncludeHiddenSheets = true,
         };
 
         bool expectedDetectSubTablesInSheets = true;
+        bool expectedExtractCellStyles = true;
         bool expectedForceFormulaComputationInSheets = true;
         bool expectedIncludeHiddenSheets = true;
 
         Assert.Equal(expectedDetectSubTablesInSheets, model.DetectSubTablesInSheets);
+        Assert.Equal(expectedExtractCellStyles, model.ExtractCellStyles);
         Assert.Equal(
             expectedForceFormulaComputationInSheets,
             model.ForceFormulaComputationInSheets
@@ -3428,6 +3449,7 @@ public class SpreadsheetTest : TestBase
         var model = new Spreadsheet
         {
             DetectSubTablesInSheets = true,
+            ExtractCellStyles = true,
             ForceFormulaComputationInSheets = true,
             IncludeHiddenSheets = true,
         };
@@ -3447,6 +3469,7 @@ public class SpreadsheetTest : TestBase
         var model = new Spreadsheet
         {
             DetectSubTablesInSheets = true,
+            ExtractCellStyles = true,
             ForceFormulaComputationInSheets = true,
             IncludeHiddenSheets = true,
         };
@@ -3459,10 +3482,12 @@ public class SpreadsheetTest : TestBase
         Assert.NotNull(deserialized);
 
         bool expectedDetectSubTablesInSheets = true;
+        bool expectedExtractCellStyles = true;
         bool expectedForceFormulaComputationInSheets = true;
         bool expectedIncludeHiddenSheets = true;
 
         Assert.Equal(expectedDetectSubTablesInSheets, deserialized.DetectSubTablesInSheets);
+        Assert.Equal(expectedExtractCellStyles, deserialized.ExtractCellStyles);
         Assert.Equal(
             expectedForceFormulaComputationInSheets,
             deserialized.ForceFormulaComputationInSheets
@@ -3476,6 +3501,7 @@ public class SpreadsheetTest : TestBase
         var model = new Spreadsheet
         {
             DetectSubTablesInSheets = true,
+            ExtractCellStyles = true,
             ForceFormulaComputationInSheets = true,
             IncludeHiddenSheets = true,
         };
@@ -3490,6 +3516,8 @@ public class SpreadsheetTest : TestBase
 
         Assert.Null(model.DetectSubTablesInSheets);
         Assert.False(model.RawData.ContainsKey("detect_sub_tables_in_sheets"));
+        Assert.Null(model.ExtractCellStyles);
+        Assert.False(model.RawData.ContainsKey("extract_cell_styles"));
         Assert.Null(model.ForceFormulaComputationInSheets);
         Assert.False(model.RawData.ContainsKey("force_formula_computation_in_sheets"));
         Assert.Null(model.IncludeHiddenSheets);
@@ -3510,12 +3538,15 @@ public class SpreadsheetTest : TestBase
         var model = new Spreadsheet
         {
             DetectSubTablesInSheets = null,
+            ExtractCellStyles = null,
             ForceFormulaComputationInSheets = null,
             IncludeHiddenSheets = null,
         };
 
         Assert.Null(model.DetectSubTablesInSheets);
         Assert.True(model.RawData.ContainsKey("detect_sub_tables_in_sheets"));
+        Assert.Null(model.ExtractCellStyles);
+        Assert.True(model.RawData.ContainsKey("extract_cell_styles"));
         Assert.Null(model.ForceFormulaComputationInSheets);
         Assert.True(model.RawData.ContainsKey("force_formula_computation_in_sheets"));
         Assert.Null(model.IncludeHiddenSheets);
@@ -3528,6 +3559,7 @@ public class SpreadsheetTest : TestBase
         var model = new Spreadsheet
         {
             DetectSubTablesInSheets = null,
+            ExtractCellStyles = null,
             ForceFormulaComputationInSheets = null,
             IncludeHiddenSheets = null,
         };
@@ -3541,6 +3573,7 @@ public class SpreadsheetTest : TestBase
         var model = new Spreadsheet
         {
             DetectSubTablesInSheets = true,
+            ExtractCellStyles = true,
             ForceFormulaComputationInSheets = true,
             IncludeHiddenSheets = true,
         };
@@ -8951,7 +8984,7 @@ public class ParsingConfVersionTest : TestBase
 {
     [Theory]
     [InlineData(ParsingConfVersion.Latest)]
-    [InlineData(ParsingConfVersion.V2026_12_01)]
+    [InlineData(ParsingConfVersion.V2026_12_07)]
     [InlineData(ParsingConfVersion.V2026_11_30)]
     public void Validation_Works(ParsingConfVersion rawValue)
     {
@@ -8974,7 +9007,7 @@ public class ParsingConfVersionTest : TestBase
 
     [Theory]
     [InlineData(ParsingConfVersion.Latest)]
-    [InlineData(ParsingConfVersion.V2026_12_01)]
+    [InlineData(ParsingConfVersion.V2026_12_07)]
     [InlineData(ParsingConfVersion.V2026_11_30)]
     public void SerializationRoundtrip_Works(ParsingConfVersion rawValue)
     {

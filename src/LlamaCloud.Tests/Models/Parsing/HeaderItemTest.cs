@@ -985,6 +985,31 @@ public class HeaderItemItemTest : TestBase
                     StartIndex = 0,
                 },
             ],
+            CellStyles =
+            [
+                new()
+                {
+                    Cell = "cell",
+                    BackgroundColor = "background_color",
+                    Bold = true,
+                    Color = "color",
+                    Italic = true,
+                    Runs =
+                    [
+                        new()
+                        {
+                            Text = "text",
+                            Bold = true,
+                            Color = "color",
+                            Italic = true,
+                            Strikethrough = true,
+                            Underline = true,
+                        },
+                    ],
+                    Strikethrough = true,
+                    Underline = true,
+                },
+            ],
             MergedFromPages = [0],
             MergedIntoPage = 0,
             ParseConcerns = [new() { Details = "details", Type = "type" }],
@@ -1246,6 +1271,31 @@ public class HeaderItemItemTest : TestBase
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
+                },
+            ],
+            CellStyles =
+            [
+                new()
+                {
+                    Cell = "cell",
+                    BackgroundColor = "background_color",
+                    Bold = true,
+                    Color = "color",
+                    Italic = true,
+                    Runs =
+                    [
+                        new()
+                        {
+                            Text = "text",
+                            Bold = true,
+                            Color = "color",
+                            Italic = true,
+                            Strikethrough = true,
+                            Underline = true,
+                        },
+                    ],
+                    Strikethrough = true,
+                    Underline = true,
                 },
             ],
             MergedFromPages = [0],
