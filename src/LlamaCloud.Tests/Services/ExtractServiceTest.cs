@@ -63,6 +63,17 @@ public class ExtractServiceTest : TestBase
     }
 
     [Fact(Skip = "Mock server tests are disabled")]
+    public async Task GetCompletion_Works()
+    {
+        var extractV2Job = await this.client.Extract.GetCompletion(
+            "job_id",
+            new(),
+            TestContext.Current.CancellationToken
+        );
+        extractV2Job.Validate();
+    }
+
+    [Fact(Skip = "Mock server tests are disabled")]
     public async Task ValidateSchema_Works()
     {
         var extractV2SchemaValidateResponse = await this.client.Extract.ValidateSchema(

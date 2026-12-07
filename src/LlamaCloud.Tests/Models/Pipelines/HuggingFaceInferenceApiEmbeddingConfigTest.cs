@@ -15,7 +15,7 @@ public class HuggingFaceInferenceApiEmbeddingConfigTest : TestBase
         {
             Component = new()
             {
-                Token = "string",
+                Token = true,
                 ClassName = "class_name",
                 Cookies = new Dictionary<string, string>() { { "foo", "string" } },
                 EmbedBatchSize = 1,
@@ -33,7 +33,7 @@ public class HuggingFaceInferenceApiEmbeddingConfigTest : TestBase
 
         HuggingFaceInferenceApiEmbedding expectedComponent = new()
         {
-            Token = "string",
+            Token = true,
             ClassName = "class_name",
             Cookies = new Dictionary<string, string>() { { "foo", "string" } },
             EmbedBatchSize = 1,
@@ -60,7 +60,7 @@ public class HuggingFaceInferenceApiEmbeddingConfigTest : TestBase
         {
             Component = new()
             {
-                Token = "string",
+                Token = true,
                 ClassName = "class_name",
                 Cookies = new Dictionary<string, string>() { { "foo", "string" } },
                 EmbedBatchSize = 1,
@@ -92,7 +92,7 @@ public class HuggingFaceInferenceApiEmbeddingConfigTest : TestBase
         {
             Component = new()
             {
-                Token = "string",
+                Token = true,
                 ClassName = "class_name",
                 Cookies = new Dictionary<string, string>() { { "foo", "string" } },
                 EmbedBatchSize = 1,
@@ -117,7 +117,7 @@ public class HuggingFaceInferenceApiEmbeddingConfigTest : TestBase
 
         HuggingFaceInferenceApiEmbedding expectedComponent = new()
         {
-            Token = "string",
+            Token = true,
             ClassName = "class_name",
             Cookies = new Dictionary<string, string>() { { "foo", "string" } },
             EmbedBatchSize = 1,
@@ -144,7 +144,7 @@ public class HuggingFaceInferenceApiEmbeddingConfigTest : TestBase
         {
             Component = new()
             {
-                Token = "string",
+                Token = true,
                 ClassName = "class_name",
                 Cookies = new Dictionary<string, string>() { { "foo", "string" } },
                 EmbedBatchSize = 1,
@@ -218,7 +218,7 @@ public class HuggingFaceInferenceApiEmbeddingConfigTest : TestBase
         {
             Component = new()
             {
-                Token = "string",
+                Token = true,
                 ClassName = "class_name",
                 Cookies = new Dictionary<string, string>() { { "foo", "string" } },
                 EmbedBatchSize = 1,

@@ -1326,6 +1326,20 @@ public sealed record class ImagesContentMetadataImage : JsonModel
     }
 
     /// <summary>
+    /// Layout class of the region a layout image was cut from: 'chart', 'table',
+    /// 'image' or 'seal'. Null for other images.
+    /// </summary>
+    public string? Label
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("label");
+        }
+        init { this._rawData.Set("label", value); }
+    }
+
+    /// <summary>
     /// Presigned URL to download the image
     /// </summary>
     public string? PresignedUrl
@@ -1352,6 +1366,27 @@ public sealed record class ImagesContentMetadataImage : JsonModel
         init { this._rawData.Set("size_bytes", value); }
     }
 
+    /// <summary>
+    /// Figure classes of the region a layout image was cut from, e.g. ['line_chart']
+    /// or ['logo']; empty when the region has no figure classification. Null for
+    /// other images.
+    /// </summary>
+    public IReadOnlyList<string>? Sublabels
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<ImmutableArray<string>>("sublabels");
+        }
+        init
+        {
+            this._rawData.Set<ImmutableArray<string>?>(
+                "sublabels",
+                value == null ? null : ImmutableArray.ToImmutableArray(value)
+            );
+        }
+    }
+
     /// <inheritdoc/>
     public override void Validate()
     {
@@ -1360,8 +1395,10 @@ public sealed record class ImagesContentMetadataImage : JsonModel
         this.Bbox?.Validate();
         this.Category?.Validate();
         _ = this.ContentType;
+        _ = this.Label;
         _ = this.PresignedUrl;
         _ = this.SizeBytes;
+        _ = this.Sublabels;
     }
 
     public ImagesContentMetadataImage() { }
@@ -1985,6 +2022,28 @@ public sealed record class StructuredResultPage : JsonModel
     }
 
     /// <summary>
+    /// Quality concerns about page content outside any table (e.g. struck_text_not_marked,
+    /// page_rows_not_in_output); absent when none were found
+    /// </summary>
+    public IReadOnlyList<StructuredResultPageParseConcern>? ParseConcerns
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<
+                ImmutableArray<StructuredResultPageParseConcern>
+            >("parse_concerns");
+        }
+        init
+        {
+            this._rawData.Set<ImmutableArray<StructuredResultPageParseConcern>?>(
+                "parse_concerns",
+                value == null ? null : ImmutableArray.ToImmutableArray(value)
+            );
+        }
+    }
+
+    /// <summary>
     /// Extracted revisions and comments on the page
     /// </summary>
     public IReadOnlyList<Revision>? Revisions
@@ -2016,6 +2075,10 @@ public sealed record class StructuredResultPage : JsonModel
         if (!JsonElement.DeepEquals(this.Success, JsonSerializer.SerializeToElement(true)))
         {
             throw new LlamaCloudInvalidDataException("Invalid value given for constant");
+        }
+        foreach (var item in this.ParseConcerns ?? [])
+        {
+            item.Validate();
         }
         foreach (var item in this.Revisions ?? [])
         {
@@ -2790,6 +2853,87 @@ sealed class StructuredResultPageItemConverter : JsonConverter<StructuredResultP
     {
         JsonSerializer.Serialize(writer, value.Json, options);
     }
+}
+
+[JsonConverter(
+    typeof(JsonModelConverter<
+        StructuredResultPageParseConcern,
+        StructuredResultPageParseConcernFromRaw
+    >)
+)]
+public sealed record class StructuredResultPageParseConcern : JsonModel
+{
+    /// <summary>
+    /// Human-readable details about the concern
+    /// </summary>
+    public required string Details
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<string>("details");
+        }
+        init { this._rawData.Set("details", value); }
+    }
+
+    /// <summary>
+    /// Type of parse concern (e.g. header_value_type_mismatch, inconsistent_row_cell_count)
+    /// </summary>
+    public required string Type
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<string>("type");
+        }
+        init { this._rawData.Set("type", value); }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        _ = this.Details;
+        _ = this.Type;
+    }
+
+    public StructuredResultPageParseConcern() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public StructuredResultPageParseConcern(
+        StructuredResultPageParseConcern structuredResultPageParseConcern
+    )
+        : base(structuredResultPageParseConcern) { }
+#pragma warning restore CS8618
+
+    public StructuredResultPageParseConcern(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    StructuredResultPageParseConcern(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="StructuredResultPageParseConcernFromRaw.FromRawUnchecked"/>
+    public static StructuredResultPageParseConcern FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    )
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+}
+
+class StructuredResultPageParseConcernFromRaw : IFromRawJson<StructuredResultPageParseConcern>
+{
+    /// <inheritdoc/>
+    public StructuredResultPageParseConcern FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    ) => StructuredResultPageParseConcern.FromRawUnchecked(rawData);
 }
 
 /// <summary>

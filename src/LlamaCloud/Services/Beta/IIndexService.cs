@@ -47,6 +47,10 @@ public interface IIndexService
 
     /// <summary>
     /// Delete an index.
+    ///
+    /// <para>Also deletes the data the index exported to its destination store. Answers
+    /// 409 when that store is not available; the index and its exported data are then
+    /// kept.</para>
     /// </summary>
     [Obsolete("Moved out of beta. Use the top-level indexes resource instead")]
     Task Delete(IndexDeleteParams parameters, CancellationToken cancellationToken = default);

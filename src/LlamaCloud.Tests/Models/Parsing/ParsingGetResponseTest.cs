@@ -55,6 +55,7 @@ public class ParsingGetResponseTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -76,6 +77,7 @@ public class ParsingGetResponseTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -101,6 +103,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -114,6 +118,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::CharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -126,6 +132,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -153,6 +161,7 @@ public class ParsingGetResponseTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -172,6 +181,7 @@ public class ParsingGetResponseTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -197,6 +207,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -210,6 +222,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -222,6 +236,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -249,6 +265,7 @@ public class ParsingGetResponseTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -268,6 +285,7 @@ public class ParsingGetResponseTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -293,6 +311,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -306,6 +326,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -318,6 +340,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -345,6 +369,7 @@ public class ParsingGetResponseTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -388,6 +413,7 @@ public class ParsingGetResponseTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -410,6 +436,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -435,6 +463,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -448,6 +478,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -462,6 +494,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                 0,
                                                                                             EndIndex =
                                                                                                 0,
+                                                                                            ImageFilename =
+                                                                                                "image_filename",
                                                                                             Label =
                                                                                                 "label",
                                                                                             R = 0,
@@ -491,6 +525,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -512,6 +548,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -539,6 +577,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -554,6 +594,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                             "{}"
                                                                                         ),
                                                                                     ],
+                                                                                    CharGeometry =
+                                                                                        Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                                     Chars =
                                                                                     [
                                                                                         new()
@@ -573,6 +615,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                         0,
                                                                                                     EndIndex =
                                                                                                         0,
+                                                                                                    ImageFilename =
+                                                                                                        "image_filename",
                                                                                                     Label =
                                                                                                         "label",
                                                                                                     R =
@@ -603,6 +647,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -623,6 +669,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -648,6 +696,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -661,6 +711,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -675,6 +727,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                 0,
                                                                                             EndIndex =
                                                                                                 0,
+                                                                                            ImageFilename =
+                                                                                                "image_filename",
                                                                                             Label =
                                                                                                 "label",
                                                                                             R = 0,
@@ -704,6 +758,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -726,6 +782,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -753,6 +811,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                 0,
                                                                                             EndIndex =
                                                                                                 0,
+                                                                                            ImageFilename =
+                                                                                                "image_filename",
                                                                                             Label =
                                                                                                 "label",
                                                                                             R = 0,
@@ -768,6 +828,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                 "{}"
                                                                                             ),
                                                                                         ],
+                                                                                        CharGeometry =
+                                                                                            Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                                         Chars =
                                                                                         [
                                                                                             new()
@@ -787,6 +849,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                             0,
                                                                                                         EndIndex =
                                                                                                             0,
+                                                                                                        ImageFilename =
+                                                                                                            "image_filename",
                                                                                                         Label =
                                                                                                             "label",
                                                                                                         R =
@@ -817,6 +881,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -856,6 +922,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -881,6 +949,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -894,6 +964,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -906,6 +978,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -933,6 +1007,7 @@ public class ParsingGetResponseTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -952,6 +1027,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -977,6 +1054,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -990,6 +1069,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -1002,6 +1083,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -1029,6 +1112,7 @@ public class ParsingGetResponseTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -1087,8 +1171,10 @@ public class ParsingGetResponseTest : TestBase
                         },
                         Category = Parsing::Category.Embedded,
                         ContentType = "content_type",
+                        Label = "label",
                         PresignedUrl = "presigned_url",
                         SizeBytes = 0,
+                        Sublabels = ["string"],
                     },
                 ],
                 TotalCount = 0,
@@ -1113,6 +1199,7 @@ public class ParsingGetResponseTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -1125,6 +1212,7 @@ public class ParsingGetResponseTest : TestBase
                         PageHeight = 0,
                         PageNumber = 0,
                         PageWidth = 0,
+                        ParseConcerns = [new() { Details = "details", Type = "type" }],
                         Revisions =
                         [
                             new()
@@ -1284,6 +1372,7 @@ public class ParsingGetResponseTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -1305,6 +1394,7 @@ public class ParsingGetResponseTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -1330,6 +1420,7 @@ public class ParsingGetResponseTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -1343,6 +1434,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::CharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -1355,6 +1448,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -1382,6 +1477,7 @@ public class ParsingGetResponseTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -1401,6 +1497,7 @@ public class ParsingGetResponseTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -1426,6 +1523,7 @@ public class ParsingGetResponseTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -1439,6 +1537,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -1451,6 +1551,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -1478,6 +1580,7 @@ public class ParsingGetResponseTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -1497,6 +1600,7 @@ public class ParsingGetResponseTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -1522,6 +1626,7 @@ public class ParsingGetResponseTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -1535,6 +1640,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -1547,6 +1654,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -1574,6 +1683,7 @@ public class ParsingGetResponseTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -1617,6 +1727,7 @@ public class ParsingGetResponseTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -1639,6 +1750,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -1664,6 +1777,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -1677,6 +1792,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -1691,6 +1808,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -1720,6 +1839,7 @@ public class ParsingGetResponseTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -1741,6 +1861,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -1766,6 +1888,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -1779,6 +1903,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -1793,6 +1919,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                 0,
                                                                                             EndIndex =
                                                                                                 0,
+                                                                                            ImageFilename =
+                                                                                                "image_filename",
                                                                                             Label =
                                                                                                 "label",
                                                                                             R = 0,
@@ -1822,6 +1950,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -1842,6 +1972,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -1867,6 +1999,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -1880,6 +2014,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -1894,6 +2030,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -1923,6 +2061,7 @@ public class ParsingGetResponseTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -1945,6 +2084,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -1972,6 +2113,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -1987,6 +2130,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                             "{}"
                                                                                         ),
                                                                                     ],
+                                                                                    CharGeometry =
+                                                                                        Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                                     Chars =
                                                                                     [
                                                                                         new()
@@ -2006,6 +2151,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                         0,
                                                                                                     EndIndex =
                                                                                                         0,
+                                                                                                    ImageFilename =
+                                                                                                        "image_filename",
                                                                                                     Label =
                                                                                                         "label",
                                                                                                     R =
@@ -2036,6 +2183,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -2075,6 +2224,7 @@ public class ParsingGetResponseTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -2100,6 +2250,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -2113,6 +2265,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -2125,6 +2279,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -2152,6 +2308,7 @@ public class ParsingGetResponseTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -2171,6 +2328,7 @@ public class ParsingGetResponseTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -2196,6 +2354,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -2209,6 +2369,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -2221,6 +2383,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -2248,6 +2412,7 @@ public class ParsingGetResponseTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -2306,8 +2471,10 @@ public class ParsingGetResponseTest : TestBase
                     },
                     Category = Parsing::Category.Embedded,
                     ContentType = "content_type",
+                    Label = "label",
                     PresignedUrl = "presigned_url",
                     SizeBytes = 0,
+                    Sublabels = ["string"],
                 },
             ],
             TotalCount = 0,
@@ -2332,6 +2499,7 @@ public class ParsingGetResponseTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -2344,6 +2512,7 @@ public class ParsingGetResponseTest : TestBase
                     PageHeight = 0,
                     PageNumber = 0,
                     PageWidth = 0,
+                    ParseConcerns = [new() { Details = "details", Type = "type" }],
                     Revisions =
                     [
                         new()
@@ -2542,6 +2711,7 @@ public class ParsingGetResponseTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -2563,6 +2733,7 @@ public class ParsingGetResponseTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -2588,6 +2759,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -2601,6 +2774,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::CharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -2613,6 +2788,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -2640,6 +2817,7 @@ public class ParsingGetResponseTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -2659,6 +2837,7 @@ public class ParsingGetResponseTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -2684,6 +2863,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -2697,6 +2878,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -2709,6 +2892,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -2736,6 +2921,7 @@ public class ParsingGetResponseTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -2755,6 +2941,7 @@ public class ParsingGetResponseTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -2780,6 +2967,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -2793,6 +2982,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -2805,6 +2996,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -2832,6 +3025,7 @@ public class ParsingGetResponseTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -2875,6 +3069,7 @@ public class ParsingGetResponseTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -2897,6 +3092,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -2922,6 +3119,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -2935,6 +3134,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -2949,6 +3150,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                 0,
                                                                                             EndIndex =
                                                                                                 0,
+                                                                                            ImageFilename =
+                                                                                                "image_filename",
                                                                                             Label =
                                                                                                 "label",
                                                                                             R = 0,
@@ -2978,6 +3181,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -2999,6 +3204,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -3026,6 +3233,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -3041,6 +3250,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                             "{}"
                                                                                         ),
                                                                                     ],
+                                                                                    CharGeometry =
+                                                                                        Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                                     Chars =
                                                                                     [
                                                                                         new()
@@ -3060,6 +3271,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                         0,
                                                                                                     EndIndex =
                                                                                                         0,
+                                                                                                    ImageFilename =
+                                                                                                        "image_filename",
                                                                                                     Label =
                                                                                                         "label",
                                                                                                     R =
@@ -3090,6 +3303,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -3110,6 +3325,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -3135,6 +3352,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -3148,6 +3367,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -3162,6 +3383,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                 0,
                                                                                             EndIndex =
                                                                                                 0,
+                                                                                            ImageFilename =
+                                                                                                "image_filename",
                                                                                             Label =
                                                                                                 "label",
                                                                                             R = 0,
@@ -3191,6 +3414,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -3213,6 +3438,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -3240,6 +3467,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                 0,
                                                                                             EndIndex =
                                                                                                 0,
+                                                                                            ImageFilename =
+                                                                                                "image_filename",
                                                                                             Label =
                                                                                                 "label",
                                                                                             R = 0,
@@ -3255,6 +3484,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                 "{}"
                                                                                             ),
                                                                                         ],
+                                                                                        CharGeometry =
+                                                                                            Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                                         Chars =
                                                                                         [
                                                                                             new()
@@ -3274,6 +3505,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                             0,
                                                                                                         EndIndex =
                                                                                                             0,
+                                                                                                        ImageFilename =
+                                                                                                            "image_filename",
                                                                                                         Label =
                                                                                                             "label",
                                                                                                         R =
@@ -3304,6 +3537,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -3343,6 +3578,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -3368,6 +3605,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -3381,6 +3620,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -3393,6 +3634,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -3420,6 +3663,7 @@ public class ParsingGetResponseTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -3439,6 +3683,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -3464,6 +3710,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -3477,6 +3725,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -3489,6 +3739,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -3516,6 +3768,7 @@ public class ParsingGetResponseTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -3574,8 +3827,10 @@ public class ParsingGetResponseTest : TestBase
                         },
                         Category = Parsing::Category.Embedded,
                         ContentType = "content_type",
+                        Label = "label",
                         PresignedUrl = "presigned_url",
                         SizeBytes = 0,
+                        Sublabels = ["string"],
                     },
                 ],
                 TotalCount = 0,
@@ -3600,6 +3855,7 @@ public class ParsingGetResponseTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -3612,6 +3868,7 @@ public class ParsingGetResponseTest : TestBase
                         PageHeight = 0,
                         PageNumber = 0,
                         PageWidth = 0,
+                        ParseConcerns = [new() { Details = "details", Type = "type" }],
                         Revisions =
                         [
                             new()
@@ -3785,6 +4042,7 @@ public class ParsingGetResponseTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -3806,6 +4064,7 @@ public class ParsingGetResponseTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -3831,6 +4090,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -3844,6 +4105,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::CharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -3856,6 +4119,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -3883,6 +4148,7 @@ public class ParsingGetResponseTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -3902,6 +4168,7 @@ public class ParsingGetResponseTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -3927,6 +4194,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -3940,6 +4209,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -3952,6 +4223,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -3979,6 +4252,7 @@ public class ParsingGetResponseTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -3998,6 +4272,7 @@ public class ParsingGetResponseTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -4023,6 +4298,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -4036,6 +4313,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -4048,6 +4327,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -4075,6 +4356,7 @@ public class ParsingGetResponseTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -4118,6 +4400,7 @@ public class ParsingGetResponseTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -4140,6 +4423,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -4165,6 +4450,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -4178,6 +4465,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -4192,6 +4481,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                 0,
                                                                                             EndIndex =
                                                                                                 0,
+                                                                                            ImageFilename =
+                                                                                                "image_filename",
                                                                                             Label =
                                                                                                 "label",
                                                                                             R = 0,
@@ -4221,6 +4512,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -4242,6 +4535,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -4269,6 +4564,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -4284,6 +4581,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                             "{}"
                                                                                         ),
                                                                                     ],
+                                                                                    CharGeometry =
+                                                                                        Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                                     Chars =
                                                                                     [
                                                                                         new()
@@ -4303,6 +4602,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                         0,
                                                                                                     EndIndex =
                                                                                                         0,
+                                                                                                    ImageFilename =
+                                                                                                        "image_filename",
                                                                                                     Label =
                                                                                                         "label",
                                                                                                     R =
@@ -4333,6 +4634,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -4353,6 +4656,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -4378,6 +4683,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -4391,6 +4698,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -4405,6 +4714,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                 0,
                                                                                             EndIndex =
                                                                                                 0,
+                                                                                            ImageFilename =
+                                                                                                "image_filename",
                                                                                             Label =
                                                                                                 "label",
                                                                                             R = 0,
@@ -4434,6 +4745,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -4456,6 +4769,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -4483,6 +4798,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                 0,
                                                                                             EndIndex =
                                                                                                 0,
+                                                                                            ImageFilename =
+                                                                                                "image_filename",
                                                                                             Label =
                                                                                                 "label",
                                                                                             R = 0,
@@ -4498,6 +4815,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                 "{}"
                                                                                             ),
                                                                                         ],
+                                                                                        CharGeometry =
+                                                                                            Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                                         Chars =
                                                                                         [
                                                                                             new()
@@ -4517,6 +4836,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                             0,
                                                                                                         EndIndex =
                                                                                                             0,
+                                                                                                        ImageFilename =
+                                                                                                            "image_filename",
                                                                                                         Label =
                                                                                                             "label",
                                                                                                         R =
@@ -4547,6 +4868,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -4586,6 +4909,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -4611,6 +4936,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -4624,6 +4951,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -4636,6 +4965,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -4663,6 +4994,7 @@ public class ParsingGetResponseTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -4682,6 +5014,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -4707,6 +5041,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -4720,6 +5056,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -4732,6 +5070,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -4759,6 +5099,7 @@ public class ParsingGetResponseTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -4817,8 +5158,10 @@ public class ParsingGetResponseTest : TestBase
                         },
                         Category = Parsing::Category.Embedded,
                         ContentType = "content_type",
+                        Label = "label",
                         PresignedUrl = "presigned_url",
                         SizeBytes = 0,
+                        Sublabels = ["string"],
                     },
                 ],
                 TotalCount = 0,
@@ -4843,6 +5186,7 @@ public class ParsingGetResponseTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -4855,6 +5199,7 @@ public class ParsingGetResponseTest : TestBase
                         PageHeight = 0,
                         PageNumber = 0,
                         PageWidth = 0,
+                        ParseConcerns = [new() { Details = "details", Type = "type" }],
                         Revisions =
                         [
                             new()
@@ -5021,6 +5366,7 @@ public class ParsingGetResponseTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -5042,6 +5388,7 @@ public class ParsingGetResponseTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -5067,6 +5414,7 @@ public class ParsingGetResponseTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -5080,6 +5428,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::CharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -5092,6 +5442,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -5119,6 +5471,7 @@ public class ParsingGetResponseTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -5138,6 +5491,7 @@ public class ParsingGetResponseTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -5163,6 +5517,7 @@ public class ParsingGetResponseTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -5176,6 +5531,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -5188,6 +5545,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -5215,6 +5574,7 @@ public class ParsingGetResponseTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -5234,6 +5594,7 @@ public class ParsingGetResponseTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -5259,6 +5620,7 @@ public class ParsingGetResponseTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -5272,6 +5634,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -5284,6 +5648,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -5311,6 +5677,7 @@ public class ParsingGetResponseTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -5354,6 +5721,7 @@ public class ParsingGetResponseTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -5376,6 +5744,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -5401,6 +5771,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -5414,6 +5786,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -5428,6 +5802,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -5457,6 +5833,7 @@ public class ParsingGetResponseTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -5478,6 +5855,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -5503,6 +5882,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -5516,6 +5897,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -5530,6 +5913,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                 0,
                                                                                             EndIndex =
                                                                                                 0,
+                                                                                            ImageFilename =
+                                                                                                "image_filename",
                                                                                             Label =
                                                                                                 "label",
                                                                                             R = 0,
@@ -5559,6 +5944,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -5579,6 +5966,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -5604,6 +5993,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -5617,6 +6008,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -5631,6 +6024,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -5660,6 +6055,7 @@ public class ParsingGetResponseTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -5682,6 +6078,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -5709,6 +6107,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -5724,6 +6124,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                             "{}"
                                                                                         ),
                                                                                     ],
+                                                                                    CharGeometry =
+                                                                                        Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                                     Chars =
                                                                                     [
                                                                                         new()
@@ -5743,6 +6145,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                         0,
                                                                                                     EndIndex =
                                                                                                         0,
+                                                                                                    ImageFilename =
+                                                                                                        "image_filename",
                                                                                                     Label =
                                                                                                         "label",
                                                                                                     R =
@@ -5773,6 +6177,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -5812,6 +6218,7 @@ public class ParsingGetResponseTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -5837,6 +6244,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -5850,6 +6259,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -5862,6 +6273,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -5889,6 +6302,7 @@ public class ParsingGetResponseTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -5908,6 +6322,7 @@ public class ParsingGetResponseTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -5933,6 +6348,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -5946,6 +6363,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -5958,6 +6377,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -5985,6 +6406,7 @@ public class ParsingGetResponseTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -6043,8 +6465,10 @@ public class ParsingGetResponseTest : TestBase
                     },
                     Category = Parsing::Category.Embedded,
                     ContentType = "content_type",
+                    Label = "label",
                     PresignedUrl = "presigned_url",
                     SizeBytes = 0,
+                    Sublabels = ["string"],
                 },
             ],
             TotalCount = 0,
@@ -6069,6 +6493,7 @@ public class ParsingGetResponseTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -6081,6 +6506,7 @@ public class ParsingGetResponseTest : TestBase
                     PageHeight = 0,
                     PageNumber = 0,
                     PageWidth = 0,
+                    ParseConcerns = [new() { Details = "details", Type = "type" }],
                     Revisions =
                     [
                         new()
@@ -6279,6 +6705,7 @@ public class ParsingGetResponseTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -6300,6 +6727,7 @@ public class ParsingGetResponseTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -6325,6 +6753,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -6338,6 +6768,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::CharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -6350,6 +6782,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -6377,6 +6811,7 @@ public class ParsingGetResponseTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -6396,6 +6831,7 @@ public class ParsingGetResponseTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -6421,6 +6857,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -6434,6 +6872,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -6446,6 +6886,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -6473,6 +6915,7 @@ public class ParsingGetResponseTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -6492,6 +6935,7 @@ public class ParsingGetResponseTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -6517,6 +6961,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -6530,6 +6976,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -6542,6 +6990,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -6569,6 +7019,7 @@ public class ParsingGetResponseTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -6612,6 +7063,7 @@ public class ParsingGetResponseTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -6634,6 +7086,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -6659,6 +7113,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -6672,6 +7128,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -6686,6 +7144,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                 0,
                                                                                             EndIndex =
                                                                                                 0,
+                                                                                            ImageFilename =
+                                                                                                "image_filename",
                                                                                             Label =
                                                                                                 "label",
                                                                                             R = 0,
@@ -6715,6 +7175,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -6736,6 +7198,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -6763,6 +7227,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -6778,6 +7244,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                             "{}"
                                                                                         ),
                                                                                     ],
+                                                                                    CharGeometry =
+                                                                                        Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                                     Chars =
                                                                                     [
                                                                                         new()
@@ -6797,6 +7265,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                         0,
                                                                                                     EndIndex =
                                                                                                         0,
+                                                                                                    ImageFilename =
+                                                                                                        "image_filename",
                                                                                                     Label =
                                                                                                         "label",
                                                                                                     R =
@@ -6827,6 +7297,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -6847,6 +7319,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -6872,6 +7346,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -6885,6 +7361,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -6899,6 +7377,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                 0,
                                                                                             EndIndex =
                                                                                                 0,
+                                                                                            ImageFilename =
+                                                                                                "image_filename",
                                                                                             Label =
                                                                                                 "label",
                                                                                             R = 0,
@@ -6928,6 +7408,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -6950,6 +7432,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -6977,6 +7461,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                 0,
                                                                                             EndIndex =
                                                                                                 0,
+                                                                                            ImageFilename =
+                                                                                                "image_filename",
                                                                                             Label =
                                                                                                 "label",
                                                                                             R = 0,
@@ -6992,6 +7478,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                 "{}"
                                                                                             ),
                                                                                         ],
+                                                                                        CharGeometry =
+                                                                                            Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                                         Chars =
                                                                                         [
                                                                                             new()
@@ -7011,6 +7499,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                             0,
                                                                                                         EndIndex =
                                                                                                             0,
+                                                                                                        ImageFilename =
+                                                                                                            "image_filename",
                                                                                                         Label =
                                                                                                             "label",
                                                                                                         R =
@@ -7041,6 +7531,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -7080,6 +7572,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -7105,6 +7599,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -7118,6 +7614,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -7130,6 +7628,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -7157,6 +7657,7 @@ public class ParsingGetResponseTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -7176,6 +7677,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -7201,6 +7704,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -7214,6 +7719,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -7226,6 +7733,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -7253,6 +7762,7 @@ public class ParsingGetResponseTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -7311,8 +7821,10 @@ public class ParsingGetResponseTest : TestBase
                         },
                         Category = Parsing::Category.Embedded,
                         ContentType = "content_type",
+                        Label = "label",
                         PresignedUrl = "presigned_url",
                         SizeBytes = 0,
+                        Sublabels = ["string"],
                     },
                 ],
                 TotalCount = 0,
@@ -7337,6 +7849,7 @@ public class ParsingGetResponseTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -7349,6 +7862,7 @@ public class ParsingGetResponseTest : TestBase
                         PageHeight = 0,
                         PageNumber = 0,
                         PageWidth = 0,
+                        ParseConcerns = [new() { Details = "details", Type = "type" }],
                         Revisions =
                         [
                             new()
@@ -7690,6 +8204,7 @@ public class ParsingGetResponseTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -7711,6 +8226,7 @@ public class ParsingGetResponseTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -7736,6 +8252,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -7749,6 +8267,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::CharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -7761,6 +8281,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -7788,6 +8310,7 @@ public class ParsingGetResponseTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -7807,6 +8330,7 @@ public class ParsingGetResponseTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -7832,6 +8356,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -7845,6 +8371,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -7857,6 +8385,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -7884,6 +8414,7 @@ public class ParsingGetResponseTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -7903,6 +8434,7 @@ public class ParsingGetResponseTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -7928,6 +8460,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -7941,6 +8475,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -7953,6 +8489,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -7980,6 +8518,7 @@ public class ParsingGetResponseTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -8023,6 +8562,7 @@ public class ParsingGetResponseTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -8045,6 +8585,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -8070,6 +8612,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -8083,6 +8627,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -8097,6 +8643,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                 0,
                                                                                             EndIndex =
                                                                                                 0,
+                                                                                            ImageFilename =
+                                                                                                "image_filename",
                                                                                             Label =
                                                                                                 "label",
                                                                                             R = 0,
@@ -8126,6 +8674,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -8147,6 +8697,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -8174,6 +8726,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -8189,6 +8743,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                             "{}"
                                                                                         ),
                                                                                     ],
+                                                                                    CharGeometry =
+                                                                                        Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                                     Chars =
                                                                                     [
                                                                                         new()
@@ -8208,6 +8764,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                         0,
                                                                                                     EndIndex =
                                                                                                         0,
+                                                                                                    ImageFilename =
+                                                                                                        "image_filename",
                                                                                                     Label =
                                                                                                         "label",
                                                                                                     R =
@@ -8238,6 +8796,8 @@ public class ParsingGetResponseTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -8258,6 +8818,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -8283,6 +8845,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -8296,6 +8860,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -8310,6 +8876,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                 0,
                                                                                             EndIndex =
                                                                                                 0,
+                                                                                            ImageFilename =
+                                                                                                "image_filename",
                                                                                             Label =
                                                                                                 "label",
                                                                                             R = 0,
@@ -8339,6 +8907,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -8361,6 +8931,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -8388,6 +8960,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                 0,
                                                                                             EndIndex =
                                                                                                 0,
+                                                                                            ImageFilename =
+                                                                                                "image_filename",
                                                                                             Label =
                                                                                                 "label",
                                                                                             R = 0,
@@ -8403,6 +8977,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                 "{}"
                                                                                             ),
                                                                                         ],
+                                                                                        CharGeometry =
+                                                                                            Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                                         Chars =
                                                                                         [
                                                                                             new()
@@ -8422,6 +8998,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                                             0,
                                                                                                         EndIndex =
                                                                                                             0,
+                                                                                                        ImageFilename =
+                                                                                                            "image_filename",
                                                                                                         Label =
                                                                                                             "label",
                                                                                                         R =
@@ -8452,6 +9030,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -8491,6 +9071,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -8516,6 +9098,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -8529,6 +9113,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -8541,6 +9127,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -8568,6 +9156,7 @@ public class ParsingGetResponseTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -8587,6 +9176,8 @@ public class ParsingGetResponseTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -8612,6 +9203,8 @@ public class ParsingGetResponseTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -8625,6 +9218,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -8637,6 +9232,8 @@ public class ParsingGetResponseTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -8664,6 +9261,7 @@ public class ParsingGetResponseTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -8722,8 +9320,10 @@ public class ParsingGetResponseTest : TestBase
                         },
                         Category = Parsing::Category.Embedded,
                         ContentType = "content_type",
+                        Label = "label",
                         PresignedUrl = "presigned_url",
                         SizeBytes = 0,
+                        Sublabels = ["string"],
                     },
                 ],
                 TotalCount = 0,
@@ -8748,6 +9348,7 @@ public class ParsingGetResponseTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -8760,6 +9361,7 @@ public class ParsingGetResponseTest : TestBase
                         PageHeight = 0,
                         PageNumber = 0,
                         PageWidth = 0,
+                        ParseConcerns = [new() { Details = "details", Type = "type" }],
                         Revisions =
                         [
                             new()
@@ -9369,6 +9971,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -9390,6 +9993,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -9415,6 +10019,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -9428,6 +10033,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::CharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -9440,6 +10047,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -9467,6 +10076,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -9486,6 +10096,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -9511,6 +10122,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -9524,6 +10136,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -9536,6 +10150,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -9563,6 +10179,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -9582,6 +10199,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -9607,6 +10225,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -9620,6 +10239,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -9632,6 +10253,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -9659,6 +10282,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -9702,6 +10326,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -9724,6 +10349,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -9749,6 +10376,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -9762,6 +10391,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -9776,6 +10407,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -9805,6 +10438,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -9826,6 +10460,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -9851,6 +10487,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -9864,6 +10502,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -9878,6 +10518,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                                 0,
                                                                                             EndIndex =
                                                                                                 0,
+                                                                                            ImageFilename =
+                                                                                                "image_filename",
                                                                                             Label =
                                                                                                 "label",
                                                                                             R = 0,
@@ -9907,6 +10549,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -9927,6 +10571,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -9952,6 +10598,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -9965,6 +10613,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -9979,6 +10629,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -10008,6 +10660,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -10030,6 +10683,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -10057,6 +10712,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -10072,6 +10729,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                             "{}"
                                                                                         ),
                                                                                     ],
+                                                                                    CharGeometry =
+                                                                                        Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                                     Chars =
                                                                                     [
                                                                                         new()
@@ -10091,6 +10750,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                                         0,
                                                                                                     EndIndex =
                                                                                                         0,
+                                                                                                    ImageFilename =
+                                                                                                        "image_filename",
                                                                                                     Label =
                                                                                                         "label",
                                                                                                     R =
@@ -10121,6 +10782,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -10160,6 +10823,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -10185,6 +10849,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -10198,6 +10864,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -10210,6 +10878,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -10237,6 +10907,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -10256,6 +10927,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -10281,6 +10953,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -10294,6 +10968,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -10306,6 +10982,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -10333,6 +11011,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -10399,6 +11078,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -10420,6 +11100,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -10441,6 +11122,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -10454,6 +11136,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            Parsing::CharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -10466,6 +11150,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -10493,6 +11179,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -10512,6 +11199,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -10533,6 +11221,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -10546,6 +11235,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -10558,6 +11249,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -10585,6 +11278,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -10604,6 +11298,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -10625,6 +11320,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -10638,6 +11334,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -10650,6 +11348,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -10677,6 +11377,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -10720,6 +11421,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -10742,6 +11444,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -10767,6 +11471,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -10780,6 +11486,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -10792,6 +11500,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -10819,6 +11529,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -10840,6 +11551,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -10865,6 +11578,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -10878,6 +11593,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -10892,6 +11609,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -10921,6 +11640,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -10941,6 +11661,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -10966,6 +11688,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -10979,6 +11703,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -10991,6 +11717,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -11018,6 +11746,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -11040,6 +11769,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -11065,6 +11796,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -11078,6 +11811,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -11092,6 +11827,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                                 0,
                                                                                             EndIndex =
                                                                                                 0,
+                                                                                            ImageFilename =
+                                                                                                "image_filename",
                                                                                             Label =
                                                                                                 "label",
                                                                                             R = 0,
@@ -11121,6 +11858,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -11156,6 +11895,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -11181,6 +11921,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -11194,6 +11936,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -11206,6 +11950,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -11233,6 +11979,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -11252,6 +11999,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -11277,6 +12025,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -11290,6 +12040,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -11302,6 +12054,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -11329,6 +12083,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -11406,6 +12161,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -11427,6 +12183,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -11452,6 +12209,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -11465,6 +12223,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::CharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -11477,6 +12237,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -11504,6 +12266,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -11523,6 +12286,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -11548,6 +12312,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -11561,6 +12326,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -11573,6 +12340,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -11600,6 +12369,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -11619,6 +12389,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -11644,6 +12415,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -11657,6 +12429,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -11669,6 +12443,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -11696,6 +12472,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -11739,6 +12516,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -11761,6 +12539,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -11786,6 +12566,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -11799,6 +12581,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -11813,6 +12597,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -11842,6 +12628,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -11863,6 +12650,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -11888,6 +12677,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -11901,6 +12692,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -11915,6 +12708,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                                 0,
                                                                                             EndIndex =
                                                                                                 0,
+                                                                                            ImageFilename =
+                                                                                                "image_filename",
                                                                                             Label =
                                                                                                 "label",
                                                                                             R = 0,
@@ -11944,6 +12739,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -11964,6 +12761,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -11989,6 +12788,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -12002,6 +12803,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -12016,6 +12819,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -12045,6 +12850,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -12067,6 +12873,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -12094,6 +12902,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -12109,6 +12919,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                             "{}"
                                                                                         ),
                                                                                     ],
+                                                                                    CharGeometry =
+                                                                                        Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                                     Chars =
                                                                                     [
                                                                                         new()
@@ -12128,6 +12940,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                                         0,
                                                                                                     EndIndex =
                                                                                                         0,
+                                                                                                    ImageFilename =
+                                                                                                        "image_filename",
                                                                                                     Label =
                                                                                                         "label",
                                                                                                     R =
@@ -12158,6 +12972,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -12197,6 +13013,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -12222,6 +13039,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -12235,6 +13054,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -12247,6 +13068,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -12274,6 +13097,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -12293,6 +13117,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -12318,6 +13143,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -12331,6 +13158,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -12343,6 +13172,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -12370,6 +13201,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -12450,6 +13282,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -12471,6 +13304,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -12496,6 +13330,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -12509,6 +13344,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::CharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -12521,6 +13358,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -12548,6 +13387,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -12567,6 +13407,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -12592,6 +13433,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -12605,6 +13447,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -12617,6 +13461,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -12644,6 +13490,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -12663,6 +13510,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -12688,6 +13536,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -12701,6 +13550,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -12713,6 +13564,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -12740,6 +13593,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -12783,6 +13637,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -12805,6 +13660,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -12830,6 +13687,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -12843,6 +13702,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -12857,6 +13718,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -12886,6 +13749,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -12907,6 +13771,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -12932,6 +13798,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -12945,6 +13813,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -12959,6 +13829,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                                 0,
                                                                                             EndIndex =
                                                                                                 0,
+                                                                                            ImageFilename =
+                                                                                                "image_filename",
                                                                                             Label =
                                                                                                 "label",
                                                                                             R = 0,
@@ -12988,6 +13860,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -13008,6 +13882,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -13033,6 +13909,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -13046,6 +13924,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -13060,6 +13940,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -13089,6 +13971,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -13111,6 +13994,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -13138,6 +14023,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -13153,6 +14040,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                             "{}"
                                                                                         ),
                                                                                     ],
+                                                                                    CharGeometry =
+                                                                                        Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                                     Chars =
                                                                                     [
                                                                                         new()
@@ -13172,6 +14061,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                                         0,
                                                                                                     EndIndex =
                                                                                                         0,
+                                                                                                    ImageFilename =
+                                                                                                        "image_filename",
                                                                                                     Label =
                                                                                                         "label",
                                                                                                     R =
@@ -13202,6 +14093,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -13241,6 +14134,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -13266,6 +14160,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -13279,6 +14175,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -13291,6 +14189,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -13318,6 +14218,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -13337,6 +14238,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -13362,6 +14264,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -13375,6 +14279,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -13387,6 +14293,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -13414,6 +14322,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -13487,6 +14396,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -13508,6 +14418,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -13529,6 +14440,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -13542,6 +14454,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            Parsing::CharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -13554,6 +14468,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -13581,6 +14497,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -13600,6 +14517,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -13621,6 +14539,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -13634,6 +14553,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -13646,6 +14567,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -13673,6 +14596,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -13692,6 +14616,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -13713,6 +14638,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -13726,6 +14652,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -13738,6 +14666,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -13765,6 +14695,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -13808,6 +14739,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -13830,6 +14762,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -13855,6 +14789,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -13868,6 +14804,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -13880,6 +14818,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -13907,6 +14847,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -13928,6 +14869,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -13953,6 +14896,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -13966,6 +14911,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -13980,6 +14927,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -14009,6 +14958,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -14029,6 +14979,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -14054,6 +15006,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -14067,6 +15021,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -14079,6 +15035,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -14106,6 +15064,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -14128,6 +15087,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -14153,6 +15114,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -14166,6 +15129,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -14180,6 +15145,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                                 0,
                                                                                             EndIndex =
                                                                                                 0,
+                                                                                            ImageFilename =
+                                                                                                "image_filename",
                                                                                             Label =
                                                                                                 "label",
                                                                                             R = 0,
@@ -14209,6 +15176,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -14244,6 +15213,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -14269,6 +15239,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -14282,6 +15254,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -14294,6 +15268,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -14321,6 +15297,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -14340,6 +15317,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -14365,6 +15343,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -14378,6 +15358,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -14390,6 +15372,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -14417,6 +15401,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -14494,6 +15479,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -14515,6 +15501,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -14540,6 +15527,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -14553,6 +15541,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::CharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -14565,6 +15555,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -14592,6 +15584,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -14611,6 +15604,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -14636,6 +15630,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -14649,6 +15644,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -14661,6 +15658,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -14688,6 +15687,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -14707,6 +15707,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -14732,6 +15733,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -14745,6 +15747,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -14757,6 +15761,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -14784,6 +15790,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -14827,6 +15834,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -14849,6 +15857,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -14874,6 +15884,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -14887,6 +15899,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -14901,6 +15915,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -14930,6 +15946,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -14951,6 +15968,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -14976,6 +15995,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -14989,6 +16010,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -15003,6 +16026,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                                 0,
                                                                                             EndIndex =
                                                                                                 0,
+                                                                                            ImageFilename =
+                                                                                                "image_filename",
                                                                                             Label =
                                                                                                 "label",
                                                                                             R = 0,
@@ -15032,6 +16057,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -15052,6 +16079,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -15077,6 +16106,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -15090,6 +16121,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -15104,6 +16137,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -15133,6 +16168,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -15155,6 +16191,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -15182,6 +16220,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -15197,6 +16237,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                             "{}"
                                                                                         ),
                                                                                     ],
+                                                                                    CharGeometry =
+                                                                                        Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                                     Chars =
                                                                                     [
                                                                                         new()
@@ -15216,6 +16258,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                                         0,
                                                                                                     EndIndex =
                                                                                                         0,
+                                                                                                    ImageFilename =
+                                                                                                        "image_filename",
                                                                                                     Label =
                                                                                                         "label",
                                                                                                     R =
@@ -15246,6 +16290,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -15285,6 +16331,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -15310,6 +16357,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -15323,6 +16372,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -15335,6 +16386,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -15362,6 +16415,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -15381,6 +16435,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -15406,6 +16461,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -15419,6 +16476,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -15431,6 +16490,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -15458,6 +16519,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -15532,6 +16594,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -15553,6 +16616,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -15578,6 +16642,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -15591,6 +16656,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::CharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -15603,6 +16670,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -15630,6 +16699,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -15649,6 +16719,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -15674,6 +16745,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -15687,6 +16759,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -15699,6 +16773,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -15726,6 +16802,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -15745,6 +16822,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -15770,6 +16848,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -15783,6 +16862,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -15795,6 +16876,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -15822,6 +16905,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -15865,6 +16949,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -15887,6 +16972,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -15912,6 +16999,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -15925,6 +17014,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -15939,6 +17030,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -15968,6 +17061,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -15989,6 +17083,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -16014,6 +17110,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -16027,6 +17125,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                         "{}"
                                                                                     ),
                                                                                 ],
+                                                                                CharGeometry =
+                                                                                    Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                                 Chars =
                                                                                 [
                                                                                     new()
@@ -16041,6 +17141,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                                 0,
                                                                                             EndIndex =
                                                                                                 0,
+                                                                                            ImageFilename =
+                                                                                                "image_filename",
                                                                                             Label =
                                                                                                 "label",
                                                                                             R = 0,
@@ -16070,6 +17172,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -16090,6 +17194,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -16115,6 +17221,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -16128,6 +17236,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -16142,6 +17252,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -16171,6 +17283,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -16193,6 +17306,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -16220,6 +17335,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -16235,6 +17352,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                             "{}"
                                                                                         ),
                                                                                     ],
+                                                                                    CharGeometry =
+                                                                                        Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                                     Chars =
                                                                                     [
                                                                                         new()
@@ -16254,6 +17373,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                                         0,
                                                                                                     EndIndex =
                                                                                                         0,
+                                                                                                    ImageFilename =
+                                                                                                        "image_filename",
                                                                                                     Label =
                                                                                                         "label",
                                                                                                     R =
@@ -16284,6 +17405,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -16323,6 +17446,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -16348,6 +17472,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -16361,6 +17487,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -16373,6 +17501,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -16400,6 +17530,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -16419,6 +17550,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -16444,6 +17576,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -16457,6 +17591,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -16469,6 +17605,8 @@ public class ParsingGetResponseFormsTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -16496,6 +17634,7 @@ public class ParsingGetResponseFormsTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -16571,6 +17710,7 @@ public class PageTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -16592,6 +17732,7 @@ public class PageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -16613,6 +17754,7 @@ public class PageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -16626,6 +17768,8 @@ public class PageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::CharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -16638,6 +17782,7 @@ public class PageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -16665,6 +17810,7 @@ public class PageTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -16684,6 +17830,7 @@ public class PageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -16705,6 +17852,7 @@ public class PageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -16718,6 +17866,8 @@ public class PageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -16730,6 +17880,7 @@ public class PageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -16757,6 +17908,7 @@ public class PageTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -16776,6 +17928,7 @@ public class PageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -16797,6 +17950,7 @@ public class PageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -16810,6 +17964,8 @@ public class PageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -16822,6 +17978,7 @@ public class PageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -16849,6 +18006,7 @@ public class PageTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -16892,6 +18050,7 @@ public class PageTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -16914,6 +18073,7 @@ public class PageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -16939,6 +18099,8 @@ public class PageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -16952,6 +18114,8 @@ public class PageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -16964,6 +18128,8 @@ public class PageTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -16991,6 +18157,7 @@ public class PageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -17012,6 +18179,8 @@ public class PageTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -17037,6 +18206,8 @@ public class PageTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -17050,6 +18221,8 @@ public class PageTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -17062,6 +18235,8 @@ public class PageTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -17089,6 +18264,7 @@ public class PageTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -17109,6 +18285,7 @@ public class PageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -17134,6 +18311,8 @@ public class PageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -17147,6 +18326,8 @@ public class PageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -17159,6 +18340,8 @@ public class PageTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -17186,6 +18369,7 @@ public class PageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -17208,6 +18392,8 @@ public class PageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -17233,6 +18419,8 @@ public class PageTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -17246,6 +18434,8 @@ public class PageTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -17260,6 +18450,8 @@ public class PageTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -17289,6 +18481,7 @@ public class PageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -17324,6 +18517,7 @@ public class PageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -17349,6 +18543,7 @@ public class PageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -17362,6 +18557,8 @@ public class PageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -17374,6 +18571,8 @@ public class PageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -17401,6 +18600,7 @@ public class PageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -17420,6 +18620,7 @@ public class PageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -17445,6 +18646,7 @@ public class PageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -17458,6 +18660,8 @@ public class PageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -17470,6 +18674,8 @@ public class PageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -17497,6 +18703,7 @@ public class PageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -17571,6 +18778,7 @@ public class PageTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -17592,6 +18800,7 @@ public class PageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -17613,6 +18822,7 @@ public class PageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -17626,6 +18836,8 @@ public class PageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::CharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -17638,6 +18850,7 @@ public class PageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -17665,6 +18878,7 @@ public class PageTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -17684,6 +18898,7 @@ public class PageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -17705,6 +18920,7 @@ public class PageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -17718,6 +18934,8 @@ public class PageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -17730,6 +18948,7 @@ public class PageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -17757,6 +18976,7 @@ public class PageTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -17776,6 +18996,7 @@ public class PageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -17797,6 +19018,7 @@ public class PageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -17810,6 +19032,8 @@ public class PageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -17822,6 +19046,7 @@ public class PageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -17849,6 +19074,7 @@ public class PageTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -17892,6 +19118,7 @@ public class PageTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -17914,6 +19141,7 @@ public class PageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -17939,6 +19167,8 @@ public class PageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -17952,6 +19182,8 @@ public class PageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -17964,6 +19196,8 @@ public class PageTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -17991,6 +19225,7 @@ public class PageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -18012,6 +19247,8 @@ public class PageTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -18037,6 +19274,8 @@ public class PageTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -18050,6 +19289,8 @@ public class PageTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -18062,6 +19303,8 @@ public class PageTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -18089,6 +19332,7 @@ public class PageTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -18109,6 +19353,7 @@ public class PageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -18134,6 +19379,8 @@ public class PageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -18147,6 +19394,8 @@ public class PageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -18159,6 +19408,8 @@ public class PageTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -18186,6 +19437,7 @@ public class PageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -18208,6 +19460,8 @@ public class PageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -18233,6 +19487,8 @@ public class PageTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -18246,6 +19502,8 @@ public class PageTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -18260,6 +19518,8 @@ public class PageTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -18289,6 +19549,7 @@ public class PageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -18324,6 +19585,7 @@ public class PageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -18349,6 +19611,7 @@ public class PageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -18362,6 +19625,8 @@ public class PageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -18374,6 +19639,8 @@ public class PageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -18401,6 +19668,7 @@ public class PageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -18420,6 +19688,7 @@ public class PageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -18445,6 +19714,7 @@ public class PageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -18458,6 +19728,8 @@ public class PageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -18470,6 +19742,8 @@ public class PageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -18497,6 +19771,7 @@ public class PageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -18586,6 +19861,7 @@ public class FormsResultPageTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -18607,6 +19883,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -18628,6 +19905,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -18641,6 +19919,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::CharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -18653,6 +19933,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -18680,6 +19961,7 @@ public class FormsResultPageTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -18699,6 +19981,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -18720,6 +20003,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -18733,6 +20017,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -18745,6 +20031,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -18772,6 +20059,7 @@ public class FormsResultPageTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -18791,6 +20079,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -18812,6 +20101,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -18825,6 +20115,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -18837,6 +20129,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -18864,6 +20157,7 @@ public class FormsResultPageTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -18907,6 +20201,7 @@ public class FormsResultPageTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -18929,6 +20224,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -18954,6 +20250,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -18967,6 +20265,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -18979,6 +20279,8 @@ public class FormsResultPageTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -19006,6 +20308,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -19027,6 +20330,8 @@ public class FormsResultPageTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -19052,6 +20357,8 @@ public class FormsResultPageTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -19065,6 +20372,8 @@ public class FormsResultPageTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -19077,6 +20386,8 @@ public class FormsResultPageTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -19104,6 +20415,7 @@ public class FormsResultPageTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -19124,6 +20436,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -19149,6 +20462,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -19162,6 +20477,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -19174,6 +20491,8 @@ public class FormsResultPageTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -19201,6 +20520,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -19223,6 +20543,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -19248,6 +20570,8 @@ public class FormsResultPageTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -19261,6 +20585,8 @@ public class FormsResultPageTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -19275,6 +20601,8 @@ public class FormsResultPageTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -19304,6 +20632,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -19339,6 +20668,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -19364,6 +20694,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -19377,6 +20708,8 @@ public class FormsResultPageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -19389,6 +20722,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -19416,6 +20751,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -19435,6 +20771,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -19460,6 +20797,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -19473,6 +20811,8 @@ public class FormsResultPageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -19485,6 +20825,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -19512,6 +20854,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -19572,6 +20915,7 @@ public class FormsResultPageTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -19593,6 +20937,7 @@ public class FormsResultPageTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -19614,6 +20959,7 @@ public class FormsResultPageTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -19623,6 +20969,7 @@ public class FormsResultPageTest : TestBase
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 ],
+                                                CharGeometry = Parsing::CharGeometry.GlyphAdvances,
                                                 Chars =
                                                 [
                                                     new()
@@ -19635,6 +20982,7 @@ public class FormsResultPageTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -19662,6 +21010,7 @@ public class FormsResultPageTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -19681,6 +21030,7 @@ public class FormsResultPageTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -19702,6 +21052,7 @@ public class FormsResultPageTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -19711,6 +21062,8 @@ public class FormsResultPageTest : TestBase
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 ],
+                                                CharGeometry =
+                                                    Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                 Chars =
                                                 [
                                                     new()
@@ -19723,6 +21076,7 @@ public class FormsResultPageTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -19750,6 +21104,7 @@ public class FormsResultPageTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -19769,6 +21124,7 @@ public class FormsResultPageTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -19790,6 +21146,7 @@ public class FormsResultPageTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -19799,6 +21156,8 @@ public class FormsResultPageTest : TestBase
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 ],
+                                                CharGeometry =
+                                                    Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                 Chars =
                                                 [
                                                     new()
@@ -19811,6 +21170,7 @@ public class FormsResultPageTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -19838,6 +21198,7 @@ public class FormsResultPageTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -19881,6 +21242,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -19903,6 +21265,7 @@ public class FormsResultPageTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -19928,6 +21291,8 @@ public class FormsResultPageTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -19941,6 +21306,8 @@ public class FormsResultPageTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -19953,6 +21320,8 @@ public class FormsResultPageTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -19980,6 +21349,7 @@ public class FormsResultPageTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -20001,6 +21371,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -20026,6 +21397,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -20039,6 +21412,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -20051,6 +21426,8 @@ public class FormsResultPageTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -20078,6 +21455,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -20098,6 +21476,7 @@ public class FormsResultPageTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -20123,6 +21502,8 @@ public class FormsResultPageTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -20136,6 +21517,8 @@ public class FormsResultPageTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -20148,6 +21531,8 @@ public class FormsResultPageTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -20175,6 +21560,7 @@ public class FormsResultPageTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -20197,6 +21583,8 @@ public class FormsResultPageTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -20222,6 +21610,8 @@ public class FormsResultPageTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -20235,6 +21625,8 @@ public class FormsResultPageTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -20247,6 +21639,8 @@ public class FormsResultPageTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -20274,6 +21668,7 @@ public class FormsResultPageTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -20309,6 +21704,7 @@ public class FormsResultPageTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -20330,6 +21726,7 @@ public class FormsResultPageTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -20343,6 +21740,8 @@ public class FormsResultPageTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -20355,6 +21754,8 @@ public class FormsResultPageTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -20382,6 +21783,7 @@ public class FormsResultPageTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -20401,6 +21803,7 @@ public class FormsResultPageTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -20422,6 +21825,7 @@ public class FormsResultPageTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -20435,6 +21839,8 @@ public class FormsResultPageTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -20447,6 +21853,8 @@ public class FormsResultPageTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -20474,6 +21882,7 @@ public class FormsResultPageTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -20556,6 +21965,7 @@ public class FormsResultPageTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -20577,6 +21987,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -20598,6 +22009,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -20611,6 +22023,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::CharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -20623,6 +22037,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -20650,6 +22065,7 @@ public class FormsResultPageTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -20669,6 +22085,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -20690,6 +22107,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -20703,6 +22121,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -20715,6 +22135,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -20742,6 +22163,7 @@ public class FormsResultPageTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -20761,6 +22183,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -20782,6 +22205,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -20795,6 +22219,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -20807,6 +22233,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -20834,6 +22261,7 @@ public class FormsResultPageTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -20877,6 +22305,7 @@ public class FormsResultPageTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -20899,6 +22328,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -20924,6 +22354,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -20937,6 +22369,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -20949,6 +22383,8 @@ public class FormsResultPageTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -20976,6 +22412,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -20997,6 +22434,8 @@ public class FormsResultPageTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -21022,6 +22461,8 @@ public class FormsResultPageTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -21035,6 +22476,8 @@ public class FormsResultPageTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -21047,6 +22490,8 @@ public class FormsResultPageTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -21074,6 +22519,7 @@ public class FormsResultPageTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -21094,6 +22540,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -21119,6 +22566,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -21132,6 +22581,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -21144,6 +22595,8 @@ public class FormsResultPageTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -21171,6 +22624,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -21193,6 +22647,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -21218,6 +22674,8 @@ public class FormsResultPageTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -21231,6 +22689,8 @@ public class FormsResultPageTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -21245,6 +22705,8 @@ public class FormsResultPageTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -21274,6 +22736,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -21309,6 +22772,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -21334,6 +22798,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -21347,6 +22812,8 @@ public class FormsResultPageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -21359,6 +22826,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -21386,6 +22855,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -21405,6 +22875,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -21430,6 +22901,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -21443,6 +22915,8 @@ public class FormsResultPageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -21455,6 +22929,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -21482,6 +22958,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -21556,6 +23033,7 @@ public class FormsResultPageTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -21577,6 +23055,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -21598,6 +23077,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -21611,6 +23091,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::CharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -21623,6 +23105,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -21650,6 +23133,7 @@ public class FormsResultPageTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -21669,6 +23153,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -21690,6 +23175,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -21703,6 +23189,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -21715,6 +23203,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -21742,6 +23231,7 @@ public class FormsResultPageTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -21761,6 +23251,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -21782,6 +23273,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -21795,6 +23287,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -21807,6 +23301,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -21834,6 +23329,7 @@ public class FormsResultPageTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -21877,6 +23373,7 @@ public class FormsResultPageTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -21899,6 +23396,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -21924,6 +23422,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -21937,6 +23437,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -21949,6 +23451,8 @@ public class FormsResultPageTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -21976,6 +23480,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -21997,6 +23502,8 @@ public class FormsResultPageTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -22022,6 +23529,8 @@ public class FormsResultPageTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -22035,6 +23544,8 @@ public class FormsResultPageTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -22047,6 +23558,8 @@ public class FormsResultPageTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -22074,6 +23587,7 @@ public class FormsResultPageTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -22094,6 +23608,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -22119,6 +23634,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -22132,6 +23649,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -22144,6 +23663,8 @@ public class FormsResultPageTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -22171,6 +23692,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -22193,6 +23715,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -22218,6 +23742,8 @@ public class FormsResultPageTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -22231,6 +23757,8 @@ public class FormsResultPageTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -22245,6 +23773,8 @@ public class FormsResultPageTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -22274,6 +23804,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -22309,6 +23840,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -22334,6 +23866,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -22347,6 +23880,8 @@ public class FormsResultPageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -22359,6 +23894,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -22386,6 +23923,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -22405,6 +23943,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -22430,6 +23969,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -22443,6 +23983,8 @@ public class FormsResultPageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -22455,6 +23997,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -22482,6 +24026,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -22549,6 +24094,7 @@ public class FormsResultPageTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -22570,6 +24116,7 @@ public class FormsResultPageTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -22591,6 +24138,7 @@ public class FormsResultPageTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -22600,6 +24148,7 @@ public class FormsResultPageTest : TestBase
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 ],
+                                                CharGeometry = Parsing::CharGeometry.GlyphAdvances,
                                                 Chars =
                                                 [
                                                     new()
@@ -22612,6 +24161,7 @@ public class FormsResultPageTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -22639,6 +24189,7 @@ public class FormsResultPageTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -22658,6 +24209,7 @@ public class FormsResultPageTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -22679,6 +24231,7 @@ public class FormsResultPageTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -22688,6 +24241,8 @@ public class FormsResultPageTest : TestBase
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 ],
+                                                CharGeometry =
+                                                    Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                 Chars =
                                                 [
                                                     new()
@@ -22700,6 +24255,7 @@ public class FormsResultPageTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -22727,6 +24283,7 @@ public class FormsResultPageTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -22746,6 +24303,7 @@ public class FormsResultPageTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -22767,6 +24325,7 @@ public class FormsResultPageTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -22776,6 +24335,8 @@ public class FormsResultPageTest : TestBase
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                     JsonSerializer.Deserialize<JsonElement>("{}"),
                                                 ],
+                                                CharGeometry =
+                                                    Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                 Chars =
                                                 [
                                                     new()
@@ -22788,6 +24349,7 @@ public class FormsResultPageTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -22815,6 +24377,7 @@ public class FormsResultPageTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -22858,6 +24421,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -22880,6 +24444,7 @@ public class FormsResultPageTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -22905,6 +24470,8 @@ public class FormsResultPageTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -22918,6 +24485,8 @@ public class FormsResultPageTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -22930,6 +24499,8 @@ public class FormsResultPageTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -22957,6 +24528,7 @@ public class FormsResultPageTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -22978,6 +24550,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -23003,6 +24576,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -23016,6 +24591,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -23028,6 +24605,8 @@ public class FormsResultPageTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -23055,6 +24634,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -23075,6 +24655,7 @@ public class FormsResultPageTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -23100,6 +24681,8 @@ public class FormsResultPageTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -23113,6 +24696,8 @@ public class FormsResultPageTest : TestBase
                                                                         "{}"
                                                                     ),
                                                                 ],
+                                                                CharGeometry =
+                                                                    Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                 Chars =
                                                                 [
                                                                     new()
@@ -23125,6 +24710,8 @@ public class FormsResultPageTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -23152,6 +24739,7 @@ public class FormsResultPageTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -23174,6 +24762,8 @@ public class FormsResultPageTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -23199,6 +24789,8 @@ public class FormsResultPageTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -23212,6 +24804,8 @@ public class FormsResultPageTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -23224,6 +24818,8 @@ public class FormsResultPageTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -23251,6 +24847,7 @@ public class FormsResultPageTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -23286,6 +24883,7 @@ public class FormsResultPageTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -23307,6 +24905,7 @@ public class FormsResultPageTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -23320,6 +24919,8 @@ public class FormsResultPageTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -23332,6 +24933,8 @@ public class FormsResultPageTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -23359,6 +24962,7 @@ public class FormsResultPageTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -23378,6 +24982,7 @@ public class FormsResultPageTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -23399,6 +25004,7 @@ public class FormsResultPageTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -23412,6 +25018,8 @@ public class FormsResultPageTest : TestBase
                                                                 "{}"
                                                             ),
                                                         ],
+                                                        CharGeometry =
+                                                            Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                         Chars =
                                                         [
                                                             new()
@@ -23424,6 +25032,8 @@ public class FormsResultPageTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -23451,6 +25061,7 @@ public class FormsResultPageTest : TestBase
                                             Y = 0,
                                             Confidence = 0,
                                             EndIndex = 0,
+                                            ImageFilename = "image_filename",
                                             Label = "label",
                                             R = 0,
                                             StartIndex = 0,
@@ -23533,6 +25144,7 @@ public class FormsResultPageTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -23554,6 +25166,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -23575,6 +25188,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -23588,6 +25202,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::CharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -23600,6 +25216,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -23627,6 +25244,7 @@ public class FormsResultPageTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -23646,6 +25264,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -23667,6 +25286,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -23680,6 +25300,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -23692,6 +25314,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -23719,6 +25342,7 @@ public class FormsResultPageTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -23738,6 +25362,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -23759,6 +25384,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -23772,6 +25398,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -23784,6 +25412,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -23811,6 +25440,7 @@ public class FormsResultPageTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -23854,6 +25484,7 @@ public class FormsResultPageTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -23876,6 +25507,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -23901,6 +25533,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -23914,6 +25548,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -23926,6 +25562,8 @@ public class FormsResultPageTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -23953,6 +25591,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -23974,6 +25613,8 @@ public class FormsResultPageTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -23999,6 +25640,8 @@ public class FormsResultPageTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -24012,6 +25655,8 @@ public class FormsResultPageTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -24024,6 +25669,8 @@ public class FormsResultPageTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -24051,6 +25698,7 @@ public class FormsResultPageTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -24071,6 +25719,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -24096,6 +25745,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -24109,6 +25760,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -24121,6 +25774,8 @@ public class FormsResultPageTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -24148,6 +25803,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -24170,6 +25826,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -24195,6 +25853,8 @@ public class FormsResultPageTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -24208,6 +25868,8 @@ public class FormsResultPageTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -24222,6 +25884,8 @@ public class FormsResultPageTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -24251,6 +25915,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -24286,6 +25951,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -24311,6 +25977,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -24324,6 +25991,8 @@ public class FormsResultPageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -24336,6 +26005,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -24363,6 +26034,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -24382,6 +26054,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -24407,6 +26080,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -24420,6 +26094,8 @@ public class FormsResultPageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -24432,6 +26108,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -24459,6 +26137,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -24527,6 +26206,7 @@ public class FormsResultPageTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -24548,6 +26228,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -24569,6 +26250,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -24582,6 +26264,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::CharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -24594,6 +26278,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -24621,6 +26306,7 @@ public class FormsResultPageTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -24640,6 +26326,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -24661,6 +26348,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -24674,6 +26362,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -24686,6 +26376,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -24713,6 +26404,7 @@ public class FormsResultPageTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -24732,6 +26424,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -24753,6 +26446,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -24766,6 +26460,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -24778,6 +26474,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -24805,6 +26502,7 @@ public class FormsResultPageTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -24848,6 +26546,7 @@ public class FormsResultPageTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -24870,6 +26569,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -24895,6 +26595,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -24908,6 +26610,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -24920,6 +26624,8 @@ public class FormsResultPageTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -24947,6 +26653,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -24968,6 +26675,8 @@ public class FormsResultPageTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -24993,6 +26702,8 @@ public class FormsResultPageTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -25006,6 +26717,8 @@ public class FormsResultPageTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -25018,6 +26731,8 @@ public class FormsResultPageTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -25045,6 +26760,7 @@ public class FormsResultPageTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -25065,6 +26781,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -25090,6 +26807,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -25103,6 +26822,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -25115,6 +26836,8 @@ public class FormsResultPageTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -25142,6 +26865,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -25164,6 +26888,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -25189,6 +26915,8 @@ public class FormsResultPageTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -25202,6 +26930,8 @@ public class FormsResultPageTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -25216,6 +26946,8 @@ public class FormsResultPageTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -25245,6 +26977,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -25280,6 +27013,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -25305,6 +27039,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -25318,6 +27053,8 @@ public class FormsResultPageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -25330,6 +27067,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -25357,6 +27096,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -25376,6 +27116,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -25401,6 +27142,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -25414,6 +27156,8 @@ public class FormsResultPageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -25426,6 +27170,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -25453,6 +27199,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -25523,6 +27270,7 @@ public class FormsResultPageTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -25544,6 +27292,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -25565,6 +27314,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -25578,6 +27328,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::CharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -25590,6 +27342,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -25617,6 +27370,7 @@ public class FormsResultPageTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -25636,6 +27390,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -25657,6 +27412,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -25670,6 +27426,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -25682,6 +27440,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -25709,6 +27468,7 @@ public class FormsResultPageTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -25728,6 +27488,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -25749,6 +27510,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -25762,6 +27524,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -25774,6 +27538,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -25801,6 +27566,7 @@ public class FormsResultPageTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -25844,6 +27610,7 @@ public class FormsResultPageTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -25866,6 +27633,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -25891,6 +27659,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -25904,6 +27674,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -25916,6 +27688,8 @@ public class FormsResultPageTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -25943,6 +27717,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -25964,6 +27739,8 @@ public class FormsResultPageTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -25989,6 +27766,8 @@ public class FormsResultPageTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -26002,6 +27781,8 @@ public class FormsResultPageTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -26014,6 +27795,8 @@ public class FormsResultPageTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -26041,6 +27824,7 @@ public class FormsResultPageTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -26061,6 +27845,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -26086,6 +27871,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -26099,6 +27886,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -26111,6 +27900,8 @@ public class FormsResultPageTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -26138,6 +27929,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -26160,6 +27952,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -26185,6 +27979,8 @@ public class FormsResultPageTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -26198,6 +27994,8 @@ public class FormsResultPageTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -26212,6 +28010,8 @@ public class FormsResultPageTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -26241,6 +28041,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -26276,6 +28077,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -26301,6 +28103,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -26314,6 +28117,8 @@ public class FormsResultPageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -26326,6 +28131,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -26353,6 +28160,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -26372,6 +28180,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -26397,6 +28206,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -26410,6 +28220,8 @@ public class FormsResultPageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -26422,6 +28234,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -26449,6 +28263,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -26514,6 +28329,7 @@ public class FormsResultPageTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -26535,6 +28351,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -26556,6 +28373,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -26569,6 +28387,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::CharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -26581,6 +28401,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -26608,6 +28429,7 @@ public class FormsResultPageTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -26627,6 +28449,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -26648,6 +28471,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -26661,6 +28485,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -26673,6 +28499,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -26700,6 +28527,7 @@ public class FormsResultPageTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -26719,6 +28547,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -26740,6 +28569,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -26753,6 +28583,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -26765,6 +28597,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -26792,6 +28625,7 @@ public class FormsResultPageTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -26835,6 +28669,7 @@ public class FormsResultPageTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -26857,6 +28692,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -26882,6 +28718,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -26895,6 +28733,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -26907,6 +28747,8 @@ public class FormsResultPageTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -26934,6 +28776,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -26955,6 +28798,8 @@ public class FormsResultPageTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -26980,6 +28825,8 @@ public class FormsResultPageTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -26993,6 +28840,8 @@ public class FormsResultPageTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -27005,6 +28854,8 @@ public class FormsResultPageTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -27032,6 +28883,7 @@ public class FormsResultPageTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -27052,6 +28904,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -27077,6 +28930,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -27090,6 +28945,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -27102,6 +28959,8 @@ public class FormsResultPageTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -27129,6 +28988,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -27151,6 +29011,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -27176,6 +29038,8 @@ public class FormsResultPageTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -27189,6 +29053,8 @@ public class FormsResultPageTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -27203,6 +29069,8 @@ public class FormsResultPageTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -27232,6 +29100,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -27267,6 +29136,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -27292,6 +29162,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -27305,6 +29176,8 @@ public class FormsResultPageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -27317,6 +29190,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -27344,6 +29219,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -27363,6 +29239,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -27388,6 +29265,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -27401,6 +29279,8 @@ public class FormsResultPageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -27413,6 +29293,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -27440,6 +29322,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -27514,6 +29397,7 @@ public class FormsResultPageTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -27535,6 +29419,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -27556,6 +29441,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -27569,6 +29455,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::CharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -27581,6 +29469,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -27608,6 +29497,7 @@ public class FormsResultPageTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -27627,6 +29517,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -27648,6 +29539,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -27661,6 +29553,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -27673,6 +29567,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -27700,6 +29595,7 @@ public class FormsResultPageTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -27719,6 +29615,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -27740,6 +29637,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -27753,6 +29651,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -27765,6 +29665,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -27792,6 +29693,7 @@ public class FormsResultPageTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -27835,6 +29737,7 @@ public class FormsResultPageTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -27857,6 +29760,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -27882,6 +29786,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -27895,6 +29801,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -27907,6 +29815,8 @@ public class FormsResultPageTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -27934,6 +29844,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -27955,6 +29866,8 @@ public class FormsResultPageTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -27980,6 +29893,8 @@ public class FormsResultPageTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -27993,6 +29908,8 @@ public class FormsResultPageTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -28005,6 +29922,8 @@ public class FormsResultPageTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -28032,6 +29951,7 @@ public class FormsResultPageTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -28052,6 +29972,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -28077,6 +29998,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -28090,6 +30013,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -28102,6 +30027,8 @@ public class FormsResultPageTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -28129,6 +30056,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -28151,6 +30079,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -28176,6 +30106,8 @@ public class FormsResultPageTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -28189,6 +30121,8 @@ public class FormsResultPageTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -28203,6 +30137,8 @@ public class FormsResultPageTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -28232,6 +30168,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -28267,6 +30204,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -28292,6 +30230,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -28305,6 +30244,8 @@ public class FormsResultPageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -28317,6 +30258,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -28344,6 +30287,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -28363,6 +30307,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -28388,6 +30333,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -28401,6 +30347,8 @@ public class FormsResultPageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -28413,6 +30361,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -28440,6 +30390,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -28509,6 +30460,7 @@ public class FormsResultPageTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -28530,6 +30482,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -28551,6 +30504,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -28564,6 +30518,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::CharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -28576,6 +30532,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -28603,6 +30560,7 @@ public class FormsResultPageTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -28622,6 +30580,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -28643,6 +30602,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -28656,6 +30616,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::LabelLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -28668,6 +30630,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -28695,6 +30658,7 @@ public class FormsResultPageTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -28714,6 +30678,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -28735,6 +30700,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -28748,6 +30714,8 @@ public class FormsResultPageTest : TestBase
                                                             "{}"
                                                         ),
                                                     ],
+                                                    CharGeometry =
+                                                        Parsing::ValueLineWordCharGeometry.GlyphAdvances,
                                                     Chars =
                                                     [
                                                         new()
@@ -28760,6 +30728,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -28787,6 +30756,7 @@ public class FormsResultPageTest : TestBase
                                         Y = 0,
                                         Confidence = 0,
                                         EndIndex = 0,
+                                        ImageFilename = "image_filename",
                                         Label = "label",
                                         R = 0,
                                         StartIndex = 0,
@@ -28830,6 +30800,7 @@ public class FormsResultPageTest : TestBase
                                                     Y = 0,
                                                     Confidence = 0,
                                                     EndIndex = 0,
+                                                    ImageFilename = "image_filename",
                                                     Label = "label",
                                                     R = 0,
                                                     StartIndex = 0,
@@ -28852,6 +30823,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -28877,6 +30849,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -28890,6 +30864,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -28902,6 +30878,8 @@ public class FormsResultPageTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -28929,6 +30907,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -28950,6 +30929,8 @@ public class FormsResultPageTest : TestBase
                                                                     Y = 0,
                                                                     Confidence = 0,
                                                                     EndIndex = 0,
+                                                                    ImageFilename =
+                                                                        "image_filename",
                                                                     Label = "label",
                                                                     R = 0,
                                                                     StartIndex = 0,
@@ -28975,6 +30956,8 @@ public class FormsResultPageTest : TestBase
                                                                             Y = 0,
                                                                             Confidence = 0,
                                                                             EndIndex = 0,
+                                                                            ImageFilename =
+                                                                                "image_filename",
                                                                             Label = "label",
                                                                             R = 0,
                                                                             StartIndex = 0,
@@ -28988,6 +30971,8 @@ public class FormsResultPageTest : TestBase
                                                                                 "{}"
                                                                             ),
                                                                         ],
+                                                                        CharGeometry =
+                                                                            Parsing::ColumnLineWordCharGeometry.GlyphAdvances,
                                                                         Chars =
                                                                         [
                                                                             new()
@@ -29000,6 +30985,8 @@ public class FormsResultPageTest : TestBase
                                                                                     Y = 0,
                                                                                     Confidence = 0,
                                                                                     EndIndex = 0,
+                                                                                    ImageFilename =
+                                                                                        "image_filename",
                                                                                     Label = "label",
                                                                                     R = 0,
                                                                                     StartIndex = 0,
@@ -29027,6 +31014,7 @@ public class FormsResultPageTest : TestBase
                                                             Y = 0,
                                                             Confidence = 0,
                                                             EndIndex = 0,
+                                                            ImageFilename = "image_filename",
                                                             Label = "label",
                                                             R = 0,
                                                             StartIndex = 0,
@@ -29047,6 +31035,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -29072,6 +31061,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -29085,6 +31076,8 @@ public class FormsResultPageTest : TestBase
                                                                             "{}"
                                                                         ),
                                                                     ],
+                                                                    CharGeometry =
+                                                                        Parsing::FormTableGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                                     Chars =
                                                                     [
                                                                         new()
@@ -29097,6 +31090,8 @@ public class FormsResultPageTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -29124,6 +31119,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -29146,6 +31142,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -29171,6 +31169,8 @@ public class FormsResultPageTest : TestBase
                                                                                 Y = 0,
                                                                                 Confidence = 0,
                                                                                 EndIndex = 0,
+                                                                                ImageFilename =
+                                                                                    "image_filename",
                                                                                 Label = "label",
                                                                                 R = 0,
                                                                                 StartIndex = 0,
@@ -29184,6 +31184,8 @@ public class FormsResultPageTest : TestBase
                                                                                     "{}"
                                                                                 ),
                                                                             ],
+                                                                            CharGeometry =
+                                                                                Parsing::FormTextGroundingLineWordCharGeometry.GlyphAdvances,
                                                                             Chars =
                                                                             [
                                                                                 new()
@@ -29198,6 +31200,8 @@ public class FormsResultPageTest : TestBase
                                                                                             0,
                                                                                         EndIndex =
                                                                                             0,
+                                                                                        ImageFilename =
+                                                                                            "image_filename",
                                                                                         Label =
                                                                                             "label",
                                                                                         R = 0,
@@ -29227,6 +31231,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -29262,6 +31267,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -29287,6 +31293,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -29300,6 +31307,8 @@ public class FormsResultPageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -29312,6 +31321,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -29339,6 +31350,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -29358,6 +31370,7 @@ public class FormsResultPageTest : TestBase
                                                         Y = 0,
                                                         Confidence = 0,
                                                         EndIndex = 0,
+                                                        ImageFilename = "image_filename",
                                                         Label = "label",
                                                         R = 0,
                                                         StartIndex = 0,
@@ -29383,6 +31396,7 @@ public class FormsResultPageTest : TestBase
                                                                 Y = 0,
                                                                 Confidence = 0,
                                                                 EndIndex = 0,
+                                                                ImageFilename = "image_filename",
                                                                 Label = "label",
                                                                 R = 0,
                                                                 StartIndex = 0,
@@ -29396,6 +31410,8 @@ public class FormsResultPageTest : TestBase
                                                                     "{}"
                                                                 ),
                                                             ],
+                                                            CharGeometry =
+                                                                Parsing::FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
                                                             Chars =
                                                             [
                                                                 new()
@@ -29408,6 +31424,8 @@ public class FormsResultPageTest : TestBase
                                                                         Y = 0,
                                                                         Confidence = 0,
                                                                         EndIndex = 0,
+                                                                        ImageFilename =
+                                                                            "image_filename",
                                                                         Label = "label",
                                                                         R = 0,
                                                                         StartIndex = 0,
@@ -29435,6 +31453,7 @@ public class FormsResultPageTest : TestBase
                                                 Y = 0,
                                                 Confidence = 0,
                                                 EndIndex = 0,
+                                                ImageFilename = "image_filename",
                                                 Label = "label",
                                                 R = 0,
                                                 StartIndex = 0,
@@ -29573,8 +31592,10 @@ public class ImagesContentMetadataTest : TestBase
                     },
                     Category = Parsing::Category.Embedded,
                     ContentType = "content_type",
+                    Label = "label",
                     PresignedUrl = "presigned_url",
                     SizeBytes = 0,
+                    Sublabels = ["string"],
                 },
             ],
             TotalCount = 0,
@@ -29595,8 +31616,10 @@ public class ImagesContentMetadataTest : TestBase
                 },
                 Category = Parsing::Category.Embedded,
                 ContentType = "content_type",
+                Label = "label",
                 PresignedUrl = "presigned_url",
                 SizeBytes = 0,
+                Sublabels = ["string"],
             },
         ];
         long expectedTotalCount = 0;
@@ -29629,8 +31652,10 @@ public class ImagesContentMetadataTest : TestBase
                     },
                     Category = Parsing::Category.Embedded,
                     ContentType = "content_type",
+                    Label = "label",
                     PresignedUrl = "presigned_url",
                     SizeBytes = 0,
+                    Sublabels = ["string"],
                 },
             ],
             TotalCount = 0,
@@ -29665,8 +31690,10 @@ public class ImagesContentMetadataTest : TestBase
                     },
                     Category = Parsing::Category.Embedded,
                     ContentType = "content_type",
+                    Label = "label",
                     PresignedUrl = "presigned_url",
                     SizeBytes = 0,
+                    Sublabels = ["string"],
                 },
             ],
             TotalCount = 0,
@@ -29694,8 +31721,10 @@ public class ImagesContentMetadataTest : TestBase
                 },
                 Category = Parsing::Category.Embedded,
                 ContentType = "content_type",
+                Label = "label",
                 PresignedUrl = "presigned_url",
                 SizeBytes = 0,
+                Sublabels = ["string"],
             },
         ];
         long expectedTotalCount = 0;
@@ -29728,8 +31757,10 @@ public class ImagesContentMetadataTest : TestBase
                     },
                     Category = Parsing::Category.Embedded,
                     ContentType = "content_type",
+                    Label = "label",
                     PresignedUrl = "presigned_url",
                     SizeBytes = 0,
+                    Sublabels = ["string"],
                 },
             ],
             TotalCount = 0,
@@ -29758,8 +31789,10 @@ public class ImagesContentMetadataTest : TestBase
                     },
                     Category = Parsing::Category.Embedded,
                     ContentType = "content_type",
+                    Label = "label",
                     PresignedUrl = "presigned_url",
                     SizeBytes = 0,
+                    Sublabels = ["string"],
                 },
             ],
             TotalCount = 0,
@@ -29789,8 +31822,10 @@ public class ImagesContentMetadataImageTest : TestBase
             },
             Category = Parsing::Category.Embedded,
             ContentType = "content_type",
+            Label = "label",
             PresignedUrl = "presigned_url",
             SizeBytes = 0,
+            Sublabels = ["string"],
         };
 
         string expectedFilename = "filename";
@@ -29804,16 +31839,25 @@ public class ImagesContentMetadataImageTest : TestBase
         };
         ApiEnum<string, Parsing::Category> expectedCategory = Parsing::Category.Embedded;
         string expectedContentType = "content_type";
+        string expectedLabel = "label";
         string expectedPresignedUrl = "presigned_url";
         long expectedSizeBytes = 0;
+        List<string> expectedSublabels = ["string"];
 
         Assert.Equal(expectedFilename, model.Filename);
         Assert.Equal(expectedIndex, model.Index);
         Assert.Equal(expectedBbox, model.Bbox);
         Assert.Equal(expectedCategory, model.Category);
         Assert.Equal(expectedContentType, model.ContentType);
+        Assert.Equal(expectedLabel, model.Label);
         Assert.Equal(expectedPresignedUrl, model.PresignedUrl);
         Assert.Equal(expectedSizeBytes, model.SizeBytes);
+        Assert.NotNull(model.Sublabels);
+        Assert.Equal(expectedSublabels.Count, model.Sublabels.Count);
+        for (int i = 0; i < expectedSublabels.Count; i++)
+        {
+            Assert.Equal(expectedSublabels[i], model.Sublabels[i]);
+        }
     }
 
     [Fact]
@@ -29832,8 +31876,10 @@ public class ImagesContentMetadataImageTest : TestBase
             },
             Category = Parsing::Category.Embedded,
             ContentType = "content_type",
+            Label = "label",
             PresignedUrl = "presigned_url",
             SizeBytes = 0,
+            Sublabels = ["string"],
         };
 
         string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -29861,8 +31907,10 @@ public class ImagesContentMetadataImageTest : TestBase
             },
             Category = Parsing::Category.Embedded,
             ContentType = "content_type",
+            Label = "label",
             PresignedUrl = "presigned_url",
             SizeBytes = 0,
+            Sublabels = ["string"],
         };
 
         string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -29883,16 +31931,25 @@ public class ImagesContentMetadataImageTest : TestBase
         };
         ApiEnum<string, Parsing::Category> expectedCategory = Parsing::Category.Embedded;
         string expectedContentType = "content_type";
+        string expectedLabel = "label";
         string expectedPresignedUrl = "presigned_url";
         long expectedSizeBytes = 0;
+        List<string> expectedSublabels = ["string"];
 
         Assert.Equal(expectedFilename, deserialized.Filename);
         Assert.Equal(expectedIndex, deserialized.Index);
         Assert.Equal(expectedBbox, deserialized.Bbox);
         Assert.Equal(expectedCategory, deserialized.Category);
         Assert.Equal(expectedContentType, deserialized.ContentType);
+        Assert.Equal(expectedLabel, deserialized.Label);
         Assert.Equal(expectedPresignedUrl, deserialized.PresignedUrl);
         Assert.Equal(expectedSizeBytes, deserialized.SizeBytes);
+        Assert.NotNull(deserialized.Sublabels);
+        Assert.Equal(expectedSublabels.Count, deserialized.Sublabels.Count);
+        for (int i = 0; i < expectedSublabels.Count; i++)
+        {
+            Assert.Equal(expectedSublabels[i], deserialized.Sublabels[i]);
+        }
     }
 
     [Fact]
@@ -29911,8 +31968,10 @@ public class ImagesContentMetadataImageTest : TestBase
             },
             Category = Parsing::Category.Embedded,
             ContentType = "content_type",
+            Label = "label",
             PresignedUrl = "presigned_url",
             SizeBytes = 0,
+            Sublabels = ["string"],
         };
 
         model.Validate();
@@ -29929,10 +31988,14 @@ public class ImagesContentMetadataImageTest : TestBase
         Assert.False(model.RawData.ContainsKey("category"));
         Assert.Null(model.ContentType);
         Assert.False(model.RawData.ContainsKey("content_type"));
+        Assert.Null(model.Label);
+        Assert.False(model.RawData.ContainsKey("label"));
         Assert.Null(model.PresignedUrl);
         Assert.False(model.RawData.ContainsKey("presigned_url"));
         Assert.Null(model.SizeBytes);
         Assert.False(model.RawData.ContainsKey("size_bytes"));
+        Assert.Null(model.Sublabels);
+        Assert.False(model.RawData.ContainsKey("sublabels"));
     }
 
     [Fact]
@@ -29954,8 +32017,10 @@ public class ImagesContentMetadataImageTest : TestBase
             Bbox = null,
             Category = null,
             ContentType = null,
+            Label = null,
             PresignedUrl = null,
             SizeBytes = null,
+            Sublabels = null,
         };
 
         Assert.Null(model.Bbox);
@@ -29964,10 +32029,14 @@ public class ImagesContentMetadataImageTest : TestBase
         Assert.True(model.RawData.ContainsKey("category"));
         Assert.Null(model.ContentType);
         Assert.True(model.RawData.ContainsKey("content_type"));
+        Assert.Null(model.Label);
+        Assert.True(model.RawData.ContainsKey("label"));
         Assert.Null(model.PresignedUrl);
         Assert.True(model.RawData.ContainsKey("presigned_url"));
         Assert.Null(model.SizeBytes);
         Assert.True(model.RawData.ContainsKey("size_bytes"));
+        Assert.Null(model.Sublabels);
+        Assert.True(model.RawData.ContainsKey("sublabels"));
     }
 
     [Fact]
@@ -29981,8 +32050,10 @@ public class ImagesContentMetadataImageTest : TestBase
             Bbox = null,
             Category = null,
             ContentType = null,
+            Label = null,
             PresignedUrl = null,
             SizeBytes = null,
+            Sublabels = null,
         };
 
         model.Validate();
@@ -30004,8 +32075,10 @@ public class ImagesContentMetadataImageTest : TestBase
             },
             Category = Parsing::Category.Embedded,
             ContentType = "content_type",
+            Label = "label",
             PresignedUrl = "presigned_url",
             SizeBytes = 0,
+            Sublabels = ["string"],
         };
 
         Parsing::ImagesContentMetadataImage copied = new(model);
@@ -30205,6 +32278,7 @@ public class ItemsTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -30217,6 +32291,7 @@ public class ItemsTest : TestBase
                     PageHeight = 0,
                     PageNumber = 0,
                     PageWidth = 0,
+                    ParseConcerns = [new() { Details = "details", Type = "type" }],
                     Revisions =
                     [
                         new()
@@ -30283,6 +32358,7 @@ public class ItemsTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -30295,6 +32371,7 @@ public class ItemsTest : TestBase
                 PageHeight = 0,
                 PageNumber = 0,
                 PageWidth = 0,
+                ParseConcerns = [new() { Details = "details", Type = "type" }],
                 Revisions =
                 [
                     new()
@@ -30372,6 +32449,7 @@ public class ItemsTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -30384,6 +32462,7 @@ public class ItemsTest : TestBase
                     PageHeight = 0,
                     PageNumber = 0,
                     PageWidth = 0,
+                    ParseConcerns = [new() { Details = "details", Type = "type" }],
                     Revisions =
                     [
                         new()
@@ -30464,6 +32543,7 @@ public class ItemsTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -30476,6 +32556,7 @@ public class ItemsTest : TestBase
                     PageHeight = 0,
                     PageNumber = 0,
                     PageWidth = 0,
+                    ParseConcerns = [new() { Details = "details", Type = "type" }],
                     Revisions =
                     [
                         new()
@@ -30549,6 +32630,7 @@ public class ItemsTest : TestBase
                                 Y = 0,
                                 Confidence = 0,
                                 EndIndex = 0,
+                                ImageFilename = "image_filename",
                                 Label = "label",
                                 R = 0,
                                 StartIndex = 0,
@@ -30561,6 +32643,7 @@ public class ItemsTest : TestBase
                 PageHeight = 0,
                 PageNumber = 0,
                 PageWidth = 0,
+                ParseConcerns = [new() { Details = "details", Type = "type" }],
                 Revisions =
                 [
                     new()
@@ -30638,6 +32721,7 @@ public class ItemsTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -30650,6 +32734,7 @@ public class ItemsTest : TestBase
                     PageHeight = 0,
                     PageNumber = 0,
                     PageWidth = 0,
+                    ParseConcerns = [new() { Details = "details", Type = "type" }],
                     Revisions =
                     [
                         new()
@@ -30724,6 +32809,7 @@ public class ItemsTest : TestBase
                                     Y = 0,
                                     Confidence = 0,
                                     EndIndex = 0,
+                                    ImageFilename = "image_filename",
                                     Label = "label",
                                     R = 0,
                                     StartIndex = 0,
@@ -30736,6 +32822,7 @@ public class ItemsTest : TestBase
                     PageHeight = 0,
                     PageNumber = 0,
                     PageWidth = 0,
+                    ParseConcerns = [new() { Details = "details", Type = "type" }],
                     Revisions =
                     [
                         new()
@@ -30811,6 +32898,7 @@ public class ItemsPageTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -30823,6 +32911,7 @@ public class ItemsPageTest : TestBase
             PageHeight = 0,
             PageNumber = 0,
             PageWidth = 0,
+            ParseConcerns = [new() { Details = "details", Type = "type" }],
             Revisions =
             [
                 new()
@@ -30901,6 +32990,7 @@ public class ItemsPageTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -30913,6 +33003,7 @@ public class ItemsPageTest : TestBase
             PageHeight = 0,
             PageNumber = 0,
             PageWidth = 0,
+            ParseConcerns = [new() { Details = "details", Type = "type" }],
             Revisions =
             [
                 new()
@@ -31006,6 +33097,7 @@ public class StructuredResultPageTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -31018,6 +33110,7 @@ public class StructuredResultPageTest : TestBase
             PageHeight = 0,
             PageNumber = 0,
             PageWidth = 0,
+            ParseConcerns = [new() { Details = "details", Type = "type" }],
             Revisions =
             [
                 new()
@@ -31078,6 +33171,7 @@ public class StructuredResultPageTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -31091,6 +33185,10 @@ public class StructuredResultPageTest : TestBase
         long expectedPageNumber = 0;
         double expectedPageWidth = 0;
         JsonElement expectedSuccess = JsonSerializer.SerializeToElement(true);
+        List<Parsing::StructuredResultPageParseConcern> expectedParseConcerns =
+        [
+            new() { Details = "details", Type = "type" },
+        ];
         List<Parsing::Revision> expectedRevisions =
         [
             new()
@@ -31143,6 +33241,12 @@ public class StructuredResultPageTest : TestBase
         Assert.Equal(expectedPageNumber, model.PageNumber);
         Assert.Equal(expectedPageWidth, model.PageWidth);
         Assert.True(JsonElement.DeepEquals(expectedSuccess, model.Success));
+        Assert.NotNull(model.ParseConcerns);
+        Assert.Equal(expectedParseConcerns.Count, model.ParseConcerns.Count);
+        for (int i = 0; i < expectedParseConcerns.Count; i++)
+        {
+            Assert.Equal(expectedParseConcerns[i], model.ParseConcerns[i]);
+        }
         Assert.NotNull(model.Revisions);
         Assert.Equal(expectedRevisions.Count, model.Revisions.Count);
         for (int i = 0; i < expectedRevisions.Count; i++)
@@ -31172,6 +33276,7 @@ public class StructuredResultPageTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -31184,6 +33289,7 @@ public class StructuredResultPageTest : TestBase
             PageHeight = 0,
             PageNumber = 0,
             PageWidth = 0,
+            ParseConcerns = [new() { Details = "details", Type = "type" }],
             Revisions =
             [
                 new()
@@ -31258,6 +33364,7 @@ public class StructuredResultPageTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -31270,6 +33377,7 @@ public class StructuredResultPageTest : TestBase
             PageHeight = 0,
             PageNumber = 0,
             PageWidth = 0,
+            ParseConcerns = [new() { Details = "details", Type = "type" }],
             Revisions =
             [
                 new()
@@ -31337,6 +33445,7 @@ public class StructuredResultPageTest : TestBase
                         Y = 0,
                         Confidence = 0,
                         EndIndex = 0,
+                        ImageFilename = "image_filename",
                         Label = "label",
                         R = 0,
                         StartIndex = 0,
@@ -31350,6 +33459,10 @@ public class StructuredResultPageTest : TestBase
         long expectedPageNumber = 0;
         double expectedPageWidth = 0;
         JsonElement expectedSuccess = JsonSerializer.SerializeToElement(true);
+        List<Parsing::StructuredResultPageParseConcern> expectedParseConcerns =
+        [
+            new() { Details = "details", Type = "type" },
+        ];
         List<Parsing::Revision> expectedRevisions =
         [
             new()
@@ -31402,6 +33515,12 @@ public class StructuredResultPageTest : TestBase
         Assert.Equal(expectedPageNumber, deserialized.PageNumber);
         Assert.Equal(expectedPageWidth, deserialized.PageWidth);
         Assert.True(JsonElement.DeepEquals(expectedSuccess, deserialized.Success));
+        Assert.NotNull(deserialized.ParseConcerns);
+        Assert.Equal(expectedParseConcerns.Count, deserialized.ParseConcerns.Count);
+        for (int i = 0; i < expectedParseConcerns.Count; i++)
+        {
+            Assert.Equal(expectedParseConcerns[i], deserialized.ParseConcerns[i]);
+        }
         Assert.NotNull(deserialized.Revisions);
         Assert.Equal(expectedRevisions.Count, deserialized.Revisions.Count);
         for (int i = 0; i < expectedRevisions.Count; i++)
@@ -31431,6 +33550,7 @@ public class StructuredResultPageTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -31443,6 +33563,7 @@ public class StructuredResultPageTest : TestBase
             PageHeight = 0,
             PageNumber = 0,
             PageWidth = 0,
+            ParseConcerns = [new() { Details = "details", Type = "type" }],
             Revisions =
             [
                 new()
@@ -31511,6 +33632,7 @@ public class StructuredResultPageTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -31525,6 +33647,8 @@ public class StructuredResultPageTest : TestBase
             PageWidth = 0,
         };
 
+        Assert.Null(model.ParseConcerns);
+        Assert.False(model.RawData.ContainsKey("parse_concerns"));
         Assert.Null(model.Revisions);
         Assert.False(model.RawData.ContainsKey("revisions"));
     }
@@ -31550,6 +33674,7 @@ public class StructuredResultPageTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -31588,6 +33713,7 @@ public class StructuredResultPageTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -31601,9 +33727,12 @@ public class StructuredResultPageTest : TestBase
             PageNumber = 0,
             PageWidth = 0,
 
+            ParseConcerns = null,
             Revisions = null,
         };
 
+        Assert.Null(model.ParseConcerns);
+        Assert.True(model.RawData.ContainsKey("parse_concerns"));
         Assert.Null(model.Revisions);
         Assert.True(model.RawData.ContainsKey("revisions"));
     }
@@ -31629,6 +33758,7 @@ public class StructuredResultPageTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -31642,6 +33772,7 @@ public class StructuredResultPageTest : TestBase
             PageNumber = 0,
             PageWidth = 0,
 
+            ParseConcerns = null,
             Revisions = null,
         };
 
@@ -31669,6 +33800,7 @@ public class StructuredResultPageTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -31681,6 +33813,7 @@ public class StructuredResultPageTest : TestBase
             PageHeight = 0,
             PageNumber = 0,
             PageWidth = 0,
+            ParseConcerns = [new() { Details = "details", Type = "type" }],
             Revisions =
             [
                 new()
@@ -31750,6 +33883,7 @@ public class StructuredResultPageItemTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -31782,6 +33916,7 @@ public class StructuredResultPageItemTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -31802,6 +33937,7 @@ public class StructuredResultPageItemTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -31833,6 +33969,7 @@ public class StructuredResultPageItemTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -31853,6 +33990,7 @@ public class StructuredResultPageItemTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -31881,6 +34019,7 @@ public class StructuredResultPageItemTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -31909,6 +34048,7 @@ public class StructuredResultPageItemTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -31937,6 +34077,7 @@ public class StructuredResultPageItemTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -31968,6 +34109,7 @@ public class StructuredResultPageItemTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -31988,6 +34130,7 @@ public class StructuredResultPageItemTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -32020,6 +34163,7 @@ public class StructuredResultPageItemTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -32050,6 +34194,7 @@ public class StructuredResultPageItemTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -32077,6 +34222,7 @@ public class StructuredResultPageItemTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -32115,6 +34261,7 @@ public class StructuredResultPageItemTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -32135,6 +34282,7 @@ public class StructuredResultPageItemTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -32172,6 +34320,7 @@ public class StructuredResultPageItemTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -32192,6 +34341,7 @@ public class StructuredResultPageItemTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -32226,6 +34376,7 @@ public class StructuredResultPageItemTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -32260,6 +34411,7 @@ public class StructuredResultPageItemTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -32294,6 +34446,7 @@ public class StructuredResultPageItemTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -32331,6 +34484,7 @@ public class StructuredResultPageItemTest : TestBase
                             Y = 0,
                             Confidence = 0,
                             EndIndex = 0,
+                            ImageFilename = "image_filename",
                             Label = "label",
                             R = 0,
                             StartIndex = 0,
@@ -32351,6 +34505,7 @@ public class StructuredResultPageItemTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -32389,6 +34544,7 @@ public class StructuredResultPageItemTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -32425,6 +34581,7 @@ public class StructuredResultPageItemTest : TestBase
                     Y = 0,
                     Confidence = 0,
                     EndIndex = 0,
+                    ImageFilename = "image_filename",
                     Label = "label",
                     R = 0,
                     StartIndex = 0,
@@ -32439,6 +34596,92 @@ public class StructuredResultPageItemTest : TestBase
         );
 
         Assert.Equal(value, deserialized);
+    }
+}
+
+public class StructuredResultPageParseConcernTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new Parsing::StructuredResultPageParseConcern
+        {
+            Details = "details",
+            Type = "type",
+        };
+
+        string expectedDetails = "details";
+        string expectedType = "type";
+
+        Assert.Equal(expectedDetails, model.Details);
+        Assert.Equal(expectedType, model.Type);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new Parsing::StructuredResultPageParseConcern
+        {
+            Details = "details",
+            Type = "type",
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Parsing::StructuredResultPageParseConcern>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new Parsing::StructuredResultPageParseConcern
+        {
+            Details = "details",
+            Type = "type",
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Parsing::StructuredResultPageParseConcern>(
+            element,
+            ModelBase.SerializerOptions
+        );
+        Assert.NotNull(deserialized);
+
+        string expectedDetails = "details";
+        string expectedType = "type";
+
+        Assert.Equal(expectedDetails, deserialized.Details);
+        Assert.Equal(expectedType, deserialized.Type);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new Parsing::StructuredResultPageParseConcern
+        {
+            Details = "details",
+            Type = "type",
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new Parsing::StructuredResultPageParseConcern
+        {
+            Details = "details",
+            Type = "type",
+        };
+
+        Parsing::StructuredResultPageParseConcern copied = new(model);
+
+        Assert.Equal(model, copied);
     }
 }
 

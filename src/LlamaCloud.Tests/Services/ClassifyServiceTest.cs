@@ -53,4 +53,15 @@ public class ClassifyServiceTest : TestBase
         );
         classify.Validate();
     }
+
+    [Fact(Skip = "Mock server tests are disabled")]
+    public async Task GetCompletion_Works()
+    {
+        var response = await this.client.Classify.GetCompletion(
+            "job_id",
+            new(),
+            TestContext.Current.CancellationToken
+        );
+        response.Validate();
+    }
 }

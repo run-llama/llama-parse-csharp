@@ -123,6 +123,31 @@ public interface IParsingService
     );
 
     /// <summary>
+    /// Retrieve a parse job once it reaches a status (long-polling).
+    ///
+    /// <para>The request stays open until the job reaches `condition` or
+    /// `timeout_seconds` passes, then returns the job as `GET /parse/{job_id}` does,
+    /// `expand` included. `terminal` (the default) waits for COMPLETED, FAILED or
+    /// CANCELLED; `running` returns once the job has started or finished.</para>
+    ///
+    /// <para>The `X-Wait-Outcome` header says why the request ended: `met` when the job
+    /// reached the condition, `timeout` when the wait ended before the job got there
+    /// (send the request again to keep waiting), and `skipped` when the server answered
+    /// without waiting (pause a second or two before asking again).</para>
+    /// </summary>
+    Task<ParsingGetCompletionResponse> GetCompletion(
+        ParsingGetCompletionParams parameters,
+        CancellationToken cancellationToken = default
+    );
+
+    /// <inheritdoc cref="GetCompletion(ParsingGetCompletionParams, CancellationToken)"/>
+    Task<ParsingGetCompletionResponse> GetCompletion(
+        string jobID,
+        ParsingGetCompletionParams? parameters = null,
+        CancellationToken cancellationToken = default
+    );
+
+    /// <summary>
     /// List the parse versions accepted by each tier and what `latest` resolves to.
     /// </summary>
     Task<ParsingListVersionsResponse> ListVersions(
@@ -207,6 +232,22 @@ public interface IParsingServiceWithRawResponse
     Task<HttpResponse<ParsingGetResponse>> Get(
         string jobID,
         ParsingGetParams? parameters = null,
+        CancellationToken cancellationToken = default
+    );
+
+    /// <summary>
+    /// Returns a raw HTTP response for <c>get /api/v2/parse/{job_id}/completion</c>, but is otherwise the
+    /// same as <see cref="IParsingService.GetCompletion(ParsingGetCompletionParams, CancellationToken)"/>.
+    /// </summary>
+    Task<HttpResponse<ParsingGetCompletionResponse>> GetCompletion(
+        ParsingGetCompletionParams parameters,
+        CancellationToken cancellationToken = default
+    );
+
+    /// <inheritdoc cref="GetCompletion(ParsingGetCompletionParams, CancellationToken)"/>
+    Task<HttpResponse<ParsingGetCompletionResponse>> GetCompletion(
+        string jobID,
+        ParsingGetCompletionParams? parameters = null,
         CancellationToken cancellationToken = default
     );
 

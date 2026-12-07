@@ -113,6 +113,31 @@ public interface IClassifyService
         ClassifyGetParams? parameters = null,
         CancellationToken cancellationToken = default
     );
+
+    /// <summary>
+    /// Get a classify job once it reaches a status (long-polling).
+    ///
+    /// <para>The request stays open until the job reaches `condition` or
+    /// `timeout_seconds` passes, then returns the job as `GET /classify/{job_id}` does,
+    /// `expand` included. `terminal` (the default) waits for COMPLETED, FAILED or
+    /// CANCELLED; `running` returns once the job has started or finished.</para>
+    ///
+    /// <para>The `X-Wait-Outcome` header says why the request ended: `met` when the job
+    /// reached the condition, `timeout` when the wait ended before the job got there
+    /// (send the request again to keep waiting), and `skipped` when the server answered
+    /// without waiting (pause a second or two before asking again).</para>
+    /// </summary>
+    Task<ClassifyGetCompletionResponse> GetCompletion(
+        ClassifyGetCompletionParams parameters,
+        CancellationToken cancellationToken = default
+    );
+
+    /// <inheritdoc cref="GetCompletion(ClassifyGetCompletionParams, CancellationToken)"/>
+    Task<ClassifyGetCompletionResponse> GetCompletion(
+        string jobID,
+        ClassifyGetCompletionParams? parameters = null,
+        CancellationToken cancellationToken = default
+    );
 }
 
 /// <summary>
@@ -191,6 +216,22 @@ public interface IClassifyServiceWithRawResponse
     Task<HttpResponse<ClassifyGetResponse>> Get(
         string jobID,
         ClassifyGetParams? parameters = null,
+        CancellationToken cancellationToken = default
+    );
+
+    /// <summary>
+    /// Returns a raw HTTP response for <c>get /api/v2/classify/{job_id}/completion</c>, but is otherwise the
+    /// same as <see cref="IClassifyService.GetCompletion(ClassifyGetCompletionParams, CancellationToken)"/>.
+    /// </summary>
+    Task<HttpResponse<ClassifyGetCompletionResponse>> GetCompletion(
+        ClassifyGetCompletionParams parameters,
+        CancellationToken cancellationToken = default
+    );
+
+    /// <inheritdoc cref="GetCompletion(ClassifyGetCompletionParams, CancellationToken)"/>
+    Task<HttpResponse<ClassifyGetCompletionResponse>> GetCompletion(
+        string jobID,
+        ClassifyGetCompletionParams? parameters = null,
         CancellationToken cancellationToken = default
     );
 }

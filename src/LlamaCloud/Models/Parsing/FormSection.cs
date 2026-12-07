@@ -920,9 +920,26 @@ public sealed record class FormSectionGroundingIDLineWord : JsonModel
     }
 
     /// <summary>
+    /// Set to 'glyph_advances' when supplied glyph advances positioned every character
+    /// box. An absent marker leaves the positioning method unknown. Older outputs
+    /// can omit it, and joined words can combine glyph-positioned and interpolated boxes.
+    /// </summary>
+    public ApiEnum<string, FormSectionGroundingIDLineWordCharGeometry>? CharGeometry
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<
+                ApiEnum<string, FormSectionGroundingIDLineWordCharGeometry>
+            >("char_geometry");
+        }
+        init { this._rawData.Set("char_geometry", value); }
+    }
+
+    /// <summary>
     /// Per-character grounding within the word, present when `granular_bboxes` includes
-    /// 'char' (Agentic Plus only). Each box is an even split of the word box across
-    /// the word's characters.
+    /// 'char' (Agentic Plus only). Boxes follow the glyph advances when available,
+    /// otherwise they divide the word box evenly.
     /// </summary>
     public IReadOnlyList<FormSectionGroundingIDLineWordChar>? Chars
     {
@@ -947,6 +964,7 @@ public sealed record class FormSectionGroundingIDLineWord : JsonModel
     {
         this.Bbox.Validate();
         _ = this.Span;
+        this.CharGeometry?.Validate();
         foreach (var item in this.Chars ?? [])
         {
             item.Validate();
@@ -991,6 +1009,53 @@ class FormSectionGroundingIDLineWordFromRaw : IFromRawJson<FormSectionGroundingI
     public FormSectionGroundingIDLineWord FromRawUnchecked(
         IReadOnlyDictionary<string, JsonElement> rawData
     ) => FormSectionGroundingIDLineWord.FromRawUnchecked(rawData);
+}
+
+/// <summary>
+/// Set to 'glyph_advances' when supplied glyph advances positioned every character
+/// box. An absent marker leaves the positioning method unknown. Older outputs can
+/// omit it, and joined words can combine glyph-positioned and interpolated boxes.
+/// </summary>
+[JsonConverter(typeof(FormSectionGroundingIDLineWordCharGeometryConverter))]
+public enum FormSectionGroundingIDLineWordCharGeometry
+{
+    GlyphAdvances,
+}
+
+sealed class FormSectionGroundingIDLineWordCharGeometryConverter
+    : JsonConverter<FormSectionGroundingIDLineWordCharGeometry>
+{
+    public override FormSectionGroundingIDLineWordCharGeometry Read(
+        ref Utf8JsonReader reader,
+        System::Type typeToConvert,
+        JsonSerializerOptions options
+    )
+    {
+        return JsonSerializer.Deserialize<string>(ref reader, options) switch
+        {
+            "glyph_advances" => FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances,
+            _ => (FormSectionGroundingIDLineWordCharGeometry)(-1),
+        };
+    }
+
+    public override void Write(
+        Utf8JsonWriter writer,
+        FormSectionGroundingIDLineWordCharGeometry value,
+        JsonSerializerOptions options
+    )
+    {
+        JsonSerializer.Serialize(
+            writer,
+            value switch
+            {
+                FormSectionGroundingIDLineWordCharGeometry.GlyphAdvances => "glyph_advances",
+                _ => throw new LlamaCloudInvalidDataException(
+                    string.Format("Invalid value '{0}' in {1}", value, nameof(value))
+                ),
+            },
+            options
+        );
+    }
 }
 
 /// <summary>
@@ -1337,9 +1402,26 @@ public sealed record class FormSectionGroundingLabelLineWord : JsonModel
     }
 
     /// <summary>
+    /// Set to 'glyph_advances' when supplied glyph advances positioned every character
+    /// box. An absent marker leaves the positioning method unknown. Older outputs
+    /// can omit it, and joined words can combine glyph-positioned and interpolated boxes.
+    /// </summary>
+    public ApiEnum<string, FormSectionGroundingLabelLineWordCharGeometry>? CharGeometry
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<
+                ApiEnum<string, FormSectionGroundingLabelLineWordCharGeometry>
+            >("char_geometry");
+        }
+        init { this._rawData.Set("char_geometry", value); }
+    }
+
+    /// <summary>
     /// Per-character grounding within the word, present when `granular_bboxes` includes
-    /// 'char' (Agentic Plus only). Each box is an even split of the word box across
-    /// the word's characters.
+    /// 'char' (Agentic Plus only). Boxes follow the glyph advances when available,
+    /// otherwise they divide the word box evenly.
     /// </summary>
     public IReadOnlyList<FormSectionGroundingLabelLineWordChar>? Chars
     {
@@ -1364,6 +1446,7 @@ public sealed record class FormSectionGroundingLabelLineWord : JsonModel
     {
         this.Bbox.Validate();
         _ = this.Span;
+        this.CharGeometry?.Validate();
         foreach (var item in this.Chars ?? [])
         {
             item.Validate();
@@ -1408,6 +1491,53 @@ class FormSectionGroundingLabelLineWordFromRaw : IFromRawJson<FormSectionGroundi
     public FormSectionGroundingLabelLineWord FromRawUnchecked(
         IReadOnlyDictionary<string, JsonElement> rawData
     ) => FormSectionGroundingLabelLineWord.FromRawUnchecked(rawData);
+}
+
+/// <summary>
+/// Set to 'glyph_advances' when supplied glyph advances positioned every character
+/// box. An absent marker leaves the positioning method unknown. Older outputs can
+/// omit it, and joined words can combine glyph-positioned and interpolated boxes.
+/// </summary>
+[JsonConverter(typeof(FormSectionGroundingLabelLineWordCharGeometryConverter))]
+public enum FormSectionGroundingLabelLineWordCharGeometry
+{
+    GlyphAdvances,
+}
+
+sealed class FormSectionGroundingLabelLineWordCharGeometryConverter
+    : JsonConverter<FormSectionGroundingLabelLineWordCharGeometry>
+{
+    public override FormSectionGroundingLabelLineWordCharGeometry Read(
+        ref Utf8JsonReader reader,
+        System::Type typeToConvert,
+        JsonSerializerOptions options
+    )
+    {
+        return JsonSerializer.Deserialize<string>(ref reader, options) switch
+        {
+            "glyph_advances" => FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances,
+            _ => (FormSectionGroundingLabelLineWordCharGeometry)(-1),
+        };
+    }
+
+    public override void Write(
+        Utf8JsonWriter writer,
+        FormSectionGroundingLabelLineWordCharGeometry value,
+        JsonSerializerOptions options
+    )
+    {
+        JsonSerializer.Serialize(
+            writer,
+            value switch
+            {
+                FormSectionGroundingLabelLineWordCharGeometry.GlyphAdvances => "glyph_advances",
+                _ => throw new LlamaCloudInvalidDataException(
+                    string.Format("Invalid value '{0}' in {1}", value, nameof(value))
+                ),
+            },
+            options
+        );
+    }
 }
 
 /// <summary>

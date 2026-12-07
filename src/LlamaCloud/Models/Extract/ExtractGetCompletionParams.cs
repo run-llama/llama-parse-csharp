@@ -1,0 +1,260 @@
+using System;
+using System.Collections.Frozen;
+using System.Collections.Generic;
+using System.Collections.Immutable;
+using System.Diagnostics.CodeAnalysis;
+using System.Net.Http;
+using System.Text.Json;
+using System.Text.Json.Serialization;
+using LlamaCloud.Core;
+using LlamaCloud.Exceptions;
+
+namespace LlamaCloud.Models.Extract;
+
+/// <summary>
+/// Get an extraction job once it reaches a status (long-polling).
+///
+/// <para>The request stays open until the job reaches `condition` or `timeout_seconds`
+/// passes, then returns the job as `GET /extract/{job_id}` does, `expand` included.
+/// `terminal` (the default) waits for COMPLETED, FAILED or CANCELLED; `running`
+/// returns once the job has started or finished.</para>
+///
+/// <para>The `X-Wait-Outcome` header says why the request ended: `met` when the job
+/// reached the condition, `timeout` when the wait ended before the job got there
+/// (send the request again to keep waiting), and `skipped` when the server answered
+/// without waiting (pause a second or two before asking again).</para>
+///
+/// <para>NOTE: Do not inherit from this type outside the SDK unless you're okay with
+/// breaking changes in non-major versions. We may add new methods in the future that
+/// cause existing derived classes to break.</para>
+/// </summary>
+public record class ExtractGetCompletionParams : ParamsBase
+{
+    public string? JobID { get; init; }
+
+    /// <summary>
+    /// How far along the job must be for the request to answer.
+    /// </summary>
+    public ApiEnum<string, Condition>? Condition
+    {
+        get
+        {
+            this._rawQueryData.Freeze();
+            return this._rawQueryData.GetNullableClass<ApiEnum<string, Condition>>("condition");
+        }
+        init
+        {
+            if (value == null)
+            {
+                return;
+            }
+
+            this._rawQueryData.Set("condition", value);
+        }
+    }
+
+    /// <summary>
+    /// Additional fields to include: configuration, extract_metadata, usage
+    /// </summary>
+    public IReadOnlyList<string>? Expand
+    {
+        get
+        {
+            this._rawQueryData.Freeze();
+            return this._rawQueryData.GetNullableStruct<ImmutableArray<string>>("expand");
+        }
+        init
+        {
+            if (value == null)
+            {
+                return;
+            }
+
+            this._rawQueryData.Set<ImmutableArray<string>?>(
+                "expand",
+                value == null ? null : ImmutableArray.ToImmutableArray(value)
+            );
+        }
+    }
+
+    public string? OrganizationID
+    {
+        get
+        {
+            this._rawQueryData.Freeze();
+            return this._rawQueryData.GetNullableClass<string>("organization_id");
+        }
+        init { this._rawQueryData.Set("organization_id", value); }
+    }
+
+    public string? ProjectID
+    {
+        get
+        {
+            this._rawQueryData.Freeze();
+            return this._rawQueryData.GetNullableClass<string>("project_id");
+        }
+        init { this._rawQueryData.Set("project_id", value); }
+    }
+
+    /// <summary>
+    /// Longest time to hold the request, in seconds. The server may answer sooner.
+    /// </summary>
+    public double? TimeoutSeconds
+    {
+        get
+        {
+            this._rawQueryData.Freeze();
+            return this._rawQueryData.GetNullableStruct<double>("timeout_seconds");
+        }
+        init { this._rawQueryData.Set("timeout_seconds", value); }
+    }
+
+    public ExtractGetCompletionParams() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public ExtractGetCompletionParams(ExtractGetCompletionParams extractGetCompletionParams)
+        : base(extractGetCompletionParams)
+    {
+        this.JobID = extractGetCompletionParams.JobID;
+    }
+#pragma warning restore CS8618
+
+    public ExtractGetCompletionParams(
+        IReadOnlyDictionary<string, JsonElement> rawHeaderData,
+        IReadOnlyDictionary<string, JsonElement> rawQueryData
+    )
+    {
+        this._rawHeaderData = new(rawHeaderData);
+        this._rawQueryData = new(rawQueryData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    ExtractGetCompletionParams(
+        FrozenDictionary<string, JsonElement> rawHeaderData,
+        FrozenDictionary<string, JsonElement> rawQueryData,
+        string jobID
+    )
+    {
+        this._rawHeaderData = new(rawHeaderData);
+        this._rawQueryData = new(rawQueryData);
+        this.JobID = jobID;
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="IFromRawJson{T}.FromRawUnchecked"/>
+    public static ExtractGetCompletionParams FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawHeaderData,
+        IReadOnlyDictionary<string, JsonElement> rawQueryData,
+        string jobID
+    )
+    {
+        return new(
+            FrozenDictionary.ToFrozenDictionary(rawHeaderData),
+            FrozenDictionary.ToFrozenDictionary(rawQueryData),
+            jobID
+        );
+    }
+
+    public override string ToString() =>
+        JsonSerializer.Serialize(
+            FriendlyJsonPrinter.PrintValue(
+                new Dictionary<string, JsonElement>()
+                {
+                    ["JobID"] = JsonSerializer.SerializeToElement(this.JobID),
+                    ["HeaderData"] = FriendlyJsonPrinter.PrintValue(
+                        JsonSerializer.SerializeToElement(this._rawHeaderData.Freeze())
+                    ),
+                    ["QueryData"] = FriendlyJsonPrinter.PrintValue(
+                        JsonSerializer.SerializeToElement(this._rawQueryData.Freeze())
+                    ),
+                }
+            ),
+            ModelBase.ToStringSerializerOptions
+        );
+
+    public virtual bool Equals(ExtractGetCompletionParams? other)
+    {
+        if (other == null)
+        {
+            return false;
+        }
+        return (this.JobID?.Equals(other.JobID) ?? other.JobID == null)
+            && this._rawHeaderData.Equals(other._rawHeaderData)
+            && this._rawQueryData.Equals(other._rawQueryData);
+    }
+
+    public override Uri Url(ClientOptions options)
+    {
+        return new UriBuilder(
+            options.BaseUrl.ToString().TrimEnd('/')
+                + string.Format("/api/v2/extract/{0}/completion", this.JobID)
+        )
+        {
+            Query = this.QueryString(options),
+        }.Uri;
+    }
+
+    internal override void AddHeadersToRequest(HttpRequestMessage request, ClientOptions options)
+    {
+        ParamsBase.AddDefaultHeaders(request, options);
+        foreach (var item in this.RawHeaderData)
+        {
+            ParamsBase.AddHeaderElementToRequest(request, item.Key, item.Value);
+        }
+    }
+
+    public override int GetHashCode()
+    {
+        return 0;
+    }
+}
+
+/// <summary>
+/// How far along the job must be for the request to answer.
+/// </summary>
+[JsonConverter(typeof(ConditionConverter))]
+public enum Condition
+{
+    Running,
+    Terminal,
+}
+
+sealed class ConditionConverter : JsonConverter<Condition>
+{
+    public override Condition Read(
+        ref Utf8JsonReader reader,
+        Type typeToConvert,
+        JsonSerializerOptions options
+    )
+    {
+        return JsonSerializer.Deserialize<string>(ref reader, options) switch
+        {
+            "running" => Condition.Running,
+            "terminal" => Condition.Terminal,
+            _ => (Condition)(-1),
+        };
+    }
+
+    public override void Write(
+        Utf8JsonWriter writer,
+        Condition value,
+        JsonSerializerOptions options
+    )
+    {
+        JsonSerializer.Serialize(
+            writer,
+            value switch
+            {
+                Condition.Running => "running",
+                Condition.Terminal => "terminal",
+                _ => throw new LlamaCloudInvalidDataException(
+                    string.Format("Invalid value '{0}' in {1}", value, nameof(value))
+                ),
+            },
+            options
+        );
+    }
+}

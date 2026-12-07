@@ -13,7 +13,7 @@ public class HuggingFaceInferenceApiEmbeddingTest : TestBase
     {
         var model = new HuggingFaceInferenceApiEmbedding
         {
-            Token = "string",
+            Token = true,
             ClassName = "class_name",
             Cookies = new Dictionary<string, string>() { { "foo", "string" } },
             EmbedBatchSize = 1,
@@ -27,7 +27,7 @@ public class HuggingFaceInferenceApiEmbeddingTest : TestBase
             Timeout = 0,
         };
 
-        Token expectedToken = "string";
+        Token expectedToken = true;
         string expectedClassName = "class_name";
         Dictionary<string, string> expectedCookies = new() { { "foo", "string" } };
         long expectedEmbedBatchSize = 1;
@@ -73,7 +73,7 @@ public class HuggingFaceInferenceApiEmbeddingTest : TestBase
     {
         var model = new HuggingFaceInferenceApiEmbedding
         {
-            Token = "string",
+            Token = true,
             ClassName = "class_name",
             Cookies = new Dictionary<string, string>() { { "foo", "string" } },
             EmbedBatchSize = 1,
@@ -101,7 +101,7 @@ public class HuggingFaceInferenceApiEmbeddingTest : TestBase
     {
         var model = new HuggingFaceInferenceApiEmbedding
         {
-            Token = "string",
+            Token = true,
             ClassName = "class_name",
             Cookies = new Dictionary<string, string>() { { "foo", "string" } },
             EmbedBatchSize = 1,
@@ -122,7 +122,7 @@ public class HuggingFaceInferenceApiEmbeddingTest : TestBase
         );
         Assert.NotNull(deserialized);
 
-        Token expectedToken = "string";
+        Token expectedToken = true;
         string expectedClassName = "class_name";
         Dictionary<string, string> expectedCookies = new() { { "foo", "string" } };
         long expectedEmbedBatchSize = 1;
@@ -168,7 +168,7 @@ public class HuggingFaceInferenceApiEmbeddingTest : TestBase
     {
         var model = new HuggingFaceInferenceApiEmbedding
         {
-            Token = "string",
+            Token = true,
             ClassName = "class_name",
             Cookies = new Dictionary<string, string>() { { "foo", "string" } },
             EmbedBatchSize = 1,
@@ -190,7 +190,7 @@ public class HuggingFaceInferenceApiEmbeddingTest : TestBase
     {
         var model = new HuggingFaceInferenceApiEmbedding
         {
-            Token = "string",
+            Token = true,
             Cookies = new Dictionary<string, string>() { { "foo", "string" } },
             Headers = new Dictionary<string, string>() { { "foo", "string" } },
             ModelName = "model_name",
@@ -213,7 +213,7 @@ public class HuggingFaceInferenceApiEmbeddingTest : TestBase
     {
         var model = new HuggingFaceInferenceApiEmbedding
         {
-            Token = "string",
+            Token = true,
             Cookies = new Dictionary<string, string>() { { "foo", "string" } },
             Headers = new Dictionary<string, string>() { { "foo", "string" } },
             ModelName = "model_name",
@@ -233,7 +233,7 @@ public class HuggingFaceInferenceApiEmbeddingTest : TestBase
     {
         var model = new HuggingFaceInferenceApiEmbedding
         {
-            Token = "string",
+            Token = true,
             Cookies = new Dictionary<string, string>() { { "foo", "string" } },
             Headers = new Dictionary<string, string>() { { "foo", "string" } },
             ModelName = "model_name",
@@ -260,7 +260,7 @@ public class HuggingFaceInferenceApiEmbeddingTest : TestBase
     {
         var model = new HuggingFaceInferenceApiEmbedding
         {
-            Token = "string",
+            Token = true,
             Cookies = new Dictionary<string, string>() { { "foo", "string" } },
             Headers = new Dictionary<string, string>() { { "foo", "string" } },
             ModelName = "model_name",
@@ -392,7 +392,7 @@ public class HuggingFaceInferenceApiEmbeddingTest : TestBase
     {
         var model = new HuggingFaceInferenceApiEmbedding
         {
-            Token = "string",
+            Token = true,
             ClassName = "class_name",
             Cookies = new Dictionary<string, string>() { { "foo", "string" } },
             EmbedBatchSize = 1,
@@ -415,13 +415,6 @@ public class HuggingFaceInferenceApiEmbeddingTest : TestBase
 public class TokenTest : TestBase
 {
     [Fact]
-    public void StringValidationWorks()
-    {
-        Token value = "string";
-        value.Validate();
-    }
-
-    [Fact]
     public void BoolValidationWorks()
     {
         Token value = true;
@@ -429,9 +422,16 @@ public class TokenTest : TestBase
     }
 
     [Fact]
-    public void StringSerializationRoundtripWorks()
+    public void StringValidationWorks()
     {
         Token value = "string";
+        value.Validate();
+    }
+
+    [Fact]
+    public void BoolSerializationRoundtripWorks()
+    {
+        Token value = true;
         string element = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
         var deserialized = JsonSerializer.Deserialize<Token>(element, ModelBase.SerializerOptions);
 
@@ -439,9 +439,9 @@ public class TokenTest : TestBase
     }
 
     [Fact]
-    public void BoolSerializationRoundtripWorks()
+    public void StringSerializationRoundtripWorks()
     {
-        Token value = true;
+        Token value = "string";
         string element = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
         var deserialized = JsonSerializer.Deserialize<Token>(element, ModelBase.SerializerOptions);
 
