@@ -76,11 +76,22 @@ public abstract record class ModelBase
             new ApiEnumConverter<string, SplitGetResponseSplittingStrategyAllowUncategorized>(),
             new ApiEnumConverter<string, SplitGetResponseSplittingStrategySegmentBoundary>(),
             new ApiEnumConverter<string, SplitGetResponseWarningCode>(),
+            new ApiEnumConverter<string, SplitGetCompletionResponseDocumentInputType>(),
+            new ApiEnumConverter<
+                string,
+                SplitGetCompletionResponseSplittingStrategyAllowUncategorized
+            >(),
+            new ApiEnumConverter<
+                string,
+                SplitGetCompletionResponseSplittingStrategySegmentBoundary
+            >(),
+            new ApiEnumConverter<string, SplitGetCompletionResponseWarningCode>(),
             new ApiEnumConverter<string, ParseTier>(),
             new ApiEnumConverter<string, AllowUncategorized>(),
             new ApiEnumConverter<string, SegmentBoundary>(),
             new ApiEnumConverter<string, WebhookEvent>(),
             new ApiEnumConverter<string, Status>(),
+            new ApiEnumConverter<string, Condition>(),
             new ApiEnumConverter<string, Parsing::Type>(),
             new ApiEnumConverter<string, Parsing::FailPageMode>(),
             new ApiEnumConverter<string, Parsing::FooterItemType>(),
@@ -120,6 +131,15 @@ public abstract record class ModelBase
             new ApiEnumConverter<string, Parsing::JobStatus>(),
             new ApiEnumConverter<string, Parsing::Category>(),
             new ApiEnumConverter<string, Parsing::RevisionType>(),
+            new ApiEnumConverter<string, Parsing::ParsingGetCompletionResponseJobStatus>(),
+            new ApiEnumConverter<
+                string,
+                Parsing::ParsingGetCompletionResponseImagesContentMetadataImageCategory
+            >(),
+            new ApiEnumConverter<
+                string,
+                Parsing::ParsingGetCompletionResponseItemsPageStructuredResultPageRevisionType
+            >(),
             new ApiEnumConverter<string, Parsing::Agentic>(),
             new ApiEnumConverter<string, Parsing::AgenticPlus>(),
             new ApiEnumConverter<string, Parsing::CostEffective>(),
@@ -138,6 +158,7 @@ public abstract record class ModelBase
             new ApiEnumConverter<string, Parsing::ProcessingOptionsSpecializedChartParsing>(),
             new ApiEnumConverter<string, Parsing::WebhookOutputFormat>(),
             new ApiEnumConverter<string, Parsing::Status>(),
+            new ApiEnumConverter<string, Parsing::Condition>(),
             new ApiEnumConverter<string, Extract::Effort>(),
             new ApiEnumConverter<string, Extract::ExtractionTarget>(),
             new ApiEnumConverter<string, Extract::ParseTier>(),
@@ -149,6 +170,7 @@ public abstract record class ModelBase
             new ApiEnumConverter<string, Extract::WebhookEvent>(),
             new ApiEnumConverter<string, Extract::ReviewStatus>(),
             new ApiEnumConverter<string, Extract::Status>(),
+            new ApiEnumConverter<string, Extract::Condition>(),
             new ApiEnumConverter<string, Review::Action>(),
             new ApiEnumConverter<string, Review::Reason>(),
             new ApiEnumConverter<string, Review::Status>(),
@@ -184,8 +206,14 @@ public abstract record class ModelBase
             new ApiEnumConverter<string, Classify::ClassifyCancelResponseStatus>(),
             new ApiEnumConverter<string, Classify::ClassifyGetResponseDocumentInputType>(),
             new ApiEnumConverter<string, Classify::ClassifyGetResponseStatus>(),
+            new ApiEnumConverter<
+                string,
+                Classify::ClassifyGetCompletionResponseDocumentInputType
+            >(),
+            new ApiEnumConverter<string, Classify::ClassifyGetCompletionResponseStatus>(),
             new ApiEnumConverter<string, Classify::WebhookEvent>(),
             new ApiEnumConverter<string, Classify::Status>(),
+            new ApiEnumConverter<string, Classify::Condition>(),
             new ApiEnumConverter<string, Configurations::Mode>(),
             new ApiEnumConverter<
                 string,

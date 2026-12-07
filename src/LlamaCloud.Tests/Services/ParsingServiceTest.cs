@@ -56,6 +56,17 @@ public class ParsingServiceTest : TestBase
     }
 
     [Fact(Skip = "Mock server tests are disabled")]
+    public async Task GetCompletion_Works()
+    {
+        var response = await this.client.Parsing.GetCompletion(
+            "job_id",
+            new(),
+            TestContext.Current.CancellationToken
+        );
+        response.Validate();
+    }
+
+    [Fact(Skip = "Mock server tests are disabled")]
     public async Task ListVersions_Works()
     {
         var response = await this.client.Parsing.ListVersions(

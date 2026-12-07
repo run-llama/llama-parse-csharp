@@ -52,4 +52,15 @@ public class SplitServiceTest : TestBase
         );
         split.Validate();
     }
+
+    [Fact(Skip = "Mock server tests are disabled")]
+    public async Task GetCompletion_Works()
+    {
+        var response = await this.client.Split.GetCompletion(
+            "split_job_id",
+            new(),
+            TestContext.Current.CancellationToken
+        );
+        response.Validate();
+    }
 }

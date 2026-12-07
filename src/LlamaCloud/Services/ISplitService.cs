@@ -117,6 +117,31 @@ public interface ISplitService
         SplitGetParams? parameters = null,
         CancellationToken cancellationToken = default
     );
+
+    /// <summary>
+    /// Get a split job once it reaches a status (long-polling).
+    ///
+    /// <para>The request stays open until the job reaches `condition` or
+    /// `timeout_seconds` passes, then returns the job as `GET
+    /// /split/jobs/{split_job_id}` does. `terminal` (the default) waits for completed,
+    /// failed or cancelled; `processing` returns once the job has started or finished.</para>
+    ///
+    /// <para>The `X-Wait-Outcome` header says why the request ended: `met` when the job
+    /// reached the condition, `timeout` when the wait ended before the job got there
+    /// (send the request again to keep waiting), and `skipped` when the server answered
+    /// without waiting (pause a second or two before asking again).</para>
+    /// </summary>
+    Task<SplitGetCompletionResponse> GetCompletion(
+        SplitGetCompletionParams parameters,
+        CancellationToken cancellationToken = default
+    );
+
+    /// <inheritdoc cref="GetCompletion(SplitGetCompletionParams, CancellationToken)"/>
+    Task<SplitGetCompletionResponse> GetCompletion(
+        string splitJobID,
+        SplitGetCompletionParams? parameters = null,
+        CancellationToken cancellationToken = default
+    );
 }
 
 /// <summary>
@@ -195,6 +220,22 @@ public interface ISplitServiceWithRawResponse
     Task<HttpResponse<SplitGetResponse>> Get(
         string splitJobID,
         SplitGetParams? parameters = null,
+        CancellationToken cancellationToken = default
+    );
+
+    /// <summary>
+    /// Returns a raw HTTP response for <c>get /api/v1/split/jobs/{split_job_id}/completion</c>, but is otherwise the
+    /// same as <see cref="ISplitService.GetCompletion(SplitGetCompletionParams, CancellationToken)"/>.
+    /// </summary>
+    Task<HttpResponse<SplitGetCompletionResponse>> GetCompletion(
+        SplitGetCompletionParams parameters,
+        CancellationToken cancellationToken = default
+    );
+
+    /// <inheritdoc cref="GetCompletion(SplitGetCompletionParams, CancellationToken)"/>
+    Task<HttpResponse<SplitGetCompletionResponse>> GetCompletion(
+        string splitJobID,
+        SplitGetCompletionParams? parameters = null,
         CancellationToken cancellationToken = default
     );
 }

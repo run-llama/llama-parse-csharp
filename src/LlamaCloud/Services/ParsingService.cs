@@ -131,6 +131,30 @@ public sealed class ParsingService : IParsingService
     }
 
     /// <inheritdoc/>
+    public async Task<ParsingGetCompletionResponse> GetCompletion(
+        ParsingGetCompletionParams parameters,
+        CancellationToken cancellationToken = default
+    )
+    {
+        using var response = await this
+            .WithRawResponse.GetCompletion(parameters, cancellationToken)
+            .ConfigureAwait(false);
+        return await response.Deserialize(cancellationToken).ConfigureAwait(false);
+    }
+
+    /// <inheritdoc/>
+    public Task<ParsingGetCompletionResponse> GetCompletion(
+        string jobID,
+        ParsingGetCompletionParams? parameters = null,
+        CancellationToken cancellationToken = default
+    )
+    {
+        parameters ??= new();
+
+        return this.GetCompletion(parameters with { JobID = jobID }, cancellationToken);
+    }
+
+    /// <inheritdoc/>
     public async Task<ParsingListVersionsResponse> ListVersions(
         ParsingListVersionsParams? parameters = null,
         CancellationToken cancellationToken = default
@@ -350,6 +374,51 @@ public sealed class ParsingServiceWithRawResponse : IParsingServiceWithRawRespon
         parameters ??= new();
 
         return this.Get(parameters with { JobID = jobID }, cancellationToken);
+    }
+
+    /// <inheritdoc/>
+    public async Task<HttpResponse<ParsingGetCompletionResponse>> GetCompletion(
+        ParsingGetCompletionParams parameters,
+        CancellationToken cancellationToken = default
+    )
+    {
+        if (parameters.JobID == null)
+        {
+            throw new LlamaCloudInvalidDataException("'parameters.JobID' cannot be null");
+        }
+
+        HttpRequest<ParsingGetCompletionParams> request = new()
+        {
+            Method = HttpMethod.Get,
+            Params = parameters,
+        };
+        var response = await this._client.Execute(request, cancellationToken).ConfigureAwait(false);
+        return new(
+            response,
+            async (token) =>
+            {
+                var deserializedResponse = await response
+                    .Deserialize<ParsingGetCompletionResponse>(token)
+                    .ConfigureAwait(false);
+                if (this._client.ResponseValidation)
+                {
+                    deserializedResponse.Validate();
+                }
+                return deserializedResponse;
+            }
+        );
+    }
+
+    /// <inheritdoc/>
+    public Task<HttpResponse<ParsingGetCompletionResponse>> GetCompletion(
+        string jobID,
+        ParsingGetCompletionParams? parameters = null,
+        CancellationToken cancellationToken = default
+    )
+    {
+        parameters ??= new();
+
+        return this.GetCompletion(parameters with { JobID = jobID }, cancellationToken);
     }
 
     /// <inheritdoc/>

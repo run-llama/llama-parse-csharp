@@ -134,6 +134,31 @@ public interface IExtractService
     );
 
     /// <summary>
+    /// Get an extraction job once it reaches a status (long-polling).
+    ///
+    /// <para>The request stays open until the job reaches `condition` or
+    /// `timeout_seconds` passes, then returns the job as `GET /extract/{job_id}` does,
+    /// `expand` included. `terminal` (the default) waits for COMPLETED, FAILED or
+    /// CANCELLED; `running` returns once the job has started or finished.</para>
+    ///
+    /// <para>The `X-Wait-Outcome` header says why the request ended: `met` when the job
+    /// reached the condition, `timeout` when the wait ended before the job got there
+    /// (send the request again to keep waiting), and `skipped` when the server answered
+    /// without waiting (pause a second or two before asking again).</para>
+    /// </summary>
+    Task<ExtractV2Job> GetCompletion(
+        ExtractGetCompletionParams parameters,
+        CancellationToken cancellationToken = default
+    );
+
+    /// <inheritdoc cref="GetCompletion(ExtractGetCompletionParams, CancellationToken)"/>
+    Task<ExtractV2Job> GetCompletion(
+        string jobID,
+        ExtractGetCompletionParams? parameters = null,
+        CancellationToken cancellationToken = default
+    );
+
+    /// <summary>
     /// Validate a JSON schema for extraction.
     /// </summary>
     Task<ExtractV2SchemaValidateResponse> ValidateSchema(
@@ -229,6 +254,22 @@ public interface IExtractServiceWithRawResponse
     Task<HttpResponse<ExtractV2Job>> Get(
         string jobID,
         ExtractGetParams? parameters = null,
+        CancellationToken cancellationToken = default
+    );
+
+    /// <summary>
+    /// Returns a raw HTTP response for <c>get /api/v2/extract/{job_id}/completion</c>, but is otherwise the
+    /// same as <see cref="IExtractService.GetCompletion(ExtractGetCompletionParams, CancellationToken)"/>.
+    /// </summary>
+    Task<HttpResponse<ExtractV2Job>> GetCompletion(
+        ExtractGetCompletionParams parameters,
+        CancellationToken cancellationToken = default
+    );
+
+    /// <inheritdoc cref="GetCompletion(ExtractGetCompletionParams, CancellationToken)"/>
+    Task<HttpResponse<ExtractV2Job>> GetCompletion(
+        string jobID,
+        ExtractGetCompletionParams? parameters = null,
         CancellationToken cancellationToken = default
     );
 

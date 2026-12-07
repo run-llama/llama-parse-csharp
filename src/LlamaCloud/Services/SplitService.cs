@@ -130,6 +130,30 @@ public sealed class SplitService : ISplitService
 
         return this.Get(parameters with { SplitJobID = splitJobID }, cancellationToken);
     }
+
+    /// <inheritdoc/>
+    public async Task<SplitGetCompletionResponse> GetCompletion(
+        SplitGetCompletionParams parameters,
+        CancellationToken cancellationToken = default
+    )
+    {
+        using var response = await this
+            .WithRawResponse.GetCompletion(parameters, cancellationToken)
+            .ConfigureAwait(false);
+        return await response.Deserialize(cancellationToken).ConfigureAwait(false);
+    }
+
+    /// <inheritdoc/>
+    public Task<SplitGetCompletionResponse> GetCompletion(
+        string splitJobID,
+        SplitGetCompletionParams? parameters = null,
+        CancellationToken cancellationToken = default
+    )
+    {
+        parameters ??= new();
+
+        return this.GetCompletion(parameters with { SplitJobID = splitJobID }, cancellationToken);
+    }
 }
 
 /// <inheritdoc/>
@@ -332,5 +356,50 @@ public sealed class SplitServiceWithRawResponse : ISplitServiceWithRawResponse
         parameters ??= new();
 
         return this.Get(parameters with { SplitJobID = splitJobID }, cancellationToken);
+    }
+
+    /// <inheritdoc/>
+    public async Task<HttpResponse<SplitGetCompletionResponse>> GetCompletion(
+        SplitGetCompletionParams parameters,
+        CancellationToken cancellationToken = default
+    )
+    {
+        if (parameters.SplitJobID == null)
+        {
+            throw new LlamaCloudInvalidDataException("'parameters.SplitJobID' cannot be null");
+        }
+
+        HttpRequest<SplitGetCompletionParams> request = new()
+        {
+            Method = HttpMethod.Get,
+            Params = parameters,
+        };
+        var response = await this._client.Execute(request, cancellationToken).ConfigureAwait(false);
+        return new(
+            response,
+            async (token) =>
+            {
+                var deserializedResponse = await response
+                    .Deserialize<SplitGetCompletionResponse>(token)
+                    .ConfigureAwait(false);
+                if (this._client.ResponseValidation)
+                {
+                    deserializedResponse.Validate();
+                }
+                return deserializedResponse;
+            }
+        );
+    }
+
+    /// <inheritdoc/>
+    public Task<HttpResponse<SplitGetCompletionResponse>> GetCompletion(
+        string splitJobID,
+        SplitGetCompletionParams? parameters = null,
+        CancellationToken cancellationToken = default
+    )
+    {
+        parameters ??= new();
+
+        return this.GetCompletion(parameters with { SplitJobID = splitJobID }, cancellationToken);
     }
 }
