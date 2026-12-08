@@ -13,6 +13,7 @@ using System.Text.Json;
 using System.Threading;
 using System.Threading.Tasks;
 using LlamaCloud;
+using LlamaCloud.Core;
 using LlamaCloud.Exceptions;
 
 namespace LlamaCloud.Tests;
@@ -190,6 +191,283 @@ public class WaitForCompletionTest
         Assert.Empty(api.Requests(JobPath("parse")));
     }
 
+    [Theory]
+    [InlineData(900, 1000)] // Too little budget for a held request.
+    [InlineData(1500, 3000)] // The held request 404s and the plain delay outlasts the budget.
+    public async Task FinishedJobIsReadOnceWhenTheBudgetRunsOutFirst(int budgetMs, int intervalMs)
+    {
+        var api = new FakeApi().On(JobPath("parse"), Answer(Job("parse", "COMPLETED")));
+        var options = new PollingOptions
+        {
+            Interval = TimeSpan.FromMilliseconds(intervalMs),
+            MaxInterval = TimeSpan.FromMilliseconds(intervalMs),
+            Timeout = TimeSpan.FromMilliseconds(budgetMs),
+        };
+
+        var status = await Wait("parse", api, options, TestContext.Current.CancellationToken);
+
+        Assert.Equal("COMPLETED", status);
+        Assert.Single(api.Requests(JobPath("parse")));
+    }
+
+    [Fact]
+    public async Task IntervalAboveMaxIntervalIsKeptForEveryDelay()
+    {
+        var api = new FakeApi().On(
+            JobPath("parse"),
+            Answer(Job("parse", "RUNNING")),
+            Answer(Job("parse", "RUNNING")),
+            Answer(Job("parse", "COMPLETED"))
+        );
+        var options = NoDelay with
+        {
+            Interval = TimeSpan.FromMilliseconds(400),
+            MaxInterval = TimeSpan.FromMilliseconds(50),
+        };
+        var clock = Stopwatch.StartNew();
+
+        await Wait("parse", api, options, TestContext.Current.CancellationToken);
+
+        // Three plain reads, each after a 400 ms delay.
+        Assert.Equal(3, api.Requests(JobPath("parse")).Count);
+        Assert.True(clock.Elapsed >= TimeSpan.FromMilliseconds(1100), $"Waited {clock.Elapsed}.");
+    }
+
+    [Fact]
+    public async Task WaitsBeyondTheLongPollLimitPollPlainly()
+    {
+        var limit = JobPoller.LongPollPermits.CurrentCount;
+        var hanging = new FakeApi().On(CompletionPath("parse"), Hang);
+        using var cts = CancellationTokenSource.CreateLinkedTokenSource(
+            TestContext.Current.CancellationToken
+        );
+        List<Task<string>> holders =
+        [
+            .. Enumerable.Range(0, limit).Select(_ => Wait("parse", hanging, NoDelay, cts.Token)),
+        ];
+        try
+        {
+            for (var i = 0; i < 500 && hanging.Requests(CompletionPath("parse")).Count < limit; i++)
+            {
+                await Task.Delay(10, TestContext.Current.CancellationToken);
+            }
+            Assert.Equal(limit, hanging.Requests(CompletionPath("parse")).Count);
+
+            var extra = new FakeApi()
+                .On(CompletionPath("parse"), Answer(Job("parse", "COMPLETED")))
+                .On(JobPath("parse"), Answer(Job("parse", "COMPLETED")));
+            var status = await Wait("parse", extra, NoDelay, TestContext.Current.CancellationToken);
+
+            Assert.Equal("COMPLETED", status);
+            Assert.Empty(extra.Requests(CompletionPath("parse")));
+        }
+        finally
+        {
+            // End the hanging waits even when an assertion failed, so no permit stays taken.
+            cts.Cancel();
+            foreach (var holder in holders)
+            {
+                try
+                {
+                    await holder;
+                }
+                catch (OperationCanceledException) { }
+            }
+        }
+
+        // The cancelled waits gave their permits back.
+        Assert.Equal(limit, JobPoller.LongPollPermits.CurrentCount);
+    }
+
+    [Theory]
+    [InlineData(".NET 8.0.11", 2, 16)]
+    [InlineData(".NET Core 3.1.32", 2, 16)]
+    [InlineData(".NET Framework 4.8.9290.0", 2, 1)]
+    [InlineData("Mono 6.12.0.206 (2020-02/a5a1b4a9dc5)", 2, 1)]
+    [InlineData(".NET Framework 4.8.9290.0", 1, 0)]
+    public void HeldRequestLimitFollowsTheRuntimesConnectionCap(
+        string frameworkDescription,
+        int defaultConnectionLimit,
+        int expected
+    )
+    {
+        Assert.Equal(
+            expected,
+            JobPoller.LongPollPermitCount(frameworkDescription, defaultConnectionLimit)
+        );
+    }
+
+    [Fact]
+    public async Task HeldRequestFailingPastTheBudgetEndsTheWaitWithoutAnotherRead()
+    {
+        var api = new FakeApi()
+            .On(
+                CompletionPath("parse"),
+                Later(
+                    TimeSpan.FromMilliseconds(1600),
+                    Answer(HttpStatusCode.ServiceUnavailable, "{}")
+                )
+            )
+            .On(JobPath("parse"), Answer(Job("parse", "RUNNING")));
+        var options = NoDelay with { Timeout = TimeSpan.FromMilliseconds(1500) };
+
+        await Assert.ThrowsAsync<LlamaCloudPollingTimeoutException>(() =>
+            Wait("parse", api, options, TestContext.Current.CancellationToken)
+        );
+
+        Assert.Single(api.Requests(CompletionPath("parse")));
+        Assert.Empty(api.Requests(JobPath("parse")));
+    }
+
+    [Theory]
+    [InlineData("408")]
+    [InlineData("429")]
+    [InlineData("503")]
+    [InlineData("hang")]
+    public async Task FailedFinalReadThrowsTheTimeoutExceptionWithTheCause(string failure)
+    {
+        // The final read gets no retries, and a request timeout no longer than the client's.
+        var api = new FakeApi().On(
+            JobPath("parse"),
+            failure == "hang" ? Hang : Answer((HttpStatusCode)int.Parse(failure), "{}")
+        );
+        var options = new PollingOptions
+        {
+            Interval = TimeSpan.FromSeconds(1),
+            Timeout = TimeSpan.FromMilliseconds(900),
+        };
+
+        var e = await Assert.ThrowsAsync<LlamaCloudPollingTimeoutException>(() =>
+            Client(api, timeout: TimeSpan.FromSeconds(1))
+                .Parsing.WaitForCompletion(
+                    JobID,
+                    null,
+                    options,
+                    TestContext.Current.CancellationToken
+                )
+        );
+
+        Assert.NotNull(e.InnerException);
+        Assert.Single(api.Requests(JobPath("parse")));
+    }
+
+    [Theory]
+    [InlineData(400, "{}")]
+    [InlineData(401, "{}")]
+    [InlineData(403, "{}")]
+    [InlineData(404, "{}")]
+    [InlineData(422, "{}")]
+    [InlineData(200, "null")] // A body the SDK can't use.
+    public async Task FinalReadErrorAnotherReadWontFixIsRethrown(int status, string body)
+    {
+        // A zero budget reads the job once.
+        var api = new FakeApi().On(JobPath("parse"), Answer((HttpStatusCode)status, body));
+        var options = NoDelay with { Timeout = TimeSpan.Zero };
+
+        var e = await Assert.ThrowsAnyAsync<LlamaCloudException>(() =>
+            Wait("parse", api, options, TestContext.Current.CancellationToken)
+        );
+
+        Assert.IsNotType<LlamaCloudPollingTimeoutException>(e);
+        Assert.Single(api.Requests(JobPath("parse")));
+    }
+
+    [Theory]
+    [InlineData(null, 60_000)]
+    [InlineData(5_000, 5_000)]
+    [InlineData(120_000, 60_000)]
+    [InlineData(-1, 60_000)] // Timeout.InfiniteTimeSpan
+    [InlineData(0, 60_000)]
+    public void FinalReadTimeoutIsTheClientsCappedAtSixtySeconds(
+        int? clientTimeoutMs,
+        int expectedMs
+    )
+    {
+        var client = new ClientOptions
+        {
+            Timeout = clientTimeoutMs is int ms ? TimeSpan.FromMilliseconds(ms) : null,
+        };
+
+        var final = JobPoller.FinalReadOptions(client);
+
+        Assert.Equal(TimeSpan.FromMilliseconds(expectedMs), final.Timeout);
+        Assert.Equal(0, final.MaxRetries);
+    }
+
+    [Fact]
+    public async Task LateTimerAtTheBudgetTakesTheFinalRead()
+    {
+        // Every sleep ends 400 ms late, so the second one overshoots the budget it fit in.
+        var api = new FakeApi().On(
+            JobPath("parse"),
+            Answer(Job("parse", "RUNNING")),
+            Answer(HttpStatusCode.ServiceUnavailable, "{}")
+        );
+        var options = new PollingOptions
+        {
+            Interval = TimeSpan.FromMilliseconds(500),
+            MaxInterval = TimeSpan.FromMilliseconds(500),
+            Timeout = TimeSpan.FromMilliseconds(1700),
+        };
+        var sleep = JobPoller.Sleep;
+        JobPoller.Sleep = (delay, token) =>
+            Task.Delay(delay + TimeSpan.FromMilliseconds(400), token);
+        try
+        {
+            // The read after the late sleep is the final one: no retries, wrapped error.
+            var e = await Assert.ThrowsAsync<LlamaCloudPollingTimeoutException>(() =>
+                Wait("parse", api, options, TestContext.Current.CancellationToken)
+            );
+
+            Assert.NotNull(e.InnerException);
+            Assert.Equal(2, api.Requests(JobPath("parse")).Count);
+        }
+        finally
+        {
+            JobPoller.Sleep = sleep;
+        }
+    }
+
+    [Fact]
+    public async Task HugeIntervalStillGetsTheFinalRead()
+    {
+        var api = new FakeApi()
+            .On(CompletionPath("parse"), Answer(Job("parse", "RUNNING")))
+            .On(JobPath("parse"), Answer(Job("parse", "COMPLETED")));
+        var options = new PollingOptions
+        {
+            Interval = TimeSpan.MaxValue,
+            MaxInterval = TimeSpan.MaxValue,
+            Timeout = TimeSpan.FromMilliseconds(1500),
+        };
+
+        var status = await Wait("parse", api, options, TestContext.Current.CancellationToken);
+
+        Assert.Equal("COMPLETED", status);
+    }
+
+    [Fact]
+    public async Task HugeIntervalWithNoBudgetSleepsUntilCancelled()
+    {
+        var api = new FakeApi();
+        var options = new PollingOptions
+        {
+            Interval = TimeSpan.MaxValue,
+            MaxInterval = TimeSpan.MaxValue,
+            Timeout = Timeout.InfiniteTimeSpan,
+        };
+        using var cts = CancellationTokenSource.CreateLinkedTokenSource(
+            TestContext.Current.CancellationToken
+        );
+        cts.CancelAfter(TimeSpan.FromMilliseconds(300));
+
+        await Assert.ThrowsAnyAsync<OperationCanceledException>(() =>
+            Wait("parse", api, options, cts.Token)
+        );
+
+        Assert.Empty(api.Requests(JobPath("parse")));
+    }
+
     [Fact]
     public async Task CancelledWaitThrowsWithoutFallingBack()
     {
@@ -206,12 +484,13 @@ public class WaitForCompletionTest
         Assert.Empty(api.Requests(JobPath("parse")));
     }
 
-    static LlamaCloudClient Client(FakeApi api) =>
+    static LlamaCloudClient Client(FakeApi api, TimeSpan? timeout = null) =>
         new()
         {
             HttpClient = new HttpClient(api),
             BaseUrl = "http://localhost",
             ApiKey = "test",
+            Timeout = timeout,
         };
 
     /// <summary>Waits on the product's helper and returns the final job status.</summary>
@@ -283,6 +562,17 @@ public class WaitForCompletionTest
                 }
             );
 
+    /// <summary>Gives <paramref name="answer"/> after <paramref name="delay"/>.</summary>
+    static Func<CancellationToken, Task<HttpResponseMessage>> Later(
+        TimeSpan delay,
+        Func<CancellationToken, Task<HttpResponseMessage>> answer
+    ) =>
+        async cancellationToken =>
+        {
+            await Task.Delay(delay, cancellationToken);
+            return await answer(cancellationToken);
+        };
+
     /// <summary>Holds the request until it is cancelled.</summary>
     static async Task<HttpResponseMessage> Hang(CancellationToken cancellationToken)
     {
@@ -305,7 +595,7 @@ public class WaitForCompletionTest
 
     /// <summary>
     /// Answers each request path from its own list of answers, repeating the last one, and
-    /// records every request. A path without answers gets a 404.
+    /// records every request. A path without answers gets a 404. Safe for concurrent waits.
     /// </summary>
     sealed class FakeApi : HttpMessageHandler
     {
@@ -322,8 +612,13 @@ public class WaitForCompletionTest
             return this;
         }
 
-        public List<Uri> Requests(string path) =>
-            [.. _requests.Where(uri => uri.AbsolutePath == path)];
+        public List<Uri> Requests(string path)
+        {
+            lock (_requests)
+            {
+                return [.. _requests.Where(uri => uri.AbsolutePath == path)];
+            }
+        }
 
         protected override Task<HttpResponseMessage> SendAsync(
             HttpRequestMessage request,
@@ -331,8 +626,12 @@ public class WaitForCompletionTest
         )
         {
             var uri = request.RequestUri!;
-            var asked = Requests(uri.AbsolutePath).Count;
-            _requests.Add(uri);
+            int asked;
+            lock (_requests)
+            {
+                asked = _requests.Count(seen => seen.AbsolutePath == uri.AbsolutePath);
+                _requests.Add(uri);
+            }
             if (!_answers.TryGetValue(uri.AbsolutePath, out var answers))
             {
                 return Answer(HttpStatusCode.NotFound, "{\"detail\":\"Not Found\"}")(

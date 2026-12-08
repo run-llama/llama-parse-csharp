@@ -20,6 +20,11 @@ namespace LlamaCloud;
 /// holds each request open (up to 25 seconds) until the job ends. If that route errors,
 /// for example on a server without it, or the minute passes, the wait polls the job
 /// instead, at the intervals in <see cref="PollingOptions"/>.</para>
+///
+/// <para>At most 16 held requests run at once per process, or one fewer than
+/// <c>ServicePointManager.DefaultConnectionLimit</c> on runtimes that cap connections per
+/// host, such as .NET Framework and Mono. A wait beyond that polls plainly until one frees
+/// up. A custom HttpClient whose handler sets its own per-server cap isn't detected.</para>
 /// </summary>
 public static class WaitForCompletionExtensions
 {
@@ -66,6 +71,7 @@ public static class WaitForCompletionExtensions
                 return ParsingGetResponse.FromRawUnchecked(job.RawData);
             },
             token => service.Get(jobID, parameters, token),
+            token => service.WithOptions(JobPoller.FinalReadOptions).Get(jobID, parameters, token),
             response =>
                 response.Job.Status.Value() switch
                 {
@@ -119,6 +125,7 @@ public static class WaitForCompletionExtensions
                         token
                     ),
             token => service.Get(jobID, parameters, token),
+            token => service.WithOptions(JobPoller.FinalReadOptions).Get(jobID, parameters, token),
             job =>
                 job.Status switch
                 {
@@ -176,6 +183,7 @@ public static class WaitForCompletionExtensions
                 return ClassifyGetResponse.FromRawUnchecked(job.RawData);
             },
             token => service.Get(jobID, parameters, token),
+            token => service.WithOptions(JobPoller.FinalReadOptions).Get(jobID, parameters, token),
             job =>
                 job.Status.Value() switch
                 {
@@ -233,6 +241,8 @@ public static class WaitForCompletionExtensions
                 return SplitGetResponse.FromRawUnchecked(job.RawData);
             },
             token => service.Get(splitJobID, parameters, token),
+            token =>
+                service.WithOptions(JobPoller.FinalReadOptions).Get(splitJobID, parameters, token),
             job =>
                 job.Status switch
                 {

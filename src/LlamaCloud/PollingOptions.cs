@@ -20,14 +20,16 @@ public sealed record class PollingOptions
     public TimeSpan Interval { get; init; } = TimeSpan.FromSeconds(1);
 
     /// <summary>
-    /// The longest delay between status requests. Defaults to 5 seconds. A negative value
-    /// makes the wait throw <see cref="ArgumentOutOfRangeException"/>.
+    /// The longest delay between status requests. Defaults to 5 seconds. A value below
+    /// <see cref="Interval"/> is raised to it. A negative value makes the wait throw
+    /// <see cref="ArgumentOutOfRangeException"/>.
     /// </summary>
     public TimeSpan MaxInterval { get; init; } = TimeSpan.FromSeconds(5);
 
     /// <summary>
     /// How long to wait for the job before throwing
-    /// <see cref="LlamaCloudPollingTimeoutException"/>. Defaults to 2 hours.
+    /// <see cref="LlamaCloudPollingTimeoutException"/>. Defaults to 2 hours. The job is read
+    /// at least once, even with a budget shorter than <see cref="Interval"/>.
     ///
     /// <para><see cref="System.Threading.Timeout.InfiniteTimeSpan"/> waits with no limit.
     /// Long-poll requests are still held for at most 25 seconds each, and only in the
