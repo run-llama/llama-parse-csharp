@@ -72,6 +72,20 @@ public sealed record class ImageItem : JsonModel
     }
 
     /// <summary>
+    /// Agentic Max: a short generated description of the chart or diagram this image
+    /// holds. Model-written, not printed on the page; absent when not generated
+    /// </summary>
+    public string? Description
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("description");
+        }
+        init { this._rawData.Set("description", value); }
+    }
+
+    /// <summary>
     /// Image item type
     /// </summary>
     public ApiEnum<string, ImageItemType>? Type
@@ -102,6 +116,7 @@ public sealed record class ImageItem : JsonModel
         {
             item.Validate();
         }
+        _ = this.Description;
         this.Type?.Validate();
     }
 

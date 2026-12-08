@@ -2183,6 +2183,24 @@ public record class StructuredResultPageItem : ModelBase
         }
     }
 
+    public string? Description
+    {
+        get
+        {
+            return Match<string?>(
+                code: (x) => x.Description,
+                footer: (_) => null,
+                header: (_) => null,
+                heading: (_) => null,
+                image: (x) => x.Description,
+                link: (_) => null,
+                list: (_) => null,
+                table: (x) => x.Description,
+                text: (_) => null
+            );
+        }
+    }
+
     public string? Url
     {
         get

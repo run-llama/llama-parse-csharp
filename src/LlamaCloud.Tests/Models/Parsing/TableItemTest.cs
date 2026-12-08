@@ -61,6 +61,7 @@ public class TableItemTest : TestBase
                     Underline = true,
                 },
             ],
+            Description = "description",
             MergedFromPages = [0],
             MergedIntoPage = 0,
             ParseConcerns = [new() { Details = "details", Type = "type" }],
@@ -115,6 +116,7 @@ public class TableItemTest : TestBase
                 Underline = true,
             },
         ];
+        string expectedDescription = "description";
         List<long> expectedMergedFromPages = [0];
         long expectedMergedIntoPage = 0;
         List<ParseConcern> expectedParseConcerns = [new() { Details = "details", Type = "type" }];
@@ -144,6 +146,7 @@ public class TableItemTest : TestBase
         {
             Assert.Equal(expectedCellStyles[i], model.CellStyles[i]);
         }
+        Assert.Equal(expectedDescription, model.Description);
         Assert.NotNull(model.MergedFromPages);
         Assert.Equal(expectedMergedFromPages.Count, model.MergedFromPages.Count);
         for (int i = 0; i < expectedMergedFromPages.Count; i++)
@@ -213,6 +216,7 @@ public class TableItemTest : TestBase
                     Underline = true,
                 },
             ],
+            Description = "description",
             MergedFromPages = [0],
             MergedIntoPage = 0,
             ParseConcerns = [new() { Details = "details", Type = "type" }],
@@ -278,6 +282,7 @@ public class TableItemTest : TestBase
                     Underline = true,
                 },
             ],
+            Description = "description",
             MergedFromPages = [0],
             MergedIntoPage = 0,
             ParseConcerns = [new() { Details = "details", Type = "type" }],
@@ -339,6 +344,7 @@ public class TableItemTest : TestBase
                 Underline = true,
             },
         ];
+        string expectedDescription = "description";
         List<long> expectedMergedFromPages = [0];
         long expectedMergedIntoPage = 0;
         List<ParseConcern> expectedParseConcerns = [new() { Details = "details", Type = "type" }];
@@ -368,6 +374,7 @@ public class TableItemTest : TestBase
         {
             Assert.Equal(expectedCellStyles[i], deserialized.CellStyles[i]);
         }
+        Assert.Equal(expectedDescription, deserialized.Description);
         Assert.NotNull(deserialized.MergedFromPages);
         Assert.Equal(expectedMergedFromPages.Count, deserialized.MergedFromPages.Count);
         for (int i = 0; i < expectedMergedFromPages.Count; i++)
@@ -437,6 +444,7 @@ public class TableItemTest : TestBase
                     Underline = true,
                 },
             ],
+            Description = "description",
             MergedFromPages = [0],
             MergedIntoPage = 0,
             ParseConcerns = [new() { Details = "details", Type = "type" }],
@@ -499,6 +507,7 @@ public class TableItemTest : TestBase
                     Underline = true,
                 },
             ],
+            Description = "description",
             MergedFromPages = [0],
             MergedIntoPage = 0,
             ParseConcerns = [new() { Details = "details", Type = "type" }],
@@ -561,6 +570,7 @@ public class TableItemTest : TestBase
                     Underline = true,
                 },
             ],
+            Description = "description",
             MergedFromPages = [0],
             MergedIntoPage = 0,
             ParseConcerns = [new() { Details = "details", Type = "type" }],
@@ -622,6 +632,7 @@ public class TableItemTest : TestBase
                     Underline = true,
                 },
             ],
+            Description = "description",
             MergedFromPages = [0],
             MergedIntoPage = 0,
             ParseConcerns = [new() { Details = "details", Type = "type" }],
@@ -687,6 +698,7 @@ public class TableItemTest : TestBase
                     Underline = true,
                 },
             ],
+            Description = "description",
             MergedFromPages = [0],
             MergedIntoPage = 0,
             ParseConcerns = [new() { Details = "details", Type = "type" }],
@@ -717,6 +729,8 @@ public class TableItemTest : TestBase
         Assert.False(model.RawData.ContainsKey("bbox"));
         Assert.Null(model.CellStyles);
         Assert.False(model.RawData.ContainsKey("cell_styles"));
+        Assert.Null(model.Description);
+        Assert.False(model.RawData.ContainsKey("description"));
         Assert.Null(model.MergedFromPages);
         Assert.False(model.RawData.ContainsKey("merged_from_pages"));
         Assert.Null(model.MergedIntoPage);
@@ -759,6 +773,7 @@ public class TableItemTest : TestBase
 
             Bbox = null,
             CellStyles = null,
+            Description = null,
             MergedFromPages = null,
             MergedIntoPage = null,
             ParseConcerns = null,
@@ -768,6 +783,8 @@ public class TableItemTest : TestBase
         Assert.True(model.RawData.ContainsKey("bbox"));
         Assert.Null(model.CellStyles);
         Assert.True(model.RawData.ContainsKey("cell_styles"));
+        Assert.Null(model.Description);
+        Assert.True(model.RawData.ContainsKey("description"));
         Assert.Null(model.MergedFromPages);
         Assert.True(model.RawData.ContainsKey("merged_from_pages"));
         Assert.Null(model.MergedIntoPage);
@@ -792,6 +809,7 @@ public class TableItemTest : TestBase
 
             Bbox = null,
             CellStyles = null,
+            Description = null,
             MergedFromPages = null,
             MergedIntoPage = null,
             ParseConcerns = null,
@@ -853,6 +871,7 @@ public class TableItemTest : TestBase
                     Underline = true,
                 },
             ],
+            Description = "description",
             MergedFromPages = [0],
             MergedIntoPage = 0,
             ParseConcerns = [new() { Details = "details", Type = "type" }],

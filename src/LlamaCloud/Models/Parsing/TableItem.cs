@@ -121,6 +121,21 @@ public sealed record class TableItem : JsonModel
     }
 
     /// <summary>
+    /// Agentic Max: a short generated description of the table or of the chart it
+    /// was transcribed from. Model-written, not printed on the page; absent when
+    /// not generated
+    /// </summary>
+    public string? Description
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("description");
+        }
+        init { this._rawData.Set("description", value); }
+    }
+
+    /// <summary>
     /// List of page numbers with tables that were merged into this table (e.g., [1,
     /// 2, 3, 4])
     /// </summary>
@@ -216,6 +231,7 @@ public sealed record class TableItem : JsonModel
         {
             item.Validate();
         }
+        _ = this.Description;
         _ = this.MergedFromPages;
         _ = this.MergedIntoPage;
         foreach (var item in this.ParseConcerns ?? [])
