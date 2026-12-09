@@ -204,9 +204,9 @@ public sealed record class ClassifyListResponse : JsonModel
     /// <summary>
     /// Usage recorded against a classify job.
     ///
-    /// <para>Classify bills through the parse job it runs on a file input, so that
-    /// parse job's credits are the whole total. A job run on a parse job you created
-    /// bills nothing of its own: ``parse_credits`` is null and ``credits`` is 0.</para>
+    /// <para>A job on a file input totals the classification and the parse job Classify
+    /// ran; ``credits`` stays null until both are recorded. A job run on a parse
+    /// job you created bills only the classification: ``parse_credits`` is null.</para>
     /// </summary>
     public ClassifyListResponseUsage? Usage
     {
@@ -386,15 +386,28 @@ sealed class ClassifyListResponseStatusConverter : JsonConverter<ClassifyListRes
 /// <summary>
 /// Usage recorded against a classify job.
 ///
-/// <para>Classify bills through the parse job it runs on a file input, so that parse
-/// job's credits are the whole total. A job run on a parse job you created bills
-/// nothing of its own: ``parse_credits`` is null and ``credits`` is 0.</para>
+/// <para>A job on a file input totals the classification and the parse job Classify
+/// ran; ``credits`` stays null until both are recorded. A job run on a parse job
+/// you created bills only the classification: ``parse_credits`` is null.</para>
 /// </summary>
 [JsonConverter(
     typeof(JsonModelConverter<ClassifyListResponseUsage, ClassifyListResponseUsageFromRaw>)
 )]
 public sealed record class ClassifyListResponseUsage : JsonModel
 {
+    /// <summary>
+    /// Credits billed for the classification itself. 0 when not charged; null until recorded.
+    /// </summary>
+    public double? ClassifyCredits
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<double>("classify_credits");
+        }
+        init { this._rawData.Set("classify_credits", value); }
+    }
+
     /// <summary>
     /// Total credits billed against this job. Null until billing has recorded it.
     /// </summary>
@@ -424,6 +437,7 @@ public sealed record class ClassifyListResponseUsage : JsonModel
     /// <inheritdoc/>
     public override void Validate()
     {
+        _ = this.ClassifyCredits;
         _ = this.Credits;
         _ = this.ParseCredits;
     }

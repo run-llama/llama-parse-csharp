@@ -49,7 +49,12 @@ public class ClassifyCreateResponseTest : TestBase
             },
             TransactionID = "transaction_id",
             UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-            Usage = new() { Credits = 30, ParseCredits = 3 },
+            Usage = new()
+            {
+                ClassifyCredits = 3,
+                Credits = 30,
+                ParseCredits = 3,
+            },
         };
 
         string expectedID = "id";
@@ -89,7 +94,12 @@ public class ClassifyCreateResponseTest : TestBase
         };
         string expectedTransactionID = "transaction_id";
         DateTimeOffset expectedUpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z");
-        Usage expectedUsage = new() { Credits = 30, ParseCredits = 3 };
+        Usage expectedUsage = new()
+        {
+            ClassifyCredits = 3,
+            Credits = 30,
+            ParseCredits = 3,
+        };
 
         Assert.Equal(expectedID, model.ID);
         Assert.Equal(expectedConfiguration, model.Configuration);
@@ -149,7 +159,12 @@ public class ClassifyCreateResponseTest : TestBase
             },
             TransactionID = "transaction_id",
             UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-            Usage = new() { Credits = 30, ParseCredits = 3 },
+            Usage = new()
+            {
+                ClassifyCredits = 3,
+                Credits = 30,
+                ParseCredits = 3,
+            },
         };
 
         string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -202,7 +217,12 @@ public class ClassifyCreateResponseTest : TestBase
             },
             TransactionID = "transaction_id",
             UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-            Usage = new() { Credits = 30, ParseCredits = 3 },
+            Usage = new()
+            {
+                ClassifyCredits = 3,
+                Credits = 30,
+                ParseCredits = 3,
+            },
         };
 
         string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -249,7 +269,12 @@ public class ClassifyCreateResponseTest : TestBase
         };
         string expectedTransactionID = "transaction_id";
         DateTimeOffset expectedUpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z");
-        Usage expectedUsage = new() { Credits = 30, ParseCredits = 3 };
+        Usage expectedUsage = new()
+        {
+            ClassifyCredits = 3,
+            Credits = 30,
+            ParseCredits = 3,
+        };
 
         Assert.Equal(expectedID, deserialized.ID);
         Assert.Equal(expectedConfiguration, deserialized.Configuration);
@@ -309,7 +334,12 @@ public class ClassifyCreateResponseTest : TestBase
             },
             TransactionID = "transaction_id",
             UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-            Usage = new() { Credits = 30, ParseCredits = 3 },
+            Usage = new()
+            {
+                ClassifyCredits = 3,
+                Credits = 30,
+                ParseCredits = 3,
+            },
         };
 
         model.Validate();
@@ -540,7 +570,12 @@ public class ClassifyCreateResponseTest : TestBase
             },
             TransactionID = "transaction_id",
             UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-            Usage = new() { Credits = 30, ParseCredits = 3 },
+            Usage = new()
+            {
+                ClassifyCredits = 3,
+                Credits = 30,
+                ParseCredits = 3,
+            },
         };
 
         ClassifyCreateResponse copied = new(model);
@@ -676,11 +711,18 @@ public class UsageTest : TestBase
     [Fact]
     public void FieldRoundtrip_Works()
     {
-        var model = new Usage { Credits = 30, ParseCredits = 3 };
+        var model = new Usage
+        {
+            ClassifyCredits = 3,
+            Credits = 30,
+            ParseCredits = 3,
+        };
 
+        double expectedClassifyCredits = 3;
         double expectedCredits = 30;
         double expectedParseCredits = 3;
 
+        Assert.Equal(expectedClassifyCredits, model.ClassifyCredits);
         Assert.Equal(expectedCredits, model.Credits);
         Assert.Equal(expectedParseCredits, model.ParseCredits);
     }
@@ -688,7 +730,12 @@ public class UsageTest : TestBase
     [Fact]
     public void SerializationRoundtrip_Works()
     {
-        var model = new Usage { Credits = 30, ParseCredits = 3 };
+        var model = new Usage
+        {
+            ClassifyCredits = 3,
+            Credits = 30,
+            ParseCredits = 3,
+        };
 
         string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
         var deserialized = JsonSerializer.Deserialize<Usage>(json, ModelBase.SerializerOptions);
@@ -699,15 +746,22 @@ public class UsageTest : TestBase
     [Fact]
     public void FieldRoundtripThroughSerialization_Works()
     {
-        var model = new Usage { Credits = 30, ParseCredits = 3 };
+        var model = new Usage
+        {
+            ClassifyCredits = 3,
+            Credits = 30,
+            ParseCredits = 3,
+        };
 
         string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
         var deserialized = JsonSerializer.Deserialize<Usage>(element, ModelBase.SerializerOptions);
         Assert.NotNull(deserialized);
 
+        double expectedClassifyCredits = 3;
         double expectedCredits = 30;
         double expectedParseCredits = 3;
 
+        Assert.Equal(expectedClassifyCredits, deserialized.ClassifyCredits);
         Assert.Equal(expectedCredits, deserialized.Credits);
         Assert.Equal(expectedParseCredits, deserialized.ParseCredits);
     }
@@ -715,7 +769,12 @@ public class UsageTest : TestBase
     [Fact]
     public void Validation_Works()
     {
-        var model = new Usage { Credits = 30, ParseCredits = 3 };
+        var model = new Usage
+        {
+            ClassifyCredits = 3,
+            Credits = 30,
+            ParseCredits = 3,
+        };
 
         model.Validate();
     }
@@ -725,6 +784,8 @@ public class UsageTest : TestBase
     {
         var model = new Usage { };
 
+        Assert.Null(model.ClassifyCredits);
+        Assert.False(model.RawData.ContainsKey("classify_credits"));
         Assert.Null(model.Credits);
         Assert.False(model.RawData.ContainsKey("credits"));
         Assert.Null(model.ParseCredits);
@@ -742,8 +803,15 @@ public class UsageTest : TestBase
     [Fact]
     public void OptionalNullablePropertiesSetToNullAreSetToNull_Works()
     {
-        var model = new Usage { Credits = null, ParseCredits = null };
+        var model = new Usage
+        {
+            ClassifyCredits = null,
+            Credits = null,
+            ParseCredits = null,
+        };
 
+        Assert.Null(model.ClassifyCredits);
+        Assert.True(model.RawData.ContainsKey("classify_credits"));
         Assert.Null(model.Credits);
         Assert.True(model.RawData.ContainsKey("credits"));
         Assert.Null(model.ParseCredits);
@@ -753,7 +821,12 @@ public class UsageTest : TestBase
     [Fact]
     public void OptionalNullablePropertiesSetToNullValidation_Works()
     {
-        var model = new Usage { Credits = null, ParseCredits = null };
+        var model = new Usage
+        {
+            ClassifyCredits = null,
+            Credits = null,
+            ParseCredits = null,
+        };
 
         model.Validate();
     }
@@ -761,7 +834,12 @@ public class UsageTest : TestBase
     [Fact]
     public void CopyConstructor_Works()
     {
-        var model = new Usage { Credits = 30, ParseCredits = 3 };
+        var model = new Usage
+        {
+            ClassifyCredits = 3,
+            Credits = 30,
+            ParseCredits = 3,
+        };
 
         Usage copied = new(model);
 
