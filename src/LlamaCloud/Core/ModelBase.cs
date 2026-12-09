@@ -1,7 +1,6 @@
 using System.Text.Json;
 using LlamaCloud.Exceptions;
 using LlamaCloud.Models;
-using LlamaCloud.Models.Classifier.Jobs;
 using LlamaCloud.Models.DataSinks;
 using LlamaCloud.Models.DataSources;
 using LlamaCloud.Models.ExtractionAgents;
@@ -177,7 +176,6 @@ public abstract record class ModelBase
             new ApiEnumConverter<string, Review::Kind>(),
             new ApiEnumConverter<string, Review::Origin>(),
             new ApiEnumConverter<string, Review::ChangeChange>(),
-            new ApiEnumConverter<string, Mode>(),
             new ApiEnumConverter<string, Batches::BatchCreateResponseConfigJobType>(),
             new ApiEnumConverter<string, Batches::BatchCreateResponseStatus>(),
             new ApiEnumConverter<string, Batches::JobReferenceType>(),
