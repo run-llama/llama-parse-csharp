@@ -72,12 +72,14 @@ public sealed record class ParsingCancelResponse : JsonModel
     /// <summary>
     /// Machine-readable failure reason when status is FAILED; null if it has no code
     /// </summary>
-    public string? ErrorCode
+    public ApiEnum<string, ParsingCancelResponseErrorCode>? ErrorCode
     {
         get
         {
             this._rawData.Freeze();
-            return this._rawData.GetNullableClass<string>("error_code");
+            return this._rawData.GetNullableClass<ApiEnum<string, ParsingCancelResponseErrorCode>>(
+                "error_code"
+            );
         }
         init { this._rawData.Set("error_code", value); }
     }
@@ -175,7 +177,7 @@ public sealed record class ParsingCancelResponse : JsonModel
         _ = this.ProjectID;
         this.Status.Validate();
         _ = this.CreatedAt;
-        _ = this.ErrorCode;
+        this.ErrorCode?.Raw();
         _ = this.ErrorMessage;
         _ = this.Name;
         _ = this.Tier;
@@ -269,6 +271,165 @@ sealed class ParsingCancelResponseStatusConverter : JsonConverter<ParsingCancelR
                 ParsingCancelResponseStatus.Failed => "FAILED",
                 ParsingCancelResponseStatus.Pending => "PENDING",
                 ParsingCancelResponseStatus.Running => "RUNNING",
+                _ => throw new LlamaCloudInvalidDataException(
+                    string.Format("Invalid value '{0}' in {1}", value, nameof(value))
+                ),
+            },
+            options
+        );
+    }
+}
+
+/// <summary>
+/// Machine-readable failure reason when status is FAILED; null if it has no code
+/// </summary>
+[JsonConverter(typeof(ParsingCancelResponseErrorCodeConverter))]
+public enum ParsingCancelResponseErrorCode
+{
+    AutoModeAndCostOptimizerConflict,
+    ContentPolicyRefusal,
+    DocumentConversionError,
+    DocumentConversionTimeout,
+    DocumentTooLarge,
+    FileIsCorrupt,
+    FileIsEmpty,
+    InputFileNotFound,
+    InternalError,
+    InvalidPageRange,
+    InvalidTierVersionCombination,
+    JobExpire,
+    NoDataFoundInFile,
+    OfficeFileIsBroken,
+    PageFailureToleranceExceeded,
+    PdfIsBroken,
+    PdfIsProtected,
+    ProcessingSizeLimitExceeded,
+    SpreadsheetProcessingError,
+    Timeout,
+    UnsupportedFileType,
+    UnsupportedImageFormat,
+    UrlAccessForbidden,
+    UrlBadRequest,
+    UrlClientError,
+    UrlConnectionError,
+    UrlDnsError,
+    UrlFetchTimeout,
+    UrlGone,
+    UrlNotFound,
+    UrlRateLimited,
+    UrlRequiresAuth,
+    UrlServerError,
+    UrlTlsError,
+    WorkerCrash,
+}
+
+sealed class ParsingCancelResponseErrorCodeConverter : JsonConverter<ParsingCancelResponseErrorCode>
+{
+    public override ParsingCancelResponseErrorCode Read(
+        ref Utf8JsonReader reader,
+        System::Type typeToConvert,
+        JsonSerializerOptions options
+    )
+    {
+        return JsonSerializer.Deserialize<string>(ref reader, options) switch
+        {
+            "AUTO_MODE_AND_COST_OPTIMIZER_CONFLICT" =>
+                ParsingCancelResponseErrorCode.AutoModeAndCostOptimizerConflict,
+            "CONTENT_POLICY_REFUSAL" => ParsingCancelResponseErrorCode.ContentPolicyRefusal,
+            "DOCUMENT_CONVERSION_ERROR" => ParsingCancelResponseErrorCode.DocumentConversionError,
+            "DOCUMENT_CONVERSION_TIMEOUT" =>
+                ParsingCancelResponseErrorCode.DocumentConversionTimeout,
+            "DOCUMENT_TOO_LARGE" => ParsingCancelResponseErrorCode.DocumentTooLarge,
+            "FILE_IS_CORRUPT" => ParsingCancelResponseErrorCode.FileIsCorrupt,
+            "FILE_IS_EMPTY" => ParsingCancelResponseErrorCode.FileIsEmpty,
+            "INPUT_FILE_NOT_FOUND" => ParsingCancelResponseErrorCode.InputFileNotFound,
+            "INTERNAL_ERROR" => ParsingCancelResponseErrorCode.InternalError,
+            "INVALID_PAGE_RANGE" => ParsingCancelResponseErrorCode.InvalidPageRange,
+            "INVALID_TIER_VERSION_COMBINATION" =>
+                ParsingCancelResponseErrorCode.InvalidTierVersionCombination,
+            "JOB_EXPIRE" => ParsingCancelResponseErrorCode.JobExpire,
+            "NO_DATA_FOUND_IN_FILE" => ParsingCancelResponseErrorCode.NoDataFoundInFile,
+            "OFFICE_FILE_IS_BROKEN" => ParsingCancelResponseErrorCode.OfficeFileIsBroken,
+            "PAGE_FAILURE_TOLERANCE_EXCEEDED" =>
+                ParsingCancelResponseErrorCode.PageFailureToleranceExceeded,
+            "PDF_IS_BROKEN" => ParsingCancelResponseErrorCode.PdfIsBroken,
+            "PDF_IS_PROTECTED" => ParsingCancelResponseErrorCode.PdfIsProtected,
+            "PROCESSING_SIZE_LIMIT_EXCEEDED" =>
+                ParsingCancelResponseErrorCode.ProcessingSizeLimitExceeded,
+            "SPREADSHEET_PROCESSING_ERROR" =>
+                ParsingCancelResponseErrorCode.SpreadsheetProcessingError,
+            "TIMEOUT" => ParsingCancelResponseErrorCode.Timeout,
+            "UNSUPPORTED_FILE_TYPE" => ParsingCancelResponseErrorCode.UnsupportedFileType,
+            "UNSUPPORTED_IMAGE_FORMAT" => ParsingCancelResponseErrorCode.UnsupportedImageFormat,
+            "URL_ACCESS_FORBIDDEN" => ParsingCancelResponseErrorCode.UrlAccessForbidden,
+            "URL_BAD_REQUEST" => ParsingCancelResponseErrorCode.UrlBadRequest,
+            "URL_CLIENT_ERROR" => ParsingCancelResponseErrorCode.UrlClientError,
+            "URL_CONNECTION_ERROR" => ParsingCancelResponseErrorCode.UrlConnectionError,
+            "URL_DNS_ERROR" => ParsingCancelResponseErrorCode.UrlDnsError,
+            "URL_FETCH_TIMEOUT" => ParsingCancelResponseErrorCode.UrlFetchTimeout,
+            "URL_GONE" => ParsingCancelResponseErrorCode.UrlGone,
+            "URL_NOT_FOUND" => ParsingCancelResponseErrorCode.UrlNotFound,
+            "URL_RATE_LIMITED" => ParsingCancelResponseErrorCode.UrlRateLimited,
+            "URL_REQUIRES_AUTH" => ParsingCancelResponseErrorCode.UrlRequiresAuth,
+            "URL_SERVER_ERROR" => ParsingCancelResponseErrorCode.UrlServerError,
+            "URL_TLS_ERROR" => ParsingCancelResponseErrorCode.UrlTlsError,
+            "WORKER_CRASH" => ParsingCancelResponseErrorCode.WorkerCrash,
+            _ => (ParsingCancelResponseErrorCode)(-1),
+        };
+    }
+
+    public override void Write(
+        Utf8JsonWriter writer,
+        ParsingCancelResponseErrorCode value,
+        JsonSerializerOptions options
+    )
+    {
+        JsonSerializer.Serialize(
+            writer,
+            value switch
+            {
+                ParsingCancelResponseErrorCode.AutoModeAndCostOptimizerConflict =>
+                    "AUTO_MODE_AND_COST_OPTIMIZER_CONFLICT",
+                ParsingCancelResponseErrorCode.ContentPolicyRefusal => "CONTENT_POLICY_REFUSAL",
+                ParsingCancelResponseErrorCode.DocumentConversionError =>
+                    "DOCUMENT_CONVERSION_ERROR",
+                ParsingCancelResponseErrorCode.DocumentConversionTimeout =>
+                    "DOCUMENT_CONVERSION_TIMEOUT",
+                ParsingCancelResponseErrorCode.DocumentTooLarge => "DOCUMENT_TOO_LARGE",
+                ParsingCancelResponseErrorCode.FileIsCorrupt => "FILE_IS_CORRUPT",
+                ParsingCancelResponseErrorCode.FileIsEmpty => "FILE_IS_EMPTY",
+                ParsingCancelResponseErrorCode.InputFileNotFound => "INPUT_FILE_NOT_FOUND",
+                ParsingCancelResponseErrorCode.InternalError => "INTERNAL_ERROR",
+                ParsingCancelResponseErrorCode.InvalidPageRange => "INVALID_PAGE_RANGE",
+                ParsingCancelResponseErrorCode.InvalidTierVersionCombination =>
+                    "INVALID_TIER_VERSION_COMBINATION",
+                ParsingCancelResponseErrorCode.JobExpire => "JOB_EXPIRE",
+                ParsingCancelResponseErrorCode.NoDataFoundInFile => "NO_DATA_FOUND_IN_FILE",
+                ParsingCancelResponseErrorCode.OfficeFileIsBroken => "OFFICE_FILE_IS_BROKEN",
+                ParsingCancelResponseErrorCode.PageFailureToleranceExceeded =>
+                    "PAGE_FAILURE_TOLERANCE_EXCEEDED",
+                ParsingCancelResponseErrorCode.PdfIsBroken => "PDF_IS_BROKEN",
+                ParsingCancelResponseErrorCode.PdfIsProtected => "PDF_IS_PROTECTED",
+                ParsingCancelResponseErrorCode.ProcessingSizeLimitExceeded =>
+                    "PROCESSING_SIZE_LIMIT_EXCEEDED",
+                ParsingCancelResponseErrorCode.SpreadsheetProcessingError =>
+                    "SPREADSHEET_PROCESSING_ERROR",
+                ParsingCancelResponseErrorCode.Timeout => "TIMEOUT",
+                ParsingCancelResponseErrorCode.UnsupportedFileType => "UNSUPPORTED_FILE_TYPE",
+                ParsingCancelResponseErrorCode.UnsupportedImageFormat => "UNSUPPORTED_IMAGE_FORMAT",
+                ParsingCancelResponseErrorCode.UrlAccessForbidden => "URL_ACCESS_FORBIDDEN",
+                ParsingCancelResponseErrorCode.UrlBadRequest => "URL_BAD_REQUEST",
+                ParsingCancelResponseErrorCode.UrlClientError => "URL_CLIENT_ERROR",
+                ParsingCancelResponseErrorCode.UrlConnectionError => "URL_CONNECTION_ERROR",
+                ParsingCancelResponseErrorCode.UrlDnsError => "URL_DNS_ERROR",
+                ParsingCancelResponseErrorCode.UrlFetchTimeout => "URL_FETCH_TIMEOUT",
+                ParsingCancelResponseErrorCode.UrlGone => "URL_GONE",
+                ParsingCancelResponseErrorCode.UrlNotFound => "URL_NOT_FOUND",
+                ParsingCancelResponseErrorCode.UrlRateLimited => "URL_RATE_LIMITED",
+                ParsingCancelResponseErrorCode.UrlRequiresAuth => "URL_REQUIRES_AUTH",
+                ParsingCancelResponseErrorCode.UrlServerError => "URL_SERVER_ERROR",
+                ParsingCancelResponseErrorCode.UrlTlsError => "URL_TLS_ERROR",
+                ParsingCancelResponseErrorCode.WorkerCrash => "WORKER_CRASH",
                 _ => throw new LlamaCloudInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))
                 ),

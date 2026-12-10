@@ -125,12 +125,17 @@ public abstract record class ModelBase
             new ApiEnumConverter<string, Parsing::TableItemType>(),
             new ApiEnumConverter<string, Parsing::TextItemType>(),
             new ApiEnumConverter<string, Parsing::ParsingCreateResponseStatus>(),
+            new ApiEnumConverter<string, Parsing::ErrorCode>(),
             new ApiEnumConverter<string, Parsing::ParsingListResponseStatus>(),
+            new ApiEnumConverter<string, Parsing::ParsingListResponseErrorCode>(),
             new ApiEnumConverter<string, Parsing::ParsingCancelResponseStatus>(),
+            new ApiEnumConverter<string, Parsing::ParsingCancelResponseErrorCode>(),
             new ApiEnumConverter<string, Parsing::JobStatus>(),
+            new ApiEnumConverter<string, Parsing::JobErrorCode>(),
             new ApiEnumConverter<string, Parsing::Category>(),
             new ApiEnumConverter<string, Parsing::RevisionType>(),
             new ApiEnumConverter<string, Parsing::ParsingGetCompletionResponseJobStatus>(),
+            new ApiEnumConverter<string, Parsing::ParsingGetCompletionResponseJobErrorCode>(),
             new ApiEnumConverter<
                 string,
                 Parsing::ParsingGetCompletionResponseImagesContentMetadataImageCategory

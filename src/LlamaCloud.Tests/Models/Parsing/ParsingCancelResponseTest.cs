@@ -18,7 +18,7 @@ public class ParsingCancelResponseTest : TestBase
             ProjectID = "prj-aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
             Status = ParsingCancelResponseStatus.Cancelled,
             CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-            ErrorCode = "PDF_IS_PROTECTED",
+            ErrorCode = ParsingCancelResponseErrorCode.PdfIsProtected,
             ErrorMessage = "error_message",
             Name = "Q4 Financial Report",
             Tier = "fast",
@@ -36,7 +36,8 @@ public class ParsingCancelResponseTest : TestBase
         ApiEnum<string, ParsingCancelResponseStatus> expectedStatus =
             ParsingCancelResponseStatus.Cancelled;
         DateTimeOffset expectedCreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z");
-        string expectedErrorCode = "PDF_IS_PROTECTED";
+        ApiEnum<string, ParsingCancelResponseErrorCode> expectedErrorCode =
+            ParsingCancelResponseErrorCode.PdfIsProtected;
         string expectedErrorMessage = "error_message";
         string expectedName = "Q4 Financial Report";
         string expectedTier = "fast";
@@ -77,7 +78,7 @@ public class ParsingCancelResponseTest : TestBase
             ProjectID = "prj-aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
             Status = ParsingCancelResponseStatus.Cancelled,
             CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-            ErrorCode = "PDF_IS_PROTECTED",
+            ErrorCode = ParsingCancelResponseErrorCode.PdfIsProtected,
             ErrorMessage = "error_message",
             Name = "Q4 Financial Report",
             Tier = "fast",
@@ -108,7 +109,7 @@ public class ParsingCancelResponseTest : TestBase
             ProjectID = "prj-aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
             Status = ParsingCancelResponseStatus.Cancelled,
             CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-            ErrorCode = "PDF_IS_PROTECTED",
+            ErrorCode = ParsingCancelResponseErrorCode.PdfIsProtected,
             ErrorMessage = "error_message",
             Name = "Q4 Financial Report",
             Tier = "fast",
@@ -133,7 +134,8 @@ public class ParsingCancelResponseTest : TestBase
         ApiEnum<string, ParsingCancelResponseStatus> expectedStatus =
             ParsingCancelResponseStatus.Cancelled;
         DateTimeOffset expectedCreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z");
-        string expectedErrorCode = "PDF_IS_PROTECTED";
+        ApiEnum<string, ParsingCancelResponseErrorCode> expectedErrorCode =
+            ParsingCancelResponseErrorCode.PdfIsProtected;
         string expectedErrorMessage = "error_message";
         string expectedName = "Q4 Financial Report";
         string expectedTier = "fast";
@@ -174,7 +176,7 @@ public class ParsingCancelResponseTest : TestBase
             ProjectID = "prj-aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
             Status = ParsingCancelResponseStatus.Cancelled,
             CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-            ErrorCode = "PDF_IS_PROTECTED",
+            ErrorCode = ParsingCancelResponseErrorCode.PdfIsProtected,
             ErrorMessage = "error_message",
             Name = "Q4 Financial Report",
             Tier = "fast",
@@ -299,7 +301,7 @@ public class ParsingCancelResponseTest : TestBase
             ProjectID = "prj-aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
             Status = ParsingCancelResponseStatus.Cancelled,
             CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-            ErrorCode = "PDF_IS_PROTECTED",
+            ErrorCode = ParsingCancelResponseErrorCode.PdfIsProtected,
             ErrorMessage = "error_message",
             Name = "Q4 Financial Report",
             Tier = "fast",
@@ -377,6 +379,128 @@ public class ParsingCancelResponseStatusTest : TestBase
             json,
             ModelBase.SerializerOptions
         );
+
+        Assert.Equal(value, deserialized);
+    }
+}
+
+public class ParsingCancelResponseErrorCodeTest : TestBase
+{
+    [Theory]
+    [InlineData(ParsingCancelResponseErrorCode.AutoModeAndCostOptimizerConflict)]
+    [InlineData(ParsingCancelResponseErrorCode.ContentPolicyRefusal)]
+    [InlineData(ParsingCancelResponseErrorCode.DocumentConversionError)]
+    [InlineData(ParsingCancelResponseErrorCode.DocumentConversionTimeout)]
+    [InlineData(ParsingCancelResponseErrorCode.DocumentTooLarge)]
+    [InlineData(ParsingCancelResponseErrorCode.FileIsCorrupt)]
+    [InlineData(ParsingCancelResponseErrorCode.FileIsEmpty)]
+    [InlineData(ParsingCancelResponseErrorCode.InputFileNotFound)]
+    [InlineData(ParsingCancelResponseErrorCode.InternalError)]
+    [InlineData(ParsingCancelResponseErrorCode.InvalidPageRange)]
+    [InlineData(ParsingCancelResponseErrorCode.InvalidTierVersionCombination)]
+    [InlineData(ParsingCancelResponseErrorCode.JobExpire)]
+    [InlineData(ParsingCancelResponseErrorCode.NoDataFoundInFile)]
+    [InlineData(ParsingCancelResponseErrorCode.OfficeFileIsBroken)]
+    [InlineData(ParsingCancelResponseErrorCode.PageFailureToleranceExceeded)]
+    [InlineData(ParsingCancelResponseErrorCode.PdfIsBroken)]
+    [InlineData(ParsingCancelResponseErrorCode.PdfIsProtected)]
+    [InlineData(ParsingCancelResponseErrorCode.ProcessingSizeLimitExceeded)]
+    [InlineData(ParsingCancelResponseErrorCode.SpreadsheetProcessingError)]
+    [InlineData(ParsingCancelResponseErrorCode.Timeout)]
+    [InlineData(ParsingCancelResponseErrorCode.UnsupportedFileType)]
+    [InlineData(ParsingCancelResponseErrorCode.UnsupportedImageFormat)]
+    [InlineData(ParsingCancelResponseErrorCode.UrlAccessForbidden)]
+    [InlineData(ParsingCancelResponseErrorCode.UrlBadRequest)]
+    [InlineData(ParsingCancelResponseErrorCode.UrlClientError)]
+    [InlineData(ParsingCancelResponseErrorCode.UrlConnectionError)]
+    [InlineData(ParsingCancelResponseErrorCode.UrlDnsError)]
+    [InlineData(ParsingCancelResponseErrorCode.UrlFetchTimeout)]
+    [InlineData(ParsingCancelResponseErrorCode.UrlGone)]
+    [InlineData(ParsingCancelResponseErrorCode.UrlNotFound)]
+    [InlineData(ParsingCancelResponseErrorCode.UrlRateLimited)]
+    [InlineData(ParsingCancelResponseErrorCode.UrlRequiresAuth)]
+    [InlineData(ParsingCancelResponseErrorCode.UrlServerError)]
+    [InlineData(ParsingCancelResponseErrorCode.UrlTlsError)]
+    [InlineData(ParsingCancelResponseErrorCode.WorkerCrash)]
+    public void Validation_Works(ParsingCancelResponseErrorCode rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, ParsingCancelResponseErrorCode> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, ParsingCancelResponseErrorCode>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+
+        Assert.NotNull(value);
+        Assert.Throws<LlamaCloudInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(ParsingCancelResponseErrorCode.AutoModeAndCostOptimizerConflict)]
+    [InlineData(ParsingCancelResponseErrorCode.ContentPolicyRefusal)]
+    [InlineData(ParsingCancelResponseErrorCode.DocumentConversionError)]
+    [InlineData(ParsingCancelResponseErrorCode.DocumentConversionTimeout)]
+    [InlineData(ParsingCancelResponseErrorCode.DocumentTooLarge)]
+    [InlineData(ParsingCancelResponseErrorCode.FileIsCorrupt)]
+    [InlineData(ParsingCancelResponseErrorCode.FileIsEmpty)]
+    [InlineData(ParsingCancelResponseErrorCode.InputFileNotFound)]
+    [InlineData(ParsingCancelResponseErrorCode.InternalError)]
+    [InlineData(ParsingCancelResponseErrorCode.InvalidPageRange)]
+    [InlineData(ParsingCancelResponseErrorCode.InvalidTierVersionCombination)]
+    [InlineData(ParsingCancelResponseErrorCode.JobExpire)]
+    [InlineData(ParsingCancelResponseErrorCode.NoDataFoundInFile)]
+    [InlineData(ParsingCancelResponseErrorCode.OfficeFileIsBroken)]
+    [InlineData(ParsingCancelResponseErrorCode.PageFailureToleranceExceeded)]
+    [InlineData(ParsingCancelResponseErrorCode.PdfIsBroken)]
+    [InlineData(ParsingCancelResponseErrorCode.PdfIsProtected)]
+    [InlineData(ParsingCancelResponseErrorCode.ProcessingSizeLimitExceeded)]
+    [InlineData(ParsingCancelResponseErrorCode.SpreadsheetProcessingError)]
+    [InlineData(ParsingCancelResponseErrorCode.Timeout)]
+    [InlineData(ParsingCancelResponseErrorCode.UnsupportedFileType)]
+    [InlineData(ParsingCancelResponseErrorCode.UnsupportedImageFormat)]
+    [InlineData(ParsingCancelResponseErrorCode.UrlAccessForbidden)]
+    [InlineData(ParsingCancelResponseErrorCode.UrlBadRequest)]
+    [InlineData(ParsingCancelResponseErrorCode.UrlClientError)]
+    [InlineData(ParsingCancelResponseErrorCode.UrlConnectionError)]
+    [InlineData(ParsingCancelResponseErrorCode.UrlDnsError)]
+    [InlineData(ParsingCancelResponseErrorCode.UrlFetchTimeout)]
+    [InlineData(ParsingCancelResponseErrorCode.UrlGone)]
+    [InlineData(ParsingCancelResponseErrorCode.UrlNotFound)]
+    [InlineData(ParsingCancelResponseErrorCode.UrlRateLimited)]
+    [InlineData(ParsingCancelResponseErrorCode.UrlRequiresAuth)]
+    [InlineData(ParsingCancelResponseErrorCode.UrlServerError)]
+    [InlineData(ParsingCancelResponseErrorCode.UrlTlsError)]
+    [InlineData(ParsingCancelResponseErrorCode.WorkerCrash)]
+    public void SerializationRoundtrip_Works(ParsingCancelResponseErrorCode rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, ParsingCancelResponseErrorCode> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, ParsingCancelResponseErrorCode>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, ParsingCancelResponseErrorCode>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, ParsingCancelResponseErrorCode>
+        >(json, ModelBase.SerializerOptions);
 
         Assert.Equal(value, deserialized);
     }
