@@ -70,6 +70,19 @@ public sealed record class ParsingListResponse : JsonModel
     }
 
     /// <summary>
+    /// Machine-readable failure reason when status is FAILED; null if it has no code
+    /// </summary>
+    public string? ErrorCode
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("error_code");
+        }
+        init { this._rawData.Set("error_code", value); }
+    }
+
+    /// <summary>
     /// Error details when status is FAILED
     /// </summary>
     public string? ErrorMessage
@@ -162,6 +175,7 @@ public sealed record class ParsingListResponse : JsonModel
         _ = this.ProjectID;
         this.Status.Validate();
         _ = this.CreatedAt;
+        _ = this.ErrorCode;
         _ = this.ErrorMessage;
         _ = this.Name;
         _ = this.Tier;
