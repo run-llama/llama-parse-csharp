@@ -59,8 +59,6 @@ public interface ILlamaCloudClient : IDisposable
 
     IExtractService Extract { get; }
 
-    IClassifierService Classifier { get; }
-
     IBatchService Batches { get; }
 
     IClassifyService Classify { get; }
@@ -130,8 +128,6 @@ public interface ILlamaCloudClientWithRawResponse : IDisposable
     IParsingServiceWithRawResponse Parsing { get; }
 
     IExtractServiceWithRawResponse Extract { get; }
-
-    IClassifierServiceWithRawResponse Classifier { get; }
 
     IBatchServiceWithRawResponse Batches { get; }
 

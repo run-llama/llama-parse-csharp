@@ -101,6 +101,41 @@ public sealed record class TableItem : JsonModel
     }
 
     /// <summary>
+    /// Spreadsheet tables with input_options.spreadsheet.extract_cell_styles: each
+    /// styled cell by address, with its text and background colors
+    /// </summary>
+    public IReadOnlyList<CellStyle>? CellStyles
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<ImmutableArray<CellStyle>>("cell_styles");
+        }
+        init
+        {
+            this._rawData.Set<ImmutableArray<CellStyle>?>(
+                "cell_styles",
+                value == null ? null : ImmutableArray.ToImmutableArray(value)
+            );
+        }
+    }
+
+    /// <summary>
+    /// Agentic Max: a short generated description of the table or of the chart it
+    /// was transcribed from. Model-written, not printed on the page; absent when
+    /// not generated
+    /// </summary>
+    public string? Description
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("description");
+        }
+        init { this._rawData.Set("description", value); }
+    }
+
+    /// <summary>
     /// List of page numbers with tables that were merged into this table (e.g., [1,
     /// 2, 3, 4])
     /// </summary>
@@ -192,6 +227,11 @@ public sealed record class TableItem : JsonModel
         {
             item.Validate();
         }
+        foreach (var item in this.CellStyles ?? [])
+        {
+            item.Validate();
+        }
+        _ = this.Description;
         _ = this.MergedFromPages;
         _ = this.MergedIntoPage;
         foreach (var item in this.ParseConcerns ?? [])
@@ -476,6 +516,317 @@ sealed class TableItemRowConverter : JsonConverter<TableItemRow?>
     {
         JsonSerializer.Serialize(writer, value?.Json, options);
     }
+}
+
+/// <summary>
+/// A styled spreadsheet cell: the facts that differ from Excel's default look.
+/// </summary>
+[JsonConverter(typeof(JsonModelConverter<CellStyle, CellStyleFromRaw>))]
+public sealed record class CellStyle : JsonModel
+{
+    /// <summary>
+    /// Cell address in the sheet, e.g. 'B3'
+    /// </summary>
+    public required string Cell
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<string>("cell");
+        }
+        init { this._rawData.Set("cell", value); }
+    }
+
+    /// <summary>
+    /// Cell fill color as lowercase #rrggbb, when the cell is filled
+    /// </summary>
+    public string? BackgroundColor
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("background_color");
+        }
+        init { this._rawData.Set("background_color", value); }
+    }
+
+    /// <summary>
+    /// Bold text
+    /// </summary>
+    public bool? Bold
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<bool>("bold");
+        }
+        init { this._rawData.Set("bold", value); }
+    }
+
+    /// <summary>
+    /// Text color as lowercase #rrggbb, when not the default black
+    /// </summary>
+    public string? Color
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("color");
+        }
+        init { this._rawData.Set("color", value); }
+    }
+
+    /// <summary>
+    /// Italic text
+    /// </summary>
+    public bool? Italic
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<bool>("italic");
+        }
+        init { this._rawData.Set("italic", value); }
+    }
+
+    /// <summary>
+    /// A rich-text cell's runs, in order, when parts of its text differ in look
+    /// </summary>
+    public IReadOnlyList<Run>? Runs
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<ImmutableArray<Run>>("runs");
+        }
+        init
+        {
+            this._rawData.Set<ImmutableArray<Run>?>(
+                "runs",
+                value == null ? null : ImmutableArray.ToImmutableArray(value)
+            );
+        }
+    }
+
+    /// <summary>
+    /// Struck-through text
+    /// </summary>
+    public bool? Strikethrough
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<bool>("strikethrough");
+        }
+        init { this._rawData.Set("strikethrough", value); }
+    }
+
+    /// <summary>
+    /// Underlined text
+    /// </summary>
+    public bool? Underline
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<bool>("underline");
+        }
+        init { this._rawData.Set("underline", value); }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        _ = this.Cell;
+        _ = this.BackgroundColor;
+        _ = this.Bold;
+        _ = this.Color;
+        _ = this.Italic;
+        foreach (var item in this.Runs ?? [])
+        {
+            item.Validate();
+        }
+        _ = this.Strikethrough;
+        _ = this.Underline;
+    }
+
+    public CellStyle() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public CellStyle(CellStyle cellStyle)
+        : base(cellStyle) { }
+#pragma warning restore CS8618
+
+    public CellStyle(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    CellStyle(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="CellStyleFromRaw.FromRawUnchecked"/>
+    public static CellStyle FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+
+    [SetsRequiredMembers]
+    public CellStyle(string cell)
+        : this()
+    {
+        this.Cell = cell;
+    }
+}
+
+class CellStyleFromRaw : IFromRawJson<CellStyle>
+{
+    /// <inheritdoc/>
+    public CellStyle FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData) =>
+        CellStyle.FromRawUnchecked(rawData);
+}
+
+/// <summary>
+/// One run of a rich-text spreadsheet cell: its text and the font it shows.
+/// </summary>
+[JsonConverter(typeof(JsonModelConverter<Run, RunFromRaw>))]
+public sealed record class Run : JsonModel
+{
+    /// <summary>
+    /// The run's text
+    /// </summary>
+    public required string Text
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<string>("text");
+        }
+        init { this._rawData.Set("text", value); }
+    }
+
+    /// <summary>
+    /// Bold text
+    /// </summary>
+    public bool? Bold
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<bool>("bold");
+        }
+        init { this._rawData.Set("bold", value); }
+    }
+
+    /// <summary>
+    /// Text color as lowercase #rrggbb, when not the default black
+    /// </summary>
+    public string? Color
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("color");
+        }
+        init { this._rawData.Set("color", value); }
+    }
+
+    /// <summary>
+    /// Italic text
+    /// </summary>
+    public bool? Italic
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<bool>("italic");
+        }
+        init { this._rawData.Set("italic", value); }
+    }
+
+    /// <summary>
+    /// Struck-through text
+    /// </summary>
+    public bool? Strikethrough
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<bool>("strikethrough");
+        }
+        init { this._rawData.Set("strikethrough", value); }
+    }
+
+    /// <summary>
+    /// Underlined text
+    /// </summary>
+    public bool? Underline
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<bool>("underline");
+        }
+        init { this._rawData.Set("underline", value); }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        _ = this.Text;
+        _ = this.Bold;
+        _ = this.Color;
+        _ = this.Italic;
+        _ = this.Strikethrough;
+        _ = this.Underline;
+    }
+
+    public Run() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public Run(Run run)
+        : base(run) { }
+#pragma warning restore CS8618
+
+    public Run(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    Run(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="RunFromRaw.FromRawUnchecked"/>
+    public static Run FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+
+    [SetsRequiredMembers]
+    public Run(string text)
+        : this()
+    {
+        this.Text = text;
+    }
+}
+
+class RunFromRaw : IFromRawJson<Run>
+{
+    /// <inheritdoc/>
+    public Run FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData) =>
+        Run.FromRawUnchecked(rawData);
 }
 
 [JsonConverter(typeof(JsonModelConverter<ParseConcern, ParseConcernFromRaw>))]

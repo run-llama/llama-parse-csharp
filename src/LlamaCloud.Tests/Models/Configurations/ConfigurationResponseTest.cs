@@ -505,6 +505,7 @@ public class ConfigurationResponseParametersTest : TestBase
                     Spreadsheet = new()
                     {
                         DetectSubTablesInSheets = true,
+                        ExtractCellStyles = true,
                         ForceFormulaComputationInSheets = true,
                         IncludeHiddenSheets = true,
                     },
@@ -841,6 +842,7 @@ public class ConfigurationResponseParametersTest : TestBase
                     Spreadsheet = new()
                     {
                         DetectSubTablesInSheets = true,
+                        ExtractCellStyles = true,
                         ForceFormulaComputationInSheets = true,
                         IncludeHiddenSheets = true,
                     },

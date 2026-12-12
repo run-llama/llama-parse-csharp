@@ -96,12 +96,6 @@ public sealed class LlamaCloudClient : ILlamaCloudClient
         get { return _extract.Value; }
     }
 
-    readonly Lazy<IClassifierService> _classifier;
-    public IClassifierService Classifier
-    {
-        get { return _classifier.Value; }
-    }
-
     readonly Lazy<IBatchService> _batches;
     public IBatchService Batches
     {
@@ -209,7 +203,6 @@ public sealed class LlamaCloudClient : ILlamaCloudClient
         _split = new(() => new SplitService(this));
         _parsing = new(() => new ParsingService(this));
         _extract = new(() => new ExtractService(this));
-        _classifier = new(() => new ClassifierService(this));
         _batches = new(() => new BatchService(this));
         _classify = new(() => new ClassifyService(this));
         _configurations = new(() => new ConfigurationService(this));
@@ -323,12 +316,6 @@ public sealed class LlamaCloudClientWithRawResponse : ILlamaCloudClientWithRawRe
     public IExtractServiceWithRawResponse Extract
     {
         get { return _extract.Value; }
-    }
-
-    readonly Lazy<IClassifierServiceWithRawResponse> _classifier;
-    public IClassifierServiceWithRawResponse Classifier
-    {
-        get { return _classifier.Value; }
     }
 
     readonly Lazy<IBatchServiceWithRawResponse> _batches;
@@ -629,7 +616,6 @@ public sealed class LlamaCloudClientWithRawResponse : ILlamaCloudClientWithRawRe
         _split = new(() => new SplitServiceWithRawResponse(this));
         _parsing = new(() => new ParsingServiceWithRawResponse(this));
         _extract = new(() => new ExtractServiceWithRawResponse(this));
-        _classifier = new(() => new ClassifierServiceWithRawResponse(this));
         _batches = new(() => new BatchServiceWithRawResponse(this));
         _classify = new(() => new ClassifyServiceWithRawResponse(this));
         _configurations = new(() => new ConfigurationServiceWithRawResponse(this));

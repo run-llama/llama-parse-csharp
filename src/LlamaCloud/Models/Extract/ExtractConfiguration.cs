@@ -282,7 +282,7 @@ public sealed record class ExtractConfiguration : JsonModel
 
     /// <summary>
     /// Extract tier: cost_effective (5 credits/page), agentic (15 credits/page),
-    /// agentic_plus (50 credits/page), or turbo (35 credits/page)
+    /// agentic_plus (50 credits/page), or turbo (10 credits/page)
     /// </summary>
     public ApiEnum<string, Tier>? Tier
     {
@@ -960,7 +960,7 @@ sealed class ParseTierConverter : JsonConverter<ParseTier>
 
 /// <summary>
 /// Extract tier: cost_effective (5 credits/page), agentic (15 credits/page), agentic_plus
-/// (50 credits/page), or turbo (35 credits/page)
+/// (50 credits/page), or turbo (10 credits/page)
 /// </summary>
 [JsonConverter(typeof(TierConverter))]
 public enum Tier

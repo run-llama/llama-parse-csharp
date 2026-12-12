@@ -49,7 +49,12 @@ public class ClassifyGetResponseTest : TestBase
             },
             TransactionID = "transaction_id",
             UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-            Usage = new() { Credits = 30, ParseCredits = 3 },
+            Usage = new()
+            {
+                ClassifyCredits = 3,
+                Credits = 30,
+                ParseCredits = 3,
+            },
         };
 
         string expectedID = "id";
@@ -90,7 +95,12 @@ public class ClassifyGetResponseTest : TestBase
         };
         string expectedTransactionID = "transaction_id";
         DateTimeOffset expectedUpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z");
-        ClassifyGetResponseUsage expectedUsage = new() { Credits = 30, ParseCredits = 3 };
+        ClassifyGetResponseUsage expectedUsage = new()
+        {
+            ClassifyCredits = 3,
+            Credits = 30,
+            ParseCredits = 3,
+        };
 
         Assert.Equal(expectedID, model.ID);
         Assert.Equal(expectedConfiguration, model.Configuration);
@@ -150,7 +160,12 @@ public class ClassifyGetResponseTest : TestBase
             },
             TransactionID = "transaction_id",
             UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-            Usage = new() { Credits = 30, ParseCredits = 3 },
+            Usage = new()
+            {
+                ClassifyCredits = 3,
+                Credits = 30,
+                ParseCredits = 3,
+            },
         };
 
         string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -203,7 +218,12 @@ public class ClassifyGetResponseTest : TestBase
             },
             TransactionID = "transaction_id",
             UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-            Usage = new() { Credits = 30, ParseCredits = 3 },
+            Usage = new()
+            {
+                ClassifyCredits = 3,
+                Credits = 30,
+                ParseCredits = 3,
+            },
         };
 
         string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -251,7 +271,12 @@ public class ClassifyGetResponseTest : TestBase
         };
         string expectedTransactionID = "transaction_id";
         DateTimeOffset expectedUpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z");
-        ClassifyGetResponseUsage expectedUsage = new() { Credits = 30, ParseCredits = 3 };
+        ClassifyGetResponseUsage expectedUsage = new()
+        {
+            ClassifyCredits = 3,
+            Credits = 30,
+            ParseCredits = 3,
+        };
 
         Assert.Equal(expectedID, deserialized.ID);
         Assert.Equal(expectedConfiguration, deserialized.Configuration);
@@ -311,7 +336,12 @@ public class ClassifyGetResponseTest : TestBase
             },
             TransactionID = "transaction_id",
             UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-            Usage = new() { Credits = 30, ParseCredits = 3 },
+            Usage = new()
+            {
+                ClassifyCredits = 3,
+                Credits = 30,
+                ParseCredits = 3,
+            },
         };
 
         model.Validate();
@@ -542,7 +572,12 @@ public class ClassifyGetResponseTest : TestBase
             },
             TransactionID = "transaction_id",
             UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-            Usage = new() { Credits = 30, ParseCredits = 3 },
+            Usage = new()
+            {
+                ClassifyCredits = 3,
+                Credits = 30,
+                ParseCredits = 3,
+            },
         };
 
         ClassifyGetResponse copied = new(model);
@@ -676,11 +711,18 @@ public class ClassifyGetResponseUsageTest : TestBase
     [Fact]
     public void FieldRoundtrip_Works()
     {
-        var model = new ClassifyGetResponseUsage { Credits = 30, ParseCredits = 3 };
+        var model = new ClassifyGetResponseUsage
+        {
+            ClassifyCredits = 3,
+            Credits = 30,
+            ParseCredits = 3,
+        };
 
+        double expectedClassifyCredits = 3;
         double expectedCredits = 30;
         double expectedParseCredits = 3;
 
+        Assert.Equal(expectedClassifyCredits, model.ClassifyCredits);
         Assert.Equal(expectedCredits, model.Credits);
         Assert.Equal(expectedParseCredits, model.ParseCredits);
     }
@@ -688,7 +730,12 @@ public class ClassifyGetResponseUsageTest : TestBase
     [Fact]
     public void SerializationRoundtrip_Works()
     {
-        var model = new ClassifyGetResponseUsage { Credits = 30, ParseCredits = 3 };
+        var model = new ClassifyGetResponseUsage
+        {
+            ClassifyCredits = 3,
+            Credits = 30,
+            ParseCredits = 3,
+        };
 
         string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
         var deserialized = JsonSerializer.Deserialize<ClassifyGetResponseUsage>(
@@ -702,7 +749,12 @@ public class ClassifyGetResponseUsageTest : TestBase
     [Fact]
     public void FieldRoundtripThroughSerialization_Works()
     {
-        var model = new ClassifyGetResponseUsage { Credits = 30, ParseCredits = 3 };
+        var model = new ClassifyGetResponseUsage
+        {
+            ClassifyCredits = 3,
+            Credits = 30,
+            ParseCredits = 3,
+        };
 
         string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
         var deserialized = JsonSerializer.Deserialize<ClassifyGetResponseUsage>(
@@ -711,9 +763,11 @@ public class ClassifyGetResponseUsageTest : TestBase
         );
         Assert.NotNull(deserialized);
 
+        double expectedClassifyCredits = 3;
         double expectedCredits = 30;
         double expectedParseCredits = 3;
 
+        Assert.Equal(expectedClassifyCredits, deserialized.ClassifyCredits);
         Assert.Equal(expectedCredits, deserialized.Credits);
         Assert.Equal(expectedParseCredits, deserialized.ParseCredits);
     }
@@ -721,7 +775,12 @@ public class ClassifyGetResponseUsageTest : TestBase
     [Fact]
     public void Validation_Works()
     {
-        var model = new ClassifyGetResponseUsage { Credits = 30, ParseCredits = 3 };
+        var model = new ClassifyGetResponseUsage
+        {
+            ClassifyCredits = 3,
+            Credits = 30,
+            ParseCredits = 3,
+        };
 
         model.Validate();
     }
@@ -731,6 +790,8 @@ public class ClassifyGetResponseUsageTest : TestBase
     {
         var model = new ClassifyGetResponseUsage { };
 
+        Assert.Null(model.ClassifyCredits);
+        Assert.False(model.RawData.ContainsKey("classify_credits"));
         Assert.Null(model.Credits);
         Assert.False(model.RawData.ContainsKey("credits"));
         Assert.Null(model.ParseCredits);
@@ -748,8 +809,15 @@ public class ClassifyGetResponseUsageTest : TestBase
     [Fact]
     public void OptionalNullablePropertiesSetToNullAreSetToNull_Works()
     {
-        var model = new ClassifyGetResponseUsage { Credits = null, ParseCredits = null };
+        var model = new ClassifyGetResponseUsage
+        {
+            ClassifyCredits = null,
+            Credits = null,
+            ParseCredits = null,
+        };
 
+        Assert.Null(model.ClassifyCredits);
+        Assert.True(model.RawData.ContainsKey("classify_credits"));
         Assert.Null(model.Credits);
         Assert.True(model.RawData.ContainsKey("credits"));
         Assert.Null(model.ParseCredits);
@@ -759,7 +827,12 @@ public class ClassifyGetResponseUsageTest : TestBase
     [Fact]
     public void OptionalNullablePropertiesSetToNullValidation_Works()
     {
-        var model = new ClassifyGetResponseUsage { Credits = null, ParseCredits = null };
+        var model = new ClassifyGetResponseUsage
+        {
+            ClassifyCredits = null,
+            Credits = null,
+            ParseCredits = null,
+        };
 
         model.Validate();
     }
@@ -767,7 +840,12 @@ public class ClassifyGetResponseUsageTest : TestBase
     [Fact]
     public void CopyConstructor_Works()
     {
-        var model = new ClassifyGetResponseUsage { Credits = 30, ParseCredits = 3 };
+        var model = new ClassifyGetResponseUsage
+        {
+            ClassifyCredits = 3,
+            Credits = 30,
+            ParseCredits = 3,
+        };
 
         ClassifyGetResponseUsage copied = new(model);
 
