@@ -43,7 +43,7 @@ public sealed record class ExtractedFieldMetadata : JsonModel
     }
 
     /// <summary>
-    /// Per-page metadata when extraction_target is per_page
+    /// Deprecated. Per-page metadata when extraction_target is per_page.
     /// </summary>
     public IReadOnlyList<IReadOnlyDictionary<string, PageMetadata?>>? PageMetadata
     {
@@ -71,7 +71,7 @@ public sealed record class ExtractedFieldMetadata : JsonModel
     }
 
     /// <summary>
-    /// Per-row metadata when extraction_target is per_table_row
+    /// Deprecated. Per-row metadata when extraction_target is per_table_row.
     /// </summary>
     public IReadOnlyList<IReadOnlyDictionary<string, RowMetadata?>>? RowMetadata
     {

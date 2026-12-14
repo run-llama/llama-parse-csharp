@@ -141,10 +141,8 @@ public sealed record class ExtractConfiguration : JsonModel
     }
 
     /// <summary>
-    /// Deprecated. Applies only to Agentic and Cost Effective versions 2.0 or earlier.
-    /// Granularity of extraction: per_doc returns one object per document, per_page
-    /// returns one object per page, per_table_row returns one object per table row.
-    /// Agentic Plus supports per_doc only.
+    /// Deprecated. Define repeating items as an array in data_schema instead of using
+    /// per_page or per_table_row.
     /// </summary>
     public ApiEnum<string, ExtractionTarget>? ExtractionTarget
     {
@@ -851,10 +849,8 @@ sealed class EffortConverter : JsonConverter<Effort>
 }
 
 /// <summary>
-/// Deprecated. Applies only to Agentic and Cost Effective versions 2.0 or earlier.
-/// Granularity of extraction: per_doc returns one object per document, per_page
-/// returns one object per page, per_table_row returns one object per table row.
-/// Agentic Plus supports per_doc only.
+/// Deprecated. Define repeating items as an array in data_schema instead of using
+/// per_page or per_table_row.
 /// </summary>
 [JsonConverter(typeof(ExtractionTargetConverter))]
 public enum ExtractionTarget

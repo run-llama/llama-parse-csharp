@@ -311,7 +311,8 @@ public sealed record class Config : JsonModel
     }
 
     /// <summary>
-    /// The extraction target specified.
+    /// Deprecated. Define repeating items as an array in data_schema instead of using
+    /// PER_PAGE or PER_TABLE_ROW.
     /// </summary>
     public ApiEnum<string, ExtractionTarget>? ExtractionTarget
     {
@@ -715,7 +716,8 @@ sealed class ExtractionModeConverter : JsonConverter<ExtractionMode>
 }
 
 /// <summary>
-/// The extraction target specified.
+/// Deprecated. Define repeating items as an array in data_schema instead of using
+/// PER_PAGE or PER_TABLE_ROW.
 /// </summary>
 [JsonConverter(typeof(ExtractionTargetConverter))]
 public enum ExtractionTarget

@@ -152,8 +152,8 @@ public sealed record class ExtractV2Job : JsonModel
     }
 
     /// <summary>
-    /// Extracted data conforming to the data_schema. Returns a single object for
-    /// per_doc, or an array for per_page / per_table_row.
+    /// Extracted data conforming to the data_schema. Returns a single object by default,
+    /// or an array for deprecated per_page / per_table_row targets.
     /// </summary>
     public ExtractResult? ExtractResult
     {
@@ -248,8 +248,8 @@ class ExtractV2JobFromRaw : IFromRawJson<ExtractV2Job>
 }
 
 /// <summary>
-/// Extracted data conforming to the data_schema. Returns a single object for per_doc,
-/// or an array for per_page / per_table_row.
+/// Extracted data conforming to the data_schema. Returns a single object by default,
+/// or an array for deprecated per_page / per_table_row targets.
 /// </summary>
 [JsonConverter(typeof(ExtractResultConverter))]
 public record class ExtractResult : ModelBase
