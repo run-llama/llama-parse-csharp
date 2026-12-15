@@ -178,6 +178,20 @@ public sealed record class ExtractV2Parameters : JsonModel
     }
 
     /// <summary>
+    /// The most Extract credits a Max effort job may bill per page, page price included.
+    /// Requires effort 'max' on agentic_plus.
+    /// </summary>
+    public long? MaxCreditsPerPage
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<long>("max_credits_per_page");
+        }
+        init { this._rawData.Set("max_credits_per_page", value); }
+    }
+
+    /// <summary>
     /// Maximum number of pages to process. Omit for no limit.
     /// </summary>
     public long? MaxPages
@@ -358,6 +372,7 @@ public sealed record class ExtractV2Parameters : JsonModel
         _ = this.DisableCache;
         this.Effort?.Validate();
         this.ExtractionTarget?.Validate();
+        _ = this.MaxCreditsPerPage;
         _ = this.MaxPages;
         _ = this.ParseConfigID;
         this.ParseTier?.Validate();
