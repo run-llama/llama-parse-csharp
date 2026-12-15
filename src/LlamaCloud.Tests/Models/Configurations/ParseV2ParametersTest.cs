@@ -2434,8 +2434,8 @@ public class VersionTest : TestBase
 {
     [Theory]
     [InlineData(Version.Latest)]
+    [InlineData(Version.V2026_12_15)]
     [InlineData(Version.V2026_12_14)]
-    [InlineData(Version.V2026_12_07)]
     [InlineData(Version.V2026_11_30)]
     public void Validation_Works(Version rawValue)
     {
@@ -2458,8 +2458,8 @@ public class VersionTest : TestBase
 
     [Theory]
     [InlineData(Version.Latest)]
+    [InlineData(Version.V2026_12_15)]
     [InlineData(Version.V2026_12_14)]
-    [InlineData(Version.V2026_12_07)]
     [InlineData(Version.V2026_11_30)]
     public void SerializationRoundtrip_Works(Version rawValue)
     {
@@ -8986,8 +8986,8 @@ public class ParsingConfVersionTest : TestBase
 {
     [Theory]
     [InlineData(ParsingConfVersion.Latest)]
+    [InlineData(ParsingConfVersion.V2026_12_15)]
     [InlineData(ParsingConfVersion.V2026_12_14)]
-    [InlineData(ParsingConfVersion.V2026_12_07)]
     [InlineData(ParsingConfVersion.V2026_11_30)]
     public void Validation_Works(ParsingConfVersion rawValue)
     {
@@ -9010,8 +9010,8 @@ public class ParsingConfVersionTest : TestBase
 
     [Theory]
     [InlineData(ParsingConfVersion.Latest)]
+    [InlineData(ParsingConfVersion.V2026_12_15)]
     [InlineData(ParsingConfVersion.V2026_12_14)]
-    [InlineData(ParsingConfVersion.V2026_12_07)]
     [InlineData(ParsingConfVersion.V2026_11_30)]
     public void SerializationRoundtrip_Works(ParsingConfVersion rawValue)
     {

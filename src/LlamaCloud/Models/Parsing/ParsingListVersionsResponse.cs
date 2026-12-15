@@ -176,6 +176,7 @@ class ParsingListVersionsResponseFromRaw : IFromRawJson<ParsingListVersionsRespo
 [JsonConverter(typeof(AgenticConverter))]
 public enum Agentic
 {
+    V2026_12_15,
     V2026_12_10,
     V2026_12_07,
     V2026_12_01,
@@ -247,6 +248,7 @@ sealed class AgenticConverter : JsonConverter<Agentic>
     {
         return JsonSerializer.Deserialize<string>(ref reader, options) switch
         {
+            "2026-12-15" => Agentic.V2026_12_15,
             "2026-12-10" => Agentic.V2026_12_10,
             "2026-12-07" => Agentic.V2026_12_07,
             "2026-12-01" => Agentic.V2026_12_01,
@@ -316,6 +318,7 @@ sealed class AgenticConverter : JsonConverter<Agentic>
             writer,
             value switch
             {
+                Agentic.V2026_12_15 => "2026-12-15",
                 Agentic.V2026_12_10 => "2026-12-10",
                 Agentic.V2026_12_07 => "2026-12-07",
                 Agentic.V2026_12_01 => "2026-12-01",
@@ -605,6 +608,7 @@ sealed class AgenticPlusConverter : JsonConverter<AgenticPlus>
 [JsonConverter(typeof(CostEffectiveConverter))]
 public enum CostEffective
 {
+    V2026_12_15,
     V2026_12_10,
     V2026_12_07,
     V2026_12_01,
@@ -642,6 +646,7 @@ sealed class CostEffectiveConverter : JsonConverter<CostEffective>
     {
         return JsonSerializer.Deserialize<string>(ref reader, options) switch
         {
+            "2026-12-15" => CostEffective.V2026_12_15,
             "2026-12-10" => CostEffective.V2026_12_10,
             "2026-12-07" => CostEffective.V2026_12_07,
             "2026-12-01" => CostEffective.V2026_12_01,
@@ -681,6 +686,7 @@ sealed class CostEffectiveConverter : JsonConverter<CostEffective>
             writer,
             value switch
             {
+                CostEffective.V2026_12_15 => "2026-12-15",
                 CostEffective.V2026_12_10 => "2026-12-10",
                 CostEffective.V2026_12_07 => "2026-12-07",
                 CostEffective.V2026_12_01 => "2026-12-01",

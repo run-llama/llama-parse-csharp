@@ -52,7 +52,7 @@ public sealed record class ParseV2Parameters : JsonModel
     /// Version for the selected tier. Use `latest`, or pin one of that tier's dated versions.
     ///
     /// <para>Current `latest` by tier: - `fast`: `2026-11-30` - `cost_effective`:
-    /// `2026-12-07` - `agentic`: `2026-12-07` - `agentic_plus`: `2026-12-14`</para>
+    /// `2026-12-15` - `agentic`: `2026-12-15` - `agentic_plus`: `2026-12-14`</para>
     ///
     /// <para>Full list: `GET /api/v2/parse/versions`.</para>
     /// </summary>
@@ -432,8 +432,8 @@ sealed class ParseV2ParametersTierConverter : JsonConverter<ParseV2ParametersTie
 /// <summary>
 /// Version for the selected tier. Use `latest`, or pin one of that tier's dated versions.
 ///
-/// <para>Current `latest` by tier: - `fast`: `2026-11-30` - `cost_effective`: `2026-12-07`
-/// - `agentic`: `2026-12-07` - `agentic_plus`: `2026-12-14`</para>
+/// <para>Current `latest` by tier: - `fast`: `2026-11-30` - `cost_effective`: `2026-12-15`
+/// - `agentic`: `2026-12-15` - `agentic_plus`: `2026-12-14`</para>
 ///
 /// <para>Full list: `GET /api/v2/parse/versions`.</para>
 /// </summary>
@@ -441,8 +441,8 @@ sealed class ParseV2ParametersTierConverter : JsonConverter<ParseV2ParametersTie
 public enum Version
 {
     Latest,
+    V2026_12_15,
     V2026_12_14,
-    V2026_12_07,
     V2026_11_30,
 }
 
@@ -457,8 +457,8 @@ sealed class VersionConverter : JsonConverter<global::LlamaCloud.Models.Configur
         return JsonSerializer.Deserialize<string>(ref reader, options) switch
         {
             "latest" => global::LlamaCloud.Models.Configurations.Version.Latest,
+            "2026-12-15" => global::LlamaCloud.Models.Configurations.Version.V2026_12_15,
             "2026-12-14" => global::LlamaCloud.Models.Configurations.Version.V2026_12_14,
-            "2026-12-07" => global::LlamaCloud.Models.Configurations.Version.V2026_12_07,
             "2026-11-30" => global::LlamaCloud.Models.Configurations.Version.V2026_11_30,
             _ => (global::LlamaCloud.Models.Configurations.Version)(-1),
         };
@@ -475,8 +475,8 @@ sealed class VersionConverter : JsonConverter<global::LlamaCloud.Models.Configur
             value switch
             {
                 global::LlamaCloud.Models.Configurations.Version.Latest => "latest",
+                global::LlamaCloud.Models.Configurations.Version.V2026_12_15 => "2026-12-15",
                 global::LlamaCloud.Models.Configurations.Version.V2026_12_14 => "2026-12-14",
-                global::LlamaCloud.Models.Configurations.Version.V2026_12_07 => "2026-12-07",
                 global::LlamaCloud.Models.Configurations.Version.V2026_11_30 => "2026-11-30",
                 _ => throw new LlamaCloudInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))
@@ -3443,7 +3443,7 @@ public sealed record class ParsingConf : JsonModel
     /// or pin one of that tier's dated versions.
     ///
     /// <para>Current `latest` by tier: - `fast`: `2026-11-30` - `cost_effective`:
-    /// `2026-12-07` - `agentic`: `2026-12-07` - `agentic_plus`: `2026-12-14`</para>
+    /// `2026-12-15` - `agentic`: `2026-12-15` - `agentic_plus`: `2026-12-14`</para>
     ///
     /// <para>Full list: `GET /api/v2/parse/versions`.</para>
     /// </summary>
@@ -3964,8 +3964,8 @@ sealed class ParsingConfTierConverter : JsonConverter<ParsingConfTier>
 /// Version for the override tier. Required when `tier` is set. Use `latest`, or pin
 /// one of that tier's dated versions.
 ///
-/// <para>Current `latest` by tier: - `fast`: `2026-11-30` - `cost_effective`: `2026-12-07`
-/// - `agentic`: `2026-12-07` - `agentic_plus`: `2026-12-14`</para>
+/// <para>Current `latest` by tier: - `fast`: `2026-11-30` - `cost_effective`: `2026-12-15`
+/// - `agentic`: `2026-12-15` - `agentic_plus`: `2026-12-14`</para>
 ///
 /// <para>Full list: `GET /api/v2/parse/versions`.</para>
 /// </summary>
@@ -3973,8 +3973,8 @@ sealed class ParsingConfTierConverter : JsonConverter<ParsingConfTier>
 public enum ParsingConfVersion
 {
     Latest,
+    V2026_12_15,
     V2026_12_14,
-    V2026_12_07,
     V2026_11_30,
 }
 
@@ -3989,8 +3989,8 @@ sealed class ParsingConfVersionConverter : JsonConverter<ParsingConfVersion>
         return JsonSerializer.Deserialize<string>(ref reader, options) switch
         {
             "latest" => ParsingConfVersion.Latest,
+            "2026-12-15" => ParsingConfVersion.V2026_12_15,
             "2026-12-14" => ParsingConfVersion.V2026_12_14,
-            "2026-12-07" => ParsingConfVersion.V2026_12_07,
             "2026-11-30" => ParsingConfVersion.V2026_11_30,
             _ => (ParsingConfVersion)(-1),
         };
@@ -4007,8 +4007,8 @@ sealed class ParsingConfVersionConverter : JsonConverter<ParsingConfVersion>
             value switch
             {
                 ParsingConfVersion.Latest => "latest",
+                ParsingConfVersion.V2026_12_15 => "2026-12-15",
                 ParsingConfVersion.V2026_12_14 => "2026-12-14",
-                ParsingConfVersion.V2026_12_07 => "2026-12-07",
                 ParsingConfVersion.V2026_11_30 => "2026-11-30",
                 _ => throw new LlamaCloudInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))
