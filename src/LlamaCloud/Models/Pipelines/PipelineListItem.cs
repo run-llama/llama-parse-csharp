@@ -104,6 +104,21 @@ public sealed record class PipelineListItem : JsonModel
     }
 
     /// <summary>
+    /// Progress of the current deletion while the pipeline still exists.
+    /// </summary>
+    public PipelineListItemDeletionStatus? DeletionStatus
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<PipelineListItemDeletionStatus>(
+                "deletion_status"
+            );
+        }
+        init { this._rawData.Set("deletion_status", value); }
+    }
+
+    /// <summary>
     /// Schema for an embedding model config.
     /// </summary>
     public PipelineListItemEmbeddingModelConfig? EmbeddingModelConfig
@@ -294,6 +309,7 @@ public sealed record class PipelineListItem : JsonModel
         this.ConfigHash?.Validate();
         _ = this.CreatedAt;
         this.DataSink?.Validate();
+        this.DeletionStatus?.Validate();
         this.EmbeddingModelConfig?.Validate();
         _ = this.EmbeddingModelConfigID;
         this.LlamaParseParameters?.Validate();
@@ -1468,6 +1484,205 @@ class PipelineListItemConfigHashFromRaw : IFromRawJson<PipelineListItemConfigHas
     public PipelineListItemConfigHash FromRawUnchecked(
         IReadOnlyDictionary<string, JsonElement> rawData
     ) => PipelineListItemConfigHash.FromRawUnchecked(rawData);
+}
+
+/// <summary>
+/// Progress of the current deletion while the pipeline still exists.
+/// </summary>
+[JsonConverter(
+    typeof(JsonModelConverter<
+        PipelineListItemDeletionStatus,
+        PipelineListItemDeletionStatusFromRaw
+    >)
+)]
+public sealed record class PipelineListItemDeletionStatus : JsonModel
+{
+    /// <summary>
+    /// Deletion is in progress, retrying automatically, or blocked.
+    /// </summary>
+    public required ApiEnum<string, PipelineListItemDeletionStatusState> State
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<
+                ApiEnum<string, PipelineListItemDeletionStatusState>
+            >("state");
+        }
+        init { this._rawData.Set("state", value); }
+    }
+
+    /// <summary>
+    /// Why deletion stopped, or null while deletion is in progress.
+    /// </summary>
+    public ApiEnum<string, PipelineListItemDeletionStatusReason>? Reason
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<
+                ApiEnum<string, PipelineListItemDeletionStatusReason>
+            >("reason");
+        }
+        init { this._rawData.Set("reason", value); }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        this.State.Validate();
+        this.Reason?.Validate();
+    }
+
+    public PipelineListItemDeletionStatus() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public PipelineListItemDeletionStatus(
+        PipelineListItemDeletionStatus pipelineListItemDeletionStatus
+    )
+        : base(pipelineListItemDeletionStatus) { }
+#pragma warning restore CS8618
+
+    public PipelineListItemDeletionStatus(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    PipelineListItemDeletionStatus(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="PipelineListItemDeletionStatusFromRaw.FromRawUnchecked"/>
+    public static PipelineListItemDeletionStatus FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    )
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+
+    [SetsRequiredMembers]
+    public PipelineListItemDeletionStatus(
+        ApiEnum<string, PipelineListItemDeletionStatusState> state
+    )
+        : this()
+    {
+        this.State = state;
+    }
+}
+
+class PipelineListItemDeletionStatusFromRaw : IFromRawJson<PipelineListItemDeletionStatus>
+{
+    /// <inheritdoc/>
+    public PipelineListItemDeletionStatus FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    ) => PipelineListItemDeletionStatus.FromRawUnchecked(rawData);
+}
+
+/// <summary>
+/// Deletion is in progress, retrying automatically, or blocked.
+/// </summary>
+[JsonConverter(typeof(PipelineListItemDeletionStatusStateConverter))]
+public enum PipelineListItemDeletionStatusState
+{
+    Deleting,
+    Failed,
+    Retrying,
+}
+
+sealed class PipelineListItemDeletionStatusStateConverter
+    : JsonConverter<PipelineListItemDeletionStatusState>
+{
+    public override PipelineListItemDeletionStatusState Read(
+        ref Utf8JsonReader reader,
+        System::Type typeToConvert,
+        JsonSerializerOptions options
+    )
+    {
+        return JsonSerializer.Deserialize<string>(ref reader, options) switch
+        {
+            "DELETING" => PipelineListItemDeletionStatusState.Deleting,
+            "FAILED" => PipelineListItemDeletionStatusState.Failed,
+            "RETRYING" => PipelineListItemDeletionStatusState.Retrying,
+            _ => (PipelineListItemDeletionStatusState)(-1),
+        };
+    }
+
+    public override void Write(
+        Utf8JsonWriter writer,
+        PipelineListItemDeletionStatusState value,
+        JsonSerializerOptions options
+    )
+    {
+        JsonSerializer.Serialize(
+            writer,
+            value switch
+            {
+                PipelineListItemDeletionStatusState.Deleting => "DELETING",
+                PipelineListItemDeletionStatusState.Failed => "FAILED",
+                PipelineListItemDeletionStatusState.Retrying => "RETRYING",
+                _ => throw new LlamaCloudInvalidDataException(
+                    string.Format("Invalid value '{0}' in {1}", value, nameof(value))
+                ),
+            },
+            options
+        );
+    }
+}
+
+/// <summary>
+/// Why deletion stopped, or null while deletion is in progress.
+/// </summary>
+[JsonConverter(typeof(PipelineListItemDeletionStatusReasonConverter))]
+public enum PipelineListItemDeletionStatusReason
+{
+    StoreAccess,
+    StoreConnection,
+    Unknown,
+}
+
+sealed class PipelineListItemDeletionStatusReasonConverter
+    : JsonConverter<PipelineListItemDeletionStatusReason>
+{
+    public override PipelineListItemDeletionStatusReason Read(
+        ref Utf8JsonReader reader,
+        System::Type typeToConvert,
+        JsonSerializerOptions options
+    )
+    {
+        return JsonSerializer.Deserialize<string>(ref reader, options) switch
+        {
+            "STORE_ACCESS" => PipelineListItemDeletionStatusReason.StoreAccess,
+            "STORE_CONNECTION" => PipelineListItemDeletionStatusReason.StoreConnection,
+            "UNKNOWN" => PipelineListItemDeletionStatusReason.Unknown,
+            _ => (PipelineListItemDeletionStatusReason)(-1),
+        };
+    }
+
+    public override void Write(
+        Utf8JsonWriter writer,
+        PipelineListItemDeletionStatusReason value,
+        JsonSerializerOptions options
+    )
+    {
+        JsonSerializer.Serialize(
+            writer,
+            value switch
+            {
+                PipelineListItemDeletionStatusReason.StoreAccess => "STORE_ACCESS",
+                PipelineListItemDeletionStatusReason.StoreConnection => "STORE_CONNECTION",
+                PipelineListItemDeletionStatusReason.Unknown => "UNKNOWN",
+                _ => throw new LlamaCloudInvalidDataException(
+                    string.Format("Invalid value '{0}' in {1}", value, nameof(value))
+                ),
+            },
+            options
+        );
+    }
 }
 
 /// <summary>

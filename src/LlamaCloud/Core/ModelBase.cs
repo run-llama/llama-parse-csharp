@@ -326,6 +326,8 @@ public abstract record class ModelBase
             new ApiEnumConverter<string, Pipelines::OpenAIEmbeddingConfigType>(),
             new ApiEnumConverter<string, Pipelines::ManagedOpenAIEmbeddingComponentModelName>(),
             new ApiEnumConverter<string, Pipelines::ManagedOpenAIEmbeddingType>(),
+            new ApiEnumConverter<string, Pipelines::State>(),
+            new ApiEnumConverter<string, Pipelines::Reason>(),
             new ApiEnumConverter<string, Pipelines::PipelineStatus>(),
             new ApiEnumConverter<
                 string,
@@ -335,6 +337,8 @@ public abstract record class ModelBase
                 string,
                 Pipelines::PipelineListItemEmbeddingConfigManagedOpenAIEmbeddingType
             >(),
+            new ApiEnumConverter<string, Pipelines::PipelineListItemDeletionStatusState>(),
+            new ApiEnumConverter<string, Pipelines::PipelineListItemDeletionStatusReason>(),
             new ApiEnumConverter<string, Pipelines::PipelineListItemStatus>(),
             new ApiEnumConverter<string, Pipelines::PipelinePipelineType>(),
             new ApiEnumConverter<string, Pipelines::RetrievalMode>(),
@@ -342,6 +346,14 @@ public abstract record class ModelBase
             new ApiEnumConverter<string, Pipelines::VertexAIEmbeddingConfigType>(),
             new ApiEnumConverter<string, Pipelines::EmbedMode>(),
             new ApiEnumConverter<string, Pipelines::PipelineListPaginatedResponsePipelineType>(),
+            new ApiEnumConverter<
+                string,
+                Pipelines::PipelineListPaginatedResponseDeletionStatusState
+            >(),
+            new ApiEnumConverter<
+                string,
+                Pipelines::PipelineListPaginatedResponseDeletionStatusReason
+            >(),
             new ApiEnumConverter<string, Pipelines::PipelineListPaginatedResponseStatus>(),
             new ApiEnumConverter<string, Pipelines::PipelineType>(),
             new ApiEnumConverter<string, DataSources::SourceType>(),
