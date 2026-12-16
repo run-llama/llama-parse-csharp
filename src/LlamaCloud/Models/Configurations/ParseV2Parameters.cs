@@ -1594,8 +1594,8 @@ public sealed record class Markdown : JsonModel
     }
 
     /// <summary>
-    /// Embed images directly in markdown as base64 data URIs instead of extracting
-    /// them as separate files. Useful for self-contained markdown output
+    /// Include Markdown image tags that reference the saved image files. The files
+    /// are saved as `layout` images; get their download URLs with `expand=images_content_metadata`
     /// </summary>
     public bool? InlineImages
     {
@@ -2314,7 +2314,7 @@ public sealed record class Timeouts : JsonModel
 {
     /// <summary>
     /// Base timeout for the job in seconds (max 7200 = 2 hours). This is the minimum
-    /// time allowed regardless of document size
+    /// time allowed regardless of document size. A value below 120 is treated as 120
     /// </summary>
     public long? BaseInSeconds
     {
@@ -2328,7 +2328,7 @@ public sealed record class Timeouts : JsonModel
 
     /// <summary>
     /// Additional timeout per page in seconds (max 300 = 5 minutes). Total timeout
-    /// = base + (this value × page count)
+    /// = base + (this value × page count). Applies only when base_in_seconds is set
     /// </summary>
     public long? ExtraTimePerPageInSeconds
     {
