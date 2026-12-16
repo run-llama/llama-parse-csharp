@@ -5,9 +5,11 @@ using LlamaCloud.Models.DataSinks;
 using LlamaCloud.Models.DataSources;
 using LlamaCloud.Models.ExtractionAgents;
 using LlamaCloud.Models.Indexes;
+using LlamaCloud.Models.Organizations.Users;
 using LlamaCloud.Models.Pipelines.Documents;
 using LlamaCloud.Models.Retrieval;
 using LlamaCloud.Models.Retrievers;
+using LlamaCloud.Models.Roles;
 using LlamaCloud.Models.Split;
 using Batches = LlamaCloud.Models.Batches;
 using BetaChat = LlamaCloud.Models.Beta.Chat;
@@ -18,6 +20,7 @@ using DataSources = LlamaCloud.Models.Pipelines.DataSources;
 using Directories = LlamaCloud.Models.Beta.Directories;
 using Extract = LlamaCloud.Models.Extract;
 using Files = LlamaCloud.Models.Pipelines.Files;
+using Grants = LlamaCloud.Models.Organizations.Grants;
 using Indexes = LlamaCloud.Models.Beta.Indexes;
 using Parsing = LlamaCloud.Models.Parsing;
 using Pipelines = LlamaCloud.Models.Pipelines;
@@ -283,6 +286,19 @@ public abstract record class ModelBase
                 string,
                 WebhookConfigs::WebhookConfigUpdateParamsWebhookOutputFormat
             >(),
+            new ApiEnumConverter<string, OrganizationRole>(),
+            new ApiEnumConverter<string, Role>(),
+            new ApiEnumConverter<string, Grants::GrantRole>(),
+            new ApiEnumConverter<string, Grants::Type>(),
+            new ApiEnumConverter<string, Grants::OrganizationScopeType>(),
+            new ApiEnumConverter<string, Grants::ProjectScopeType>(),
+            new ApiEnumConverter<string, Grants::UserPrincipalType>(),
+            new ApiEnumConverter<string, Grants::Role>(),
+            new ApiEnumConverter<string, Grants::GrantUpdateParamsRole>(),
+            new ApiEnumConverter<string, Grants::ScopeType>(),
+            new ApiEnumConverter<string, Name>(),
+            new ApiEnumConverter<string, Permission>(),
+            new ApiEnumConverter<string, ScopeType>(),
             new ApiEnumConverter<string, DataSinkSinkType>(),
             new ApiEnumConverter<string, SinkType>(),
             new ApiEnumConverter<string, DataSinkUpdateParamsSinkType>(),

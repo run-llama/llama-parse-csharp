@@ -71,6 +71,10 @@ public interface ILlamaCloudClient : IDisposable
 
     IV2ProjectService V2Projects { get; }
 
+    IOrganizationService Organizations { get; }
+
+    IRoleService Roles { get; }
+
     IDataSinkService DataSinks { get; }
 
     IExtractionAgentService ExtractionAgents { get; }
@@ -140,6 +144,10 @@ public interface ILlamaCloudClientWithRawResponse : IDisposable
     IProjectServiceWithRawResponse Projects { get; }
 
     IV2ProjectServiceWithRawResponse V2Projects { get; }
+
+    IOrganizationServiceWithRawResponse Organizations { get; }
+
+    IRoleServiceWithRawResponse Roles { get; }
 
     IDataSinkServiceWithRawResponse DataSinks { get; }
 

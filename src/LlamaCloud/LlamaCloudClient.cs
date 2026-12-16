@@ -132,6 +132,18 @@ public sealed class LlamaCloudClient : ILlamaCloudClient
         get { return _v2Projects.Value; }
     }
 
+    readonly Lazy<IOrganizationService> _organizations;
+    public IOrganizationService Organizations
+    {
+        get { return _organizations.Value; }
+    }
+
+    readonly Lazy<IRoleService> _roles;
+    public IRoleService Roles
+    {
+        get { return _roles.Value; }
+    }
+
     readonly Lazy<IDataSinkService> _dataSinks;
     public IDataSinkService DataSinks
     {
@@ -209,6 +221,8 @@ public sealed class LlamaCloudClient : ILlamaCloudClient
         _webhookConfigs = new(() => new WebhookConfigService(this));
         _projects = new(() => new ProjectService(this));
         _v2Projects = new(() => new V2ProjectService(this));
+        _organizations = new(() => new OrganizationService(this));
+        _roles = new(() => new RoleService(this));
         _dataSinks = new(() => new DataSinkService(this));
         _extractionAgents = new(() => new ExtractionAgentService(this));
         _dataSources = new(() => new DataSourceService(this));
@@ -352,6 +366,18 @@ public sealed class LlamaCloudClientWithRawResponse : ILlamaCloudClientWithRawRe
     public IV2ProjectServiceWithRawResponse V2Projects
     {
         get { return _v2Projects.Value; }
+    }
+
+    readonly Lazy<IOrganizationServiceWithRawResponse> _organizations;
+    public IOrganizationServiceWithRawResponse Organizations
+    {
+        get { return _organizations.Value; }
+    }
+
+    readonly Lazy<IRoleServiceWithRawResponse> _roles;
+    public IRoleServiceWithRawResponse Roles
+    {
+        get { return _roles.Value; }
     }
 
     readonly Lazy<IDataSinkServiceWithRawResponse> _dataSinks;
@@ -622,6 +648,8 @@ public sealed class LlamaCloudClientWithRawResponse : ILlamaCloudClientWithRawRe
         _webhookConfigs = new(() => new WebhookConfigServiceWithRawResponse(this));
         _projects = new(() => new ProjectServiceWithRawResponse(this));
         _v2Projects = new(() => new V2ProjectServiceWithRawResponse(this));
+        _organizations = new(() => new OrganizationServiceWithRawResponse(this));
+        _roles = new(() => new RoleServiceWithRawResponse(this));
         _dataSinks = new(() => new DataSinkServiceWithRawResponse(this));
         _extractionAgents = new(() => new ExtractionAgentServiceWithRawResponse(this));
         _dataSources = new(() => new DataSourceServiceWithRawResponse(this));
