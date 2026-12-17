@@ -46,6 +46,7 @@ public class ClassifyListResponseTest : TestBase
                 Confidence = 0,
                 Reasoning = "reasoning",
                 Type = "type",
+                Truncated = true,
             },
             TransactionID = "transaction_id",
             UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
@@ -92,6 +93,7 @@ public class ClassifyListResponseTest : TestBase
             Confidence = 0,
             Reasoning = "reasoning",
             Type = "type",
+            Truncated = true,
         };
         string expectedTransactionID = "transaction_id";
         DateTimeOffset expectedUpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z");
@@ -157,6 +159,7 @@ public class ClassifyListResponseTest : TestBase
                 Confidence = 0,
                 Reasoning = "reasoning",
                 Type = "type",
+                Truncated = true,
             },
             TransactionID = "transaction_id",
             UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
@@ -215,6 +218,7 @@ public class ClassifyListResponseTest : TestBase
                 Confidence = 0,
                 Reasoning = "reasoning",
                 Type = "type",
+                Truncated = true,
             },
             TransactionID = "transaction_id",
             UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
@@ -268,6 +272,7 @@ public class ClassifyListResponseTest : TestBase
             Confidence = 0,
             Reasoning = "reasoning",
             Type = "type",
+            Truncated = true,
         };
         string expectedTransactionID = "transaction_id";
         DateTimeOffset expectedUpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z");
@@ -333,6 +338,7 @@ public class ClassifyListResponseTest : TestBase
                 Confidence = 0,
                 Reasoning = "reasoning",
                 Type = "type",
+                Truncated = true,
             },
             TransactionID = "transaction_id",
             UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
@@ -569,6 +575,7 @@ public class ClassifyListResponseTest : TestBase
                 Confidence = 0,
                 Reasoning = "reasoning",
                 Type = "type",
+                Truncated = true,
             },
             TransactionID = "transaction_id",
             UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
