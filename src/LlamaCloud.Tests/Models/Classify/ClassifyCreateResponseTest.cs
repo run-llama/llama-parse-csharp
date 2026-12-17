@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.Text.Json;
 using LlamaCloud.Core;
 using LlamaCloud.Exceptions;
@@ -56,6 +57,15 @@ public class ClassifyCreateResponseTest : TestBase
                 Credits = 30,
                 ParseCredits = 3,
             },
+            Warnings =
+            [
+                new()
+                {
+                    Code = Code.CatchAllRule,
+                    Message = "message",
+                    RuleTypes = ["string"],
+                },
+            ],
         };
 
         string expectedID = "id";
@@ -102,6 +112,15 @@ public class ClassifyCreateResponseTest : TestBase
             Credits = 30,
             ParseCredits = 3,
         };
+        List<Warning> expectedWarnings =
+        [
+            new()
+            {
+                Code = Code.CatchAllRule,
+                Message = "message",
+                RuleTypes = ["string"],
+            },
+        ];
 
         Assert.Equal(expectedID, model.ID);
         Assert.Equal(expectedConfiguration, model.Configuration);
@@ -118,6 +137,12 @@ public class ClassifyCreateResponseTest : TestBase
         Assert.Equal(expectedTransactionID, model.TransactionID);
         Assert.Equal(expectedUpdatedAt, model.UpdatedAt);
         Assert.Equal(expectedUsage, model.Usage);
+        Assert.NotNull(model.Warnings);
+        Assert.Equal(expectedWarnings.Count, model.Warnings.Count);
+        for (int i = 0; i < expectedWarnings.Count; i++)
+        {
+            Assert.Equal(expectedWarnings[i], model.Warnings[i]);
+        }
     }
 
     [Fact]
@@ -168,6 +193,15 @@ public class ClassifyCreateResponseTest : TestBase
                 Credits = 30,
                 ParseCredits = 3,
             },
+            Warnings =
+            [
+                new()
+                {
+                    Code = Code.CatchAllRule,
+                    Message = "message",
+                    RuleTypes = ["string"],
+                },
+            ],
         };
 
         string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -227,6 +261,15 @@ public class ClassifyCreateResponseTest : TestBase
                 Credits = 30,
                 ParseCredits = 3,
             },
+            Warnings =
+            [
+                new()
+                {
+                    Code = Code.CatchAllRule,
+                    Message = "message",
+                    RuleTypes = ["string"],
+                },
+            ],
         };
 
         string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -280,6 +323,15 @@ public class ClassifyCreateResponseTest : TestBase
             Credits = 30,
             ParseCredits = 3,
         };
+        List<Warning> expectedWarnings =
+        [
+            new()
+            {
+                Code = Code.CatchAllRule,
+                Message = "message",
+                RuleTypes = ["string"],
+            },
+        ];
 
         Assert.Equal(expectedID, deserialized.ID);
         Assert.Equal(expectedConfiguration, deserialized.Configuration);
@@ -296,10 +348,132 @@ public class ClassifyCreateResponseTest : TestBase
         Assert.Equal(expectedTransactionID, deserialized.TransactionID);
         Assert.Equal(expectedUpdatedAt, deserialized.UpdatedAt);
         Assert.Equal(expectedUsage, deserialized.Usage);
+        Assert.NotNull(deserialized.Warnings);
+        Assert.Equal(expectedWarnings.Count, deserialized.Warnings.Count);
+        for (int i = 0; i < expectedWarnings.Count; i++)
+        {
+            Assert.Equal(expectedWarnings[i], deserialized.Warnings[i]);
+        }
     }
 
     [Fact]
     public void Validation_Works()
+    {
+        var model = new ClassifyCreateResponse
+        {
+            ID = "id",
+            Configuration = new()
+            {
+                Rules =
+                [
+                    new()
+                    {
+                        Description = "contains invoice number, line items, and total amount",
+                        Type = "invoice",
+                    },
+                ],
+                Mode = Mode.Fast,
+                ParsingConfiguration = new()
+                {
+                    Lang = "en",
+                    MaxPages = 10,
+                    TargetPages = "1,3,5-7",
+                },
+            },
+            DocumentInputType = DocumentInputType.FileID,
+            FileInput = "file_input",
+            ProjectID = "project_id",
+            Status = ClassifyCreateResponseStatus.Cancelled,
+            UserID = "user_id",
+            ConfigurationID = "configuration_id",
+            CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            ErrorMessage = "error_message",
+            ParseJobID = "parse_job_id",
+            Result = new()
+            {
+                Confidence = 0,
+                Reasoning = "reasoning",
+                Type = "type",
+                Truncated = true,
+            },
+            TransactionID = "transaction_id",
+            UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            Usage = new()
+            {
+                ClassifyCredits = 3,
+                Credits = 30,
+                ParseCredits = 3,
+            },
+            Warnings =
+            [
+                new()
+                {
+                    Code = Code.CatchAllRule,
+                    Message = "message",
+                    RuleTypes = ["string"],
+                },
+            ],
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesUnsetAreNotSet_Works()
+    {
+        var model = new ClassifyCreateResponse
+        {
+            ID = "id",
+            Configuration = new()
+            {
+                Rules =
+                [
+                    new()
+                    {
+                        Description = "contains invoice number, line items, and total amount",
+                        Type = "invoice",
+                    },
+                ],
+                Mode = Mode.Fast,
+                ParsingConfiguration = new()
+                {
+                    Lang = "en",
+                    MaxPages = 10,
+                    TargetPages = "1,3,5-7",
+                },
+            },
+            DocumentInputType = DocumentInputType.FileID,
+            FileInput = "file_input",
+            ProjectID = "project_id",
+            Status = ClassifyCreateResponseStatus.Cancelled,
+            UserID = "user_id",
+            ConfigurationID = "configuration_id",
+            CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            ErrorMessage = "error_message",
+            ParseJobID = "parse_job_id",
+            Result = new()
+            {
+                Confidence = 0,
+                Reasoning = "reasoning",
+                Type = "type",
+                Truncated = true,
+            },
+            TransactionID = "transaction_id",
+            UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            Usage = new()
+            {
+                ClassifyCredits = 3,
+                Credits = 30,
+                ParseCredits = 3,
+            },
+        };
+
+        Assert.Null(model.Warnings);
+        Assert.False(model.RawData.ContainsKey("warnings"));
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesUnsetValidation_Works()
     {
         var model = new ClassifyCreateResponse
         {
@@ -352,6 +526,119 @@ public class ClassifyCreateResponseTest : TestBase
     }
 
     [Fact]
+    public void OptionalNonNullablePropertiesSetToNullAreNotSet_Works()
+    {
+        var model = new ClassifyCreateResponse
+        {
+            ID = "id",
+            Configuration = new()
+            {
+                Rules =
+                [
+                    new()
+                    {
+                        Description = "contains invoice number, line items, and total amount",
+                        Type = "invoice",
+                    },
+                ],
+                Mode = Mode.Fast,
+                ParsingConfiguration = new()
+                {
+                    Lang = "en",
+                    MaxPages = 10,
+                    TargetPages = "1,3,5-7",
+                },
+            },
+            DocumentInputType = DocumentInputType.FileID,
+            FileInput = "file_input",
+            ProjectID = "project_id",
+            Status = ClassifyCreateResponseStatus.Cancelled,
+            UserID = "user_id",
+            ConfigurationID = "configuration_id",
+            CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            ErrorMessage = "error_message",
+            ParseJobID = "parse_job_id",
+            Result = new()
+            {
+                Confidence = 0,
+                Reasoning = "reasoning",
+                Type = "type",
+                Truncated = true,
+            },
+            TransactionID = "transaction_id",
+            UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            Usage = new()
+            {
+                ClassifyCredits = 3,
+                Credits = 30,
+                ParseCredits = 3,
+            },
+
+            // Null should be interpreted as omitted for these properties
+            Warnings = null,
+        };
+
+        Assert.Null(model.Warnings);
+        Assert.False(model.RawData.ContainsKey("warnings"));
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesSetToNullValidation_Works()
+    {
+        var model = new ClassifyCreateResponse
+        {
+            ID = "id",
+            Configuration = new()
+            {
+                Rules =
+                [
+                    new()
+                    {
+                        Description = "contains invoice number, line items, and total amount",
+                        Type = "invoice",
+                    },
+                ],
+                Mode = Mode.Fast,
+                ParsingConfiguration = new()
+                {
+                    Lang = "en",
+                    MaxPages = 10,
+                    TargetPages = "1,3,5-7",
+                },
+            },
+            DocumentInputType = DocumentInputType.FileID,
+            FileInput = "file_input",
+            ProjectID = "project_id",
+            Status = ClassifyCreateResponseStatus.Cancelled,
+            UserID = "user_id",
+            ConfigurationID = "configuration_id",
+            CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            ErrorMessage = "error_message",
+            ParseJobID = "parse_job_id",
+            Result = new()
+            {
+                Confidence = 0,
+                Reasoning = "reasoning",
+                Type = "type",
+                Truncated = true,
+            },
+            TransactionID = "transaction_id",
+            UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            Usage = new()
+            {
+                ClassifyCredits = 3,
+                Credits = 30,
+                ParseCredits = 3,
+            },
+
+            // Null should be interpreted as omitted for these properties
+            Warnings = null,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
     public void OptionalNullablePropertiesUnsetAreNotSet_Works()
     {
         var model = new ClassifyCreateResponse
@@ -380,6 +667,15 @@ public class ClassifyCreateResponseTest : TestBase
             ProjectID = "project_id",
             Status = ClassifyCreateResponseStatus.Cancelled,
             UserID = "user_id",
+            Warnings =
+            [
+                new()
+                {
+                    Code = Code.CatchAllRule,
+                    Message = "message",
+                    RuleTypes = ["string"],
+                },
+            ],
         };
 
         Assert.Null(model.ConfigurationID);
@@ -429,6 +725,15 @@ public class ClassifyCreateResponseTest : TestBase
             ProjectID = "project_id",
             Status = ClassifyCreateResponseStatus.Cancelled,
             UserID = "user_id",
+            Warnings =
+            [
+                new()
+                {
+                    Code = Code.CatchAllRule,
+                    Message = "message",
+                    RuleTypes = ["string"],
+                },
+            ],
         };
 
         model.Validate();
@@ -463,6 +768,15 @@ public class ClassifyCreateResponseTest : TestBase
             ProjectID = "project_id",
             Status = ClassifyCreateResponseStatus.Cancelled,
             UserID = "user_id",
+            Warnings =
+            [
+                new()
+                {
+                    Code = Code.CatchAllRule,
+                    Message = "message",
+                    RuleTypes = ["string"],
+                },
+            ],
 
             ConfigurationID = null,
             CreatedAt = null,
@@ -521,6 +835,15 @@ public class ClassifyCreateResponseTest : TestBase
             ProjectID = "project_id",
             Status = ClassifyCreateResponseStatus.Cancelled,
             UserID = "user_id",
+            Warnings =
+            [
+                new()
+                {
+                    Code = Code.CatchAllRule,
+                    Message = "message",
+                    RuleTypes = ["string"],
+                },
+            ],
 
             ConfigurationID = null,
             CreatedAt = null,
@@ -583,6 +906,15 @@ public class ClassifyCreateResponseTest : TestBase
                 Credits = 30,
                 ParseCredits = 3,
             },
+            Warnings =
+            [
+                new()
+                {
+                    Code = Code.CatchAllRule,
+                    Message = "message",
+                    RuleTypes = ["string"],
+                },
+            ],
         };
 
         ClassifyCreateResponse copied = new(model);
@@ -851,5 +1183,165 @@ public class UsageTest : TestBase
         Usage copied = new(model);
 
         Assert.Equal(model, copied);
+    }
+}
+
+public class WarningTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new Warning
+        {
+            Code = Code.CatchAllRule,
+            Message = "message",
+            RuleTypes = ["string"],
+        };
+
+        ApiEnum<string, Code> expectedCode = Code.CatchAllRule;
+        string expectedMessage = "message";
+        List<string> expectedRuleTypes = ["string"];
+
+        Assert.Equal(expectedCode, model.Code);
+        Assert.Equal(expectedMessage, model.Message);
+        Assert.Equal(expectedRuleTypes.Count, model.RuleTypes.Count);
+        for (int i = 0; i < expectedRuleTypes.Count; i++)
+        {
+            Assert.Equal(expectedRuleTypes[i], model.RuleTypes[i]);
+        }
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new Warning
+        {
+            Code = Code.CatchAllRule,
+            Message = "message",
+            RuleTypes = ["string"],
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Warning>(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new Warning
+        {
+            Code = Code.CatchAllRule,
+            Message = "message",
+            RuleTypes = ["string"],
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Warning>(
+            element,
+            ModelBase.SerializerOptions
+        );
+        Assert.NotNull(deserialized);
+
+        ApiEnum<string, Code> expectedCode = Code.CatchAllRule;
+        string expectedMessage = "message";
+        List<string> expectedRuleTypes = ["string"];
+
+        Assert.Equal(expectedCode, deserialized.Code);
+        Assert.Equal(expectedMessage, deserialized.Message);
+        Assert.Equal(expectedRuleTypes.Count, deserialized.RuleTypes.Count);
+        for (int i = 0; i < expectedRuleTypes.Count; i++)
+        {
+            Assert.Equal(expectedRuleTypes[i], deserialized.RuleTypes[i]);
+        }
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new Warning
+        {
+            Code = Code.CatchAllRule,
+            Message = "message",
+            RuleTypes = ["string"],
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new Warning
+        {
+            Code = Code.CatchAllRule,
+            Message = "message",
+            RuleTypes = ["string"],
+        };
+
+        Warning copied = new(model);
+
+        Assert.Equal(model, copied);
+    }
+}
+
+public class CodeTest : TestBase
+{
+    [Theory]
+    [InlineData(Code.CatchAllRule)]
+    [InlineData(Code.NearDuplicateDescription)]
+    [InlineData(Code.NearDuplicateType)]
+    public void Validation_Works(Code rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Code> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, Code>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+
+        Assert.NotNull(value);
+        Assert.Throws<LlamaCloudInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(Code.CatchAllRule)]
+    [InlineData(Code.NearDuplicateDescription)]
+    [InlineData(Code.NearDuplicateType)]
+    public void SerializationRoundtrip_Works(Code rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Code> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, Code>>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, Code>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, Code>>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(value, deserialized);
     }
 }

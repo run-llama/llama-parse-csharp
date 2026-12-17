@@ -61,6 +61,15 @@ public class ClassifyListPageResponseTest : TestBase
                         Credits = 30,
                         ParseCredits = 3,
                     },
+                    Warnings =
+                    [
+                        new()
+                        {
+                            Code = ClassifyListResponseWarningCode.CatchAllRule,
+                            Message = "message",
+                            RuleTypes = ["string"],
+                        },
+                    ],
                 },
             ],
             NextPageToken = "next_page_token",
@@ -114,6 +123,15 @@ public class ClassifyListPageResponseTest : TestBase
                     Credits = 30,
                     ParseCredits = 3,
                 },
+                Warnings =
+                [
+                    new()
+                    {
+                        Code = ClassifyListResponseWarningCode.CatchAllRule,
+                        Message = "message",
+                        RuleTypes = ["string"],
+                    },
+                ],
             },
         ];
         string expectedNextPageToken = "next_page_token";
@@ -181,6 +199,15 @@ public class ClassifyListPageResponseTest : TestBase
                         Credits = 30,
                         ParseCredits = 3,
                     },
+                    Warnings =
+                    [
+                        new()
+                        {
+                            Code = ClassifyListResponseWarningCode.CatchAllRule,
+                            Message = "message",
+                            RuleTypes = ["string"],
+                        },
+                    ],
                 },
             ],
             NextPageToken = "next_page_token",
@@ -249,6 +276,15 @@ public class ClassifyListPageResponseTest : TestBase
                         Credits = 30,
                         ParseCredits = 3,
                     },
+                    Warnings =
+                    [
+                        new()
+                        {
+                            Code = ClassifyListResponseWarningCode.CatchAllRule,
+                            Message = "message",
+                            RuleTypes = ["string"],
+                        },
+                    ],
                 },
             ],
             NextPageToken = "next_page_token",
@@ -309,6 +345,15 @@ public class ClassifyListPageResponseTest : TestBase
                     Credits = 30,
                     ParseCredits = 3,
                 },
+                Warnings =
+                [
+                    new()
+                    {
+                        Code = ClassifyListResponseWarningCode.CatchAllRule,
+                        Message = "message",
+                        RuleTypes = ["string"],
+                    },
+                ],
             },
         ];
         string expectedNextPageToken = "next_page_token";
@@ -376,6 +421,15 @@ public class ClassifyListPageResponseTest : TestBase
                         Credits = 30,
                         ParseCredits = 3,
                     },
+                    Warnings =
+                    [
+                        new()
+                        {
+                            Code = ClassifyListResponseWarningCode.CatchAllRule,
+                            Message = "message",
+                            RuleTypes = ["string"],
+                        },
+                    ],
                 },
             ],
             NextPageToken = "next_page_token",
@@ -438,6 +492,15 @@ public class ClassifyListPageResponseTest : TestBase
                         Credits = 30,
                         ParseCredits = 3,
                     },
+                    Warnings =
+                    [
+                        new()
+                        {
+                            Code = ClassifyListResponseWarningCode.CatchAllRule,
+                            Message = "message",
+                            RuleTypes = ["string"],
+                        },
+                    ],
                 },
             ],
         };
@@ -501,6 +564,15 @@ public class ClassifyListPageResponseTest : TestBase
                         Credits = 30,
                         ParseCredits = 3,
                     },
+                    Warnings =
+                    [
+                        new()
+                        {
+                            Code = ClassifyListResponseWarningCode.CatchAllRule,
+                            Message = "message",
+                            RuleTypes = ["string"],
+                        },
+                    ],
                 },
             ],
         };
@@ -561,6 +633,15 @@ public class ClassifyListPageResponseTest : TestBase
                         Credits = 30,
                         ParseCredits = 3,
                     },
+                    Warnings =
+                    [
+                        new()
+                        {
+                            Code = ClassifyListResponseWarningCode.CatchAllRule,
+                            Message = "message",
+                            RuleTypes = ["string"],
+                        },
+                    ],
                 },
             ],
 
@@ -627,6 +708,15 @@ public class ClassifyListPageResponseTest : TestBase
                         Credits = 30,
                         ParseCredits = 3,
                     },
+                    Warnings =
+                    [
+                        new()
+                        {
+                            Code = ClassifyListResponseWarningCode.CatchAllRule,
+                            Message = "message",
+                            RuleTypes = ["string"],
+                        },
+                    ],
                 },
             ],
 
@@ -690,6 +780,15 @@ public class ClassifyListPageResponseTest : TestBase
                         Credits = 30,
                         ParseCredits = 3,
                     },
+                    Warnings =
+                    [
+                        new()
+                        {
+                            Code = ClassifyListResponseWarningCode.CatchAllRule,
+                            Message = "message",
+                            RuleTypes = ["string"],
+                        },
+                    ],
                 },
             ],
             NextPageToken = "next_page_token",

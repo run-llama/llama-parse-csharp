@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Frozen;
 using System.Collections.Generic;
+using System.Collections.Immutable;
 using System.Diagnostics.CodeAnalysis;
 using System.Text.Json;
 using System.Text.Json.Serialization;
@@ -218,6 +219,30 @@ public sealed record class ClassifyCreateResponse : JsonModel
         init { this._rawData.Set("usage", value); }
     }
 
+    /// <summary>
+    /// Advisory findings about the rules this job uses; empty when none.
+    /// </summary>
+    public IReadOnlyList<Warning>? Warnings
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<ImmutableArray<Warning>>("warnings");
+        }
+        init
+        {
+            if (value == null)
+            {
+                return;
+            }
+
+            this._rawData.Set<ImmutableArray<Warning>?>(
+                "warnings",
+                value == null ? null : ImmutableArray.ToImmutableArray(value)
+            );
+        }
+    }
+
     /// <inheritdoc/>
     public override void Validate()
     {
@@ -236,6 +261,10 @@ public sealed record class ClassifyCreateResponse : JsonModel
         _ = this.TransactionID;
         _ = this.UpdatedAt;
         this.Usage?.Validate();
+        foreach (var item in this.Warnings ?? [])
+        {
+            item.Validate();
+        }
     }
 
     public ClassifyCreateResponse() { }
@@ -472,4 +501,144 @@ class UsageFromRaw : IFromRawJson<Usage>
     /// <inheritdoc/>
     public Usage FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData) =>
         Usage.FromRawUnchecked(rawData);
+}
+
+/// <summary>
+/// Advisory finding about classify rules; the job still runs.
+/// </summary>
+[JsonConverter(typeof(JsonModelConverter<Warning, WarningFromRaw>))]
+public sealed record class Warning : JsonModel
+{
+    /// <summary>
+    /// Rule that produced the warning.
+    /// </summary>
+    public required ApiEnum<string, Code> Code
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<ApiEnum<string, Code>>("code");
+        }
+        init { this._rawData.Set("code", value); }
+    }
+
+    /// <summary>
+    /// What is ambiguous and how to fix it.
+    /// </summary>
+    public required string Message
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<string>("message");
+        }
+        init { this._rawData.Set("message", value); }
+    }
+
+    /// <summary>
+    /// Types of the classify rules the warning concerns.
+    /// </summary>
+    public required IReadOnlyList<string> RuleTypes
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullStruct<ImmutableArray<string>>("rule_types");
+        }
+        init
+        {
+            this._rawData.Set<ImmutableArray<string>>(
+                "rule_types",
+                ImmutableArray.ToImmutableArray(value)
+            );
+        }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        this.Code.Validate();
+        _ = this.Message;
+        _ = this.RuleTypes;
+    }
+
+    public Warning() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public Warning(Warning warning)
+        : base(warning) { }
+#pragma warning restore CS8618
+
+    public Warning(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    Warning(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="WarningFromRaw.FromRawUnchecked"/>
+    public static Warning FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+}
+
+class WarningFromRaw : IFromRawJson<Warning>
+{
+    /// <inheritdoc/>
+    public Warning FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData) =>
+        Warning.FromRawUnchecked(rawData);
+}
+
+/// <summary>
+/// Rule that produced the warning.
+/// </summary>
+[JsonConverter(typeof(CodeConverter))]
+public enum Code
+{
+    CatchAllRule,
+    NearDuplicateDescription,
+    NearDuplicateType,
+}
+
+sealed class CodeConverter : JsonConverter<Code>
+{
+    public override Code Read(
+        ref Utf8JsonReader reader,
+        Type typeToConvert,
+        JsonSerializerOptions options
+    )
+    {
+        return JsonSerializer.Deserialize<string>(ref reader, options) switch
+        {
+            "catch_all_rule" => Code.CatchAllRule,
+            "near_duplicate_description" => Code.NearDuplicateDescription,
+            "near_duplicate_type" => Code.NearDuplicateType,
+            _ => (Code)(-1),
+        };
+    }
+
+    public override void Write(Utf8JsonWriter writer, Code value, JsonSerializerOptions options)
+    {
+        JsonSerializer.Serialize(
+            writer,
+            value switch
+            {
+                Code.CatchAllRule => "catch_all_rule",
+                Code.NearDuplicateDescription => "near_duplicate_description",
+                Code.NearDuplicateType => "near_duplicate_type",
+                _ => throw new LlamaCloudInvalidDataException(
+                    string.Format("Invalid value '{0}' in {1}", value, nameof(value))
+                ),
+            },
+            options
+        );
+    }
 }

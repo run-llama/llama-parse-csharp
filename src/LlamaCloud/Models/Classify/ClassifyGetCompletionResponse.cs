@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Frozen;
 using System.Collections.Generic;
+using System.Collections.Immutable;
 using System.Diagnostics.CodeAnalysis;
 using System.Text.Json;
 using System.Text.Json.Serialization;
@@ -223,6 +224,32 @@ public sealed record class ClassifyGetCompletionResponse : JsonModel
         init { this._rawData.Set("usage", value); }
     }
 
+    /// <summary>
+    /// Advisory findings about the rules this job uses; empty when none.
+    /// </summary>
+    public IReadOnlyList<ClassifyGetCompletionResponseWarning>? Warnings
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<
+                ImmutableArray<ClassifyGetCompletionResponseWarning>
+            >("warnings");
+        }
+        init
+        {
+            if (value == null)
+            {
+                return;
+            }
+
+            this._rawData.Set<ImmutableArray<ClassifyGetCompletionResponseWarning>?>(
+                "warnings",
+                value == null ? null : ImmutableArray.ToImmutableArray(value)
+            );
+        }
+    }
+
     /// <inheritdoc/>
     public override void Validate()
     {
@@ -241,6 +268,10 @@ public sealed record class ClassifyGetCompletionResponse : JsonModel
         _ = this.TransactionID;
         _ = this.UpdatedAt;
         this.Usage?.Validate();
+        foreach (var item in this.Warnings ?? [])
+        {
+            item.Validate();
+        }
     }
 
     public ClassifyGetCompletionResponse() { }
@@ -491,4 +522,164 @@ class ClassifyGetCompletionResponseUsageFromRaw : IFromRawJson<ClassifyGetComple
     public ClassifyGetCompletionResponseUsage FromRawUnchecked(
         IReadOnlyDictionary<string, JsonElement> rawData
     ) => ClassifyGetCompletionResponseUsage.FromRawUnchecked(rawData);
+}
+
+/// <summary>
+/// Advisory finding about classify rules; the job still runs.
+/// </summary>
+[JsonConverter(
+    typeof(JsonModelConverter<
+        ClassifyGetCompletionResponseWarning,
+        ClassifyGetCompletionResponseWarningFromRaw
+    >)
+)]
+public sealed record class ClassifyGetCompletionResponseWarning : JsonModel
+{
+    /// <summary>
+    /// Rule that produced the warning.
+    /// </summary>
+    public required ApiEnum<string, ClassifyGetCompletionResponseWarningCode> Code
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<
+                ApiEnum<string, ClassifyGetCompletionResponseWarningCode>
+            >("code");
+        }
+        init { this._rawData.Set("code", value); }
+    }
+
+    /// <summary>
+    /// What is ambiguous and how to fix it.
+    /// </summary>
+    public required string Message
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<string>("message");
+        }
+        init { this._rawData.Set("message", value); }
+    }
+
+    /// <summary>
+    /// Types of the classify rules the warning concerns.
+    /// </summary>
+    public required IReadOnlyList<string> RuleTypes
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullStruct<ImmutableArray<string>>("rule_types");
+        }
+        init
+        {
+            this._rawData.Set<ImmutableArray<string>>(
+                "rule_types",
+                ImmutableArray.ToImmutableArray(value)
+            );
+        }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        this.Code.Validate();
+        _ = this.Message;
+        _ = this.RuleTypes;
+    }
+
+    public ClassifyGetCompletionResponseWarning() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public ClassifyGetCompletionResponseWarning(
+        ClassifyGetCompletionResponseWarning classifyGetCompletionResponseWarning
+    )
+        : base(classifyGetCompletionResponseWarning) { }
+#pragma warning restore CS8618
+
+    public ClassifyGetCompletionResponseWarning(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    ClassifyGetCompletionResponseWarning(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="ClassifyGetCompletionResponseWarningFromRaw.FromRawUnchecked"/>
+    public static ClassifyGetCompletionResponseWarning FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    )
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+}
+
+class ClassifyGetCompletionResponseWarningFromRaw
+    : IFromRawJson<ClassifyGetCompletionResponseWarning>
+{
+    /// <inheritdoc/>
+    public ClassifyGetCompletionResponseWarning FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    ) => ClassifyGetCompletionResponseWarning.FromRawUnchecked(rawData);
+}
+
+/// <summary>
+/// Rule that produced the warning.
+/// </summary>
+[JsonConverter(typeof(ClassifyGetCompletionResponseWarningCodeConverter))]
+public enum ClassifyGetCompletionResponseWarningCode
+{
+    CatchAllRule,
+    NearDuplicateDescription,
+    NearDuplicateType,
+}
+
+sealed class ClassifyGetCompletionResponseWarningCodeConverter
+    : JsonConverter<ClassifyGetCompletionResponseWarningCode>
+{
+    public override ClassifyGetCompletionResponseWarningCode Read(
+        ref Utf8JsonReader reader,
+        Type typeToConvert,
+        JsonSerializerOptions options
+    )
+    {
+        return JsonSerializer.Deserialize<string>(ref reader, options) switch
+        {
+            "catch_all_rule" => ClassifyGetCompletionResponseWarningCode.CatchAllRule,
+            "near_duplicate_description" =>
+                ClassifyGetCompletionResponseWarningCode.NearDuplicateDescription,
+            "near_duplicate_type" => ClassifyGetCompletionResponseWarningCode.NearDuplicateType,
+            _ => (ClassifyGetCompletionResponseWarningCode)(-1),
+        };
+    }
+
+    public override void Write(
+        Utf8JsonWriter writer,
+        ClassifyGetCompletionResponseWarningCode value,
+        JsonSerializerOptions options
+    )
+    {
+        JsonSerializer.Serialize(
+            writer,
+            value switch
+            {
+                ClassifyGetCompletionResponseWarningCode.CatchAllRule => "catch_all_rule",
+                ClassifyGetCompletionResponseWarningCode.NearDuplicateDescription =>
+                    "near_duplicate_description",
+                ClassifyGetCompletionResponseWarningCode.NearDuplicateType => "near_duplicate_type",
+                _ => throw new LlamaCloudInvalidDataException(
+                    string.Format("Invalid value '{0}' in {1}", value, nameof(value))
+                ),
+            },
+            options
+        );
+    }
 }

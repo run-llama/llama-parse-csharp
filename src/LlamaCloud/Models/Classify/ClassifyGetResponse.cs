@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Frozen;
 using System.Collections.Generic;
+using System.Collections.Immutable;
 using System.Diagnostics.CodeAnalysis;
 using System.Text.Json;
 using System.Text.Json.Serialization;
@@ -218,6 +219,32 @@ public sealed record class ClassifyGetResponse : JsonModel
         init { this._rawData.Set("usage", value); }
     }
 
+    /// <summary>
+    /// Advisory findings about the rules this job uses; empty when none.
+    /// </summary>
+    public IReadOnlyList<ClassifyGetResponseWarning>? Warnings
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<ImmutableArray<ClassifyGetResponseWarning>>(
+                "warnings"
+            );
+        }
+        init
+        {
+            if (value == null)
+            {
+                return;
+            }
+
+            this._rawData.Set<ImmutableArray<ClassifyGetResponseWarning>?>(
+                "warnings",
+                value == null ? null : ImmutableArray.ToImmutableArray(value)
+            );
+        }
+    }
+
     /// <inheritdoc/>
     public override void Validate()
     {
@@ -236,6 +263,10 @@ public sealed record class ClassifyGetResponse : JsonModel
         _ = this.TransactionID;
         _ = this.UpdatedAt;
         this.Usage?.Validate();
+        foreach (var item in this.Warnings ?? [])
+        {
+            item.Validate();
+        }
     }
 
     public ClassifyGetResponse() { }
@@ -477,4 +508,156 @@ class ClassifyGetResponseUsageFromRaw : IFromRawJson<ClassifyGetResponseUsage>
     public ClassifyGetResponseUsage FromRawUnchecked(
         IReadOnlyDictionary<string, JsonElement> rawData
     ) => ClassifyGetResponseUsage.FromRawUnchecked(rawData);
+}
+
+/// <summary>
+/// Advisory finding about classify rules; the job still runs.
+/// </summary>
+[JsonConverter(
+    typeof(JsonModelConverter<ClassifyGetResponseWarning, ClassifyGetResponseWarningFromRaw>)
+)]
+public sealed record class ClassifyGetResponseWarning : JsonModel
+{
+    /// <summary>
+    /// Rule that produced the warning.
+    /// </summary>
+    public required ApiEnum<string, ClassifyGetResponseWarningCode> Code
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<ApiEnum<string, ClassifyGetResponseWarningCode>>(
+                "code"
+            );
+        }
+        init { this._rawData.Set("code", value); }
+    }
+
+    /// <summary>
+    /// What is ambiguous and how to fix it.
+    /// </summary>
+    public required string Message
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<string>("message");
+        }
+        init { this._rawData.Set("message", value); }
+    }
+
+    /// <summary>
+    /// Types of the classify rules the warning concerns.
+    /// </summary>
+    public required IReadOnlyList<string> RuleTypes
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullStruct<ImmutableArray<string>>("rule_types");
+        }
+        init
+        {
+            this._rawData.Set<ImmutableArray<string>>(
+                "rule_types",
+                ImmutableArray.ToImmutableArray(value)
+            );
+        }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        this.Code.Validate();
+        _ = this.Message;
+        _ = this.RuleTypes;
+    }
+
+    public ClassifyGetResponseWarning() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public ClassifyGetResponseWarning(ClassifyGetResponseWarning classifyGetResponseWarning)
+        : base(classifyGetResponseWarning) { }
+#pragma warning restore CS8618
+
+    public ClassifyGetResponseWarning(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    ClassifyGetResponseWarning(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="ClassifyGetResponseWarningFromRaw.FromRawUnchecked"/>
+    public static ClassifyGetResponseWarning FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    )
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+}
+
+class ClassifyGetResponseWarningFromRaw : IFromRawJson<ClassifyGetResponseWarning>
+{
+    /// <inheritdoc/>
+    public ClassifyGetResponseWarning FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    ) => ClassifyGetResponseWarning.FromRawUnchecked(rawData);
+}
+
+/// <summary>
+/// Rule that produced the warning.
+/// </summary>
+[JsonConverter(typeof(ClassifyGetResponseWarningCodeConverter))]
+public enum ClassifyGetResponseWarningCode
+{
+    CatchAllRule,
+    NearDuplicateDescription,
+    NearDuplicateType,
+}
+
+sealed class ClassifyGetResponseWarningCodeConverter : JsonConverter<ClassifyGetResponseWarningCode>
+{
+    public override ClassifyGetResponseWarningCode Read(
+        ref Utf8JsonReader reader,
+        Type typeToConvert,
+        JsonSerializerOptions options
+    )
+    {
+        return JsonSerializer.Deserialize<string>(ref reader, options) switch
+        {
+            "catch_all_rule" => ClassifyGetResponseWarningCode.CatchAllRule,
+            "near_duplicate_description" => ClassifyGetResponseWarningCode.NearDuplicateDescription,
+            "near_duplicate_type" => ClassifyGetResponseWarningCode.NearDuplicateType,
+            _ => (ClassifyGetResponseWarningCode)(-1),
+        };
+    }
+
+    public override void Write(
+        Utf8JsonWriter writer,
+        ClassifyGetResponseWarningCode value,
+        JsonSerializerOptions options
+    )
+    {
+        JsonSerializer.Serialize(
+            writer,
+            value switch
+            {
+                ClassifyGetResponseWarningCode.CatchAllRule => "catch_all_rule",
+                ClassifyGetResponseWarningCode.NearDuplicateDescription =>
+                    "near_duplicate_description",
+                ClassifyGetResponseWarningCode.NearDuplicateType => "near_duplicate_type",
+                _ => throw new LlamaCloudInvalidDataException(
+                    string.Format("Invalid value '{0}' in {1}", value, nameof(value))
+                ),
+            },
+            options
+        );
+    }
 }
