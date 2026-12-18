@@ -329,6 +329,8 @@ public class ConfigurationCreateParametersTest : TestBase
                     AnnotateLineNumbers = true,
                     AnnotateLinks = true,
                     AnnotateRevisions = true,
+                    ChartsAsImages = true,
+                    DiagramsAsImages = true,
                     InlineImages = true,
                     Tables = new()
                     {
@@ -648,6 +650,8 @@ public class ConfigurationCreateParametersTest : TestBase
                     AnnotateLineNumbers = true,
                     AnnotateLinks = true,
                     AnnotateRevisions = true,
+                    ChartsAsImages = true,
+                    DiagramsAsImages = true,
                     InlineImages = true,
                     Tables = new()
                     {

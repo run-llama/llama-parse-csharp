@@ -62,6 +62,8 @@ public class ParseV2ParametersTest : TestBase
                     AnnotateLineNumbers = true,
                     AnnotateLinks = true,
                     AnnotateRevisions = true,
+                    ChartsAsImages = true,
+                    DiagramsAsImages = true,
                     InlineImages = true,
                     Tables = new()
                     {
@@ -254,6 +256,8 @@ public class ParseV2ParametersTest : TestBase
                 AnnotateLineNumbers = true,
                 AnnotateLinks = true,
                 AnnotateRevisions = true,
+                ChartsAsImages = true,
+                DiagramsAsImages = true,
                 InlineImages = true,
                 Tables = new()
                 {
@@ -473,6 +477,8 @@ public class ParseV2ParametersTest : TestBase
                     AnnotateLineNumbers = true,
                     AnnotateLinks = true,
                     AnnotateRevisions = true,
+                    ChartsAsImages = true,
+                    DiagramsAsImages = true,
                     InlineImages = true,
                     Tables = new()
                     {
@@ -678,6 +684,8 @@ public class ParseV2ParametersTest : TestBase
                     AnnotateLineNumbers = true,
                     AnnotateLinks = true,
                     AnnotateRevisions = true,
+                    ChartsAsImages = true,
+                    DiagramsAsImages = true,
                     InlineImages = true,
                     Tables = new()
                     {
@@ -877,6 +885,8 @@ public class ParseV2ParametersTest : TestBase
                 AnnotateLineNumbers = true,
                 AnnotateLinks = true,
                 AnnotateRevisions = true,
+                ChartsAsImages = true,
+                DiagramsAsImages = true,
                 InlineImages = true,
                 Tables = new()
                 {
@@ -1102,6 +1112,8 @@ public class ParseV2ParametersTest : TestBase
                     AnnotateLineNumbers = true,
                     AnnotateLinks = true,
                     AnnotateRevisions = true,
+                    ChartsAsImages = true,
+                    DiagramsAsImages = true,
                     InlineImages = true,
                     Tables = new()
                     {
@@ -1409,6 +1421,8 @@ public class ParseV2ParametersTest : TestBase
                     AnnotateLineNumbers = true,
                     AnnotateLinks = true,
                     AnnotateRevisions = true,
+                    ChartsAsImages = true,
+                    DiagramsAsImages = true,
                     InlineImages = true,
                     Tables = new()
                     {
@@ -1612,6 +1626,8 @@ public class ParseV2ParametersTest : TestBase
                     AnnotateLineNumbers = true,
                     AnnotateLinks = true,
                     AnnotateRevisions = true,
+                    ChartsAsImages = true,
+                    DiagramsAsImages = true,
                     InlineImages = true,
                     Tables = new()
                     {
@@ -1806,6 +1822,8 @@ public class ParseV2ParametersTest : TestBase
                     AnnotateLineNumbers = true,
                     AnnotateLinks = true,
                     AnnotateRevisions = true,
+                    ChartsAsImages = true,
+                    DiagramsAsImages = true,
                     InlineImages = true,
                     Tables = new()
                     {
@@ -2015,6 +2033,8 @@ public class ParseV2ParametersTest : TestBase
                     AnnotateLineNumbers = true,
                     AnnotateLinks = true,
                     AnnotateRevisions = true,
+                    ChartsAsImages = true,
+                    DiagramsAsImages = true,
                     InlineImages = true,
                     Tables = new()
                     {
@@ -2219,6 +2239,8 @@ public class ParseV2ParametersTest : TestBase
                     AnnotateLineNumbers = true,
                     AnnotateLinks = true,
                     AnnotateRevisions = true,
+                    ChartsAsImages = true,
+                    DiagramsAsImages = true,
                     InlineImages = true,
                     Tables = new()
                     {
@@ -3602,6 +3624,8 @@ public class OutputOptionsTest : TestBase
                 AnnotateLineNumbers = true,
                 AnnotateLinks = true,
                 AnnotateRevisions = true,
+                ChartsAsImages = true,
+                DiagramsAsImages = true,
                 InlineImages = true,
                 Tables = new()
                 {
@@ -3642,6 +3666,8 @@ public class OutputOptionsTest : TestBase
             AnnotateLineNumbers = true,
             AnnotateLinks = true,
             AnnotateRevisions = true,
+            ChartsAsImages = true,
+            DiagramsAsImages = true,
             InlineImages = true,
             Tables = new()
             {
@@ -3707,6 +3733,8 @@ public class OutputOptionsTest : TestBase
                 AnnotateLineNumbers = true,
                 AnnotateLinks = true,
                 AnnotateRevisions = true,
+                ChartsAsImages = true,
+                DiagramsAsImages = true,
                 InlineImages = true,
                 Tables = new()
                 {
@@ -3751,6 +3779,8 @@ public class OutputOptionsTest : TestBase
                 AnnotateLineNumbers = true,
                 AnnotateLinks = true,
                 AnnotateRevisions = true,
+                ChartsAsImages = true,
+                DiagramsAsImages = true,
                 InlineImages = true,
                 Tables = new()
                 {
@@ -3798,6 +3828,8 @@ public class OutputOptionsTest : TestBase
             AnnotateLineNumbers = true,
             AnnotateLinks = true,
             AnnotateRevisions = true,
+            ChartsAsImages = true,
+            DiagramsAsImages = true,
             InlineImages = true,
             Tables = new()
             {
@@ -3863,6 +3895,8 @@ public class OutputOptionsTest : TestBase
                 AnnotateLineNumbers = true,
                 AnnotateLinks = true,
                 AnnotateRevisions = true,
+                ChartsAsImages = true,
+                DiagramsAsImages = true,
                 InlineImages = true,
                 Tables = new()
                 {
@@ -3991,6 +4025,8 @@ public class OutputOptionsTest : TestBase
                 AnnotateLineNumbers = true,
                 AnnotateLinks = true,
                 AnnotateRevisions = true,
+                ChartsAsImages = true,
+                DiagramsAsImages = true,
                 InlineImages = true,
                 Tables = new()
                 {
@@ -4033,6 +4069,8 @@ public class OutputOptionsTest : TestBase
                 AnnotateLineNumbers = true,
                 AnnotateLinks = true,
                 AnnotateRevisions = true,
+                ChartsAsImages = true,
+                DiagramsAsImages = true,
                 InlineImages = true,
                 Tables = new()
                 {
@@ -4066,6 +4104,8 @@ public class OutputOptionsTest : TestBase
                 AnnotateLineNumbers = true,
                 AnnotateLinks = true,
                 AnnotateRevisions = true,
+                ChartsAsImages = true,
+                DiagramsAsImages = true,
                 InlineImages = true,
                 Tables = new()
                 {
@@ -4114,6 +4154,8 @@ public class OutputOptionsTest : TestBase
                 AnnotateLineNumbers = true,
                 AnnotateLinks = true,
                 AnnotateRevisions = true,
+                ChartsAsImages = true,
+                DiagramsAsImages = true,
                 InlineImages = true,
                 Tables = new()
                 {
@@ -4155,6 +4197,8 @@ public class OutputOptionsTest : TestBase
                 AnnotateLineNumbers = true,
                 AnnotateLinks = true,
                 AnnotateRevisions = true,
+                ChartsAsImages = true,
+                DiagramsAsImages = true,
                 InlineImages = true,
                 Tables = new()
                 {
@@ -4314,6 +4358,8 @@ public class MarkdownTest : TestBase
             AnnotateLineNumbers = true,
             AnnotateLinks = true,
             AnnotateRevisions = true,
+            ChartsAsImages = true,
+            DiagramsAsImages = true,
             InlineImages = true,
             Tables = new()
             {
@@ -4327,6 +4373,8 @@ public class MarkdownTest : TestBase
         bool expectedAnnotateLineNumbers = true;
         bool expectedAnnotateLinks = true;
         bool expectedAnnotateRevisions = true;
+        bool expectedChartsAsImages = true;
+        bool expectedDiagramsAsImages = true;
         bool expectedInlineImages = true;
         Tables expectedTables = new()
         {
@@ -4339,6 +4387,8 @@ public class MarkdownTest : TestBase
         Assert.Equal(expectedAnnotateLineNumbers, model.AnnotateLineNumbers);
         Assert.Equal(expectedAnnotateLinks, model.AnnotateLinks);
         Assert.Equal(expectedAnnotateRevisions, model.AnnotateRevisions);
+        Assert.Equal(expectedChartsAsImages, model.ChartsAsImages);
+        Assert.Equal(expectedDiagramsAsImages, model.DiagramsAsImages);
         Assert.Equal(expectedInlineImages, model.InlineImages);
         Assert.Equal(expectedTables, model.Tables);
     }
@@ -4351,6 +4401,8 @@ public class MarkdownTest : TestBase
             AnnotateLineNumbers = true,
             AnnotateLinks = true,
             AnnotateRevisions = true,
+            ChartsAsImages = true,
+            DiagramsAsImages = true,
             InlineImages = true,
             Tables = new()
             {
@@ -4375,6 +4427,8 @@ public class MarkdownTest : TestBase
             AnnotateLineNumbers = true,
             AnnotateLinks = true,
             AnnotateRevisions = true,
+            ChartsAsImages = true,
+            DiagramsAsImages = true,
             InlineImages = true,
             Tables = new()
             {
@@ -4395,6 +4449,8 @@ public class MarkdownTest : TestBase
         bool expectedAnnotateLineNumbers = true;
         bool expectedAnnotateLinks = true;
         bool expectedAnnotateRevisions = true;
+        bool expectedChartsAsImages = true;
+        bool expectedDiagramsAsImages = true;
         bool expectedInlineImages = true;
         Tables expectedTables = new()
         {
@@ -4407,6 +4463,8 @@ public class MarkdownTest : TestBase
         Assert.Equal(expectedAnnotateLineNumbers, deserialized.AnnotateLineNumbers);
         Assert.Equal(expectedAnnotateLinks, deserialized.AnnotateLinks);
         Assert.Equal(expectedAnnotateRevisions, deserialized.AnnotateRevisions);
+        Assert.Equal(expectedChartsAsImages, deserialized.ChartsAsImages);
+        Assert.Equal(expectedDiagramsAsImages, deserialized.DiagramsAsImages);
         Assert.Equal(expectedInlineImages, deserialized.InlineImages);
         Assert.Equal(expectedTables, deserialized.Tables);
     }
@@ -4419,6 +4477,8 @@ public class MarkdownTest : TestBase
             AnnotateLineNumbers = true,
             AnnotateLinks = true,
             AnnotateRevisions = true,
+            ChartsAsImages = true,
+            DiagramsAsImages = true,
             InlineImages = true,
             Tables = new()
             {
@@ -4440,6 +4500,8 @@ public class MarkdownTest : TestBase
             AnnotateLineNumbers = true,
             AnnotateLinks = true,
             AnnotateRevisions = true,
+            ChartsAsImages = true,
+            DiagramsAsImages = true,
             InlineImages = true,
         };
 
@@ -4455,6 +4517,8 @@ public class MarkdownTest : TestBase
             AnnotateLineNumbers = true,
             AnnotateLinks = true,
             AnnotateRevisions = true,
+            ChartsAsImages = true,
+            DiagramsAsImages = true,
             InlineImages = true,
         };
 
@@ -4469,6 +4533,8 @@ public class MarkdownTest : TestBase
             AnnotateLineNumbers = true,
             AnnotateLinks = true,
             AnnotateRevisions = true,
+            ChartsAsImages = true,
+            DiagramsAsImages = true,
             InlineImages = true,
 
             // Null should be interpreted as omitted for these properties
@@ -4487,6 +4553,8 @@ public class MarkdownTest : TestBase
             AnnotateLineNumbers = true,
             AnnotateLinks = true,
             AnnotateRevisions = true,
+            ChartsAsImages = true,
+            DiagramsAsImages = true,
             InlineImages = true,
 
             // Null should be interpreted as omitted for these properties
@@ -4516,6 +4584,10 @@ public class MarkdownTest : TestBase
         Assert.False(model.RawData.ContainsKey("annotate_links"));
         Assert.Null(model.AnnotateRevisions);
         Assert.False(model.RawData.ContainsKey("annotate_revisions"));
+        Assert.Null(model.ChartsAsImages);
+        Assert.False(model.RawData.ContainsKey("charts_as_images"));
+        Assert.Null(model.DiagramsAsImages);
+        Assert.False(model.RawData.ContainsKey("diagrams_as_images"));
         Assert.Null(model.InlineImages);
         Assert.False(model.RawData.ContainsKey("inline_images"));
     }
@@ -4553,6 +4625,8 @@ public class MarkdownTest : TestBase
             AnnotateLineNumbers = null,
             AnnotateLinks = null,
             AnnotateRevisions = null,
+            ChartsAsImages = null,
+            DiagramsAsImages = null,
             InlineImages = null,
         };
 
@@ -4562,6 +4636,10 @@ public class MarkdownTest : TestBase
         Assert.True(model.RawData.ContainsKey("annotate_links"));
         Assert.Null(model.AnnotateRevisions);
         Assert.True(model.RawData.ContainsKey("annotate_revisions"));
+        Assert.Null(model.ChartsAsImages);
+        Assert.True(model.RawData.ContainsKey("charts_as_images"));
+        Assert.Null(model.DiagramsAsImages);
+        Assert.True(model.RawData.ContainsKey("diagrams_as_images"));
         Assert.Null(model.InlineImages);
         Assert.True(model.RawData.ContainsKey("inline_images"));
     }
@@ -4582,6 +4660,8 @@ public class MarkdownTest : TestBase
             AnnotateLineNumbers = null,
             AnnotateLinks = null,
             AnnotateRevisions = null,
+            ChartsAsImages = null,
+            DiagramsAsImages = null,
             InlineImages = null,
         };
 
@@ -4596,6 +4676,8 @@ public class MarkdownTest : TestBase
             AnnotateLineNumbers = true,
             AnnotateLinks = true,
             AnnotateRevisions = true,
+            ChartsAsImages = true,
+            DiagramsAsImages = true,
             InlineImages = true,
             Tables = new()
             {

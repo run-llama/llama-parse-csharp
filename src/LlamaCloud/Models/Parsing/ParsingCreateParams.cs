@@ -1727,6 +1727,33 @@ public sealed record class Markdown : JsonModel
     }
 
     /// <summary>
+    /// Show each chart as a Markdown image of its `layout` crop, with its description
+    /// as alt text
+    /// </summary>
+    public bool? ChartsAsImages
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<bool>("charts_as_images");
+        }
+        init { this._rawData.Set("charts_as_images", value); }
+    }
+
+    /// <summary>
+    /// Show transcribed diagrams as Markdown images with their descriptions as alt text
+    /// </summary>
+    public bool? DiagramsAsImages
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<bool>("diagrams_as_images");
+        }
+        init { this._rawData.Set("diagrams_as_images", value); }
+    }
+
+    /// <summary>
     /// Include Markdown image tags that reference the saved image files. The files
     /// are saved as `layout` images; get their download URLs with `expand=images_content_metadata`
     /// </summary>
@@ -1767,6 +1794,8 @@ public sealed record class Markdown : JsonModel
         _ = this.AnnotateLineNumbers;
         _ = this.AnnotateLinks;
         _ = this.AnnotateRevisions;
+        _ = this.ChartsAsImages;
+        _ = this.DiagramsAsImages;
         _ = this.InlineImages;
         this.Tables?.Validate();
     }
