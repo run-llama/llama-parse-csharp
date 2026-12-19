@@ -178,8 +178,9 @@ public record class PipelineUpdateParams : ParamsBase
     }
 
     /// <summary>
-    /// Status of the pipeline deployment.
+    /// Ignored; the server sets the pipeline's status.
     /// </summary>
+    [System::Obsolete("deprecated")]
     public string? Status
     {
         get

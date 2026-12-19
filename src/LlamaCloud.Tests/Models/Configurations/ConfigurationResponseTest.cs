@@ -453,6 +453,7 @@ public class ConfigurationResponseParametersTest : TestBase
                 DisableCache = true,
                 Effort = Configurations::Effort.Max,
                 ExtractionTarget = Configurations::ExtractionTarget.PerDoc,
+                MaxCreditsPerPage = 300,
                 MaxPages = 10,
                 ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
                 ParseTier = Configurations::ParseTier.Fast,
@@ -505,6 +506,7 @@ public class ConfigurationResponseParametersTest : TestBase
                     Spreadsheet = new()
                     {
                         DetectSubTablesInSheets = true,
+                        ExtractCellStyles = true,
                         ForceFormulaComputationInSheets = true,
                         IncludeHiddenSheets = true,
                     },
@@ -525,6 +527,8 @@ public class ConfigurationResponseParametersTest : TestBase
                         AnnotateLineNumbers = true,
                         AnnotateLinks = true,
                         AnnotateRevisions = true,
+                        ChartsAsImages = true,
+                        DiagramsAsImages = true,
                         InlineImages = true,
                         Tables = new()
                         {
@@ -782,6 +786,7 @@ public class ConfigurationResponseParametersTest : TestBase
                 DisableCache = true,
                 Effort = Configurations::Effort.Max,
                 ExtractionTarget = Configurations::ExtractionTarget.PerDoc,
+                MaxCreditsPerPage = 300,
                 MaxPages = 10,
                 ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
                 ParseTier = Configurations::ParseTier.Fast,
@@ -841,6 +846,7 @@ public class ConfigurationResponseParametersTest : TestBase
                     Spreadsheet = new()
                     {
                         DetectSubTablesInSheets = true,
+                        ExtractCellStyles = true,
                         ForceFormulaComputationInSheets = true,
                         IncludeHiddenSheets = true,
                     },
@@ -861,6 +867,8 @@ public class ConfigurationResponseParametersTest : TestBase
                         AnnotateLineNumbers = true,
                         AnnotateLinks = true,
                         AnnotateRevisions = true,
+                        ChartsAsImages = true,
+                        DiagramsAsImages = true,
                         InlineImages = true,
                         Tables = new()
                         {

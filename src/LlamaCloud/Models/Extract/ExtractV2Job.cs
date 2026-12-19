@@ -152,8 +152,8 @@ public sealed record class ExtractV2Job : JsonModel
     }
 
     /// <summary>
-    /// Extracted data conforming to the data_schema. Returns a single object for
-    /// per_doc, or an array for per_page / per_table_row.
+    /// Extracted data conforming to the data_schema. Returns a single object by default,
+    /// or an array for deprecated per_page / per_table_row targets.
     /// </summary>
     public ExtractResult? ExtractResult
     {
@@ -181,8 +181,8 @@ public sealed record class ExtractV2Job : JsonModel
     /// <summary>
     /// Usage recorded against an extract job.
     ///
-    /// <para>A parse job can back several extract jobs, so each of them reports that
-    /// same parse cost in its total.</para>
+    /// <para>A parse reused from an earlier job is billed once, on that job, so
+    /// a job that reuses it reports 0 parse credits.</para>
     /// </summary>
     public Usage? Usage
     {
@@ -248,8 +248,8 @@ class ExtractV2JobFromRaw : IFromRawJson<ExtractV2Job>
 }
 
 /// <summary>
-/// Extracted data conforming to the data_schema. Returns a single object for per_doc,
-/// or an array for per_page / per_table_row.
+/// Extracted data conforming to the data_schema. Returns a single object by default,
+/// or an array for deprecated per_page / per_table_row targets.
 /// </summary>
 [JsonConverter(typeof(ExtractResultConverter))]
 public record class ExtractResult : ModelBase
@@ -1448,8 +1448,8 @@ class MetadataFromRaw : IFromRawJson<Metadata>
 /// <summary>
 /// Usage recorded against an extract job.
 ///
-/// <para>A parse job can back several extract jobs, so each of them reports that
-/// same parse cost in its total.</para>
+/// <para>A parse reused from an earlier job is billed once, on that job, so a job
+/// that reuses it reports 0 parse credits.</para>
 /// </summary>
 [JsonConverter(typeof(JsonModelConverter<Usage, UsageFromRaw>))]
 public sealed record class Usage : JsonModel
@@ -1481,7 +1481,7 @@ public sealed record class Usage : JsonModel
     }
 
     /// <summary>
-    /// Credits billed against the parse job backing this extract job
+    /// Credits billed for the parse this job ran; 0 when it reused an earlier job's parse
     /// </summary>
     public double? ParseCredits
     {

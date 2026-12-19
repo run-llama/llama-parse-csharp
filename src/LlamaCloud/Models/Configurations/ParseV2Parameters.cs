@@ -52,7 +52,7 @@ public sealed record class ParseV2Parameters : JsonModel
     /// Version for the selected tier. Use `latest`, or pin one of that tier's dated versions.
     ///
     /// <para>Current `latest` by tier: - `fast`: `2026-11-30` - `cost_effective`:
-    /// `2026-12-01` - `agentic`: `2026-12-01` - `agentic_plus`: `2026-11-30`</para>
+    /// `2026-12-15` - `agentic`: `2026-12-15` - `agentic_plus`: `2026-12-14`</para>
     ///
     /// <para>Full list: `GET /api/v2/parse/versions`.</para>
     /// </summary>
@@ -432,8 +432,8 @@ sealed class ParseV2ParametersTierConverter : JsonConverter<ParseV2ParametersTie
 /// <summary>
 /// Version for the selected tier. Use `latest`, or pin one of that tier's dated versions.
 ///
-/// <para>Current `latest` by tier: - `fast`: `2026-11-30` - `cost_effective`: `2026-12-01`
-/// - `agentic`: `2026-12-01` - `agentic_plus`: `2026-11-30`</para>
+/// <para>Current `latest` by tier: - `fast`: `2026-11-30` - `cost_effective`: `2026-12-15`
+/// - `agentic`: `2026-12-15` - `agentic_plus`: `2026-12-14`</para>
 ///
 /// <para>Full list: `GET /api/v2/parse/versions`.</para>
 /// </summary>
@@ -441,7 +441,8 @@ sealed class ParseV2ParametersTierConverter : JsonConverter<ParseV2ParametersTie
 public enum Version
 {
     Latest,
-    V2026_12_01,
+    V2026_12_15,
+    V2026_12_14,
     V2026_11_30,
 }
 
@@ -456,7 +457,8 @@ sealed class VersionConverter : JsonConverter<global::LlamaCloud.Models.Configur
         return JsonSerializer.Deserialize<string>(ref reader, options) switch
         {
             "latest" => global::LlamaCloud.Models.Configurations.Version.Latest,
-            "2026-12-01" => global::LlamaCloud.Models.Configurations.Version.V2026_12_01,
+            "2026-12-15" => global::LlamaCloud.Models.Configurations.Version.V2026_12_15,
+            "2026-12-14" => global::LlamaCloud.Models.Configurations.Version.V2026_12_14,
             "2026-11-30" => global::LlamaCloud.Models.Configurations.Version.V2026_11_30,
             _ => (global::LlamaCloud.Models.Configurations.Version)(-1),
         };
@@ -473,7 +475,8 @@ sealed class VersionConverter : JsonConverter<global::LlamaCloud.Models.Configur
             value switch
             {
                 global::LlamaCloud.Models.Configurations.Version.Latest => "latest",
-                global::LlamaCloud.Models.Configurations.Version.V2026_12_01 => "2026-12-01",
+                global::LlamaCloud.Models.Configurations.Version.V2026_12_15 => "2026-12-15",
+                global::LlamaCloud.Models.Configurations.Version.V2026_12_14 => "2026-12-14",
                 global::LlamaCloud.Models.Configurations.Version.V2026_11_30 => "2026-11-30",
                 _ => throw new LlamaCloudInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))
@@ -1078,6 +1081,23 @@ public sealed record class Spreadsheet : JsonModel
     }
 
     /// <summary>
+    /// Keep cell styling from .xlsx, .xlsm and .xls sheets. Bold, italic, strikethrough
+    /// and underline are marked in table cells: &amp;lt;b&amp;gt;, &amp;lt;i&amp;gt;,
+    /// &amp;lt;s&amp;gt;, &amp;lt;u&amp;gt; in HTML tables, which also carry text
+    /// and background colors as the cell's style, and **, *, ~~, &amp;lt;u&amp;gt;
+    /// in Markdown tables. Every styled cell is also listed on table items as cell_styles
+    /// </summary>
+    public bool? ExtractCellStyles
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<bool>("extract_cell_styles");
+        }
+        init { this._rawData.Set("extract_cell_styles", value); }
+    }
+
+    /// <summary>
     /// Compute formula results instead of extracting formula text. Use when you need
     /// calculated values rather than formula definitions
     /// </summary>
@@ -1109,6 +1129,7 @@ public sealed record class Spreadsheet : JsonModel
     public override void Validate()
     {
         _ = this.DetectSubTablesInSheets;
+        _ = this.ExtractCellStyles;
         _ = this.ForceFormulaComputationInSheets;
         _ = this.IncludeHiddenSheets;
     }
@@ -1573,8 +1594,35 @@ public sealed record class Markdown : JsonModel
     }
 
     /// <summary>
-    /// Embed images directly in markdown as base64 data URIs instead of extracting
-    /// them as separate files. Useful for self-contained markdown output
+    /// Show each chart as a Markdown image of its `layout` crop, with its description
+    /// as alt text
+    /// </summary>
+    public bool? ChartsAsImages
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<bool>("charts_as_images");
+        }
+        init { this._rawData.Set("charts_as_images", value); }
+    }
+
+    /// <summary>
+    /// Show transcribed diagrams as Markdown images with their descriptions as alt text
+    /// </summary>
+    public bool? DiagramsAsImages
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<bool>("diagrams_as_images");
+        }
+        init { this._rawData.Set("diagrams_as_images", value); }
+    }
+
+    /// <summary>
+    /// Include Markdown image tags that reference the saved image files. The files
+    /// are saved as `layout` images; get their download URLs with `expand=images_content_metadata`
     /// </summary>
     public bool? InlineImages
     {
@@ -1613,6 +1661,8 @@ public sealed record class Markdown : JsonModel
         _ = this.AnnotateLineNumbers;
         _ = this.AnnotateLinks;
         _ = this.AnnotateRevisions;
+        _ = this.ChartsAsImages;
+        _ = this.DiagramsAsImages;
         _ = this.InlineImages;
         this.Tables?.Validate();
     }
@@ -2293,7 +2343,7 @@ public sealed record class Timeouts : JsonModel
 {
     /// <summary>
     /// Base timeout for the job in seconds (max 7200 = 2 hours). This is the minimum
-    /// time allowed regardless of document size
+    /// time allowed regardless of document size. A value below 120 is treated as 120
     /// </summary>
     public long? BaseInSeconds
     {
@@ -2307,7 +2357,7 @@ public sealed record class Timeouts : JsonModel
 
     /// <summary>
     /// Additional timeout per page in seconds (max 300 = 5 minutes). Total timeout
-    /// = base + (this value × page count)
+    /// = base + (this value × page count). Applies only when base_in_seconds is set
     /// </summary>
     public long? ExtraTimePerPageInSeconds
     {
@@ -3422,7 +3472,7 @@ public sealed record class ParsingConf : JsonModel
     /// or pin one of that tier's dated versions.
     ///
     /// <para>Current `latest` by tier: - `fast`: `2026-11-30` - `cost_effective`:
-    /// `2026-12-01` - `agentic`: `2026-12-01` - `agentic_plus`: `2026-11-30`</para>
+    /// `2026-12-15` - `agentic`: `2026-12-15` - `agentic_plus`: `2026-12-14`</para>
     ///
     /// <para>Full list: `GET /api/v2/parse/versions`.</para>
     /// </summary>
@@ -3943,8 +3993,8 @@ sealed class ParsingConfTierConverter : JsonConverter<ParsingConfTier>
 /// Version for the override tier. Required when `tier` is set. Use `latest`, or pin
 /// one of that tier's dated versions.
 ///
-/// <para>Current `latest` by tier: - `fast`: `2026-11-30` - `cost_effective`: `2026-12-01`
-/// - `agentic`: `2026-12-01` - `agentic_plus`: `2026-11-30`</para>
+/// <para>Current `latest` by tier: - `fast`: `2026-11-30` - `cost_effective`: `2026-12-15`
+/// - `agentic`: `2026-12-15` - `agentic_plus`: `2026-12-14`</para>
 ///
 /// <para>Full list: `GET /api/v2/parse/versions`.</para>
 /// </summary>
@@ -3952,7 +4002,8 @@ sealed class ParsingConfTierConverter : JsonConverter<ParsingConfTier>
 public enum ParsingConfVersion
 {
     Latest,
-    V2026_12_01,
+    V2026_12_15,
+    V2026_12_14,
     V2026_11_30,
 }
 
@@ -3967,7 +4018,8 @@ sealed class ParsingConfVersionConverter : JsonConverter<ParsingConfVersion>
         return JsonSerializer.Deserialize<string>(ref reader, options) switch
         {
             "latest" => ParsingConfVersion.Latest,
-            "2026-12-01" => ParsingConfVersion.V2026_12_01,
+            "2026-12-15" => ParsingConfVersion.V2026_12_15,
+            "2026-12-14" => ParsingConfVersion.V2026_12_14,
             "2026-11-30" => ParsingConfVersion.V2026_11_30,
             _ => (ParsingConfVersion)(-1),
         };
@@ -3984,7 +4036,8 @@ sealed class ParsingConfVersionConverter : JsonConverter<ParsingConfVersion>
             value switch
             {
                 ParsingConfVersion.Latest => "latest",
-                ParsingConfVersion.V2026_12_01 => "2026-12-01",
+                ParsingConfVersion.V2026_12_15 => "2026-12-15",
+                ParsingConfVersion.V2026_12_14 => "2026-12-14",
                 ParsingConfVersion.V2026_11_30 => "2026-11-30",
                 _ => throw new LlamaCloudInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))

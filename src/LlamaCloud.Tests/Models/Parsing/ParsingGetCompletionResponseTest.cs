@@ -20,6 +20,7 @@ public class ParsingGetCompletionResponseTest : TestBase
                 ProjectID = "prj-aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
                 Status = Parsing::ParsingGetCompletionResponseJobStatus.Cancelled,
                 CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                ErrorCode = Parsing::ParsingGetCompletionResponseJobErrorCode.PdfIsProtected,
                 ErrorMessage = "error_message",
                 Name = "Q4 Financial Report",
                 Tier = "fast",
@@ -1206,6 +1207,7 @@ public class ParsingGetCompletionResponseTest : TestBase
                                         StartIndex = 0,
                                     },
                                 ],
+                                Description = "description",
                                 Language = "language",
                                 Type = Parsing::Type.Code,
                             },
@@ -1342,6 +1344,7 @@ public class ParsingGetCompletionResponseTest : TestBase
             ProjectID = "prj-aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
             Status = Parsing::ParsingGetCompletionResponseJobStatus.Cancelled,
             CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            ErrorCode = Parsing::ParsingGetCompletionResponseJobErrorCode.PdfIsProtected,
             ErrorMessage = "error_message",
             Name = "Q4 Financial Report",
             Tier = "fast",
@@ -2512,6 +2515,7 @@ public class ParsingGetCompletionResponseTest : TestBase
                                     StartIndex = 0,
                                 },
                             ],
+                            Description = "description",
                             Language = "language",
                             Type = Parsing::Type.Code,
                         },
@@ -2689,6 +2693,7 @@ public class ParsingGetCompletionResponseTest : TestBase
                 ProjectID = "prj-aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
                 Status = Parsing::ParsingGetCompletionResponseJobStatus.Cancelled,
                 CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                ErrorCode = Parsing::ParsingGetCompletionResponseJobErrorCode.PdfIsProtected,
                 ErrorMessage = "error_message",
                 Name = "Q4 Financial Report",
                 Tier = "fast",
@@ -3875,6 +3880,7 @@ public class ParsingGetCompletionResponseTest : TestBase
                                         StartIndex = 0,
                                     },
                                 ],
+                                Description = "description",
                                 Language = "language",
                                 Type = Parsing::Type.Code,
                             },
@@ -4025,6 +4031,7 @@ public class ParsingGetCompletionResponseTest : TestBase
                 ProjectID = "prj-aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
                 Status = Parsing::ParsingGetCompletionResponseJobStatus.Cancelled,
                 CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                ErrorCode = Parsing::ParsingGetCompletionResponseJobErrorCode.PdfIsProtected,
                 ErrorMessage = "error_message",
                 Name = "Q4 Financial Report",
                 Tier = "fast",
@@ -5211,6 +5218,7 @@ public class ParsingGetCompletionResponseTest : TestBase
                                         StartIndex = 0,
                                     },
                                 ],
+                                Description = "description",
                                 Language = "language",
                                 Type = Parsing::Type.Code,
                             },
@@ -5354,6 +5362,7 @@ public class ParsingGetCompletionResponseTest : TestBase
             ProjectID = "prj-aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
             Status = Parsing::ParsingGetCompletionResponseJobStatus.Cancelled,
             CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            ErrorCode = Parsing::ParsingGetCompletionResponseJobErrorCode.PdfIsProtected,
             ErrorMessage = "error_message",
             Name = "Q4 Financial Report",
             Tier = "fast",
@@ -6524,6 +6533,7 @@ public class ParsingGetCompletionResponseTest : TestBase
                                     StartIndex = 0,
                                 },
                             ],
+                            Description = "description",
                             Language = "language",
                             Type = Parsing::Type.Code,
                         },
@@ -6701,6 +6711,7 @@ public class ParsingGetCompletionResponseTest : TestBase
                 ProjectID = "prj-aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
                 Status = Parsing::ParsingGetCompletionResponseJobStatus.Cancelled,
                 CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                ErrorCode = Parsing::ParsingGetCompletionResponseJobErrorCode.PdfIsProtected,
                 ErrorMessage = "error_message",
                 Name = "Q4 Financial Report",
                 Tier = "fast",
@@ -7887,6 +7898,7 @@ public class ParsingGetCompletionResponseTest : TestBase
                                         StartIndex = 0,
                                     },
                                 ],
+                                Description = "description",
                                 Language = "language",
                                 Type = Parsing::Type.Code,
                             },
@@ -8031,6 +8043,7 @@ public class ParsingGetCompletionResponseTest : TestBase
                 ProjectID = "prj-aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
                 Status = Parsing::ParsingGetCompletionResponseJobStatus.Cancelled,
                 CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                ErrorCode = Parsing::ParsingGetCompletionResponseJobErrorCode.PdfIsProtected,
                 ErrorMessage = "error_message",
                 Name = "Q4 Financial Report",
                 Tier = "fast",
@@ -8079,6 +8092,7 @@ public class ParsingGetCompletionResponseTest : TestBase
                 ProjectID = "prj-aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
                 Status = Parsing::ParsingGetCompletionResponseJobStatus.Cancelled,
                 CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                ErrorCode = Parsing::ParsingGetCompletionResponseJobErrorCode.PdfIsProtected,
                 ErrorMessage = "error_message",
                 Name = "Q4 Financial Report",
                 Tier = "fast",
@@ -8106,6 +8120,7 @@ public class ParsingGetCompletionResponseTest : TestBase
                 ProjectID = "prj-aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
                 Status = Parsing::ParsingGetCompletionResponseJobStatus.Cancelled,
                 CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                ErrorCode = Parsing::ParsingGetCompletionResponseJobErrorCode.PdfIsProtected,
                 ErrorMessage = "error_message",
                 Name = "Q4 Financial Report",
                 Tier = "fast",
@@ -8166,6 +8181,7 @@ public class ParsingGetCompletionResponseTest : TestBase
                 ProjectID = "prj-aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
                 Status = Parsing::ParsingGetCompletionResponseJobStatus.Cancelled,
                 CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                ErrorCode = Parsing::ParsingGetCompletionResponseJobErrorCode.PdfIsProtected,
                 ErrorMessage = "error_message",
                 Name = "Q4 Financial Report",
                 Tier = "fast",
@@ -8205,6 +8221,7 @@ public class ParsingGetCompletionResponseTest : TestBase
                 ProjectID = "prj-aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
                 Status = Parsing::ParsingGetCompletionResponseJobStatus.Cancelled,
                 CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                ErrorCode = Parsing::ParsingGetCompletionResponseJobErrorCode.PdfIsProtected,
                 ErrorMessage = "error_message",
                 Name = "Q4 Financial Report",
                 Tier = "fast",
@@ -9391,6 +9408,7 @@ public class ParsingGetCompletionResponseTest : TestBase
                                         StartIndex = 0,
                                     },
                                 ],
+                                Description = "description",
                                 Language = "language",
                                 Type = Parsing::Type.Code,
                             },
@@ -9538,6 +9556,7 @@ public class ParsingGetCompletionResponseJobTest : TestBase
             ProjectID = "prj-aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
             Status = Parsing::ParsingGetCompletionResponseJobStatus.Cancelled,
             CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            ErrorCode = Parsing::ParsingGetCompletionResponseJobErrorCode.PdfIsProtected,
             ErrorMessage = "error_message",
             Name = "Q4 Financial Report",
             Tier = "fast",
@@ -9555,6 +9574,8 @@ public class ParsingGetCompletionResponseJobTest : TestBase
         ApiEnum<string, Parsing::ParsingGetCompletionResponseJobStatus> expectedStatus =
             Parsing::ParsingGetCompletionResponseJobStatus.Cancelled;
         DateTimeOffset expectedCreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z");
+        ApiEnum<string, Parsing::ParsingGetCompletionResponseJobErrorCode> expectedErrorCode =
+            Parsing::ParsingGetCompletionResponseJobErrorCode.PdfIsProtected;
         string expectedErrorMessage = "error_message";
         string expectedName = "Q4 Financial Report";
         string expectedTier = "fast";
@@ -9570,6 +9591,7 @@ public class ParsingGetCompletionResponseJobTest : TestBase
         Assert.Equal(expectedProjectID, model.ProjectID);
         Assert.Equal(expectedStatus, model.Status);
         Assert.Equal(expectedCreatedAt, model.CreatedAt);
+        Assert.Equal(expectedErrorCode, model.ErrorCode);
         Assert.Equal(expectedErrorMessage, model.ErrorMessage);
         Assert.Equal(expectedName, model.Name);
         Assert.Equal(expectedTier, model.Tier);
@@ -9594,6 +9616,7 @@ public class ParsingGetCompletionResponseJobTest : TestBase
             ProjectID = "prj-aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
             Status = Parsing::ParsingGetCompletionResponseJobStatus.Cancelled,
             CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            ErrorCode = Parsing::ParsingGetCompletionResponseJobErrorCode.PdfIsProtected,
             ErrorMessage = "error_message",
             Name = "Q4 Financial Report",
             Tier = "fast",
@@ -9624,6 +9647,7 @@ public class ParsingGetCompletionResponseJobTest : TestBase
             ProjectID = "prj-aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
             Status = Parsing::ParsingGetCompletionResponseJobStatus.Cancelled,
             CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            ErrorCode = Parsing::ParsingGetCompletionResponseJobErrorCode.PdfIsProtected,
             ErrorMessage = "error_message",
             Name = "Q4 Financial Report",
             Tier = "fast",
@@ -9648,6 +9672,8 @@ public class ParsingGetCompletionResponseJobTest : TestBase
         ApiEnum<string, Parsing::ParsingGetCompletionResponseJobStatus> expectedStatus =
             Parsing::ParsingGetCompletionResponseJobStatus.Cancelled;
         DateTimeOffset expectedCreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z");
+        ApiEnum<string, Parsing::ParsingGetCompletionResponseJobErrorCode> expectedErrorCode =
+            Parsing::ParsingGetCompletionResponseJobErrorCode.PdfIsProtected;
         string expectedErrorMessage = "error_message";
         string expectedName = "Q4 Financial Report";
         string expectedTier = "fast";
@@ -9663,6 +9689,7 @@ public class ParsingGetCompletionResponseJobTest : TestBase
         Assert.Equal(expectedProjectID, deserialized.ProjectID);
         Assert.Equal(expectedStatus, deserialized.Status);
         Assert.Equal(expectedCreatedAt, deserialized.CreatedAt);
+        Assert.Equal(expectedErrorCode, deserialized.ErrorCode);
         Assert.Equal(expectedErrorMessage, deserialized.ErrorMessage);
         Assert.Equal(expectedName, deserialized.Name);
         Assert.Equal(expectedTier, deserialized.Tier);
@@ -9687,6 +9714,7 @@ public class ParsingGetCompletionResponseJobTest : TestBase
             ProjectID = "prj-aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
             Status = Parsing::ParsingGetCompletionResponseJobStatus.Cancelled,
             CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            ErrorCode = Parsing::ParsingGetCompletionResponseJobErrorCode.PdfIsProtected,
             ErrorMessage = "error_message",
             Name = "Q4 Financial Report",
             Tier = "fast",
@@ -9714,6 +9742,8 @@ public class ParsingGetCompletionResponseJobTest : TestBase
 
         Assert.Null(model.CreatedAt);
         Assert.False(model.RawData.ContainsKey("created_at"));
+        Assert.Null(model.ErrorCode);
+        Assert.False(model.RawData.ContainsKey("error_code"));
         Assert.Null(model.ErrorMessage);
         Assert.False(model.RawData.ContainsKey("error_message"));
         Assert.Null(model.Name);
@@ -9751,6 +9781,7 @@ public class ParsingGetCompletionResponseJobTest : TestBase
             Status = Parsing::ParsingGetCompletionResponseJobStatus.Cancelled,
 
             CreatedAt = null,
+            ErrorCode = null,
             ErrorMessage = null,
             Name = null,
             Tier = null,
@@ -9761,6 +9792,8 @@ public class ParsingGetCompletionResponseJobTest : TestBase
 
         Assert.Null(model.CreatedAt);
         Assert.True(model.RawData.ContainsKey("created_at"));
+        Assert.Null(model.ErrorCode);
+        Assert.True(model.RawData.ContainsKey("error_code"));
         Assert.Null(model.ErrorMessage);
         Assert.True(model.RawData.ContainsKey("error_message"));
         Assert.Null(model.Name);
@@ -9785,6 +9818,7 @@ public class ParsingGetCompletionResponseJobTest : TestBase
             Status = Parsing::ParsingGetCompletionResponseJobStatus.Cancelled,
 
             CreatedAt = null,
+            ErrorCode = null,
             ErrorMessage = null,
             Name = null,
             Tier = null,
@@ -9805,6 +9839,7 @@ public class ParsingGetCompletionResponseJobTest : TestBase
             ProjectID = "prj-aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
             Status = Parsing::ParsingGetCompletionResponseJobStatus.Cancelled,
             CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            ErrorCode = Parsing::ParsingGetCompletionResponseJobErrorCode.PdfIsProtected,
             ErrorMessage = "error_message",
             Name = "Q4 Financial Report",
             Tier = "fast",
@@ -9879,6 +9914,128 @@ public class ParsingGetCompletionResponseJobStatusTest : TestBase
         string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
         var deserialized = JsonSerializer.Deserialize<
             ApiEnum<string, Parsing::ParsingGetCompletionResponseJobStatus>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+}
+
+public class ParsingGetCompletionResponseJobErrorCodeTest : TestBase
+{
+    [Theory]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.AutoModeAndCostOptimizerConflict)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.ContentPolicyRefusal)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.DocumentConversionError)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.DocumentConversionTimeout)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.DocumentTooLarge)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.FileIsCorrupt)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.FileIsEmpty)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.InputFileNotFound)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.InternalError)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.InvalidPageRange)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.InvalidTierVersionCombination)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.JobExpire)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.NoDataFoundInFile)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.OfficeFileIsBroken)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.PageFailureToleranceExceeded)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.PdfIsBroken)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.PdfIsProtected)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.ProcessingSizeLimitExceeded)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.SpreadsheetProcessingError)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.Timeout)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.UnsupportedFileType)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.UnsupportedImageFormat)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.UrlAccessForbidden)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.UrlBadRequest)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.UrlClientError)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.UrlConnectionError)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.UrlDnsError)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.UrlFetchTimeout)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.UrlGone)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.UrlNotFound)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.UrlRateLimited)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.UrlRequiresAuth)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.UrlServerError)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.UrlTlsError)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.WorkerCrash)]
+    public void Validation_Works(Parsing::ParsingGetCompletionResponseJobErrorCode rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Parsing::ParsingGetCompletionResponseJobErrorCode> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, Parsing::ParsingGetCompletionResponseJobErrorCode>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+
+        Assert.NotNull(value);
+        Assert.Throws<LlamaCloudInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.AutoModeAndCostOptimizerConflict)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.ContentPolicyRefusal)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.DocumentConversionError)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.DocumentConversionTimeout)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.DocumentTooLarge)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.FileIsCorrupt)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.FileIsEmpty)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.InputFileNotFound)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.InternalError)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.InvalidPageRange)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.InvalidTierVersionCombination)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.JobExpire)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.NoDataFoundInFile)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.OfficeFileIsBroken)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.PageFailureToleranceExceeded)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.PdfIsBroken)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.PdfIsProtected)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.ProcessingSizeLimitExceeded)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.SpreadsheetProcessingError)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.Timeout)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.UnsupportedFileType)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.UnsupportedImageFormat)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.UrlAccessForbidden)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.UrlBadRequest)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.UrlClientError)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.UrlConnectionError)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.UrlDnsError)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.UrlFetchTimeout)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.UrlGone)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.UrlNotFound)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.UrlRateLimited)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.UrlRequiresAuth)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.UrlServerError)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.UrlTlsError)]
+    [InlineData(Parsing::ParsingGetCompletionResponseJobErrorCode.WorkerCrash)]
+    public void SerializationRoundtrip_Works(
+        Parsing::ParsingGetCompletionResponseJobErrorCode rawValue
+    )
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Parsing::ParsingGetCompletionResponseJobErrorCode> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, Parsing::ParsingGetCompletionResponseJobErrorCode>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<
+            ApiEnum<string, Parsing::ParsingGetCompletionResponseJobErrorCode>
+        >(JsonSerializer.SerializeToElement("invalid value"), ModelBase.SerializerOptions);
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, Parsing::ParsingGetCompletionResponseJobErrorCode>
         >(json, ModelBase.SerializerOptions);
 
         Assert.Equal(value, deserialized);
@@ -32429,6 +32586,7 @@ public class ParsingGetCompletionResponseItemsTest : TestBase
                                     StartIndex = 0,
                                 },
                             ],
+                            Description = "description",
                             Language = "language",
                             Type = Parsing::Type.Code,
                         },
@@ -32510,6 +32668,7 @@ public class ParsingGetCompletionResponseItemsTest : TestBase
                                 StartIndex = 0,
                             },
                         ],
+                        Description = "description",
                         Language = "language",
                         Type = Parsing::Type.Code,
                     },
@@ -32602,6 +32761,7 @@ public class ParsingGetCompletionResponseItemsTest : TestBase
                                     StartIndex = 0,
                                 },
                             ],
+                            Description = "description",
                             Language = "language",
                             Type = Parsing::Type.Code,
                         },
@@ -32697,6 +32857,7 @@ public class ParsingGetCompletionResponseItemsTest : TestBase
                                     StartIndex = 0,
                                 },
                             ],
+                            Description = "description",
                             Language = "language",
                             Type = Parsing::Type.Code,
                         },
@@ -32785,6 +32946,7 @@ public class ParsingGetCompletionResponseItemsTest : TestBase
                                 StartIndex = 0,
                             },
                         ],
+                        Description = "description",
                         Language = "language",
                         Type = Parsing::Type.Code,
                     },
@@ -32877,6 +33039,7 @@ public class ParsingGetCompletionResponseItemsTest : TestBase
                                     StartIndex = 0,
                                 },
                             ],
+                            Description = "description",
                             Language = "language",
                             Type = Parsing::Type.Code,
                         },
@@ -32966,6 +33129,7 @@ public class ParsingGetCompletionResponseItemsTest : TestBase
                                     StartIndex = 0,
                                 },
                             ],
+                            Description = "description",
                             Language = "language",
                             Type = Parsing::Type.Code,
                         },
@@ -33057,6 +33221,7 @@ public class ParsingGetCompletionResponseItemsPageTest : TestBase
                                 StartIndex = 0,
                             },
                         ],
+                        Description = "description",
                         Language = "language",
                         Type = Parsing::Type.Code,
                     },
@@ -33152,6 +33317,7 @@ public class ParsingGetCompletionResponseItemsPageTest : TestBase
                                 StartIndex = 0,
                             },
                         ],
+                        Description = "description",
                         Language = "language",
                         Type = Parsing::Type.Code,
                     },
@@ -33263,6 +33429,7 @@ public class ParsingGetCompletionResponseItemsPageStructuredResultPageTest : Tes
                             StartIndex = 0,
                         },
                     ],
+                    Description = "description",
                     Language = "language",
                     Type = Parsing::Type.Code,
                 },
@@ -33338,6 +33505,7 @@ public class ParsingGetCompletionResponseItemsPageStructuredResultPageTest : Tes
                         StartIndex = 0,
                     },
                 ],
+                Description = "description",
                 Language = "language",
                 Type = Parsing::Type.Code,
             },
@@ -33444,6 +33612,7 @@ public class ParsingGetCompletionResponseItemsPageStructuredResultPageTest : Tes
                             StartIndex = 0,
                         },
                     ],
+                    Description = "description",
                     Language = "language",
                     Type = Parsing::Type.Code,
                 },
@@ -33534,6 +33703,7 @@ public class ParsingGetCompletionResponseItemsPageStructuredResultPageTest : Tes
                             StartIndex = 0,
                         },
                     ],
+                    Description = "description",
                     Language = "language",
                     Type = Parsing::Type.Code,
                 },
@@ -33617,6 +33787,7 @@ public class ParsingGetCompletionResponseItemsPageStructuredResultPageTest : Tes
                         StartIndex = 0,
                     },
                 ],
+                Description = "description",
                 Language = "language",
                 Type = Parsing::Type.Code,
             },
@@ -33723,6 +33894,7 @@ public class ParsingGetCompletionResponseItemsPageStructuredResultPageTest : Tes
                             StartIndex = 0,
                         },
                     ],
+                    Description = "description",
                     Language = "language",
                     Type = Parsing::Type.Code,
                 },
@@ -33806,6 +33978,7 @@ public class ParsingGetCompletionResponseItemsPageStructuredResultPageTest : Tes
                             StartIndex = 0,
                         },
                     ],
+                    Description = "description",
                     Language = "language",
                     Type = Parsing::Type.Code,
                 },
@@ -33848,6 +34021,7 @@ public class ParsingGetCompletionResponseItemsPageStructuredResultPageTest : Tes
                             StartIndex = 0,
                         },
                     ],
+                    Description = "description",
                     Language = "language",
                     Type = Parsing::Type.Code,
                 },
@@ -33887,6 +34061,7 @@ public class ParsingGetCompletionResponseItemsPageStructuredResultPageTest : Tes
                             StartIndex = 0,
                         },
                     ],
+                    Description = "description",
                     Language = "language",
                     Type = Parsing::Type.Code,
                 },
@@ -33932,6 +34107,7 @@ public class ParsingGetCompletionResponseItemsPageStructuredResultPageTest : Tes
                             StartIndex = 0,
                         },
                     ],
+                    Description = "description",
                     Language = "language",
                     Type = Parsing::Type.Code,
                 },
@@ -33974,6 +34150,7 @@ public class ParsingGetCompletionResponseItemsPageStructuredResultPageTest : Tes
                             StartIndex = 0,
                         },
                     ],
+                    Description = "description",
                     Language = "language",
                     Type = Parsing::Type.Code,
                 },
@@ -34059,6 +34236,7 @@ public class ParsingGetCompletionResponseItemsPageStructuredResultPageItemTest :
                         StartIndex = 0,
                     },
                 ],
+                Description = "description",
                 Language = "language",
                 Type = Parsing::Type.Code,
             };
@@ -34093,6 +34271,7 @@ public class ParsingGetCompletionResponseItemsPageStructuredResultPageItemTest :
                                 StartIndex = 0,
                             },
                         ],
+                        Description = "description",
                         Language = "language",
                         Type = Parsing::Type.Code,
                     },
@@ -34147,6 +34326,7 @@ public class ParsingGetCompletionResponseItemsPageStructuredResultPageItemTest :
                                 StartIndex = 0,
                             },
                         ],
+                        Description = "description",
                         Language = "language",
                         Type = Parsing::Type.Code,
                     },
@@ -34228,6 +34408,7 @@ public class ParsingGetCompletionResponseItemsPageStructuredResultPageItemTest :
                         StartIndex = 0,
                     },
                 ],
+                Description = "description",
                 Type = Parsing::ImageItemType.Image,
             };
         value.Validate();
@@ -34346,6 +34527,32 @@ public class ParsingGetCompletionResponseItemsPageStructuredResultPageItemTest :
                         StartIndex = 0,
                     },
                 ],
+                CellStyles =
+                [
+                    new()
+                    {
+                        Cell = "cell",
+                        BackgroundColor = "background_color",
+                        Bold = true,
+                        Color = "color",
+                        Italic = true,
+                        Runs =
+                        [
+                            new()
+                            {
+                                Text = "text",
+                                Bold = true,
+                                Color = "color",
+                                Italic = true,
+                                Strikethrough = true,
+                                Underline = true,
+                            },
+                        ],
+                        Strikethrough = true,
+                        Underline = true,
+                    },
+                ],
+                Description = "description",
                 MergedFromPages = [0],
                 MergedIntoPage = 0,
                 ParseConcerns = [new() { Details = "details", Type = "type" }],
@@ -34407,6 +34614,7 @@ public class ParsingGetCompletionResponseItemsPageStructuredResultPageItemTest :
                         StartIndex = 0,
                     },
                 ],
+                Description = "description",
                 Language = "language",
                 Type = Parsing::Type.Code,
             };
@@ -34448,6 +34656,7 @@ public class ParsingGetCompletionResponseItemsPageStructuredResultPageItemTest :
                                 StartIndex = 0,
                             },
                         ],
+                        Description = "description",
                         Language = "language",
                         Type = Parsing::Type.Code,
                     },
@@ -34509,6 +34718,7 @@ public class ParsingGetCompletionResponseItemsPageStructuredResultPageItemTest :
                                 StartIndex = 0,
                             },
                         ],
+                        Description = "description",
                         Language = "language",
                         Type = Parsing::Type.Code,
                     },
@@ -34604,6 +34814,7 @@ public class ParsingGetCompletionResponseItemsPageStructuredResultPageItemTest :
                         StartIndex = 0,
                     },
                 ],
+                Description = "description",
                 Type = Parsing::ImageItemType.Image,
             };
         string element = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
@@ -34743,6 +34954,32 @@ public class ParsingGetCompletionResponseItemsPageStructuredResultPageItemTest :
                         StartIndex = 0,
                     },
                 ],
+                CellStyles =
+                [
+                    new()
+                    {
+                        Cell = "cell",
+                        BackgroundColor = "background_color",
+                        Bold = true,
+                        Color = "color",
+                        Italic = true,
+                        Runs =
+                        [
+                            new()
+                            {
+                                Text = "text",
+                                Bold = true,
+                                Color = "color",
+                                Italic = true,
+                                Strikethrough = true,
+                                Underline = true,
+                            },
+                        ],
+                        Strikethrough = true,
+                        Underline = true,
+                    },
+                ],
+                Description = "description",
                 MergedFromPages = [0],
                 MergedIntoPage = 0,
                 ParseConcerns = [new() { Details = "details", Type = "type" }],

@@ -51,10 +51,25 @@ public class ClassifyListPageResponseTest : TestBase
                         Confidence = 0,
                         Reasoning = "reasoning",
                         Type = "type",
+                        Truncated = true,
                     },
                     TransactionID = "transaction_id",
                     UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-                    Usage = new() { Credits = 30, ParseCredits = 3 },
+                    Usage = new()
+                    {
+                        ClassifyCredits = 3,
+                        Credits = 30,
+                        ParseCredits = 3,
+                    },
+                    Warnings =
+                    [
+                        new()
+                        {
+                            Code = ClassifyListResponseWarningCode.CatchAllRule,
+                            Message = "message",
+                            RuleTypes = ["string"],
+                        },
+                    ],
                 },
             ],
             NextPageToken = "next_page_token",
@@ -98,10 +113,25 @@ public class ClassifyListPageResponseTest : TestBase
                     Confidence = 0,
                     Reasoning = "reasoning",
                     Type = "type",
+                    Truncated = true,
                 },
                 TransactionID = "transaction_id",
                 UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-                Usage = new() { Credits = 30, ParseCredits = 3 },
+                Usage = new()
+                {
+                    ClassifyCredits = 3,
+                    Credits = 30,
+                    ParseCredits = 3,
+                },
+                Warnings =
+                [
+                    new()
+                    {
+                        Code = ClassifyListResponseWarningCode.CatchAllRule,
+                        Message = "message",
+                        RuleTypes = ["string"],
+                    },
+                ],
             },
         ];
         string expectedNextPageToken = "next_page_token";
@@ -159,10 +189,25 @@ public class ClassifyListPageResponseTest : TestBase
                         Confidence = 0,
                         Reasoning = "reasoning",
                         Type = "type",
+                        Truncated = true,
                     },
                     TransactionID = "transaction_id",
                     UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-                    Usage = new() { Credits = 30, ParseCredits = 3 },
+                    Usage = new()
+                    {
+                        ClassifyCredits = 3,
+                        Credits = 30,
+                        ParseCredits = 3,
+                    },
+                    Warnings =
+                    [
+                        new()
+                        {
+                            Code = ClassifyListResponseWarningCode.CatchAllRule,
+                            Message = "message",
+                            RuleTypes = ["string"],
+                        },
+                    ],
                 },
             ],
             NextPageToken = "next_page_token",
@@ -221,10 +266,25 @@ public class ClassifyListPageResponseTest : TestBase
                         Confidence = 0,
                         Reasoning = "reasoning",
                         Type = "type",
+                        Truncated = true,
                     },
                     TransactionID = "transaction_id",
                     UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-                    Usage = new() { Credits = 30, ParseCredits = 3 },
+                    Usage = new()
+                    {
+                        ClassifyCredits = 3,
+                        Credits = 30,
+                        ParseCredits = 3,
+                    },
+                    Warnings =
+                    [
+                        new()
+                        {
+                            Code = ClassifyListResponseWarningCode.CatchAllRule,
+                            Message = "message",
+                            RuleTypes = ["string"],
+                        },
+                    ],
                 },
             ],
             NextPageToken = "next_page_token",
@@ -275,10 +335,25 @@ public class ClassifyListPageResponseTest : TestBase
                     Confidence = 0,
                     Reasoning = "reasoning",
                     Type = "type",
+                    Truncated = true,
                 },
                 TransactionID = "transaction_id",
                 UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-                Usage = new() { Credits = 30, ParseCredits = 3 },
+                Usage = new()
+                {
+                    ClassifyCredits = 3,
+                    Credits = 30,
+                    ParseCredits = 3,
+                },
+                Warnings =
+                [
+                    new()
+                    {
+                        Code = ClassifyListResponseWarningCode.CatchAllRule,
+                        Message = "message",
+                        RuleTypes = ["string"],
+                    },
+                ],
             },
         ];
         string expectedNextPageToken = "next_page_token";
@@ -336,10 +411,25 @@ public class ClassifyListPageResponseTest : TestBase
                         Confidence = 0,
                         Reasoning = "reasoning",
                         Type = "type",
+                        Truncated = true,
                     },
                     TransactionID = "transaction_id",
                     UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-                    Usage = new() { Credits = 30, ParseCredits = 3 },
+                    Usage = new()
+                    {
+                        ClassifyCredits = 3,
+                        Credits = 30,
+                        ParseCredits = 3,
+                    },
+                    Warnings =
+                    [
+                        new()
+                        {
+                            Code = ClassifyListResponseWarningCode.CatchAllRule,
+                            Message = "message",
+                            RuleTypes = ["string"],
+                        },
+                    ],
                 },
             ],
             NextPageToken = "next_page_token",
@@ -392,10 +482,25 @@ public class ClassifyListPageResponseTest : TestBase
                         Confidence = 0,
                         Reasoning = "reasoning",
                         Type = "type",
+                        Truncated = true,
                     },
                     TransactionID = "transaction_id",
                     UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-                    Usage = new() { Credits = 30, ParseCredits = 3 },
+                    Usage = new()
+                    {
+                        ClassifyCredits = 3,
+                        Credits = 30,
+                        ParseCredits = 3,
+                    },
+                    Warnings =
+                    [
+                        new()
+                        {
+                            Code = ClassifyListResponseWarningCode.CatchAllRule,
+                            Message = "message",
+                            RuleTypes = ["string"],
+                        },
+                    ],
                 },
             ],
         };
@@ -449,10 +554,25 @@ public class ClassifyListPageResponseTest : TestBase
                         Confidence = 0,
                         Reasoning = "reasoning",
                         Type = "type",
+                        Truncated = true,
                     },
                     TransactionID = "transaction_id",
                     UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-                    Usage = new() { Credits = 30, ParseCredits = 3 },
+                    Usage = new()
+                    {
+                        ClassifyCredits = 3,
+                        Credits = 30,
+                        ParseCredits = 3,
+                    },
+                    Warnings =
+                    [
+                        new()
+                        {
+                            Code = ClassifyListResponseWarningCode.CatchAllRule,
+                            Message = "message",
+                            RuleTypes = ["string"],
+                        },
+                    ],
                 },
             ],
         };
@@ -503,10 +623,25 @@ public class ClassifyListPageResponseTest : TestBase
                         Confidence = 0,
                         Reasoning = "reasoning",
                         Type = "type",
+                        Truncated = true,
                     },
                     TransactionID = "transaction_id",
                     UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-                    Usage = new() { Credits = 30, ParseCredits = 3 },
+                    Usage = new()
+                    {
+                        ClassifyCredits = 3,
+                        Credits = 30,
+                        ParseCredits = 3,
+                    },
+                    Warnings =
+                    [
+                        new()
+                        {
+                            Code = ClassifyListResponseWarningCode.CatchAllRule,
+                            Message = "message",
+                            RuleTypes = ["string"],
+                        },
+                    ],
                 },
             ],
 
@@ -563,10 +698,25 @@ public class ClassifyListPageResponseTest : TestBase
                         Confidence = 0,
                         Reasoning = "reasoning",
                         Type = "type",
+                        Truncated = true,
                     },
                     TransactionID = "transaction_id",
                     UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-                    Usage = new() { Credits = 30, ParseCredits = 3 },
+                    Usage = new()
+                    {
+                        ClassifyCredits = 3,
+                        Credits = 30,
+                        ParseCredits = 3,
+                    },
+                    Warnings =
+                    [
+                        new()
+                        {
+                            Code = ClassifyListResponseWarningCode.CatchAllRule,
+                            Message = "message",
+                            RuleTypes = ["string"],
+                        },
+                    ],
                 },
             ],
 
@@ -620,10 +770,25 @@ public class ClassifyListPageResponseTest : TestBase
                         Confidence = 0,
                         Reasoning = "reasoning",
                         Type = "type",
+                        Truncated = true,
                     },
                     TransactionID = "transaction_id",
                     UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-                    Usage = new() { Credits = 30, ParseCredits = 3 },
+                    Usage = new()
+                    {
+                        ClassifyCredits = 3,
+                        Credits = 30,
+                        ParseCredits = 3,
+                    },
+                    Warnings =
+                    [
+                        new()
+                        {
+                            Code = ClassifyListResponseWarningCode.CatchAllRule,
+                            Message = "message",
+                            RuleTypes = ["string"],
+                        },
+                    ],
                 },
             ],
             NextPageToken = "next_page_token",

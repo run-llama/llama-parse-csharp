@@ -51,6 +51,7 @@ public class ParsingCreateParamsTest : TestBase
                 Spreadsheet = new()
                 {
                     DetectSubTablesInSheets = true,
+                    ExtractCellStyles = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
                 },
@@ -71,6 +72,8 @@ public class ParsingCreateParamsTest : TestBase
                     AnnotateLineNumbers = true,
                     AnnotateLinks = true,
                     AnnotateRevisions = true,
+                    ChartsAsImages = true,
+                    DiagramsAsImages = true,
                     InlineImages = true,
                     Tables = new()
                     {
@@ -256,6 +259,7 @@ public class ParsingCreateParamsTest : TestBase
             Spreadsheet = new()
             {
                 DetectSubTablesInSheets = true,
+                ExtractCellStyles = true,
                 ForceFormulaComputationInSheets = true,
                 IncludeHiddenSheets = true,
             },
@@ -276,6 +280,8 @@ public class ParsingCreateParamsTest : TestBase
                 AnnotateLineNumbers = true,
                 AnnotateLinks = true,
                 AnnotateRevisions = true,
+                ChartsAsImages = true,
+                DiagramsAsImages = true,
                 InlineImages = true,
                 Tables = new()
                 {
@@ -591,6 +597,7 @@ public class ParsingCreateParamsTest : TestBase
                 Spreadsheet = new()
                 {
                     DetectSubTablesInSheets = true,
+                    ExtractCellStyles = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
                 },
@@ -611,6 +618,8 @@ public class ParsingCreateParamsTest : TestBase
                     AnnotateLineNumbers = true,
                     AnnotateLinks = true,
                     AnnotateRevisions = true,
+                    ChartsAsImages = true,
+                    DiagramsAsImages = true,
                     InlineImages = true,
                     Tables = new()
                     {
@@ -811,6 +820,7 @@ public class ParsingCreateParamsTest : TestBase
                 Spreadsheet = new()
                 {
                     DetectSubTablesInSheets = true,
+                    ExtractCellStyles = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
                 },
@@ -831,6 +841,8 @@ public class ParsingCreateParamsTest : TestBase
                     AnnotateLineNumbers = true,
                     AnnotateLinks = true,
                     AnnotateRevisions = true,
+                    ChartsAsImages = true,
+                    DiagramsAsImages = true,
                     InlineImages = true,
                     Tables = new()
                     {
@@ -1076,6 +1088,7 @@ public class ParsingCreateParamsTest : TestBase
                 Spreadsheet = new()
                 {
                     DetectSubTablesInSheets = true,
+                    ExtractCellStyles = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
                 },
@@ -1096,6 +1109,8 @@ public class ParsingCreateParamsTest : TestBase
                     AnnotateLineNumbers = true,
                     AnnotateLinks = true,
                     AnnotateRevisions = true,
+                    ChartsAsImages = true,
+                    DiagramsAsImages = true,
                     InlineImages = true,
                     Tables = new()
                     {
@@ -1316,7 +1331,8 @@ public class VersionTest : TestBase
 {
     [Theory]
     [InlineData(Parsing::Version.Latest)]
-    [InlineData(Parsing::Version.V2026_12_01)]
+    [InlineData(Parsing::Version.V2026_12_15)]
+    [InlineData(Parsing::Version.V2026_12_14)]
     [InlineData(Parsing::Version.V2026_11_30)]
     public void Validation_Works(Parsing::Version rawValue)
     {
@@ -1339,7 +1355,8 @@ public class VersionTest : TestBase
 
     [Theory]
     [InlineData(Parsing::Version.Latest)]
-    [InlineData(Parsing::Version.V2026_12_01)]
+    [InlineData(Parsing::Version.V2026_12_15)]
+    [InlineData(Parsing::Version.V2026_12_14)]
     [InlineData(Parsing::Version.V2026_11_30)]
     public void SerializationRoundtrip_Works(Parsing::Version rawValue)
     {
@@ -1654,6 +1671,7 @@ public class InputOptionsTest : TestBase
             Spreadsheet = new()
             {
                 DetectSubTablesInSheets = true,
+                ExtractCellStyles = true,
                 ForceFormulaComputationInSheets = true,
                 IncludeHiddenSheets = true,
             },
@@ -1676,6 +1694,7 @@ public class InputOptionsTest : TestBase
         Parsing::Spreadsheet expectedSpreadsheet = new()
         {
             DetectSubTablesInSheets = true,
+            ExtractCellStyles = true,
             ForceFormulaComputationInSheets = true,
             IncludeHiddenSheets = true,
         };
@@ -1710,6 +1729,7 @@ public class InputOptionsTest : TestBase
             Spreadsheet = new()
             {
                 DetectSubTablesInSheets = true,
+                ExtractCellStyles = true,
                 ForceFormulaComputationInSheets = true,
                 IncludeHiddenSheets = true,
             },
@@ -1746,6 +1766,7 @@ public class InputOptionsTest : TestBase
             Spreadsheet = new()
             {
                 DetectSubTablesInSheets = true,
+                ExtractCellStyles = true,
                 ForceFormulaComputationInSheets = true,
                 IncludeHiddenSheets = true,
             },
@@ -1775,6 +1796,7 @@ public class InputOptionsTest : TestBase
         Parsing::Spreadsheet expectedSpreadsheet = new()
         {
             DetectSubTablesInSheets = true,
+            ExtractCellStyles = true,
             ForceFormulaComputationInSheets = true,
             IncludeHiddenSheets = true,
         };
@@ -1809,6 +1831,7 @@ public class InputOptionsTest : TestBase
             Spreadsheet = new()
             {
                 DetectSubTablesInSheets = true,
+                ExtractCellStyles = true,
                 ForceFormulaComputationInSheets = true,
                 IncludeHiddenSheets = true,
             },
@@ -1905,6 +1928,7 @@ public class InputOptionsTest : TestBase
             Spreadsheet = new()
             {
                 DetectSubTablesInSheets = true,
+                ExtractCellStyles = true,
                 ForceFormulaComputationInSheets = true,
                 IncludeHiddenSheets = true,
             },
@@ -2314,15 +2338,18 @@ public class SpreadsheetTest : TestBase
         var model = new Parsing::Spreadsheet
         {
             DetectSubTablesInSheets = true,
+            ExtractCellStyles = true,
             ForceFormulaComputationInSheets = true,
             IncludeHiddenSheets = true,
         };
 
         bool expectedDetectSubTablesInSheets = true;
+        bool expectedExtractCellStyles = true;
         bool expectedForceFormulaComputationInSheets = true;
         bool expectedIncludeHiddenSheets = true;
 
         Assert.Equal(expectedDetectSubTablesInSheets, model.DetectSubTablesInSheets);
+        Assert.Equal(expectedExtractCellStyles, model.ExtractCellStyles);
         Assert.Equal(
             expectedForceFormulaComputationInSheets,
             model.ForceFormulaComputationInSheets
@@ -2336,6 +2363,7 @@ public class SpreadsheetTest : TestBase
         var model = new Parsing::Spreadsheet
         {
             DetectSubTablesInSheets = true,
+            ExtractCellStyles = true,
             ForceFormulaComputationInSheets = true,
             IncludeHiddenSheets = true,
         };
@@ -2355,6 +2383,7 @@ public class SpreadsheetTest : TestBase
         var model = new Parsing::Spreadsheet
         {
             DetectSubTablesInSheets = true,
+            ExtractCellStyles = true,
             ForceFormulaComputationInSheets = true,
             IncludeHiddenSheets = true,
         };
@@ -2367,10 +2396,12 @@ public class SpreadsheetTest : TestBase
         Assert.NotNull(deserialized);
 
         bool expectedDetectSubTablesInSheets = true;
+        bool expectedExtractCellStyles = true;
         bool expectedForceFormulaComputationInSheets = true;
         bool expectedIncludeHiddenSheets = true;
 
         Assert.Equal(expectedDetectSubTablesInSheets, deserialized.DetectSubTablesInSheets);
+        Assert.Equal(expectedExtractCellStyles, deserialized.ExtractCellStyles);
         Assert.Equal(
             expectedForceFormulaComputationInSheets,
             deserialized.ForceFormulaComputationInSheets
@@ -2384,6 +2415,7 @@ public class SpreadsheetTest : TestBase
         var model = new Parsing::Spreadsheet
         {
             DetectSubTablesInSheets = true,
+            ExtractCellStyles = true,
             ForceFormulaComputationInSheets = true,
             IncludeHiddenSheets = true,
         };
@@ -2398,6 +2430,8 @@ public class SpreadsheetTest : TestBase
 
         Assert.Null(model.DetectSubTablesInSheets);
         Assert.False(model.RawData.ContainsKey("detect_sub_tables_in_sheets"));
+        Assert.Null(model.ExtractCellStyles);
+        Assert.False(model.RawData.ContainsKey("extract_cell_styles"));
         Assert.Null(model.ForceFormulaComputationInSheets);
         Assert.False(model.RawData.ContainsKey("force_formula_computation_in_sheets"));
         Assert.Null(model.IncludeHiddenSheets);
@@ -2418,12 +2452,15 @@ public class SpreadsheetTest : TestBase
         var model = new Parsing::Spreadsheet
         {
             DetectSubTablesInSheets = null,
+            ExtractCellStyles = null,
             ForceFormulaComputationInSheets = null,
             IncludeHiddenSheets = null,
         };
 
         Assert.Null(model.DetectSubTablesInSheets);
         Assert.True(model.RawData.ContainsKey("detect_sub_tables_in_sheets"));
+        Assert.Null(model.ExtractCellStyles);
+        Assert.True(model.RawData.ContainsKey("extract_cell_styles"));
         Assert.Null(model.ForceFormulaComputationInSheets);
         Assert.True(model.RawData.ContainsKey("force_formula_computation_in_sheets"));
         Assert.Null(model.IncludeHiddenSheets);
@@ -2436,6 +2473,7 @@ public class SpreadsheetTest : TestBase
         var model = new Parsing::Spreadsheet
         {
             DetectSubTablesInSheets = null,
+            ExtractCellStyles = null,
             ForceFormulaComputationInSheets = null,
             IncludeHiddenSheets = null,
         };
@@ -2449,6 +2487,7 @@ public class SpreadsheetTest : TestBase
         var model = new Parsing::Spreadsheet
         {
             DetectSubTablesInSheets = true,
+            ExtractCellStyles = true,
             ForceFormulaComputationInSheets = true,
             IncludeHiddenSheets = true,
         };
@@ -2480,6 +2519,8 @@ public class OutputOptionsTest : TestBase
                 AnnotateLineNumbers = true,
                 AnnotateLinks = true,
                 AnnotateRevisions = true,
+                ChartsAsImages = true,
+                DiagramsAsImages = true,
                 InlineImages = true,
                 Tables = new()
                 {
@@ -2523,6 +2564,8 @@ public class OutputOptionsTest : TestBase
             AnnotateLineNumbers = true,
             AnnotateLinks = true,
             AnnotateRevisions = true,
+            ChartsAsImages = true,
+            DiagramsAsImages = true,
             InlineImages = true,
             Tables = new()
             {
@@ -2594,6 +2637,8 @@ public class OutputOptionsTest : TestBase
                 AnnotateLineNumbers = true,
                 AnnotateLinks = true,
                 AnnotateRevisions = true,
+                ChartsAsImages = true,
+                DiagramsAsImages = true,
                 InlineImages = true,
                 Tables = new()
                 {
@@ -2643,6 +2688,8 @@ public class OutputOptionsTest : TestBase
                 AnnotateLineNumbers = true,
                 AnnotateLinks = true,
                 AnnotateRevisions = true,
+                ChartsAsImages = true,
+                DiagramsAsImages = true,
                 InlineImages = true,
                 Tables = new()
                 {
@@ -2693,6 +2740,8 @@ public class OutputOptionsTest : TestBase
             AnnotateLineNumbers = true,
             AnnotateLinks = true,
             AnnotateRevisions = true,
+            ChartsAsImages = true,
+            DiagramsAsImages = true,
             InlineImages = true,
             Tables = new()
             {
@@ -2764,6 +2813,8 @@ public class OutputOptionsTest : TestBase
                 AnnotateLineNumbers = true,
                 AnnotateLinks = true,
                 AnnotateRevisions = true,
+                ChartsAsImages = true,
+                DiagramsAsImages = true,
                 InlineImages = true,
                 Tables = new()
                 {
@@ -2897,6 +2948,8 @@ public class OutputOptionsTest : TestBase
                 AnnotateLineNumbers = true,
                 AnnotateLinks = true,
                 AnnotateRevisions = true,
+                ChartsAsImages = true,
+                DiagramsAsImages = true,
                 InlineImages = true,
                 Tables = new()
                 {
@@ -2944,6 +2997,8 @@ public class OutputOptionsTest : TestBase
                 AnnotateLineNumbers = true,
                 AnnotateLinks = true,
                 AnnotateRevisions = true,
+                ChartsAsImages = true,
+                DiagramsAsImages = true,
                 InlineImages = true,
                 Tables = new()
                 {
@@ -2982,6 +3037,8 @@ public class OutputOptionsTest : TestBase
                 AnnotateLineNumbers = true,
                 AnnotateLinks = true,
                 AnnotateRevisions = true,
+                ChartsAsImages = true,
+                DiagramsAsImages = true,
                 InlineImages = true,
                 Tables = new()
                 {
@@ -3035,6 +3092,8 @@ public class OutputOptionsTest : TestBase
                 AnnotateLineNumbers = true,
                 AnnotateLinks = true,
                 AnnotateRevisions = true,
+                ChartsAsImages = true,
+                DiagramsAsImages = true,
                 InlineImages = true,
                 Tables = new()
                 {
@@ -3081,6 +3140,8 @@ public class OutputOptionsTest : TestBase
                 AnnotateLineNumbers = true,
                 AnnotateLinks = true,
                 AnnotateRevisions = true,
+                ChartsAsImages = true,
+                DiagramsAsImages = true,
                 InlineImages = true,
                 Tables = new()
                 {
@@ -3240,6 +3301,8 @@ public class MarkdownTest : TestBase
             AnnotateLineNumbers = true,
             AnnotateLinks = true,
             AnnotateRevisions = true,
+            ChartsAsImages = true,
+            DiagramsAsImages = true,
             InlineImages = true,
             Tables = new()
             {
@@ -3253,6 +3316,8 @@ public class MarkdownTest : TestBase
         bool expectedAnnotateLineNumbers = true;
         bool expectedAnnotateLinks = true;
         bool expectedAnnotateRevisions = true;
+        bool expectedChartsAsImages = true;
+        bool expectedDiagramsAsImages = true;
         bool expectedInlineImages = true;
         Parsing::Tables expectedTables = new()
         {
@@ -3265,6 +3330,8 @@ public class MarkdownTest : TestBase
         Assert.Equal(expectedAnnotateLineNumbers, model.AnnotateLineNumbers);
         Assert.Equal(expectedAnnotateLinks, model.AnnotateLinks);
         Assert.Equal(expectedAnnotateRevisions, model.AnnotateRevisions);
+        Assert.Equal(expectedChartsAsImages, model.ChartsAsImages);
+        Assert.Equal(expectedDiagramsAsImages, model.DiagramsAsImages);
         Assert.Equal(expectedInlineImages, model.InlineImages);
         Assert.Equal(expectedTables, model.Tables);
     }
@@ -3277,6 +3344,8 @@ public class MarkdownTest : TestBase
             AnnotateLineNumbers = true,
             AnnotateLinks = true,
             AnnotateRevisions = true,
+            ChartsAsImages = true,
+            DiagramsAsImages = true,
             InlineImages = true,
             Tables = new()
             {
@@ -3304,6 +3373,8 @@ public class MarkdownTest : TestBase
             AnnotateLineNumbers = true,
             AnnotateLinks = true,
             AnnotateRevisions = true,
+            ChartsAsImages = true,
+            DiagramsAsImages = true,
             InlineImages = true,
             Tables = new()
             {
@@ -3324,6 +3395,8 @@ public class MarkdownTest : TestBase
         bool expectedAnnotateLineNumbers = true;
         bool expectedAnnotateLinks = true;
         bool expectedAnnotateRevisions = true;
+        bool expectedChartsAsImages = true;
+        bool expectedDiagramsAsImages = true;
         bool expectedInlineImages = true;
         Parsing::Tables expectedTables = new()
         {
@@ -3336,6 +3409,8 @@ public class MarkdownTest : TestBase
         Assert.Equal(expectedAnnotateLineNumbers, deserialized.AnnotateLineNumbers);
         Assert.Equal(expectedAnnotateLinks, deserialized.AnnotateLinks);
         Assert.Equal(expectedAnnotateRevisions, deserialized.AnnotateRevisions);
+        Assert.Equal(expectedChartsAsImages, deserialized.ChartsAsImages);
+        Assert.Equal(expectedDiagramsAsImages, deserialized.DiagramsAsImages);
         Assert.Equal(expectedInlineImages, deserialized.InlineImages);
         Assert.Equal(expectedTables, deserialized.Tables);
     }
@@ -3348,6 +3423,8 @@ public class MarkdownTest : TestBase
             AnnotateLineNumbers = true,
             AnnotateLinks = true,
             AnnotateRevisions = true,
+            ChartsAsImages = true,
+            DiagramsAsImages = true,
             InlineImages = true,
             Tables = new()
             {
@@ -3369,6 +3446,8 @@ public class MarkdownTest : TestBase
             AnnotateLineNumbers = true,
             AnnotateLinks = true,
             AnnotateRevisions = true,
+            ChartsAsImages = true,
+            DiagramsAsImages = true,
             InlineImages = true,
         };
 
@@ -3384,6 +3463,8 @@ public class MarkdownTest : TestBase
             AnnotateLineNumbers = true,
             AnnotateLinks = true,
             AnnotateRevisions = true,
+            ChartsAsImages = true,
+            DiagramsAsImages = true,
             InlineImages = true,
         };
 
@@ -3398,6 +3479,8 @@ public class MarkdownTest : TestBase
             AnnotateLineNumbers = true,
             AnnotateLinks = true,
             AnnotateRevisions = true,
+            ChartsAsImages = true,
+            DiagramsAsImages = true,
             InlineImages = true,
 
             // Null should be interpreted as omitted for these properties
@@ -3416,6 +3499,8 @@ public class MarkdownTest : TestBase
             AnnotateLineNumbers = true,
             AnnotateLinks = true,
             AnnotateRevisions = true,
+            ChartsAsImages = true,
+            DiagramsAsImages = true,
             InlineImages = true,
 
             // Null should be interpreted as omitted for these properties
@@ -3445,6 +3530,10 @@ public class MarkdownTest : TestBase
         Assert.False(model.RawData.ContainsKey("annotate_links"));
         Assert.Null(model.AnnotateRevisions);
         Assert.False(model.RawData.ContainsKey("annotate_revisions"));
+        Assert.Null(model.ChartsAsImages);
+        Assert.False(model.RawData.ContainsKey("charts_as_images"));
+        Assert.Null(model.DiagramsAsImages);
+        Assert.False(model.RawData.ContainsKey("diagrams_as_images"));
         Assert.Null(model.InlineImages);
         Assert.False(model.RawData.ContainsKey("inline_images"));
     }
@@ -3482,6 +3571,8 @@ public class MarkdownTest : TestBase
             AnnotateLineNumbers = null,
             AnnotateLinks = null,
             AnnotateRevisions = null,
+            ChartsAsImages = null,
+            DiagramsAsImages = null,
             InlineImages = null,
         };
 
@@ -3491,6 +3582,10 @@ public class MarkdownTest : TestBase
         Assert.True(model.RawData.ContainsKey("annotate_links"));
         Assert.Null(model.AnnotateRevisions);
         Assert.True(model.RawData.ContainsKey("annotate_revisions"));
+        Assert.Null(model.ChartsAsImages);
+        Assert.True(model.RawData.ContainsKey("charts_as_images"));
+        Assert.Null(model.DiagramsAsImages);
+        Assert.True(model.RawData.ContainsKey("diagrams_as_images"));
         Assert.Null(model.InlineImages);
         Assert.True(model.RawData.ContainsKey("inline_images"));
     }
@@ -3511,6 +3606,8 @@ public class MarkdownTest : TestBase
             AnnotateLineNumbers = null,
             AnnotateLinks = null,
             AnnotateRevisions = null,
+            ChartsAsImages = null,
+            DiagramsAsImages = null,
             InlineImages = null,
         };
 
@@ -3525,6 +3622,8 @@ public class MarkdownTest : TestBase
             AnnotateLineNumbers = true,
             AnnotateLinks = true,
             AnnotateRevisions = true,
+            ChartsAsImages = true,
+            DiagramsAsImages = true,
             InlineImages = true,
             Tables = new()
             {
@@ -7968,7 +8067,8 @@ public class ParsingConfVersionTest : TestBase
 {
     [Theory]
     [InlineData(Parsing::ParsingConfVersion.Latest)]
-    [InlineData(Parsing::ParsingConfVersion.V2026_12_01)]
+    [InlineData(Parsing::ParsingConfVersion.V2026_12_15)]
+    [InlineData(Parsing::ParsingConfVersion.V2026_12_14)]
     [InlineData(Parsing::ParsingConfVersion.V2026_11_30)]
     public void Validation_Works(Parsing::ParsingConfVersion rawValue)
     {
@@ -7991,7 +8091,8 @@ public class ParsingConfVersionTest : TestBase
 
     [Theory]
     [InlineData(Parsing::ParsingConfVersion.Latest)]
-    [InlineData(Parsing::ParsingConfVersion.V2026_12_01)]
+    [InlineData(Parsing::ParsingConfVersion.V2026_12_15)]
+    [InlineData(Parsing::ParsingConfVersion.V2026_12_14)]
     [InlineData(Parsing::ParsingConfVersion.V2026_11_30)]
     public void SerializationRoundtrip_Works(Parsing::ParsingConfVersion rawValue)
     {

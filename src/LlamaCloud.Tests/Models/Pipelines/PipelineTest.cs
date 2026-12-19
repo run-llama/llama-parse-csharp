@@ -66,6 +66,11 @@ public class PipelineTest : TestBase
                 CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                 UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
             },
+            DeletionStatus = new()
+            {
+                State = Pipelines::State.Deleting,
+                Reason = Pipelines::Reason.StoreAccess,
+            },
             EmbeddingModelConfig = new()
             {
                 ID = "182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e",
@@ -361,6 +366,11 @@ public class PipelineTest : TestBase
             CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
             UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
         };
+        Pipelines::DeletionStatus expectedDeletionStatus = new()
+        {
+            State = Pipelines::State.Deleting,
+            Reason = Pipelines::Reason.StoreAccess,
+        };
         Pipelines::EmbeddingModelConfig expectedEmbeddingModelConfig = new()
         {
             ID = "182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e",
@@ -614,6 +624,7 @@ public class PipelineTest : TestBase
         Assert.Equal(expectedConfigHash, model.ConfigHash);
         Assert.Equal(expectedCreatedAt, model.CreatedAt);
         Assert.Equal(expectedDataSink, model.DataSink);
+        Assert.Equal(expectedDeletionStatus, model.DeletionStatus);
         Assert.Equal(expectedEmbeddingModelConfig, model.EmbeddingModelConfig);
         Assert.Equal(expectedEmbeddingModelConfigID, model.EmbeddingModelConfigID);
         Assert.Equal(expectedLlamaParseParameters, model.LlamaParseParameters);
@@ -681,6 +692,11 @@ public class PipelineTest : TestBase
                 SinkType = DataSinkSinkType.AstraDB,
                 CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                 UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            },
+            DeletionStatus = new()
+            {
+                State = Pipelines::State.Deleting,
+                Reason = Pipelines::Reason.StoreAccess,
             },
             EmbeddingModelConfig = new()
             {
@@ -990,6 +1006,11 @@ public class PipelineTest : TestBase
                 CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                 UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
             },
+            DeletionStatus = new()
+            {
+                State = Pipelines::State.Deleting,
+                Reason = Pipelines::Reason.StoreAccess,
+            },
             EmbeddingModelConfig = new()
             {
                 ID = "182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e",
@@ -1292,6 +1313,11 @@ public class PipelineTest : TestBase
             CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
             UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
         };
+        Pipelines::DeletionStatus expectedDeletionStatus = new()
+        {
+            State = Pipelines::State.Deleting,
+            Reason = Pipelines::Reason.StoreAccess,
+        };
         Pipelines::EmbeddingModelConfig expectedEmbeddingModelConfig = new()
         {
             ID = "182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e",
@@ -1545,6 +1571,7 @@ public class PipelineTest : TestBase
         Assert.Equal(expectedConfigHash, deserialized.ConfigHash);
         Assert.Equal(expectedCreatedAt, deserialized.CreatedAt);
         Assert.Equal(expectedDataSink, deserialized.DataSink);
+        Assert.Equal(expectedDeletionStatus, deserialized.DeletionStatus);
         Assert.Equal(expectedEmbeddingModelConfig, deserialized.EmbeddingModelConfig);
         Assert.Equal(expectedEmbeddingModelConfigID, deserialized.EmbeddingModelConfigID);
         Assert.Equal(expectedLlamaParseParameters, deserialized.LlamaParseParameters);
@@ -1612,6 +1639,11 @@ public class PipelineTest : TestBase
                 SinkType = DataSinkSinkType.AstraDB,
                 CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                 UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            },
+            DeletionStatus = new()
+            {
+                State = Pipelines::State.Deleting,
+                Reason = Pipelines::Reason.StoreAccess,
             },
             EmbeddingModelConfig = new()
             {
@@ -1915,6 +1947,11 @@ public class PipelineTest : TestBase
                 CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                 UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
             },
+            DeletionStatus = new()
+            {
+                State = Pipelines::State.Deleting,
+                Reason = Pipelines::Reason.StoreAccess,
+            },
             EmbeddingModelConfig = new()
             {
                 ID = "182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e",
@@ -2172,6 +2209,11 @@ public class PipelineTest : TestBase
                 CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                 UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
             },
+            DeletionStatus = new()
+            {
+                State = Pipelines::State.Deleting,
+                Reason = Pipelines::Reason.StoreAccess,
+            },
             EmbeddingModelConfig = new()
             {
                 ID = "182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e",
@@ -2423,6 +2465,11 @@ public class PipelineTest : TestBase
                 SinkType = DataSinkSinkType.AstraDB,
                 CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                 UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            },
+            DeletionStatus = new()
+            {
+                State = Pipelines::State.Deleting,
+                Reason = Pipelines::Reason.StoreAccess,
             },
             EmbeddingModelConfig = new()
             {
@@ -2685,6 +2732,11 @@ public class PipelineTest : TestBase
                 SinkType = DataSinkSinkType.AstraDB,
                 CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                 UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            },
+            DeletionStatus = new()
+            {
+                State = Pipelines::State.Deleting,
+                Reason = Pipelines::Reason.StoreAccess,
             },
             EmbeddingModelConfig = new()
             {
@@ -2979,6 +3031,8 @@ public class PipelineTest : TestBase
         Assert.False(model.RawData.ContainsKey("created_at"));
         Assert.Null(model.DataSink);
         Assert.False(model.RawData.ContainsKey("data_sink"));
+        Assert.Null(model.DeletionStatus);
+        Assert.False(model.RawData.ContainsKey("deletion_status"));
         Assert.Null(model.EmbeddingModelConfig);
         Assert.False(model.RawData.ContainsKey("embedding_model_config"));
         Assert.Null(model.EmbeddingModelConfigID);
@@ -3172,6 +3226,7 @@ public class PipelineTest : TestBase
             ConfigHash = null,
             CreatedAt = null,
             DataSink = null,
+            DeletionStatus = null,
             EmbeddingModelConfig = null,
             EmbeddingModelConfigID = null,
             LlamaParseParameters = null,
@@ -3188,6 +3243,8 @@ public class PipelineTest : TestBase
         Assert.True(model.RawData.ContainsKey("created_at"));
         Assert.Null(model.DataSink);
         Assert.True(model.RawData.ContainsKey("data_sink"));
+        Assert.Null(model.DeletionStatus);
+        Assert.True(model.RawData.ContainsKey("deletion_status"));
         Assert.Null(model.EmbeddingModelConfig);
         Assert.True(model.RawData.ContainsKey("embedding_model_config"));
         Assert.Null(model.EmbeddingModelConfigID);
@@ -3293,6 +3350,7 @@ public class PipelineTest : TestBase
             ConfigHash = null,
             CreatedAt = null,
             DataSink = null,
+            DeletionStatus = null,
             EmbeddingModelConfig = null,
             EmbeddingModelConfigID = null,
             LlamaParseParameters = null,
@@ -3360,6 +3418,11 @@ public class PipelineTest : TestBase
                 SinkType = DataSinkSinkType.AstraDB,
                 CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                 UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            },
+            DeletionStatus = new()
+            {
+                State = Pipelines::State.Deleting,
+                Reason = Pipelines::Reason.StoreAccess,
             },
             EmbeddingModelConfig = new()
             {
@@ -4738,6 +4801,256 @@ public class ConfigHashTest : TestBase
         Pipelines::ConfigHash copied = new(model);
 
         Assert.Equal(model, copied);
+    }
+}
+
+public class DeletionStatusTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new Pipelines::DeletionStatus
+        {
+            State = Pipelines::State.Deleting,
+            Reason = Pipelines::Reason.StoreAccess,
+        };
+
+        ApiEnum<string, Pipelines::State> expectedState = Pipelines::State.Deleting;
+        ApiEnum<string, Pipelines::Reason> expectedReason = Pipelines::Reason.StoreAccess;
+
+        Assert.Equal(expectedState, model.State);
+        Assert.Equal(expectedReason, model.Reason);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new Pipelines::DeletionStatus
+        {
+            State = Pipelines::State.Deleting,
+            Reason = Pipelines::Reason.StoreAccess,
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Pipelines::DeletionStatus>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new Pipelines::DeletionStatus
+        {
+            State = Pipelines::State.Deleting,
+            Reason = Pipelines::Reason.StoreAccess,
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Pipelines::DeletionStatus>(
+            element,
+            ModelBase.SerializerOptions
+        );
+        Assert.NotNull(deserialized);
+
+        ApiEnum<string, Pipelines::State> expectedState = Pipelines::State.Deleting;
+        ApiEnum<string, Pipelines::Reason> expectedReason = Pipelines::Reason.StoreAccess;
+
+        Assert.Equal(expectedState, deserialized.State);
+        Assert.Equal(expectedReason, deserialized.Reason);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new Pipelines::DeletionStatus
+        {
+            State = Pipelines::State.Deleting,
+            Reason = Pipelines::Reason.StoreAccess,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesUnsetAreNotSet_Works()
+    {
+        var model = new Pipelines::DeletionStatus { State = Pipelines::State.Deleting };
+
+        Assert.Null(model.Reason);
+        Assert.False(model.RawData.ContainsKey("reason"));
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesUnsetValidation_Works()
+    {
+        var model = new Pipelines::DeletionStatus { State = Pipelines::State.Deleting };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesSetToNullAreSetToNull_Works()
+    {
+        var model = new Pipelines::DeletionStatus
+        {
+            State = Pipelines::State.Deleting,
+
+            Reason = null,
+        };
+
+        Assert.Null(model.Reason);
+        Assert.True(model.RawData.ContainsKey("reason"));
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesSetToNullValidation_Works()
+    {
+        var model = new Pipelines::DeletionStatus
+        {
+            State = Pipelines::State.Deleting,
+
+            Reason = null,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new Pipelines::DeletionStatus
+        {
+            State = Pipelines::State.Deleting,
+            Reason = Pipelines::Reason.StoreAccess,
+        };
+
+        Pipelines::DeletionStatus copied = new(model);
+
+        Assert.Equal(model, copied);
+    }
+}
+
+public class StateTest : TestBase
+{
+    [Theory]
+    [InlineData(Pipelines::State.Deleting)]
+    [InlineData(Pipelines::State.Failed)]
+    [InlineData(Pipelines::State.Retrying)]
+    public void Validation_Works(Pipelines::State rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Pipelines::State> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, Pipelines::State>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+
+        Assert.NotNull(value);
+        Assert.Throws<LlamaCloudInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(Pipelines::State.Deleting)]
+    [InlineData(Pipelines::State.Failed)]
+    [InlineData(Pipelines::State.Retrying)]
+    public void SerializationRoundtrip_Works(Pipelines::State rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Pipelines::State> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, Pipelines::State>>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, Pipelines::State>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, Pipelines::State>>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(value, deserialized);
+    }
+}
+
+public class ReasonTest : TestBase
+{
+    [Theory]
+    [InlineData(Pipelines::Reason.StoreAccess)]
+    [InlineData(Pipelines::Reason.StoreConnection)]
+    [InlineData(Pipelines::Reason.Unknown)]
+    public void Validation_Works(Pipelines::Reason rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Pipelines::Reason> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, Pipelines::Reason>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+
+        Assert.NotNull(value);
+        Assert.Throws<LlamaCloudInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(Pipelines::Reason.StoreAccess)]
+    [InlineData(Pipelines::Reason.StoreConnection)]
+    [InlineData(Pipelines::Reason.Unknown)]
+    public void SerializationRoundtrip_Works(Pipelines::Reason rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, Pipelines::Reason> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, Pipelines::Reason>>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, Pipelines::Reason>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, Pipelines::Reason>>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(value, deserialized);
     }
 }
 

@@ -340,6 +340,21 @@ public sealed record class ParsingGetCompletionResponseJob : JsonModel
     }
 
     /// <summary>
+    /// Machine-readable failure reason when status is FAILED; null if it has no code
+    /// </summary>
+    public ApiEnum<string, ParsingGetCompletionResponseJobErrorCode>? ErrorCode
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<
+                ApiEnum<string, ParsingGetCompletionResponseJobErrorCode>
+            >("error_code");
+        }
+        init { this._rawData.Set("error_code", value); }
+    }
+
+    /// <summary>
     /// Error details when status is FAILED
     /// </summary>
     public string? ErrorMessage
@@ -432,6 +447,7 @@ public sealed record class ParsingGetCompletionResponseJob : JsonModel
         _ = this.ProjectID;
         this.Status.Validate();
         _ = this.CreatedAt;
+        this.ErrorCode?.Raw();
         _ = this.ErrorMessage;
         _ = this.Name;
         _ = this.Tier;
@@ -528,6 +544,177 @@ sealed class ParsingGetCompletionResponseJobStatusConverter
                 ParsingGetCompletionResponseJobStatus.Failed => "FAILED",
                 ParsingGetCompletionResponseJobStatus.Pending => "PENDING",
                 ParsingGetCompletionResponseJobStatus.Running => "RUNNING",
+                _ => throw new LlamaCloudInvalidDataException(
+                    string.Format("Invalid value '{0}' in {1}", value, nameof(value))
+                ),
+            },
+            options
+        );
+    }
+}
+
+/// <summary>
+/// Machine-readable failure reason when status is FAILED; null if it has no code
+/// </summary>
+[JsonConverter(typeof(ParsingGetCompletionResponseJobErrorCodeConverter))]
+public enum ParsingGetCompletionResponseJobErrorCode
+{
+    AutoModeAndCostOptimizerConflict,
+    ContentPolicyRefusal,
+    DocumentConversionError,
+    DocumentConversionTimeout,
+    DocumentTooLarge,
+    FileIsCorrupt,
+    FileIsEmpty,
+    InputFileNotFound,
+    InternalError,
+    InvalidPageRange,
+    InvalidTierVersionCombination,
+    JobExpire,
+    NoDataFoundInFile,
+    OfficeFileIsBroken,
+    PageFailureToleranceExceeded,
+    PdfIsBroken,
+    PdfIsProtected,
+    ProcessingSizeLimitExceeded,
+    SpreadsheetProcessingError,
+    Timeout,
+    UnsupportedFileType,
+    UnsupportedImageFormat,
+    UrlAccessForbidden,
+    UrlBadRequest,
+    UrlClientError,
+    UrlConnectionError,
+    UrlDnsError,
+    UrlFetchTimeout,
+    UrlGone,
+    UrlNotFound,
+    UrlRateLimited,
+    UrlRequiresAuth,
+    UrlServerError,
+    UrlTlsError,
+    WorkerCrash,
+}
+
+sealed class ParsingGetCompletionResponseJobErrorCodeConverter
+    : JsonConverter<ParsingGetCompletionResponseJobErrorCode>
+{
+    public override ParsingGetCompletionResponseJobErrorCode Read(
+        ref Utf8JsonReader reader,
+        System::Type typeToConvert,
+        JsonSerializerOptions options
+    )
+    {
+        return JsonSerializer.Deserialize<string>(ref reader, options) switch
+        {
+            "AUTO_MODE_AND_COST_OPTIMIZER_CONFLICT" =>
+                ParsingGetCompletionResponseJobErrorCode.AutoModeAndCostOptimizerConflict,
+            "CONTENT_POLICY_REFUSAL" =>
+                ParsingGetCompletionResponseJobErrorCode.ContentPolicyRefusal,
+            "DOCUMENT_CONVERSION_ERROR" =>
+                ParsingGetCompletionResponseJobErrorCode.DocumentConversionError,
+            "DOCUMENT_CONVERSION_TIMEOUT" =>
+                ParsingGetCompletionResponseJobErrorCode.DocumentConversionTimeout,
+            "DOCUMENT_TOO_LARGE" => ParsingGetCompletionResponseJobErrorCode.DocumentTooLarge,
+            "FILE_IS_CORRUPT" => ParsingGetCompletionResponseJobErrorCode.FileIsCorrupt,
+            "FILE_IS_EMPTY" => ParsingGetCompletionResponseJobErrorCode.FileIsEmpty,
+            "INPUT_FILE_NOT_FOUND" => ParsingGetCompletionResponseJobErrorCode.InputFileNotFound,
+            "INTERNAL_ERROR" => ParsingGetCompletionResponseJobErrorCode.InternalError,
+            "INVALID_PAGE_RANGE" => ParsingGetCompletionResponseJobErrorCode.InvalidPageRange,
+            "INVALID_TIER_VERSION_COMBINATION" =>
+                ParsingGetCompletionResponseJobErrorCode.InvalidTierVersionCombination,
+            "JOB_EXPIRE" => ParsingGetCompletionResponseJobErrorCode.JobExpire,
+            "NO_DATA_FOUND_IN_FILE" => ParsingGetCompletionResponseJobErrorCode.NoDataFoundInFile,
+            "OFFICE_FILE_IS_BROKEN" => ParsingGetCompletionResponseJobErrorCode.OfficeFileIsBroken,
+            "PAGE_FAILURE_TOLERANCE_EXCEEDED" =>
+                ParsingGetCompletionResponseJobErrorCode.PageFailureToleranceExceeded,
+            "PDF_IS_BROKEN" => ParsingGetCompletionResponseJobErrorCode.PdfIsBroken,
+            "PDF_IS_PROTECTED" => ParsingGetCompletionResponseJobErrorCode.PdfIsProtected,
+            "PROCESSING_SIZE_LIMIT_EXCEEDED" =>
+                ParsingGetCompletionResponseJobErrorCode.ProcessingSizeLimitExceeded,
+            "SPREADSHEET_PROCESSING_ERROR" =>
+                ParsingGetCompletionResponseJobErrorCode.SpreadsheetProcessingError,
+            "TIMEOUT" => ParsingGetCompletionResponseJobErrorCode.Timeout,
+            "UNSUPPORTED_FILE_TYPE" => ParsingGetCompletionResponseJobErrorCode.UnsupportedFileType,
+            "UNSUPPORTED_IMAGE_FORMAT" =>
+                ParsingGetCompletionResponseJobErrorCode.UnsupportedImageFormat,
+            "URL_ACCESS_FORBIDDEN" => ParsingGetCompletionResponseJobErrorCode.UrlAccessForbidden,
+            "URL_BAD_REQUEST" => ParsingGetCompletionResponseJobErrorCode.UrlBadRequest,
+            "URL_CLIENT_ERROR" => ParsingGetCompletionResponseJobErrorCode.UrlClientError,
+            "URL_CONNECTION_ERROR" => ParsingGetCompletionResponseJobErrorCode.UrlConnectionError,
+            "URL_DNS_ERROR" => ParsingGetCompletionResponseJobErrorCode.UrlDnsError,
+            "URL_FETCH_TIMEOUT" => ParsingGetCompletionResponseJobErrorCode.UrlFetchTimeout,
+            "URL_GONE" => ParsingGetCompletionResponseJobErrorCode.UrlGone,
+            "URL_NOT_FOUND" => ParsingGetCompletionResponseJobErrorCode.UrlNotFound,
+            "URL_RATE_LIMITED" => ParsingGetCompletionResponseJobErrorCode.UrlRateLimited,
+            "URL_REQUIRES_AUTH" => ParsingGetCompletionResponseJobErrorCode.UrlRequiresAuth,
+            "URL_SERVER_ERROR" => ParsingGetCompletionResponseJobErrorCode.UrlServerError,
+            "URL_TLS_ERROR" => ParsingGetCompletionResponseJobErrorCode.UrlTlsError,
+            "WORKER_CRASH" => ParsingGetCompletionResponseJobErrorCode.WorkerCrash,
+            _ => (ParsingGetCompletionResponseJobErrorCode)(-1),
+        };
+    }
+
+    public override void Write(
+        Utf8JsonWriter writer,
+        ParsingGetCompletionResponseJobErrorCode value,
+        JsonSerializerOptions options
+    )
+    {
+        JsonSerializer.Serialize(
+            writer,
+            value switch
+            {
+                ParsingGetCompletionResponseJobErrorCode.AutoModeAndCostOptimizerConflict =>
+                    "AUTO_MODE_AND_COST_OPTIMIZER_CONFLICT",
+                ParsingGetCompletionResponseJobErrorCode.ContentPolicyRefusal =>
+                    "CONTENT_POLICY_REFUSAL",
+                ParsingGetCompletionResponseJobErrorCode.DocumentConversionError =>
+                    "DOCUMENT_CONVERSION_ERROR",
+                ParsingGetCompletionResponseJobErrorCode.DocumentConversionTimeout =>
+                    "DOCUMENT_CONVERSION_TIMEOUT",
+                ParsingGetCompletionResponseJobErrorCode.DocumentTooLarge => "DOCUMENT_TOO_LARGE",
+                ParsingGetCompletionResponseJobErrorCode.FileIsCorrupt => "FILE_IS_CORRUPT",
+                ParsingGetCompletionResponseJobErrorCode.FileIsEmpty => "FILE_IS_EMPTY",
+                ParsingGetCompletionResponseJobErrorCode.InputFileNotFound =>
+                    "INPUT_FILE_NOT_FOUND",
+                ParsingGetCompletionResponseJobErrorCode.InternalError => "INTERNAL_ERROR",
+                ParsingGetCompletionResponseJobErrorCode.InvalidPageRange => "INVALID_PAGE_RANGE",
+                ParsingGetCompletionResponseJobErrorCode.InvalidTierVersionCombination =>
+                    "INVALID_TIER_VERSION_COMBINATION",
+                ParsingGetCompletionResponseJobErrorCode.JobExpire => "JOB_EXPIRE",
+                ParsingGetCompletionResponseJobErrorCode.NoDataFoundInFile =>
+                    "NO_DATA_FOUND_IN_FILE",
+                ParsingGetCompletionResponseJobErrorCode.OfficeFileIsBroken =>
+                    "OFFICE_FILE_IS_BROKEN",
+                ParsingGetCompletionResponseJobErrorCode.PageFailureToleranceExceeded =>
+                    "PAGE_FAILURE_TOLERANCE_EXCEEDED",
+                ParsingGetCompletionResponseJobErrorCode.PdfIsBroken => "PDF_IS_BROKEN",
+                ParsingGetCompletionResponseJobErrorCode.PdfIsProtected => "PDF_IS_PROTECTED",
+                ParsingGetCompletionResponseJobErrorCode.ProcessingSizeLimitExceeded =>
+                    "PROCESSING_SIZE_LIMIT_EXCEEDED",
+                ParsingGetCompletionResponseJobErrorCode.SpreadsheetProcessingError =>
+                    "SPREADSHEET_PROCESSING_ERROR",
+                ParsingGetCompletionResponseJobErrorCode.Timeout => "TIMEOUT",
+                ParsingGetCompletionResponseJobErrorCode.UnsupportedFileType =>
+                    "UNSUPPORTED_FILE_TYPE",
+                ParsingGetCompletionResponseJobErrorCode.UnsupportedImageFormat =>
+                    "UNSUPPORTED_IMAGE_FORMAT",
+                ParsingGetCompletionResponseJobErrorCode.UrlAccessForbidden =>
+                    "URL_ACCESS_FORBIDDEN",
+                ParsingGetCompletionResponseJobErrorCode.UrlBadRequest => "URL_BAD_REQUEST",
+                ParsingGetCompletionResponseJobErrorCode.UrlClientError => "URL_CLIENT_ERROR",
+                ParsingGetCompletionResponseJobErrorCode.UrlConnectionError =>
+                    "URL_CONNECTION_ERROR",
+                ParsingGetCompletionResponseJobErrorCode.UrlDnsError => "URL_DNS_ERROR",
+                ParsingGetCompletionResponseJobErrorCode.UrlFetchTimeout => "URL_FETCH_TIMEOUT",
+                ParsingGetCompletionResponseJobErrorCode.UrlGone => "URL_GONE",
+                ParsingGetCompletionResponseJobErrorCode.UrlNotFound => "URL_NOT_FOUND",
+                ParsingGetCompletionResponseJobErrorCode.UrlRateLimited => "URL_RATE_LIMITED",
+                ParsingGetCompletionResponseJobErrorCode.UrlRequiresAuth => "URL_REQUIRES_AUTH",
+                ParsingGetCompletionResponseJobErrorCode.UrlServerError => "URL_SERVER_ERROR",
+                ParsingGetCompletionResponseJobErrorCode.UrlTlsError => "URL_TLS_ERROR",
+                ParsingGetCompletionResponseJobErrorCode.WorkerCrash => "WORKER_CRASH",
                 _ => throw new LlamaCloudInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))
                 ),
@@ -2390,6 +2577,24 @@ public record class ParsingGetCompletionResponseItemsPageStructuredResultPageIte
                 list: (_) => null,
                 table: (_) => null,
                 text: (x) => x.Value
+            );
+        }
+    }
+
+    public string? Description
+    {
+        get
+        {
+            return Match<string?>(
+                code: (x) => x.Description,
+                footer: (_) => null,
+                header: (_) => null,
+                heading: (_) => null,
+                image: (x) => x.Description,
+                link: (_) => null,
+                list: (_) => null,
+                table: (x) => x.Description,
+                text: (_) => null
             );
         }
     }

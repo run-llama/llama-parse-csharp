@@ -1,14 +1,15 @@
 using System.Text.Json;
 using LlamaCloud.Exceptions;
 using LlamaCloud.Models;
-using LlamaCloud.Models.Classifier.Jobs;
 using LlamaCloud.Models.DataSinks;
 using LlamaCloud.Models.DataSources;
 using LlamaCloud.Models.ExtractionAgents;
 using LlamaCloud.Models.Indexes;
+using LlamaCloud.Models.Organizations.Users;
 using LlamaCloud.Models.Pipelines.Documents;
 using LlamaCloud.Models.Retrieval;
 using LlamaCloud.Models.Retrievers;
+using LlamaCloud.Models.Roles;
 using LlamaCloud.Models.Split;
 using Batches = LlamaCloud.Models.Batches;
 using BetaChat = LlamaCloud.Models.Beta.Chat;
@@ -19,6 +20,7 @@ using DataSources = LlamaCloud.Models.Pipelines.DataSources;
 using Directories = LlamaCloud.Models.Beta.Directories;
 using Extract = LlamaCloud.Models.Extract;
 using Files = LlamaCloud.Models.Pipelines.Files;
+using Grants = LlamaCloud.Models.Organizations.Grants;
 using Indexes = LlamaCloud.Models.Beta.Indexes;
 using Parsing = LlamaCloud.Models.Parsing;
 using Pipelines = LlamaCloud.Models.Pipelines;
@@ -126,12 +128,17 @@ public abstract record class ModelBase
             new ApiEnumConverter<string, Parsing::TableItemType>(),
             new ApiEnumConverter<string, Parsing::TextItemType>(),
             new ApiEnumConverter<string, Parsing::ParsingCreateResponseStatus>(),
+            new ApiEnumConverter<string, Parsing::ErrorCode>(),
             new ApiEnumConverter<string, Parsing::ParsingListResponseStatus>(),
+            new ApiEnumConverter<string, Parsing::ParsingListResponseErrorCode>(),
             new ApiEnumConverter<string, Parsing::ParsingCancelResponseStatus>(),
+            new ApiEnumConverter<string, Parsing::ParsingCancelResponseErrorCode>(),
             new ApiEnumConverter<string, Parsing::JobStatus>(),
+            new ApiEnumConverter<string, Parsing::JobErrorCode>(),
             new ApiEnumConverter<string, Parsing::Category>(),
             new ApiEnumConverter<string, Parsing::RevisionType>(),
             new ApiEnumConverter<string, Parsing::ParsingGetCompletionResponseJobStatus>(),
+            new ApiEnumConverter<string, Parsing::ParsingGetCompletionResponseJobErrorCode>(),
             new ApiEnumConverter<
                 string,
                 Parsing::ParsingGetCompletionResponseImagesContentMetadataImageCategory
@@ -177,7 +184,6 @@ public abstract record class ModelBase
             new ApiEnumConverter<string, Review::Kind>(),
             new ApiEnumConverter<string, Review::Origin>(),
             new ApiEnumConverter<string, Review::ChangeChange>(),
-            new ApiEnumConverter<string, Mode>(),
             new ApiEnumConverter<string, Batches::BatchCreateResponseConfigJobType>(),
             new ApiEnumConverter<string, Batches::BatchCreateResponseStatus>(),
             new ApiEnumConverter<string, Batches::JobReferenceType>(),
@@ -200,17 +206,22 @@ public abstract record class ModelBase
             >(),
             new ApiEnumConverter<string, Classify::DocumentInputType>(),
             new ApiEnumConverter<string, Classify::ClassifyCreateResponseStatus>(),
+            new ApiEnumConverter<string, Classify::Code>(),
             new ApiEnumConverter<string, Classify::ClassifyListResponseDocumentInputType>(),
             new ApiEnumConverter<string, Classify::ClassifyListResponseStatus>(),
+            new ApiEnumConverter<string, Classify::ClassifyListResponseWarningCode>(),
             new ApiEnumConverter<string, Classify::ClassifyCancelResponseDocumentInputType>(),
             new ApiEnumConverter<string, Classify::ClassifyCancelResponseStatus>(),
+            new ApiEnumConverter<string, Classify::ClassifyCancelResponseWarningCode>(),
             new ApiEnumConverter<string, Classify::ClassifyGetResponseDocumentInputType>(),
             new ApiEnumConverter<string, Classify::ClassifyGetResponseStatus>(),
+            new ApiEnumConverter<string, Classify::ClassifyGetResponseWarningCode>(),
             new ApiEnumConverter<
                 string,
                 Classify::ClassifyGetCompletionResponseDocumentInputType
             >(),
             new ApiEnumConverter<string, Classify::ClassifyGetCompletionResponseStatus>(),
+            new ApiEnumConverter<string, Classify::ClassifyGetCompletionResponseWarningCode>(),
             new ApiEnumConverter<string, Classify::WebhookEvent>(),
             new ApiEnumConverter<string, Classify::Status>(),
             new ApiEnumConverter<string, Classify::Condition>(),
@@ -280,6 +291,19 @@ public abstract record class ModelBase
                 string,
                 WebhookConfigs::WebhookConfigUpdateParamsWebhookOutputFormat
             >(),
+            new ApiEnumConverter<string, OrganizationRole>(),
+            new ApiEnumConverter<string, Role>(),
+            new ApiEnumConverter<string, Grants::GrantRole>(),
+            new ApiEnumConverter<string, Grants::Type>(),
+            new ApiEnumConverter<string, Grants::OrganizationScopeType>(),
+            new ApiEnumConverter<string, Grants::ProjectScopeType>(),
+            new ApiEnumConverter<string, Grants::UserPrincipalType>(),
+            new ApiEnumConverter<string, Grants::Role>(),
+            new ApiEnumConverter<string, Grants::GrantUpdateParamsRole>(),
+            new ApiEnumConverter<string, Grants::ScopeType>(),
+            new ApiEnumConverter<string, Name>(),
+            new ApiEnumConverter<string, Permission>(),
+            new ApiEnumConverter<string, ScopeType>(),
             new ApiEnumConverter<string, DataSinkSinkType>(),
             new ApiEnumConverter<string, SinkType>(),
             new ApiEnumConverter<string, DataSinkUpdateParamsSinkType>(),
@@ -323,6 +347,8 @@ public abstract record class ModelBase
             new ApiEnumConverter<string, Pipelines::OpenAIEmbeddingConfigType>(),
             new ApiEnumConverter<string, Pipelines::ManagedOpenAIEmbeddingComponentModelName>(),
             new ApiEnumConverter<string, Pipelines::ManagedOpenAIEmbeddingType>(),
+            new ApiEnumConverter<string, Pipelines::State>(),
+            new ApiEnumConverter<string, Pipelines::Reason>(),
             new ApiEnumConverter<string, Pipelines::PipelineStatus>(),
             new ApiEnumConverter<
                 string,
@@ -332,6 +358,8 @@ public abstract record class ModelBase
                 string,
                 Pipelines::PipelineListItemEmbeddingConfigManagedOpenAIEmbeddingType
             >(),
+            new ApiEnumConverter<string, Pipelines::PipelineListItemDeletionStatusState>(),
+            new ApiEnumConverter<string, Pipelines::PipelineListItemDeletionStatusReason>(),
             new ApiEnumConverter<string, Pipelines::PipelineListItemStatus>(),
             new ApiEnumConverter<string, Pipelines::PipelinePipelineType>(),
             new ApiEnumConverter<string, Pipelines::RetrievalMode>(),
@@ -339,6 +367,14 @@ public abstract record class ModelBase
             new ApiEnumConverter<string, Pipelines::VertexAIEmbeddingConfigType>(),
             new ApiEnumConverter<string, Pipelines::EmbedMode>(),
             new ApiEnumConverter<string, Pipelines::PipelineListPaginatedResponsePipelineType>(),
+            new ApiEnumConverter<
+                string,
+                Pipelines::PipelineListPaginatedResponseDeletionStatusState
+            >(),
+            new ApiEnumConverter<
+                string,
+                Pipelines::PipelineListPaginatedResponseDeletionStatusReason
+            >(),
             new ApiEnumConverter<string, Pipelines::PipelineListPaginatedResponseStatus>(),
             new ApiEnumConverter<string, Pipelines::PipelineType>(),
             new ApiEnumConverter<string, DataSources::SourceType>(),

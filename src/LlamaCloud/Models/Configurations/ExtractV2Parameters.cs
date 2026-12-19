@@ -154,10 +154,8 @@ public sealed record class ExtractV2Parameters : JsonModel
     }
 
     /// <summary>
-    /// Deprecated. Applies only to Agentic and Cost Effective versions 2.0 or earlier.
-    /// Granularity of extraction: per_doc returns one object per document, per_page
-    /// returns one object per page, per_table_row returns one object per table row.
-    /// Agentic Plus supports per_doc only.
+    /// Deprecated. Define repeating items as an array in data_schema instead of using
+    /// per_page or per_table_row.
     /// </summary>
     public ApiEnum<string, ExtractionTarget>? ExtractionTarget
     {
@@ -177,6 +175,20 @@ public sealed record class ExtractV2Parameters : JsonModel
 
             this._rawData.Set("extraction_target", value);
         }
+    }
+
+    /// <summary>
+    /// The most Extract credits a Max effort job may bill per page, page price included.
+    /// Requires effort 'max' on agentic_plus.
+    /// </summary>
+    public long? MaxCreditsPerPage
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<long>("max_credits_per_page");
+        }
+        init { this._rawData.Set("max_credits_per_page", value); }
     }
 
     /// <summary>
@@ -295,7 +307,7 @@ public sealed record class ExtractV2Parameters : JsonModel
 
     /// <summary>
     /// Extract tier: cost_effective (5 credits/page), agentic (15 credits/page),
-    /// agentic_plus (50 credits/page), or turbo (35 credits/page)
+    /// agentic_plus (50 credits/page), or turbo (10 credits/page)
     /// </summary>
     public ApiEnum<string, ExtractV2ParametersTier>? Tier
     {
@@ -360,6 +372,7 @@ public sealed record class ExtractV2Parameters : JsonModel
         _ = this.DisableCache;
         this.Effort?.Validate();
         this.ExtractionTarget?.Validate();
+        _ = this.MaxCreditsPerPage;
         _ = this.MaxPages;
         _ = this.ParseConfigID;
         this.ParseTier?.Validate();
@@ -867,10 +880,8 @@ sealed class EffortConverter : JsonConverter<Effort>
 }
 
 /// <summary>
-/// Deprecated. Applies only to Agentic and Cost Effective versions 2.0 or earlier.
-/// Granularity of extraction: per_doc returns one object per document, per_page
-/// returns one object per page, per_table_row returns one object per table row.
-/// Agentic Plus supports per_doc only.
+/// Deprecated. Define repeating items as an array in data_schema instead of using
+/// per_page or per_table_row.
 /// </summary>
 [JsonConverter(typeof(ExtractionTargetConverter))]
 public enum ExtractionTarget
@@ -976,7 +987,7 @@ sealed class ParseTierConverter : JsonConverter<ParseTier>
 
 /// <summary>
 /// Extract tier: cost_effective (5 credits/page), agentic (15 credits/page), agentic_plus
-/// (50 credits/page), or turbo (35 credits/page)
+/// (50 credits/page), or turbo (10 credits/page)
 /// </summary>
 [JsonConverter(typeof(ExtractV2ParametersTierConverter))]
 public enum ExtractV2ParametersTier
