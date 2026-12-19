@@ -499,9 +499,9 @@ public class ValueFilterValueTest : TestBase
     }
 
     [Fact]
-    public void UnnamedSchemaWithArrayParent4sValidationWorks()
+    public void UnnamedSchemaWithArrayParent1sValidationWorks()
     {
-        ValueFilterValue value = new([new UnnamedSchemaWithArrayParent4("string")]);
+        ValueFilterValue value = new([new UnnamedSchemaWithArrayParent1("string")]);
         value.Validate();
     }
 
@@ -545,9 +545,9 @@ public class ValueFilterValueTest : TestBase
     }
 
     [Fact]
-    public void UnnamedSchemaWithArrayParent4sSerializationRoundtripWorks()
+    public void UnnamedSchemaWithArrayParent1sSerializationRoundtripWorks()
     {
-        ValueFilterValue value = new([new UnnamedSchemaWithArrayParent4("string")]);
+        ValueFilterValue value = new([new UnnamedSchemaWithArrayParent1("string")]);
         string element = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
         var deserialized = JsonSerializer.Deserialize<ValueFilterValue>(
             element,
@@ -558,35 +558,35 @@ public class ValueFilterValueTest : TestBase
     }
 }
 
-public class UnnamedSchemaWithArrayParent4Test : TestBase
+public class UnnamedSchemaWithArrayParent1Test : TestBase
 {
     [Fact]
     public void StringValidationWorks()
     {
-        UnnamedSchemaWithArrayParent4 value = "string";
+        UnnamedSchemaWithArrayParent1 value = "string";
         value.Validate();
     }
 
     [Fact]
     public void BoolValidationWorks()
     {
-        UnnamedSchemaWithArrayParent4 value = true;
+        UnnamedSchemaWithArrayParent1 value = true;
         value.Validate();
     }
 
     [Fact]
     public void DoubleValidationWorks()
     {
-        UnnamedSchemaWithArrayParent4 value = 0;
+        UnnamedSchemaWithArrayParent1 value = 0;
         value.Validate();
     }
 
     [Fact]
     public void StringSerializationRoundtripWorks()
     {
-        UnnamedSchemaWithArrayParent4 value = "string";
+        UnnamedSchemaWithArrayParent1 value = "string";
         string element = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<UnnamedSchemaWithArrayParent4>(
+        var deserialized = JsonSerializer.Deserialize<UnnamedSchemaWithArrayParent1>(
             element,
             ModelBase.SerializerOptions
         );
@@ -597,9 +597,9 @@ public class UnnamedSchemaWithArrayParent4Test : TestBase
     [Fact]
     public void BoolSerializationRoundtripWorks()
     {
-        UnnamedSchemaWithArrayParent4 value = true;
+        UnnamedSchemaWithArrayParent1 value = true;
         string element = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<UnnamedSchemaWithArrayParent4>(
+        var deserialized = JsonSerializer.Deserialize<UnnamedSchemaWithArrayParent1>(
             element,
             ModelBase.SerializerOptions
         );
@@ -610,9 +610,9 @@ public class UnnamedSchemaWithArrayParent4Test : TestBase
     [Fact]
     public void DoubleSerializationRoundtripWorks()
     {
-        UnnamedSchemaWithArrayParent4 value = 0;
+        UnnamedSchemaWithArrayParent1 value = 0;
         string element = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
-        var deserialized = JsonSerializer.Deserialize<UnnamedSchemaWithArrayParent4>(
+        var deserialized = JsonSerializer.Deserialize<UnnamedSchemaWithArrayParent1>(
             element,
             ModelBase.SerializerOptions
         );
