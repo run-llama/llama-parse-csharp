@@ -745,7 +745,7 @@ public record class ValueFilterValue : ModelBase
     }
 
     public ValueFilterValue(
-        IReadOnlyList<UnnamedSchemaWithArrayParent0> value,
+        IReadOnlyList<UnnamedSchemaWithArrayParent3> value,
         JsonElement? element = null
     )
     {
@@ -823,24 +823,24 @@ public record class ValueFilterValue : ModelBase
 
     /// <summary>
     /// Returns true and sets the <c>out</c> parameter if the instance was constructed with a variant of
-    /// type <see cref="List{T}"/> where <c>T</c> is a <c>UnnamedSchemaWithArrayParent0</c>.
+    /// type <see cref="List{T}"/> where <c>T</c> is a <c>UnnamedSchemaWithArrayParent3</c>.
     ///
     /// <para>Consider using <see cref="Switch"/> or <see cref="Match"/> if you need to handle every variant.</para>
     ///
     /// <example>
     /// <code>
-    /// if (instance.TryPickUnnamedSchemaWithArrayParent0s(out var value)) {
-    ///     // `value` is of type `IReadOnlyList&lt;UnnamedSchemaWithArrayParent0&gt;`
+    /// if (instance.TryPickUnnamedSchemaWithArrayParent3s(out var value)) {
+    ///     // `value` is of type `IReadOnlyList&lt;UnnamedSchemaWithArrayParent3&gt;`
     ///     Console.WriteLine(value);
     /// }
     /// </code>
     /// </example>
     /// </summary>
-    public bool TryPickUnnamedSchemaWithArrayParent0s(
-        [NotNullWhen(true)] out IReadOnlyList<UnnamedSchemaWithArrayParent0>? value
+    public bool TryPickUnnamedSchemaWithArrayParent3s(
+        [NotNullWhen(true)] out IReadOnlyList<UnnamedSchemaWithArrayParent3>? value
     )
     {
-        value = this.Value as IReadOnlyList<UnnamedSchemaWithArrayParent0>;
+        value = this.Value as IReadOnlyList<UnnamedSchemaWithArrayParent3>;
         return value != null;
     }
 
@@ -861,7 +861,7 @@ public record class ValueFilterValue : ModelBase
     ///     (string value) =&gt; {...},
     ///     (bool value) =&gt; {...},
     ///     (double value) =&gt; {...},
-    ///     (IReadOnlyList&lt;UnnamedSchemaWithArrayParent0&gt; value) =&gt; {...}
+    ///     (IReadOnlyList&lt;UnnamedSchemaWithArrayParent3&gt; value) =&gt; {...}
     /// );
     /// </code>
     /// </example>
@@ -870,7 +870,7 @@ public record class ValueFilterValue : ModelBase
         Action<string> @string,
         Action<bool> @bool,
         Action<double> @double,
-        Action<IReadOnlyList<UnnamedSchemaWithArrayParent0>> unnamedSchemaWithArrayParent0s
+        Action<IReadOnlyList<UnnamedSchemaWithArrayParent3>> unnamedSchemaWithArrayParent3s
     )
     {
         switch (this.Value)
@@ -884,8 +884,8 @@ public record class ValueFilterValue : ModelBase
             case double value:
                 @double(value);
                 break;
-            case IReadOnlyList<UnnamedSchemaWithArrayParent0> value:
-                unnamedSchemaWithArrayParent0s(value);
+            case IReadOnlyList<UnnamedSchemaWithArrayParent3> value:
+                unnamedSchemaWithArrayParent3s(value);
                 break;
             default:
                 throw new LlamaCloudInvalidDataException(
@@ -912,7 +912,7 @@ public record class ValueFilterValue : ModelBase
     ///     (string value) =&gt; {...},
     ///     (bool value) =&gt; {...},
     ///     (double value) =&gt; {...},
-    ///     (IReadOnlyList&lt;UnnamedSchemaWithArrayParent0&gt; value) =&gt; {...}
+    ///     (IReadOnlyList&lt;UnnamedSchemaWithArrayParent3&gt; value) =&gt; {...}
     /// );
     /// </code>
     /// </example>
@@ -921,7 +921,7 @@ public record class ValueFilterValue : ModelBase
         Func<string, T> @string,
         Func<bool, T> @bool,
         Func<double, T> @double,
-        Func<IReadOnlyList<UnnamedSchemaWithArrayParent0>, T> unnamedSchemaWithArrayParent0s
+        Func<IReadOnlyList<UnnamedSchemaWithArrayParent3>, T> unnamedSchemaWithArrayParent3s
     )
     {
         return this.Value switch
@@ -929,7 +929,7 @@ public record class ValueFilterValue : ModelBase
             string value => @string(value),
             bool value => @bool(value),
             double value => @double(value),
-            IReadOnlyList<UnnamedSchemaWithArrayParent0> value => unnamedSchemaWithArrayParent0s(
+            IReadOnlyList<UnnamedSchemaWithArrayParent3> value => unnamedSchemaWithArrayParent3s(
                 value
             ),
             _ => throw new LlamaCloudInvalidDataException(
@@ -944,8 +944,8 @@ public record class ValueFilterValue : ModelBase
 
     public static implicit operator ValueFilterValue(double value) => new(value);
 
-    public static implicit operator ValueFilterValue(List<UnnamedSchemaWithArrayParent0> value) =>
-        new((IReadOnlyList<UnnamedSchemaWithArrayParent0>)value);
+    public static implicit operator ValueFilterValue(List<UnnamedSchemaWithArrayParent3> value) =>
+        new((IReadOnlyList<UnnamedSchemaWithArrayParent3>)value);
 
     /// <summary>
     /// Validates that the instance was constructed with a known variant and that this variant is valid
@@ -969,9 +969,9 @@ public record class ValueFilterValue : ModelBase
             (_) => { },
             (_) => { },
             (_) => { },
-            (unnamedSchemaWithArrayParent0s) =>
+            (unnamedSchemaWithArrayParent3s) =>
             {
-                foreach (var item in unnamedSchemaWithArrayParent0s)
+                foreach (var item in unnamedSchemaWithArrayParent3s)
                 {
                     item.Validate();
                 }
@@ -1002,7 +1002,7 @@ public record class ValueFilterValue : ModelBase
             string _ => 0,
             bool _ => 1,
             double _ => 2,
-            IReadOnlyList<UnnamedSchemaWithArrayParent0> _ => 3,
+            IReadOnlyList<UnnamedSchemaWithArrayParent3> _ => 3,
             _ => -1,
         };
     }
@@ -1050,7 +1050,7 @@ sealed class ValueFilterValueConverter : JsonConverter<ValueFilterValue>
 
         try
         {
-            var deserialized = JsonSerializer.Deserialize<List<UnnamedSchemaWithArrayParent0>>(
+            var deserialized = JsonSerializer.Deserialize<List<UnnamedSchemaWithArrayParent3>>(
                 element,
                 options
             );
@@ -1081,8 +1081,8 @@ sealed class ValueFilterValueConverter : JsonConverter<ValueFilterValue>
     }
 }
 
-[JsonConverter(typeof(UnnamedSchemaWithArrayParent0Converter))]
-public record class UnnamedSchemaWithArrayParent0 : ModelBase
+[JsonConverter(typeof(UnnamedSchemaWithArrayParent3Converter))]
+public record class UnnamedSchemaWithArrayParent3 : ModelBase
 {
     public object? Value { get; } = null;
 
@@ -1099,25 +1099,25 @@ public record class UnnamedSchemaWithArrayParent0 : ModelBase
         }
     }
 
-    public UnnamedSchemaWithArrayParent0(string value, JsonElement? element = null)
+    public UnnamedSchemaWithArrayParent3(string value, JsonElement? element = null)
     {
         this.Value = value;
         this._element = element;
     }
 
-    public UnnamedSchemaWithArrayParent0(bool value, JsonElement? element = null)
+    public UnnamedSchemaWithArrayParent3(bool value, JsonElement? element = null)
     {
         this.Value = value;
         this._element = element;
     }
 
-    public UnnamedSchemaWithArrayParent0(double value, JsonElement? element = null)
+    public UnnamedSchemaWithArrayParent3(double value, JsonElement? element = null)
     {
         this.Value = value;
         this._element = element;
     }
 
-    public UnnamedSchemaWithArrayParent0(JsonElement element)
+    public UnnamedSchemaWithArrayParent3(JsonElement element)
     {
         this._element = element;
     }
@@ -1221,7 +1221,7 @@ public record class UnnamedSchemaWithArrayParent0 : ModelBase
                 break;
             default:
                 throw new LlamaCloudInvalidDataException(
-                    "Data did not match any variant of UnnamedSchemaWithArrayParent0"
+                    "Data did not match any variant of UnnamedSchemaWithArrayParent3"
                 );
         }
     }
@@ -1256,16 +1256,16 @@ public record class UnnamedSchemaWithArrayParent0 : ModelBase
             bool value => @bool(value),
             double value => @double(value),
             _ => throw new LlamaCloudInvalidDataException(
-                "Data did not match any variant of UnnamedSchemaWithArrayParent0"
+                "Data did not match any variant of UnnamedSchemaWithArrayParent3"
             ),
         };
     }
 
-    public static implicit operator UnnamedSchemaWithArrayParent0(string value) => new(value);
+    public static implicit operator UnnamedSchemaWithArrayParent3(string value) => new(value);
 
-    public static implicit operator UnnamedSchemaWithArrayParent0(bool value) => new(value);
+    public static implicit operator UnnamedSchemaWithArrayParent3(bool value) => new(value);
 
-    public static implicit operator UnnamedSchemaWithArrayParent0(double value) => new(value);
+    public static implicit operator UnnamedSchemaWithArrayParent3(double value) => new(value);
 
     /// <summary>
     /// Validates that the instance was constructed with a known variant and that this variant is valid
@@ -1282,12 +1282,12 @@ public record class UnnamedSchemaWithArrayParent0 : ModelBase
         if (this.Value == null)
         {
             throw new LlamaCloudInvalidDataException(
-                "Data did not match any variant of UnnamedSchemaWithArrayParent0"
+                "Data did not match any variant of UnnamedSchemaWithArrayParent3"
             );
         }
     }
 
-    public virtual bool Equals(UnnamedSchemaWithArrayParent0? other) =>
+    public virtual bool Equals(UnnamedSchemaWithArrayParent3? other) =>
         other != null
         && this.VariantIndex() == other.VariantIndex()
         && JsonElement.DeepEquals(this.Json, other.Json);
@@ -1315,9 +1315,9 @@ public record class UnnamedSchemaWithArrayParent0 : ModelBase
     }
 }
 
-sealed class UnnamedSchemaWithArrayParent0Converter : JsonConverter<UnnamedSchemaWithArrayParent0>
+sealed class UnnamedSchemaWithArrayParent3Converter : JsonConverter<UnnamedSchemaWithArrayParent3>
 {
-    public override UnnamedSchemaWithArrayParent0? Read(
+    public override UnnamedSchemaWithArrayParent3? Read(
         ref Utf8JsonReader reader,
         Type typeToConvert,
         JsonSerializerOptions options
@@ -1360,7 +1360,7 @@ sealed class UnnamedSchemaWithArrayParent0Converter : JsonConverter<UnnamedSchem
 
     public override void Write(
         Utf8JsonWriter writer,
-        UnnamedSchemaWithArrayParent0 value,
+        UnnamedSchemaWithArrayParent3 value,
         JsonSerializerOptions options
     )
     {
