@@ -249,7 +249,7 @@ public class ConfigurationUpdateParamsParametersTest : TestBase
                     Top = 0,
                 },
                 DisableCache = true,
-                FastOptions = JsonSerializer.Deserialize<JsonElement>("{}"),
+                FastOptions = new() { PreserveTypographicPunctuation = true },
                 InputOptions = new()
                 {
                     Html = new()
@@ -589,7 +589,7 @@ public class ConfigurationUpdateParamsParametersTest : TestBase
                     Top = 0,
                 },
                 DisableCache = true,
-                FastOptions = JsonSerializer.Deserialize<JsonElement>("{}"),
+                FastOptions = new() { PreserveTypographicPunctuation = true },
                 InputOptions = new()
                 {
                     Html = new()

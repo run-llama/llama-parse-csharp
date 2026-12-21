@@ -26,7 +26,7 @@ public class ParseV2ParametersTest : TestBase
                 Top = 0,
             },
             DisableCache = true,
-            FastOptions = JsonSerializer.Deserialize<JsonElement>("{}"),
+            FastOptions = new() { PreserveTypographicPunctuation = true },
             InputOptions = new()
             {
                 Html = new()
@@ -220,7 +220,7 @@ public class ParseV2ParametersTest : TestBase
             Top = 0,
         };
         bool expectedDisableCache = true;
-        JsonElement expectedFastOptions = JsonSerializer.Deserialize<JsonElement>("{}");
+        FastOptions expectedFastOptions = new() { PreserveTypographicPunctuation = true };
         InputOptions expectedInputOptions = new()
         {
             Html = new()
@@ -403,8 +403,7 @@ public class ParseV2ParametersTest : TestBase
         Assert.Equal(expectedClientName, model.ClientName);
         Assert.Equal(expectedCropBox, model.CropBox);
         Assert.Equal(expectedDisableCache, model.DisableCache);
-        Assert.NotNull(model.FastOptions);
-        Assert.True(JsonElement.DeepEquals(expectedFastOptions, model.FastOptions.Value));
+        Assert.Equal(expectedFastOptions, model.FastOptions);
         Assert.Equal(expectedInputOptions, model.InputOptions);
         Assert.Equal(expectedOutputOptions, model.OutputOptions);
         Assert.Equal(expectedPageRanges, model.PageRanges);
@@ -441,7 +440,7 @@ public class ParseV2ParametersTest : TestBase
                 Top = 0,
             },
             DisableCache = true,
-            FastOptions = JsonSerializer.Deserialize<JsonElement>("{}"),
+            FastOptions = new() { PreserveTypographicPunctuation = true },
             InputOptions = new()
             {
                 Html = new()
@@ -648,7 +647,7 @@ public class ParseV2ParametersTest : TestBase
                 Top = 0,
             },
             DisableCache = true,
-            FastOptions = JsonSerializer.Deserialize<JsonElement>("{}"),
+            FastOptions = new() { PreserveTypographicPunctuation = true },
             InputOptions = new()
             {
                 Html = new()
@@ -849,7 +848,7 @@ public class ParseV2ParametersTest : TestBase
             Top = 0,
         };
         bool expectedDisableCache = true;
-        JsonElement expectedFastOptions = JsonSerializer.Deserialize<JsonElement>("{}");
+        FastOptions expectedFastOptions = new() { PreserveTypographicPunctuation = true };
         InputOptions expectedInputOptions = new()
         {
             Html = new()
@@ -1032,8 +1031,7 @@ public class ParseV2ParametersTest : TestBase
         Assert.Equal(expectedClientName, deserialized.ClientName);
         Assert.Equal(expectedCropBox, deserialized.CropBox);
         Assert.Equal(expectedDisableCache, deserialized.DisableCache);
-        Assert.NotNull(deserialized.FastOptions);
-        Assert.True(JsonElement.DeepEquals(expectedFastOptions, deserialized.FastOptions.Value));
+        Assert.Equal(expectedFastOptions, deserialized.FastOptions);
         Assert.Equal(expectedInputOptions, deserialized.InputOptions);
         Assert.Equal(expectedOutputOptions, deserialized.OutputOptions);
         Assert.Equal(expectedPageRanges, deserialized.PageRanges);
@@ -1076,7 +1074,7 @@ public class ParseV2ParametersTest : TestBase
                 Top = 0,
             },
             DisableCache = true,
-            FastOptions = JsonSerializer.Deserialize<JsonElement>("{}"),
+            FastOptions = new() { PreserveTypographicPunctuation = true },
             InputOptions = new()
             {
                 Html = new()
@@ -1270,7 +1268,7 @@ public class ParseV2ParametersTest : TestBase
             AgenticOptions = new() { CustomPrompt = "custom_prompt" },
             ClientName = "client_name",
             DisableCache = true,
-            FastOptions = JsonSerializer.Deserialize<JsonElement>("{}"),
+            FastOptions = new() { PreserveTypographicPunctuation = true },
             WebhookConfigurationIds = ["whc-...", "whc-..."],
         };
 
@@ -1300,7 +1298,7 @@ public class ParseV2ParametersTest : TestBase
             AgenticOptions = new() { CustomPrompt = "custom_prompt" },
             ClientName = "client_name",
             DisableCache = true,
-            FastOptions = JsonSerializer.Deserialize<JsonElement>("{}"),
+            FastOptions = new() { PreserveTypographicPunctuation = true },
             WebhookConfigurationIds = ["whc-...", "whc-..."],
         };
 
@@ -1317,7 +1315,7 @@ public class ParseV2ParametersTest : TestBase
             AgenticOptions = new() { CustomPrompt = "custom_prompt" },
             ClientName = "client_name",
             DisableCache = true,
-            FastOptions = JsonSerializer.Deserialize<JsonElement>("{}"),
+            FastOptions = new() { PreserveTypographicPunctuation = true },
             WebhookConfigurationIds = ["whc-...", "whc-..."],
 
             // Null should be interpreted as omitted for these properties
@@ -1356,7 +1354,7 @@ public class ParseV2ParametersTest : TestBase
             AgenticOptions = new() { CustomPrompt = "custom_prompt" },
             ClientName = "client_name",
             DisableCache = true,
-            FastOptions = JsonSerializer.Deserialize<JsonElement>("{}"),
+            FastOptions = new() { PreserveTypographicPunctuation = true },
             WebhookConfigurationIds = ["whc-...", "whc-..."],
 
             // Null should be interpreted as omitted for these properties
@@ -2203,7 +2201,7 @@ public class ParseV2ParametersTest : TestBase
                 Top = 0,
             },
             DisableCache = true,
-            FastOptions = JsonSerializer.Deserialize<JsonElement>("{}"),
+            FastOptions = new() { PreserveTypographicPunctuation = true },
             InputOptions = new()
             {
                 Html = new()
@@ -2764,6 +2762,113 @@ public class CropBoxTest : TestBase
         };
 
         CropBox copied = new(model);
+
+        Assert.Equal(model, copied);
+    }
+}
+
+public class FastOptionsTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new FastOptions { PreserveTypographicPunctuation = true };
+
+        bool expectedPreserveTypographicPunctuation = true;
+
+        Assert.Equal(expectedPreserveTypographicPunctuation, model.PreserveTypographicPunctuation);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new FastOptions { PreserveTypographicPunctuation = true };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<FastOptions>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new FastOptions { PreserveTypographicPunctuation = true };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<FastOptions>(
+            element,
+            ModelBase.SerializerOptions
+        );
+        Assert.NotNull(deserialized);
+
+        bool expectedPreserveTypographicPunctuation = true;
+
+        Assert.Equal(
+            expectedPreserveTypographicPunctuation,
+            deserialized.PreserveTypographicPunctuation
+        );
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new FastOptions { PreserveTypographicPunctuation = true };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesUnsetAreNotSet_Works()
+    {
+        var model = new FastOptions { };
+
+        Assert.Null(model.PreserveTypographicPunctuation);
+        Assert.False(model.RawData.ContainsKey("preserve_typographic_punctuation"));
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesUnsetValidation_Works()
+    {
+        var model = new FastOptions { };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesSetToNullAreNotSet_Works()
+    {
+        var model = new FastOptions
+        {
+            // Null should be interpreted as omitted for these properties
+            PreserveTypographicPunctuation = null,
+        };
+
+        Assert.Null(model.PreserveTypographicPunctuation);
+        Assert.False(model.RawData.ContainsKey("preserve_typographic_punctuation"));
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesSetToNullValidation_Works()
+    {
+        var model = new FastOptions
+        {
+            // Null should be interpreted as omitted for these properties
+            PreserveTypographicPunctuation = null,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new FastOptions { PreserveTypographicPunctuation = true };
+
+        FastOptions copied = new(model);
 
         Assert.Equal(model, copied);
     }

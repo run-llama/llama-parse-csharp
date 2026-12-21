@@ -178,15 +178,14 @@ public record class ParsingCreateParams : ParamsBase
     ///
     /// <para>Fast tier uses deterministic algorithms for text extraction without
     /// AI enhancement. It's the fastest and most cost-effective option, best suited
-    /// for simple documents with standard layouts. Currently has no configurable
-    /// options but reserved for future expansion.</para>
+    /// for simple documents with standard layouts.</para>
     /// </summary>
-    public JsonElement? FastOptions
+    public FastOptions? FastOptions
     {
         get
         {
             this._rawBodyData.Freeze();
-            return this._rawBodyData.GetNullableStruct<JsonElement>("fast_options");
+            return this._rawBodyData.GetNullableClass<FastOptions>("fast_options");
         }
         init { this._rawBodyData.Set("fast_options", value); }
     }
@@ -790,6 +789,79 @@ class CropBoxFromRaw : IFromRawJson<CropBox>
     /// <inheritdoc/>
     public CropBox FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData) =>
         CropBox.FromRawUnchecked(rawData);
+}
+
+/// <summary>
+/// Options for fast tier parsing (rule-based, no AI).
+///
+/// <para>Fast tier uses deterministic algorithms for text extraction without AI
+/// enhancement. It's the fastest and most cost-effective option, best suited for
+/// simple documents with standard layouts.</para>
+/// </summary>
+[JsonConverter(typeof(JsonModelConverter<FastOptions, FastOptionsFromRaw>))]
+public sealed record class FastOptions : JsonModel
+{
+    /// <summary>
+    /// Keep curly quotes, dashes and minus signs from the PDF text layer instead
+    /// of ASCII forms.
+    /// </summary>
+    public bool? PreserveTypographicPunctuation
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<bool>("preserve_typographic_punctuation");
+        }
+        init
+        {
+            if (value == null)
+            {
+                return;
+            }
+
+            this._rawData.Set("preserve_typographic_punctuation", value);
+        }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        _ = this.PreserveTypographicPunctuation;
+    }
+
+    public FastOptions() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public FastOptions(FastOptions fastOptions)
+        : base(fastOptions) { }
+#pragma warning restore CS8618
+
+    public FastOptions(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    FastOptions(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="FastOptionsFromRaw.FromRawUnchecked"/>
+    public static FastOptions FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+}
+
+class FastOptionsFromRaw : IFromRawJson<FastOptions>
+{
+    /// <inheritdoc/>
+    public FastOptions FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData) =>
+        FastOptions.FromRawUnchecked(rawData);
 }
 
 /// <summary>

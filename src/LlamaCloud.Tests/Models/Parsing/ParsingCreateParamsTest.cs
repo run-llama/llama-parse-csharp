@@ -29,7 +29,7 @@ public class ParsingCreateParamsTest : TestBase
                 Top = 0,
             },
             DisableCache = true,
-            FastOptions = JsonSerializer.Deserialize<JsonElement>("{}"),
+            FastOptions = new() { PreserveTypographicPunctuation = true },
             FileID = "file_id",
             HttpProxy = "https:",
             InputOptions = new()
@@ -237,7 +237,7 @@ public class ParsingCreateParamsTest : TestBase
             Top = 0,
         };
         bool expectedDisableCache = true;
-        JsonElement expectedFastOptions = JsonSerializer.Deserialize<JsonElement>("{}");
+        Parsing::FastOptions expectedFastOptions = new() { PreserveTypographicPunctuation = true };
         string expectedFileID = "file_id";
         string expectedHttpProxy = "https:";
         Parsing::InputOptions expectedInputOptions = new()
@@ -438,8 +438,7 @@ public class ParsingCreateParamsTest : TestBase
         Assert.Equal(expectedConfigurationID, parameters.ConfigurationID);
         Assert.Equal(expectedCropBox, parameters.CropBox);
         Assert.Equal(expectedDisableCache, parameters.DisableCache);
-        Assert.NotNull(parameters.FastOptions);
-        Assert.True(JsonElement.DeepEquals(expectedFastOptions, parameters.FastOptions.Value));
+        Assert.Equal(expectedFastOptions, parameters.FastOptions);
         Assert.Equal(expectedFileID, parameters.FileID);
         Assert.Equal(expectedHttpProxy, parameters.HttpProxy);
         Assert.Equal(expectedInputOptions, parameters.InputOptions);
@@ -486,7 +485,7 @@ public class ParsingCreateParamsTest : TestBase
             ClientName = "client_name",
             ConfigurationID = "configuration_id",
             DisableCache = true,
-            FastOptions = JsonSerializer.Deserialize<JsonElement>("{}"),
+            FastOptions = new() { PreserveTypographicPunctuation = true },
             FileID = "file_id",
             HttpProxy = "https:",
             SourceUrl = "https:",
@@ -527,7 +526,7 @@ public class ParsingCreateParamsTest : TestBase
             ClientName = "client_name",
             ConfigurationID = "configuration_id",
             DisableCache = true,
-            FastOptions = JsonSerializer.Deserialize<JsonElement>("{}"),
+            FastOptions = new() { PreserveTypographicPunctuation = true },
             FileID = "file_id",
             HttpProxy = "https:",
             SourceUrl = "https:",
@@ -1066,7 +1065,7 @@ public class ParsingCreateParamsTest : TestBase
                 Top = 0,
             },
             DisableCache = true,
-            FastOptions = JsonSerializer.Deserialize<JsonElement>("{}"),
+            FastOptions = new() { PreserveTypographicPunctuation = true },
             FileID = "file_id",
             HttpProxy = "https:",
             InputOptions = new()
@@ -1642,6 +1641,113 @@ public class CropBoxTest : TestBase
         };
 
         Parsing::CropBox copied = new(model);
+
+        Assert.Equal(model, copied);
+    }
+}
+
+public class FastOptionsTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new Parsing::FastOptions { PreserveTypographicPunctuation = true };
+
+        bool expectedPreserveTypographicPunctuation = true;
+
+        Assert.Equal(expectedPreserveTypographicPunctuation, model.PreserveTypographicPunctuation);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new Parsing::FastOptions { PreserveTypographicPunctuation = true };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Parsing::FastOptions>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new Parsing::FastOptions { PreserveTypographicPunctuation = true };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Parsing::FastOptions>(
+            element,
+            ModelBase.SerializerOptions
+        );
+        Assert.NotNull(deserialized);
+
+        bool expectedPreserveTypographicPunctuation = true;
+
+        Assert.Equal(
+            expectedPreserveTypographicPunctuation,
+            deserialized.PreserveTypographicPunctuation
+        );
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new Parsing::FastOptions { PreserveTypographicPunctuation = true };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesUnsetAreNotSet_Works()
+    {
+        var model = new Parsing::FastOptions { };
+
+        Assert.Null(model.PreserveTypographicPunctuation);
+        Assert.False(model.RawData.ContainsKey("preserve_typographic_punctuation"));
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesUnsetValidation_Works()
+    {
+        var model = new Parsing::FastOptions { };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesSetToNullAreNotSet_Works()
+    {
+        var model = new Parsing::FastOptions
+        {
+            // Null should be interpreted as omitted for these properties
+            PreserveTypographicPunctuation = null,
+        };
+
+        Assert.Null(model.PreserveTypographicPunctuation);
+        Assert.False(model.RawData.ContainsKey("preserve_typographic_punctuation"));
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesSetToNullValidation_Works()
+    {
+        var model = new Parsing::FastOptions
+        {
+            // Null should be interpreted as omitted for these properties
+            PreserveTypographicPunctuation = null,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new Parsing::FastOptions { PreserveTypographicPunctuation = true };
+
+        Parsing::FastOptions copied = new(model);
 
         Assert.Equal(model, copied);
     }
