@@ -144,6 +144,7 @@ public sealed record class ExtractConfiguration : JsonModel
     /// Deprecated. Define repeating items as an array in data_schema instead of using
     /// per_page or per_table_row.
     /// </summary>
+    [Obsolete("deprecated")]
     public ApiEnum<string, ExtractionTarget>? ExtractionTarget
     {
         get
@@ -867,6 +868,7 @@ sealed class EffortConverter : JsonConverter<Effort>
 /// Deprecated. Define repeating items as an array in data_schema instead of using
 /// per_page or per_table_row.
 /// </summary>
+[Obsolete("deprecated")]
 [JsonConverter(typeof(ExtractionTargetConverter))]
 public enum ExtractionTarget
 {

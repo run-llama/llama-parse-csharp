@@ -314,6 +314,7 @@ public sealed record class Config : JsonModel
     /// Deprecated. Define repeating items as an array in data_schema instead of using
     /// PER_PAGE or PER_TABLE_ROW.
     /// </summary>
+    [Obsolete("deprecated")]
     public ApiEnum<string, ExtractionTarget>? ExtractionTarget
     {
         get
@@ -379,6 +380,7 @@ public sealed record class Config : JsonModel
     /// <summary>
     /// DEPRECATED: Whether to use fast mode for multimodal extraction.
     /// </summary>
+    [Obsolete("deprecated")]
     public bool? MultimodalFastMode
     {
         get
@@ -719,6 +721,7 @@ sealed class ExtractionModeConverter : JsonConverter<ExtractionMode>
 /// Deprecated. Define repeating items as an array in data_schema instead of using
 /// PER_PAGE or PER_TABLE_ROW.
 /// </summary>
+[Obsolete("deprecated")]
 [JsonConverter(typeof(ExtractionTargetConverter))]
 public enum ExtractionTarget
 {
