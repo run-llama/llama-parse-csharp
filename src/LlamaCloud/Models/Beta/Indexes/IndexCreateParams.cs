@@ -132,8 +132,7 @@ public record class IndexCreateParams : ParamsBase
     }
 
     /// <summary>
-    /// How often to re-run the sync. One of: manual, daily, on_source_change. Defaults
-    /// to manual.
+    /// How often to re-run the sync. One of: manual, on_source_change. Defaults to manual.
     /// </summary>
     public string? SyncFrequency
     {
