@@ -27,6 +27,27 @@ public record class FileListParams : ParamsBase
 
     public string? DirectoryID { get; init; }
 
+    /// <summary>
+    /// Filter by specific directory file IDs (max 200).
+    /// </summary>
+    public IReadOnlyList<string>? DirectoryFileIds
+    {
+        get
+        {
+            this._rawQueryData.Freeze();
+            return this._rawQueryData.GetNullableStruct<ImmutableArray<string>>(
+                "directory_file_ids"
+            );
+        }
+        init
+        {
+            this._rawQueryData.Set<ImmutableArray<string>?>(
+                "directory_file_ids",
+                value == null ? null : ImmutableArray.ToImmutableArray(value)
+            );
+        }
+    }
+
     public string? DisplayName
     {
         get
