@@ -1824,7 +1824,9 @@ public sealed record class Tables : JsonModel
     /// <summary>
     /// Output tables as markdown pipe tables instead of HTML &amp;lt;table&amp;gt;
     /// tags. Markdown tables are simpler but cannot represent complex structures
-    /// like merged cells
+    /// like merged cells. On the `fast` tier and for uploaded Markdown files, tables
+    /// can be pipe tables even when this is `false` or unset. Ignored when `tables_as_spreadsheet`
+    /// is enabled
     /// </summary>
     public bool? OutputTablesAsMarkdown
     {
