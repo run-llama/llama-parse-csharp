@@ -74,8 +74,8 @@ public sealed record class ExtractV2Parameters : JsonModel
     }
 
     /// <summary>
-    /// Include citations in results. Returned under `extract_metadata` (auto-included
-    /// when set). Text-level on `turbo` (no bounding boxes).
+    /// Include citations in results. Returned under `extract_metadata` when you read
+    /// the job with `expand=extract_metadata`. Text-level on `turbo` (no bounding boxes).
     /// </summary>
     public bool? CiteSources
     {
@@ -96,8 +96,8 @@ public sealed record class ExtractV2Parameters : JsonModel
     }
 
     /// <summary>
-    /// Include confidence scores in results. Returned under `extract_metadata` (auto-included
-    /// when set).
+    /// Include confidence scores in results. Returned under `extract_metadata` when
+    /// you read the job with `expand=extract_metadata`.
     /// </summary>
     public bool? ConfidenceScores
     {
