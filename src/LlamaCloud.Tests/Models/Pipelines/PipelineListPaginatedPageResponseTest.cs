@@ -22,6 +22,11 @@ public class PipelineListPaginatedPageResponseTest : TestBase
                     PipelineType = PipelineListPaginatedResponsePipelineType.Managed,
                     ProjectID = "project_id",
                     CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                    DeletionStatus = new()
+                    {
+                        State = PipelineListPaginatedResponseDeletionStatusState.Deleting,
+                        Reason = PipelineListPaginatedResponseDeletionStatusReason.StoreAccess,
+                    },
                     Status = PipelineListPaginatedResponseStatus.Created,
                     UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                 },
@@ -39,6 +44,11 @@ public class PipelineListPaginatedPageResponseTest : TestBase
                 PipelineType = PipelineListPaginatedResponsePipelineType.Managed,
                 ProjectID = "project_id",
                 CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                DeletionStatus = new()
+                {
+                    State = PipelineListPaginatedResponseDeletionStatusState.Deleting,
+                    Reason = PipelineListPaginatedResponseDeletionStatusReason.StoreAccess,
+                },
                 Status = PipelineListPaginatedResponseStatus.Created,
                 UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
             },
@@ -69,6 +79,11 @@ public class PipelineListPaginatedPageResponseTest : TestBase
                     PipelineType = PipelineListPaginatedResponsePipelineType.Managed,
                     ProjectID = "project_id",
                     CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                    DeletionStatus = new()
+                    {
+                        State = PipelineListPaginatedResponseDeletionStatusState.Deleting,
+                        Reason = PipelineListPaginatedResponseDeletionStatusReason.StoreAccess,
+                    },
                     Status = PipelineListPaginatedResponseStatus.Created,
                     UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                 },
@@ -100,6 +115,11 @@ public class PipelineListPaginatedPageResponseTest : TestBase
                     PipelineType = PipelineListPaginatedResponsePipelineType.Managed,
                     ProjectID = "project_id",
                     CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                    DeletionStatus = new()
+                    {
+                        State = PipelineListPaginatedResponseDeletionStatusState.Deleting,
+                        Reason = PipelineListPaginatedResponseDeletionStatusReason.StoreAccess,
+                    },
                     Status = PipelineListPaginatedResponseStatus.Created,
                     UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                 },
@@ -124,6 +144,11 @@ public class PipelineListPaginatedPageResponseTest : TestBase
                 PipelineType = PipelineListPaginatedResponsePipelineType.Managed,
                 ProjectID = "project_id",
                 CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                DeletionStatus = new()
+                {
+                    State = PipelineListPaginatedResponseDeletionStatusState.Deleting,
+                    Reason = PipelineListPaginatedResponseDeletionStatusReason.StoreAccess,
+                },
                 Status = PipelineListPaginatedResponseStatus.Created,
                 UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
             },
@@ -154,6 +179,11 @@ public class PipelineListPaginatedPageResponseTest : TestBase
                     PipelineType = PipelineListPaginatedResponsePipelineType.Managed,
                     ProjectID = "project_id",
                     CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                    DeletionStatus = new()
+                    {
+                        State = PipelineListPaginatedResponseDeletionStatusState.Deleting,
+                        Reason = PipelineListPaginatedResponseDeletionStatusReason.StoreAccess,
+                    },
                     Status = PipelineListPaginatedResponseStatus.Created,
                     UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                 },
@@ -179,6 +209,11 @@ public class PipelineListPaginatedPageResponseTest : TestBase
                     PipelineType = PipelineListPaginatedResponsePipelineType.Managed,
                     ProjectID = "project_id",
                     CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                    DeletionStatus = new()
+                    {
+                        State = PipelineListPaginatedResponseDeletionStatusState.Deleting,
+                        Reason = PipelineListPaginatedResponseDeletionStatusReason.StoreAccess,
+                    },
                     Status = PipelineListPaginatedResponseStatus.Created,
                     UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                 },
@@ -205,6 +240,11 @@ public class PipelineListPaginatedPageResponseTest : TestBase
                     PipelineType = PipelineListPaginatedResponsePipelineType.Managed,
                     ProjectID = "project_id",
                     CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                    DeletionStatus = new()
+                    {
+                        State = PipelineListPaginatedResponseDeletionStatusState.Deleting,
+                        Reason = PipelineListPaginatedResponseDeletionStatusReason.StoreAccess,
+                    },
                     Status = PipelineListPaginatedResponseStatus.Created,
                     UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                 },
@@ -228,6 +268,11 @@ public class PipelineListPaginatedPageResponseTest : TestBase
                     PipelineType = PipelineListPaginatedResponsePipelineType.Managed,
                     ProjectID = "project_id",
                     CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                    DeletionStatus = new()
+                    {
+                        State = PipelineListPaginatedResponseDeletionStatusState.Deleting,
+                        Reason = PipelineListPaginatedResponseDeletionStatusReason.StoreAccess,
+                    },
                     Status = PipelineListPaginatedResponseStatus.Created,
                     UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                 },
@@ -257,6 +302,11 @@ public class PipelineListPaginatedPageResponseTest : TestBase
                     PipelineType = PipelineListPaginatedResponsePipelineType.Managed,
                     ProjectID = "project_id",
                     CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                    DeletionStatus = new()
+                    {
+                        State = PipelineListPaginatedResponseDeletionStatusState.Deleting,
+                        Reason = PipelineListPaginatedResponseDeletionStatusReason.StoreAccess,
+                    },
                     Status = PipelineListPaginatedResponseStatus.Created,
                     UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                 },
@@ -283,6 +333,11 @@ public class PipelineListPaginatedPageResponseTest : TestBase
                     PipelineType = PipelineListPaginatedResponsePipelineType.Managed,
                     ProjectID = "project_id",
                     CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+                    DeletionStatus = new()
+                    {
+                        State = PipelineListPaginatedResponseDeletionStatusState.Deleting,
+                        Reason = PipelineListPaginatedResponseDeletionStatusReason.StoreAccess,
+                    },
                     Status = PipelineListPaginatedResponseStatus.Created,
                     UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
                 },

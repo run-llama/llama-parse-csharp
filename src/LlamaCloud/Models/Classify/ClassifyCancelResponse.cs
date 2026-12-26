@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Frozen;
 using System.Collections.Generic;
+using System.Collections.Immutable;
 using System.Diagnostics.CodeAnalysis;
 using System.Text.Json;
 using System.Text.Json.Serialization;
@@ -204,9 +205,9 @@ public sealed record class ClassifyCancelResponse : JsonModel
     /// <summary>
     /// Usage recorded against a classify job.
     ///
-    /// <para>Classify bills through the parse job it runs on a file input, so that
-    /// parse job's credits are the whole total. A job run on a parse job you created
-    /// bills nothing of its own: ``parse_credits`` is null and ``credits`` is 0.</para>
+    /// <para>A job on a file input totals the classification and the parse job Classify
+    /// ran; ``credits`` stays null until both are recorded. A job run on a parse
+    /// job you created bills only the classification: ``parse_credits`` is null.</para>
     /// </summary>
     public ClassifyCancelResponseUsage? Usage
     {
@@ -216,6 +217,32 @@ public sealed record class ClassifyCancelResponse : JsonModel
             return this._rawData.GetNullableClass<ClassifyCancelResponseUsage>("usage");
         }
         init { this._rawData.Set("usage", value); }
+    }
+
+    /// <summary>
+    /// Advisory findings about the rules this job uses; empty when none.
+    /// </summary>
+    public IReadOnlyList<ClassifyCancelResponseWarning>? Warnings
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<ImmutableArray<ClassifyCancelResponseWarning>>(
+                "warnings"
+            );
+        }
+        init
+        {
+            if (value == null)
+            {
+                return;
+            }
+
+            this._rawData.Set<ImmutableArray<ClassifyCancelResponseWarning>?>(
+                "warnings",
+                value == null ? null : ImmutableArray.ToImmutableArray(value)
+            );
+        }
     }
 
     /// <inheritdoc/>
@@ -236,6 +263,10 @@ public sealed record class ClassifyCancelResponse : JsonModel
         _ = this.TransactionID;
         _ = this.UpdatedAt;
         this.Usage?.Validate();
+        foreach (var item in this.Warnings ?? [])
+        {
+            item.Validate();
+        }
     }
 
     public ClassifyCancelResponse() { }
@@ -386,15 +417,28 @@ sealed class ClassifyCancelResponseStatusConverter : JsonConverter<ClassifyCance
 /// <summary>
 /// Usage recorded against a classify job.
 ///
-/// <para>Classify bills through the parse job it runs on a file input, so that parse
-/// job's credits are the whole total. A job run on a parse job you created bills
-/// nothing of its own: ``parse_credits`` is null and ``credits`` is 0.</para>
+/// <para>A job on a file input totals the classification and the parse job Classify
+/// ran; ``credits`` stays null until both are recorded. A job run on a parse job
+/// you created bills only the classification: ``parse_credits`` is null.</para>
 /// </summary>
 [JsonConverter(
     typeof(JsonModelConverter<ClassifyCancelResponseUsage, ClassifyCancelResponseUsageFromRaw>)
 )]
 public sealed record class ClassifyCancelResponseUsage : JsonModel
 {
+    /// <summary>
+    /// Credits billed for the classification itself. 0 when not charged; null until recorded.
+    /// </summary>
+    public double? ClassifyCredits
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<double>("classify_credits");
+        }
+        init { this._rawData.Set("classify_credits", value); }
+    }
+
     /// <summary>
     /// Total credits billed against this job. Null until billing has recorded it.
     /// </summary>
@@ -424,6 +468,7 @@ public sealed record class ClassifyCancelResponseUsage : JsonModel
     /// <inheritdoc/>
     public override void Validate()
     {
+        _ = this.ClassifyCredits;
         _ = this.Credits;
         _ = this.ParseCredits;
     }
@@ -464,4 +509,160 @@ class ClassifyCancelResponseUsageFromRaw : IFromRawJson<ClassifyCancelResponseUs
     public ClassifyCancelResponseUsage FromRawUnchecked(
         IReadOnlyDictionary<string, JsonElement> rawData
     ) => ClassifyCancelResponseUsage.FromRawUnchecked(rawData);
+}
+
+/// <summary>
+/// Advisory finding about classify rules; the job still runs.
+/// </summary>
+[JsonConverter(
+    typeof(JsonModelConverter<ClassifyCancelResponseWarning, ClassifyCancelResponseWarningFromRaw>)
+)]
+public sealed record class ClassifyCancelResponseWarning : JsonModel
+{
+    /// <summary>
+    /// Rule that produced the warning.
+    /// </summary>
+    public required ApiEnum<string, ClassifyCancelResponseWarningCode> Code
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<
+                ApiEnum<string, ClassifyCancelResponseWarningCode>
+            >("code");
+        }
+        init { this._rawData.Set("code", value); }
+    }
+
+    /// <summary>
+    /// What is ambiguous and how to fix it.
+    /// </summary>
+    public required string Message
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<string>("message");
+        }
+        init { this._rawData.Set("message", value); }
+    }
+
+    /// <summary>
+    /// Types of the classify rules the warning concerns.
+    /// </summary>
+    public required IReadOnlyList<string> RuleTypes
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullStruct<ImmutableArray<string>>("rule_types");
+        }
+        init
+        {
+            this._rawData.Set<ImmutableArray<string>>(
+                "rule_types",
+                ImmutableArray.ToImmutableArray(value)
+            );
+        }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        this.Code.Validate();
+        _ = this.Message;
+        _ = this.RuleTypes;
+    }
+
+    public ClassifyCancelResponseWarning() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public ClassifyCancelResponseWarning(
+        ClassifyCancelResponseWarning classifyCancelResponseWarning
+    )
+        : base(classifyCancelResponseWarning) { }
+#pragma warning restore CS8618
+
+    public ClassifyCancelResponseWarning(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    ClassifyCancelResponseWarning(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="ClassifyCancelResponseWarningFromRaw.FromRawUnchecked"/>
+    public static ClassifyCancelResponseWarning FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    )
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+}
+
+class ClassifyCancelResponseWarningFromRaw : IFromRawJson<ClassifyCancelResponseWarning>
+{
+    /// <inheritdoc/>
+    public ClassifyCancelResponseWarning FromRawUnchecked(
+        IReadOnlyDictionary<string, JsonElement> rawData
+    ) => ClassifyCancelResponseWarning.FromRawUnchecked(rawData);
+}
+
+/// <summary>
+/// Rule that produced the warning.
+/// </summary>
+[JsonConverter(typeof(ClassifyCancelResponseWarningCodeConverter))]
+public enum ClassifyCancelResponseWarningCode
+{
+    CatchAllRule,
+    NearDuplicateDescription,
+    NearDuplicateType,
+}
+
+sealed class ClassifyCancelResponseWarningCodeConverter
+    : JsonConverter<ClassifyCancelResponseWarningCode>
+{
+    public override ClassifyCancelResponseWarningCode Read(
+        ref Utf8JsonReader reader,
+        Type typeToConvert,
+        JsonSerializerOptions options
+    )
+    {
+        return JsonSerializer.Deserialize<string>(ref reader, options) switch
+        {
+            "catch_all_rule" => ClassifyCancelResponseWarningCode.CatchAllRule,
+            "near_duplicate_description" =>
+                ClassifyCancelResponseWarningCode.NearDuplicateDescription,
+            "near_duplicate_type" => ClassifyCancelResponseWarningCode.NearDuplicateType,
+            _ => (ClassifyCancelResponseWarningCode)(-1),
+        };
+    }
+
+    public override void Write(
+        Utf8JsonWriter writer,
+        ClassifyCancelResponseWarningCode value,
+        JsonSerializerOptions options
+    )
+    {
+        JsonSerializer.Serialize(
+            writer,
+            value switch
+            {
+                ClassifyCancelResponseWarningCode.CatchAllRule => "catch_all_rule",
+                ClassifyCancelResponseWarningCode.NearDuplicateDescription =>
+                    "near_duplicate_description",
+                ClassifyCancelResponseWarningCode.NearDuplicateType => "near_duplicate_type",
+                _ => throw new LlamaCloudInvalidDataException(
+                    string.Format("Invalid value '{0}' in {1}", value, nameof(value))
+                ),
+            },
+            options
+        );
+    }
 }

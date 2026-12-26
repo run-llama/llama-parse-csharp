@@ -261,6 +261,7 @@ public class ConfigurationCreateParametersTest : TestBase
             DisableCache = true,
             Effort = Effort.Max,
             ExtractionTarget = ExtractionTarget.PerDoc,
+            MaxCreditsPerPage = 300,
             MaxPages = 10,
             ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
             ParseTier = ParseTier.Fast,
@@ -292,7 +293,7 @@ public class ConfigurationCreateParametersTest : TestBase
                 Top = 0,
             },
             DisableCache = true,
-            FastOptions = JsonSerializer.Deserialize<JsonElement>("{}"),
+            FastOptions = new() { PreserveTypographicPunctuation = true },
             InputOptions = new()
             {
                 Html = new()
@@ -312,6 +313,7 @@ public class ConfigurationCreateParametersTest : TestBase
                 Spreadsheet = new()
                 {
                     DetectSubTablesInSheets = true,
+                    ExtractCellStyles = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
                 },
@@ -327,6 +329,8 @@ public class ConfigurationCreateParametersTest : TestBase
                     AnnotateLineNumbers = true,
                     AnnotateLinks = true,
                     AnnotateRevisions = true,
+                    ChartsAsImages = true,
+                    DiagramsAsImages = true,
                     InlineImages = true,
                     Tables = new()
                     {
@@ -572,6 +576,7 @@ public class ConfigurationCreateParametersTest : TestBase
             DisableCache = true,
             Effort = Effort.Max,
             ExtractionTarget = ExtractionTarget.PerDoc,
+            MaxCreditsPerPage = 300,
             MaxPages = 10,
             ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
             ParseTier = ParseTier.Fast,
@@ -609,7 +614,7 @@ public class ConfigurationCreateParametersTest : TestBase
                 Top = 0,
             },
             DisableCache = true,
-            FastOptions = JsonSerializer.Deserialize<JsonElement>("{}"),
+            FastOptions = new() { PreserveTypographicPunctuation = true },
             InputOptions = new()
             {
                 Html = new()
@@ -629,6 +634,7 @@ public class ConfigurationCreateParametersTest : TestBase
                 Spreadsheet = new()
                 {
                     DetectSubTablesInSheets = true,
+                    ExtractCellStyles = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
                 },
@@ -644,6 +650,8 @@ public class ConfigurationCreateParametersTest : TestBase
                     AnnotateLineNumbers = true,
                     AnnotateLinks = true,
                     AnnotateRevisions = true,
+                    ChartsAsImages = true,
+                    DiagramsAsImages = true,
                     InlineImages = true,
                     Tables = new()
                     {

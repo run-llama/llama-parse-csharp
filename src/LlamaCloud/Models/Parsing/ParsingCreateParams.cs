@@ -59,7 +59,7 @@ public record class ParsingCreateParams : ParamsBase
     /// Version for the selected tier. Use `latest`, or pin one of that tier's dated versions.
     ///
     /// <para>Current `latest` by tier: - `fast`: `2026-11-30` - `cost_effective`:
-    /// `2026-12-01` - `agentic`: `2026-12-01` - `agentic_plus`: `2026-11-30`</para>
+    /// `2026-12-15` - `agentic`: `2026-12-15` - `agentic_plus`: `2026-12-14`</para>
     ///
     /// <para>Full list: `GET /api/v2/parse/versions`.</para>
     /// </summary>
@@ -178,15 +178,14 @@ public record class ParsingCreateParams : ParamsBase
     ///
     /// <para>Fast tier uses deterministic algorithms for text extraction without
     /// AI enhancement. It's the fastest and most cost-effective option, best suited
-    /// for simple documents with standard layouts. Currently has no configurable
-    /// options but reserved for future expansion.</para>
+    /// for simple documents with standard layouts.</para>
     /// </summary>
-    public JsonElement? FastOptions
+    public FastOptions? FastOptions
     {
         get
         {
             this._rawBodyData.Freeze();
-            return this._rawBodyData.GetNullableStruct<JsonElement>("fast_options");
+            return this._rawBodyData.GetNullableClass<FastOptions>("fast_options");
         }
         init { this._rawBodyData.Set("fast_options", value); }
     }
@@ -569,8 +568,8 @@ sealed class TierConverter : JsonConverter<Tier>
 /// <summary>
 /// Version for the selected tier. Use `latest`, or pin one of that tier's dated versions.
 ///
-/// <para>Current `latest` by tier: - `fast`: `2026-11-30` - `cost_effective`: `2026-12-01`
-/// - `agentic`: `2026-12-01` - `agentic_plus`: `2026-11-30`</para>
+/// <para>Current `latest` by tier: - `fast`: `2026-11-30` - `cost_effective`: `2026-12-15`
+/// - `agentic`: `2026-12-15` - `agentic_plus`: `2026-12-14`</para>
 ///
 /// <para>Full list: `GET /api/v2/parse/versions`.</para>
 /// </summary>
@@ -578,7 +577,8 @@ sealed class TierConverter : JsonConverter<Tier>
 public enum Version
 {
     Latest,
-    V2026_12_01,
+    V2026_12_15,
+    V2026_12_14,
     V2026_11_30,
 }
 
@@ -593,7 +593,8 @@ sealed class VersionConverter : JsonConverter<Version>
         return JsonSerializer.Deserialize<string>(ref reader, options) switch
         {
             "latest" => Version.Latest,
-            "2026-12-01" => Version.V2026_12_01,
+            "2026-12-15" => Version.V2026_12_15,
+            "2026-12-14" => Version.V2026_12_14,
             "2026-11-30" => Version.V2026_11_30,
             _ => (Version)(-1),
         };
@@ -606,7 +607,8 @@ sealed class VersionConverter : JsonConverter<Version>
             value switch
             {
                 Version.Latest => "latest",
-                Version.V2026_12_01 => "2026-12-01",
+                Version.V2026_12_15 => "2026-12-15",
+                Version.V2026_12_14 => "2026-12-14",
                 Version.V2026_11_30 => "2026-11-30",
                 _ => throw new LlamaCloudInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))
@@ -787,6 +789,79 @@ class CropBoxFromRaw : IFromRawJson<CropBox>
     /// <inheritdoc/>
     public CropBox FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData) =>
         CropBox.FromRawUnchecked(rawData);
+}
+
+/// <summary>
+/// Options for fast tier parsing (rule-based, no AI).
+///
+/// <para>Fast tier uses deterministic algorithms for text extraction without AI
+/// enhancement. It's the fastest and most cost-effective option, best suited for
+/// simple documents with standard layouts.</para>
+/// </summary>
+[JsonConverter(typeof(JsonModelConverter<FastOptions, FastOptionsFromRaw>))]
+public sealed record class FastOptions : JsonModel
+{
+    /// <summary>
+    /// Keep curly quotes, dashes and minus signs from the PDF text layer instead
+    /// of ASCII forms.
+    /// </summary>
+    public bool? PreserveTypographicPunctuation
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<bool>("preserve_typographic_punctuation");
+        }
+        init
+        {
+            if (value == null)
+            {
+                return;
+            }
+
+            this._rawData.Set("preserve_typographic_punctuation", value);
+        }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        _ = this.PreserveTypographicPunctuation;
+    }
+
+    public FastOptions() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public FastOptions(FastOptions fastOptions)
+        : base(fastOptions) { }
+#pragma warning restore CS8618
+
+    public FastOptions(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    FastOptions(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="FastOptionsFromRaw.FromRawUnchecked"/>
+    public static FastOptions FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+}
+
+class FastOptionsFromRaw : IFromRawJson<FastOptions>
+{
+    /// <inheritdoc/>
+    public FastOptions FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData) =>
+        FastOptions.FromRawUnchecked(rawData);
 }
 
 /// <summary>
@@ -1211,6 +1286,23 @@ public sealed record class Spreadsheet : JsonModel
     }
 
     /// <summary>
+    /// Keep cell styling from .xlsx, .xlsm and .xls sheets. Bold, italic, strikethrough
+    /// and underline are marked in table cells: &amp;lt;b&amp;gt;, &amp;lt;i&amp;gt;,
+    /// &amp;lt;s&amp;gt;, &amp;lt;u&amp;gt; in HTML tables, which also carry text
+    /// and background colors as the cell's style, and **, *, ~~, &amp;lt;u&amp;gt;
+    /// in Markdown tables. Every styled cell is also listed on table items as cell_styles
+    /// </summary>
+    public bool? ExtractCellStyles
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<bool>("extract_cell_styles");
+        }
+        init { this._rawData.Set("extract_cell_styles", value); }
+    }
+
+    /// <summary>
     /// Compute formula results instead of extracting formula text. Use when you need
     /// calculated values rather than formula definitions
     /// </summary>
@@ -1242,6 +1334,7 @@ public sealed record class Spreadsheet : JsonModel
     public override void Validate()
     {
         _ = this.DetectSubTablesInSheets;
+        _ = this.ExtractCellStyles;
         _ = this.ForceFormulaComputationInSheets;
         _ = this.IncludeHiddenSheets;
     }
@@ -1706,8 +1799,35 @@ public sealed record class Markdown : JsonModel
     }
 
     /// <summary>
-    /// Embed images directly in markdown as base64 data URIs instead of extracting
-    /// them as separate files. Useful for self-contained markdown output
+    /// Show each chart as a Markdown image of its `layout` crop, with its description
+    /// as alt text
+    /// </summary>
+    public bool? ChartsAsImages
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<bool>("charts_as_images");
+        }
+        init { this._rawData.Set("charts_as_images", value); }
+    }
+
+    /// <summary>
+    /// Show transcribed diagrams as Markdown images with their descriptions as alt text
+    /// </summary>
+    public bool? DiagramsAsImages
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<bool>("diagrams_as_images");
+        }
+        init { this._rawData.Set("diagrams_as_images", value); }
+    }
+
+    /// <summary>
+    /// Include Markdown image tags that reference the saved image files. The files
+    /// are saved as `layout` images; get their download URLs with `expand=images_content_metadata`
     /// </summary>
     public bool? InlineImages
     {
@@ -1746,6 +1866,8 @@ public sealed record class Markdown : JsonModel
         _ = this.AnnotateLineNumbers;
         _ = this.AnnotateLinks;
         _ = this.AnnotateRevisions;
+        _ = this.ChartsAsImages;
+        _ = this.DiagramsAsImages;
         _ = this.InlineImages;
         this.Tables?.Validate();
     }
@@ -1835,7 +1957,9 @@ public sealed record class Tables : JsonModel
     /// <summary>
     /// Output tables as markdown pipe tables instead of HTML &amp;lt;table&amp;gt;
     /// tags. Markdown tables are simpler but cannot represent complex structures
-    /// like merged cells
+    /// like merged cells. On the `fast` tier and for uploaded Markdown files, tables
+    /// can be pipe tables even when this is `false` or unset. Ignored when `tables_as_spreadsheet`
+    /// is enabled
     /// </summary>
     public bool? OutputTablesAsMarkdown
     {
@@ -2426,7 +2550,7 @@ public sealed record class Timeouts : JsonModel
 {
     /// <summary>
     /// Base timeout for the job in seconds (max 7200 = 2 hours). This is the minimum
-    /// time allowed regardless of document size
+    /// time allowed regardless of document size. A value below 120 is treated as 120
     /// </summary>
     public long? BaseInSeconds
     {
@@ -2440,7 +2564,7 @@ public sealed record class Timeouts : JsonModel
 
     /// <summary>
     /// Additional timeout per page in seconds (max 300 = 5 minutes). Total timeout
-    /// = base + (this value × page count)
+    /// = base + (this value × page count). Applies only when base_in_seconds is set
     /// </summary>
     public long? ExtraTimePerPageInSeconds
     {
@@ -3555,7 +3679,7 @@ public sealed record class ParsingConf : JsonModel
     /// or pin one of that tier's dated versions.
     ///
     /// <para>Current `latest` by tier: - `fast`: `2026-11-30` - `cost_effective`:
-    /// `2026-12-01` - `agentic`: `2026-12-01` - `agentic_plus`: `2026-11-30`</para>
+    /// `2026-12-15` - `agentic`: `2026-12-15` - `agentic_plus`: `2026-12-14`</para>
     ///
     /// <para>Full list: `GET /api/v2/parse/versions`.</para>
     /// </summary>
@@ -4076,8 +4200,8 @@ sealed class ParsingConfTierConverter : JsonConverter<ParsingConfTier>
 /// Version for the override tier. Required when `tier` is set. Use `latest`, or pin
 /// one of that tier's dated versions.
 ///
-/// <para>Current `latest` by tier: - `fast`: `2026-11-30` - `cost_effective`: `2026-12-01`
-/// - `agentic`: `2026-12-01` - `agentic_plus`: `2026-11-30`</para>
+/// <para>Current `latest` by tier: - `fast`: `2026-11-30` - `cost_effective`: `2026-12-15`
+/// - `agentic`: `2026-12-15` - `agentic_plus`: `2026-12-14`</para>
 ///
 /// <para>Full list: `GET /api/v2/parse/versions`.</para>
 /// </summary>
@@ -4085,7 +4209,8 @@ sealed class ParsingConfTierConverter : JsonConverter<ParsingConfTier>
 public enum ParsingConfVersion
 {
     Latest,
-    V2026_12_01,
+    V2026_12_15,
+    V2026_12_14,
     V2026_11_30,
 }
 
@@ -4100,7 +4225,8 @@ sealed class ParsingConfVersionConverter : JsonConverter<ParsingConfVersion>
         return JsonSerializer.Deserialize<string>(ref reader, options) switch
         {
             "latest" => ParsingConfVersion.Latest,
-            "2026-12-01" => ParsingConfVersion.V2026_12_01,
+            "2026-12-15" => ParsingConfVersion.V2026_12_15,
+            "2026-12-14" => ParsingConfVersion.V2026_12_14,
             "2026-11-30" => ParsingConfVersion.V2026_11_30,
             _ => (ParsingConfVersion)(-1),
         };
@@ -4117,7 +4243,8 @@ sealed class ParsingConfVersionConverter : JsonConverter<ParsingConfVersion>
             value switch
             {
                 ParsingConfVersion.Latest => "latest",
-                ParsingConfVersion.V2026_12_01 => "2026-12-01",
+                ParsingConfVersion.V2026_12_15 => "2026-12-15",
+                ParsingConfVersion.V2026_12_14 => "2026-12-14",
                 ParsingConfVersion.V2026_11_30 => "2026-11-30",
                 _ => throw new LlamaCloudInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))

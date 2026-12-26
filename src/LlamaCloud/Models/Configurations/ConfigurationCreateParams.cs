@@ -826,6 +826,7 @@ public sealed record class SpreadsheetV1 : JsonModel
     /// Deprecated: controlled by `tier`. Whether to generate additional metadata
     /// (title, description) for each extracted region. Honored only on `agentic`.
     /// </summary>
+    [Obsolete("deprecated")]
     public bool? GenerateAdditionalMetadata
     {
         get
@@ -891,6 +892,7 @@ public sealed record class SpreadsheetV1 : JsonModel
     /// 'financial-precise'. Default None uses the general-purpose pipeline. Honored
     /// only on `agentic`.
     /// </summary>
+    [Obsolete("deprecated")]
     public string? Specialization
     {
         get
@@ -905,6 +907,7 @@ public sealed record class SpreadsheetV1 : JsonModel
     /// Deprecated: controlled by `tier`. Influences how likely similar-looking regions
     /// are merged into a single table. Honored only on `agentic`.
     /// </summary>
+    [Obsolete("deprecated")]
     public ApiEnum<string, TableMergeSensitivity>? TableMergeSensitivity
     {
         get
@@ -951,6 +954,7 @@ public sealed record class SpreadsheetV1 : JsonModel
     /// Deprecated: controlled by `tier`. Enables experimental processing. Honored
     /// only on `agentic`.
     /// </summary>
+    [Obsolete("deprecated")]
     public bool? UseExperimentalProcessing
     {
         get
@@ -1036,6 +1040,7 @@ class SpreadsheetV1FromRaw : IFromRawJson<SpreadsheetV1>
 /// Deprecated: controlled by `tier`. Influences how likely similar-looking regions
 /// are merged into a single table. Honored only on `agentic`.
 /// </summary>
+[Obsolete("deprecated")]
 [JsonConverter(typeof(TableMergeSensitivityConverter))]
 public enum TableMergeSensitivity
 {

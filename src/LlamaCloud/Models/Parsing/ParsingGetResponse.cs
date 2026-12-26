@@ -322,6 +322,19 @@ public sealed record class Job : JsonModel
     }
 
     /// <summary>
+    /// Machine-readable failure reason when status is FAILED; null if it has no code
+    /// </summary>
+    public ApiEnum<string, JobErrorCode>? ErrorCode
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<ApiEnum<string, JobErrorCode>>("error_code");
+        }
+        init { this._rawData.Set("error_code", value); }
+    }
+
+    /// <summary>
     /// Error details when status is FAILED
     /// </summary>
     public string? ErrorMessage
@@ -414,6 +427,7 @@ public sealed record class Job : JsonModel
         _ = this.ProjectID;
         this.Status.Validate();
         _ = this.CreatedAt;
+        this.ErrorCode?.Raw();
         _ = this.ErrorMessage;
         _ = this.Name;
         _ = this.Tier;
@@ -504,6 +518,154 @@ sealed class JobStatusConverter : JsonConverter<JobStatus>
                 JobStatus.Failed => "FAILED",
                 JobStatus.Pending => "PENDING",
                 JobStatus.Running => "RUNNING",
+                _ => throw new LlamaCloudInvalidDataException(
+                    string.Format("Invalid value '{0}' in {1}", value, nameof(value))
+                ),
+            },
+            options
+        );
+    }
+}
+
+/// <summary>
+/// Machine-readable failure reason when status is FAILED; null if it has no code
+/// </summary>
+[JsonConverter(typeof(JobErrorCodeConverter))]
+public enum JobErrorCode
+{
+    AutoModeAndCostOptimizerConflict,
+    ContentPolicyRefusal,
+    DocumentConversionError,
+    DocumentConversionTimeout,
+    DocumentTooLarge,
+    FileIsCorrupt,
+    FileIsEmpty,
+    InputFileNotFound,
+    InternalError,
+    InvalidPageRange,
+    InvalidTierVersionCombination,
+    JobExpire,
+    NoDataFoundInFile,
+    OfficeFileIsBroken,
+    PageFailureToleranceExceeded,
+    PdfIsBroken,
+    PdfIsProtected,
+    ProcessingSizeLimitExceeded,
+    SpreadsheetProcessingError,
+    Timeout,
+    UnsupportedFileType,
+    UnsupportedImageFormat,
+    UrlAccessForbidden,
+    UrlBadRequest,
+    UrlClientError,
+    UrlConnectionError,
+    UrlDnsError,
+    UrlFetchTimeout,
+    UrlGone,
+    UrlNotFound,
+    UrlRateLimited,
+    UrlRequiresAuth,
+    UrlServerError,
+    UrlTlsError,
+    WorkerCrash,
+}
+
+sealed class JobErrorCodeConverter : JsonConverter<JobErrorCode>
+{
+    public override JobErrorCode Read(
+        ref Utf8JsonReader reader,
+        System::Type typeToConvert,
+        JsonSerializerOptions options
+    )
+    {
+        return JsonSerializer.Deserialize<string>(ref reader, options) switch
+        {
+            "AUTO_MODE_AND_COST_OPTIMIZER_CONFLICT" =>
+                JobErrorCode.AutoModeAndCostOptimizerConflict,
+            "CONTENT_POLICY_REFUSAL" => JobErrorCode.ContentPolicyRefusal,
+            "DOCUMENT_CONVERSION_ERROR" => JobErrorCode.DocumentConversionError,
+            "DOCUMENT_CONVERSION_TIMEOUT" => JobErrorCode.DocumentConversionTimeout,
+            "DOCUMENT_TOO_LARGE" => JobErrorCode.DocumentTooLarge,
+            "FILE_IS_CORRUPT" => JobErrorCode.FileIsCorrupt,
+            "FILE_IS_EMPTY" => JobErrorCode.FileIsEmpty,
+            "INPUT_FILE_NOT_FOUND" => JobErrorCode.InputFileNotFound,
+            "INTERNAL_ERROR" => JobErrorCode.InternalError,
+            "INVALID_PAGE_RANGE" => JobErrorCode.InvalidPageRange,
+            "INVALID_TIER_VERSION_COMBINATION" => JobErrorCode.InvalidTierVersionCombination,
+            "JOB_EXPIRE" => JobErrorCode.JobExpire,
+            "NO_DATA_FOUND_IN_FILE" => JobErrorCode.NoDataFoundInFile,
+            "OFFICE_FILE_IS_BROKEN" => JobErrorCode.OfficeFileIsBroken,
+            "PAGE_FAILURE_TOLERANCE_EXCEEDED" => JobErrorCode.PageFailureToleranceExceeded,
+            "PDF_IS_BROKEN" => JobErrorCode.PdfIsBroken,
+            "PDF_IS_PROTECTED" => JobErrorCode.PdfIsProtected,
+            "PROCESSING_SIZE_LIMIT_EXCEEDED" => JobErrorCode.ProcessingSizeLimitExceeded,
+            "SPREADSHEET_PROCESSING_ERROR" => JobErrorCode.SpreadsheetProcessingError,
+            "TIMEOUT" => JobErrorCode.Timeout,
+            "UNSUPPORTED_FILE_TYPE" => JobErrorCode.UnsupportedFileType,
+            "UNSUPPORTED_IMAGE_FORMAT" => JobErrorCode.UnsupportedImageFormat,
+            "URL_ACCESS_FORBIDDEN" => JobErrorCode.UrlAccessForbidden,
+            "URL_BAD_REQUEST" => JobErrorCode.UrlBadRequest,
+            "URL_CLIENT_ERROR" => JobErrorCode.UrlClientError,
+            "URL_CONNECTION_ERROR" => JobErrorCode.UrlConnectionError,
+            "URL_DNS_ERROR" => JobErrorCode.UrlDnsError,
+            "URL_FETCH_TIMEOUT" => JobErrorCode.UrlFetchTimeout,
+            "URL_GONE" => JobErrorCode.UrlGone,
+            "URL_NOT_FOUND" => JobErrorCode.UrlNotFound,
+            "URL_RATE_LIMITED" => JobErrorCode.UrlRateLimited,
+            "URL_REQUIRES_AUTH" => JobErrorCode.UrlRequiresAuth,
+            "URL_SERVER_ERROR" => JobErrorCode.UrlServerError,
+            "URL_TLS_ERROR" => JobErrorCode.UrlTlsError,
+            "WORKER_CRASH" => JobErrorCode.WorkerCrash,
+            _ => (JobErrorCode)(-1),
+        };
+    }
+
+    public override void Write(
+        Utf8JsonWriter writer,
+        JobErrorCode value,
+        JsonSerializerOptions options
+    )
+    {
+        JsonSerializer.Serialize(
+            writer,
+            value switch
+            {
+                JobErrorCode.AutoModeAndCostOptimizerConflict =>
+                    "AUTO_MODE_AND_COST_OPTIMIZER_CONFLICT",
+                JobErrorCode.ContentPolicyRefusal => "CONTENT_POLICY_REFUSAL",
+                JobErrorCode.DocumentConversionError => "DOCUMENT_CONVERSION_ERROR",
+                JobErrorCode.DocumentConversionTimeout => "DOCUMENT_CONVERSION_TIMEOUT",
+                JobErrorCode.DocumentTooLarge => "DOCUMENT_TOO_LARGE",
+                JobErrorCode.FileIsCorrupt => "FILE_IS_CORRUPT",
+                JobErrorCode.FileIsEmpty => "FILE_IS_EMPTY",
+                JobErrorCode.InputFileNotFound => "INPUT_FILE_NOT_FOUND",
+                JobErrorCode.InternalError => "INTERNAL_ERROR",
+                JobErrorCode.InvalidPageRange => "INVALID_PAGE_RANGE",
+                JobErrorCode.InvalidTierVersionCombination => "INVALID_TIER_VERSION_COMBINATION",
+                JobErrorCode.JobExpire => "JOB_EXPIRE",
+                JobErrorCode.NoDataFoundInFile => "NO_DATA_FOUND_IN_FILE",
+                JobErrorCode.OfficeFileIsBroken => "OFFICE_FILE_IS_BROKEN",
+                JobErrorCode.PageFailureToleranceExceeded => "PAGE_FAILURE_TOLERANCE_EXCEEDED",
+                JobErrorCode.PdfIsBroken => "PDF_IS_BROKEN",
+                JobErrorCode.PdfIsProtected => "PDF_IS_PROTECTED",
+                JobErrorCode.ProcessingSizeLimitExceeded => "PROCESSING_SIZE_LIMIT_EXCEEDED",
+                JobErrorCode.SpreadsheetProcessingError => "SPREADSHEET_PROCESSING_ERROR",
+                JobErrorCode.Timeout => "TIMEOUT",
+                JobErrorCode.UnsupportedFileType => "UNSUPPORTED_FILE_TYPE",
+                JobErrorCode.UnsupportedImageFormat => "UNSUPPORTED_IMAGE_FORMAT",
+                JobErrorCode.UrlAccessForbidden => "URL_ACCESS_FORBIDDEN",
+                JobErrorCode.UrlBadRequest => "URL_BAD_REQUEST",
+                JobErrorCode.UrlClientError => "URL_CLIENT_ERROR",
+                JobErrorCode.UrlConnectionError => "URL_CONNECTION_ERROR",
+                JobErrorCode.UrlDnsError => "URL_DNS_ERROR",
+                JobErrorCode.UrlFetchTimeout => "URL_FETCH_TIMEOUT",
+                JobErrorCode.UrlGone => "URL_GONE",
+                JobErrorCode.UrlNotFound => "URL_NOT_FOUND",
+                JobErrorCode.UrlRateLimited => "URL_RATE_LIMITED",
+                JobErrorCode.UrlRequiresAuth => "URL_REQUIRES_AUTH",
+                JobErrorCode.UrlServerError => "URL_SERVER_ERROR",
+                JobErrorCode.UrlTlsError => "URL_TLS_ERROR",
+                JobErrorCode.WorkerCrash => "WORKER_CRASH",
                 _ => throw new LlamaCloudInvalidDataException(
                     string.Format("Invalid value '{0}' in {1}", value, nameof(value))
                 ),
@@ -2179,6 +2341,24 @@ public record class StructuredResultPageItem : ModelBase
                 list: (_) => null,
                 table: (_) => null,
                 text: (x) => x.Value
+            );
+        }
+    }
+
+    public string? Description
+    {
+        get
+        {
+            return Match<string?>(
+                code: (x) => x.Description,
+                footer: (_) => null,
+                header: (_) => null,
+                heading: (_) => null,
+                image: (x) => x.Description,
+                link: (_) => null,
+                list: (_) => null,
+                table: (x) => x.Description,
+                text: (_) => null
             );
         }
     }
