@@ -28,6 +28,7 @@ public class ClassifyConfigurationTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
         };
 
         List<Rule> expectedRules =
@@ -45,6 +46,7 @@ public class ClassifyConfigurationTest : TestBase
             MaxPages = 10,
             TargetPages = "1,3,5-7",
         };
+        string expectedVersion = "latest";
 
         Assert.Equal(expectedRules.Count, model.Rules.Count);
         for (int i = 0; i < expectedRules.Count; i++)
@@ -53,6 +55,7 @@ public class ClassifyConfigurationTest : TestBase
         }
         Assert.Equal(expectedMode, model.Mode);
         Assert.Equal(expectedParsingConfiguration, model.ParsingConfiguration);
+        Assert.Equal(expectedVersion, model.Version);
     }
 
     [Fact]
@@ -75,6 +78,7 @@ public class ClassifyConfigurationTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
         };
 
         string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -106,6 +110,7 @@ public class ClassifyConfigurationTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
         };
 
         string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -130,6 +135,7 @@ public class ClassifyConfigurationTest : TestBase
             MaxPages = 10,
             TargetPages = "1,3,5-7",
         };
+        string expectedVersion = "latest";
 
         Assert.Equal(expectedRules.Count, deserialized.Rules.Count);
         for (int i = 0; i < expectedRules.Count; i++)
@@ -138,6 +144,7 @@ public class ClassifyConfigurationTest : TestBase
         }
         Assert.Equal(expectedMode, deserialized.Mode);
         Assert.Equal(expectedParsingConfiguration, deserialized.ParsingConfiguration);
+        Assert.Equal(expectedVersion, deserialized.Version);
     }
 
     [Fact]
@@ -160,6 +167,7 @@ public class ClassifyConfigurationTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
         };
 
         model.Validate();
@@ -184,6 +192,7 @@ public class ClassifyConfigurationTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
         };
 
         Assert.Null(model.Mode);
@@ -209,6 +218,7 @@ public class ClassifyConfigurationTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
         };
 
         model.Validate();
@@ -233,6 +243,7 @@ public class ClassifyConfigurationTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
 
             // Null should be interpreted as omitted for these properties
             Mode = null,
@@ -261,6 +272,7 @@ public class ClassifyConfigurationTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
 
             // Null should be interpreted as omitted for these properties
             Mode = null,
@@ -287,6 +299,8 @@ public class ClassifyConfigurationTest : TestBase
 
         Assert.Null(model.ParsingConfiguration);
         Assert.False(model.RawData.ContainsKey("parsing_configuration"));
+        Assert.Null(model.Version);
+        Assert.False(model.RawData.ContainsKey("version"));
     }
 
     [Fact]
@@ -324,10 +338,13 @@ public class ClassifyConfigurationTest : TestBase
             Mode = Mode.Fast,
 
             ParsingConfiguration = null,
+            Version = null,
         };
 
         Assert.Null(model.ParsingConfiguration);
         Assert.True(model.RawData.ContainsKey("parsing_configuration"));
+        Assert.Null(model.Version);
+        Assert.True(model.RawData.ContainsKey("version"));
     }
 
     [Fact]
@@ -346,6 +363,7 @@ public class ClassifyConfigurationTest : TestBase
             Mode = Mode.Fast,
 
             ParsingConfiguration = null,
+            Version = null,
         };
 
         model.Validate();
@@ -371,6 +389,7 @@ public class ClassifyConfigurationTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
         };
 
         ClassifyConfiguration copied = new(model);

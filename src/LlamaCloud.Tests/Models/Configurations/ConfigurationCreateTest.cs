@@ -32,6 +32,7 @@ public class ConfigurationCreateTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
         };
 
@@ -53,6 +54,7 @@ public class ConfigurationCreateTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
         };
 
         Assert.Equal(expectedName, model.Name);
@@ -82,6 +84,7 @@ public class ConfigurationCreateTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
         };
 
@@ -117,6 +120,7 @@ public class ConfigurationCreateTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
         };
 
@@ -145,6 +149,7 @@ public class ConfigurationCreateTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
         };
 
         Assert.Equal(expectedName, deserialized.Name);
@@ -174,6 +179,7 @@ public class ConfigurationCreateTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
         };
 
@@ -203,6 +209,7 @@ public class ConfigurationCreateTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
         };
 
@@ -234,6 +241,7 @@ public class ConfigurationCreateParametersTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
         };
         value.Validate();
     }
@@ -543,6 +551,7 @@ public class ConfigurationCreateParametersTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
         };
         string element = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
         var deserialized = JsonSerializer.Deserialize<ConfigurationCreateParameters>(

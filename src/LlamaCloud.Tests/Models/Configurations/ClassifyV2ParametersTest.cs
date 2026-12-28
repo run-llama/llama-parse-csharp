@@ -28,6 +28,7 @@ public class ClassifyV2ParametersTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
         };
 
         JsonElement expectedProductType = JsonSerializer.SerializeToElement("classify_v2");
@@ -46,6 +47,7 @@ public class ClassifyV2ParametersTest : TestBase
             MaxPages = 10,
             TargetPages = "1,3,5-7",
         };
+        string expectedVersion = "latest";
 
         Assert.True(JsonElement.DeepEquals(expectedProductType, model.ProductType));
         Assert.Equal(expectedRules.Count, model.Rules.Count);
@@ -55,6 +57,7 @@ public class ClassifyV2ParametersTest : TestBase
         }
         Assert.Equal(expectedMode, model.Mode);
         Assert.Equal(expectedParsingConfiguration, model.ParsingConfiguration);
+        Assert.Equal(expectedVersion, model.Version);
     }
 
     [Fact]
@@ -77,6 +80,7 @@ public class ClassifyV2ParametersTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
         };
 
         string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -108,6 +112,7 @@ public class ClassifyV2ParametersTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
         };
 
         string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -133,6 +138,7 @@ public class ClassifyV2ParametersTest : TestBase
             MaxPages = 10,
             TargetPages = "1,3,5-7",
         };
+        string expectedVersion = "latest";
 
         Assert.True(JsonElement.DeepEquals(expectedProductType, deserialized.ProductType));
         Assert.Equal(expectedRules.Count, deserialized.Rules.Count);
@@ -142,6 +148,7 @@ public class ClassifyV2ParametersTest : TestBase
         }
         Assert.Equal(expectedMode, deserialized.Mode);
         Assert.Equal(expectedParsingConfiguration, deserialized.ParsingConfiguration);
+        Assert.Equal(expectedVersion, deserialized.Version);
     }
 
     [Fact]
@@ -164,6 +171,7 @@ public class ClassifyV2ParametersTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
         };
 
         model.Validate();
@@ -188,6 +196,7 @@ public class ClassifyV2ParametersTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
         };
 
         Assert.Null(model.Mode);
@@ -213,6 +222,7 @@ public class ClassifyV2ParametersTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
         };
 
         model.Validate();
@@ -237,6 +247,7 @@ public class ClassifyV2ParametersTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
 
             // Null should be interpreted as omitted for these properties
             Mode = null,
@@ -265,6 +276,7 @@ public class ClassifyV2ParametersTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
 
             // Null should be interpreted as omitted for these properties
             Mode = null,
@@ -291,6 +303,8 @@ public class ClassifyV2ParametersTest : TestBase
 
         Assert.Null(model.ParsingConfiguration);
         Assert.False(model.RawData.ContainsKey("parsing_configuration"));
+        Assert.Null(model.Version);
+        Assert.False(model.RawData.ContainsKey("version"));
     }
 
     [Fact]
@@ -328,10 +342,13 @@ public class ClassifyV2ParametersTest : TestBase
             Mode = Mode.Fast,
 
             ParsingConfiguration = null,
+            Version = null,
         };
 
         Assert.Null(model.ParsingConfiguration);
         Assert.True(model.RawData.ContainsKey("parsing_configuration"));
+        Assert.Null(model.Version);
+        Assert.True(model.RawData.ContainsKey("version"));
     }
 
     [Fact]
@@ -350,6 +367,7 @@ public class ClassifyV2ParametersTest : TestBase
             Mode = Mode.Fast,
 
             ParsingConfiguration = null,
+            Version = null,
         };
 
         model.Validate();
@@ -375,6 +393,7 @@ public class ClassifyV2ParametersTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
         };
 
         ClassifyV2Parameters copied = new(model);

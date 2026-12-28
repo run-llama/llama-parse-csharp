@@ -29,6 +29,7 @@ public class ConfigurationServiceTest : TestBase
                         MaxPages = 10,
                         TargetPages = "1,3,5-7",
                     },
+                    Version = "latest",
                 },
             },
             TestContext.Current.CancellationToken

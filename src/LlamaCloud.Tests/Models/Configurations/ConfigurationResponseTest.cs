@@ -34,6 +34,7 @@ public class ConfigurationResponseTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
             ProductType = Configurations::ConfigurationResponseProductType.ClassifyV2,
             Version = "version",
@@ -61,6 +62,7 @@ public class ConfigurationResponseTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             };
         ApiEnum<string, Configurations::ConfigurationResponseProductType> expectedProductType =
             Configurations::ConfigurationResponseProductType.ClassifyV2;
@@ -101,6 +103,7 @@ public class ConfigurationResponseTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
             ProductType = Configurations::ConfigurationResponseProductType.ClassifyV2,
             Version = "version",
@@ -141,6 +144,7 @@ public class ConfigurationResponseTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
             ProductType = Configurations::ConfigurationResponseProductType.ClassifyV2,
             Version = "version",
@@ -175,6 +179,7 @@ public class ConfigurationResponseTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             };
         ApiEnum<string, Configurations::ConfigurationResponseProductType> expectedProductType =
             Configurations::ConfigurationResponseProductType.ClassifyV2;
@@ -215,6 +220,7 @@ public class ConfigurationResponseTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
             ProductType = Configurations::ConfigurationResponseProductType.ClassifyV2,
             Version = "version",
@@ -249,6 +255,7 @@ public class ConfigurationResponseTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
             ProductType = Configurations::ConfigurationResponseProductType.ClassifyV2,
             Version = "version",
@@ -284,6 +291,7 @@ public class ConfigurationResponseTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
             ProductType = Configurations::ConfigurationResponseProductType.ClassifyV2,
             Version = "version",
@@ -316,6 +324,7 @@ public class ConfigurationResponseTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
             ProductType = Configurations::ConfigurationResponseProductType.ClassifyV2,
             Version = "version",
@@ -354,6 +363,7 @@ public class ConfigurationResponseTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
             ProductType = Configurations::ConfigurationResponseProductType.ClassifyV2,
             Version = "version",
@@ -389,6 +399,7 @@ public class ConfigurationResponseTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
             ProductType = Configurations::ConfigurationResponseProductType.ClassifyV2,
             Version = "version",
@@ -425,6 +436,7 @@ public class ConfigurationResponseParametersTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             };
         value.Validate();
     }
@@ -751,6 +763,7 @@ public class ConfigurationResponseParametersTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             };
         string element = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
         var deserialized =

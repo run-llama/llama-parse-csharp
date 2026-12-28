@@ -82,6 +82,19 @@ public sealed record class ClassifyV2Parameters : JsonModel
         init { this._rawData.Set("parsing_configuration", value); }
     }
 
+    /// <summary>
+    /// Classify version to run, such as '1.0.1'. Omit or use 'latest' for the newest release.
+    /// </summary>
+    public string? Version
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("version");
+        }
+        init { this._rawData.Set("version", value); }
+    }
+
     /// <inheritdoc/>
     public override void Validate()
     {
@@ -100,6 +113,7 @@ public sealed record class ClassifyV2Parameters : JsonModel
         }
         this.Mode?.Validate();
         this.ParsingConfiguration?.Validate();
+        _ = this.Version;
     }
 
     public ClassifyV2Parameters()
