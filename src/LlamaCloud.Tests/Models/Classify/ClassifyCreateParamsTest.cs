@@ -26,6 +26,7 @@ public class ClassifyCreateParamsTest : TestBase
                         Type = "invoice",
                     },
                 ],
+                AllowNoMatch = AllowNoMatch.Forbid,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -69,6 +70,7 @@ public class ClassifyCreateParamsTest : TestBase
                     Type = "invoice",
                 },
             ],
+            AllowNoMatch = AllowNoMatch.Forbid,
             Mode = Mode.Fast,
             ParsingConfiguration = new()
             {
@@ -228,6 +230,7 @@ public class ClassifyCreateParamsTest : TestBase
                         Type = "invoice",
                     },
                 ],
+                AllowNoMatch = AllowNoMatch.Forbid,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {

@@ -23,6 +23,7 @@ public class ClassifyCreateRequestTest : TestBase
                         Type = "invoice",
                     },
                 ],
+                AllowNoMatch = AllowNoMatch.Forbid,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -68,6 +69,7 @@ public class ClassifyCreateRequestTest : TestBase
                     Type = "invoice",
                 },
             ],
+            AllowNoMatch = AllowNoMatch.Forbid,
             Mode = Mode.Fast,
             ParsingConfiguration = new()
             {
@@ -137,6 +139,7 @@ public class ClassifyCreateRequestTest : TestBase
                         Type = "invoice",
                     },
                 ],
+                AllowNoMatch = AllowNoMatch.Forbid,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -196,6 +199,7 @@ public class ClassifyCreateRequestTest : TestBase
                         Type = "invoice",
                     },
                 ],
+                AllowNoMatch = AllowNoMatch.Forbid,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -248,6 +252,7 @@ public class ClassifyCreateRequestTest : TestBase
                     Type = "invoice",
                 },
             ],
+            AllowNoMatch = AllowNoMatch.Forbid,
             Mode = Mode.Fast,
             ParsingConfiguration = new()
             {
@@ -323,6 +328,7 @@ public class ClassifyCreateRequestTest : TestBase
                         Type = "invoice",
                     },
                 ],
+                AllowNoMatch = AllowNoMatch.Forbid,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -458,6 +464,7 @@ public class ClassifyCreateRequestTest : TestBase
                         Type = "invoice",
                     },
                 ],
+                AllowNoMatch = AllowNoMatch.Forbid,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {

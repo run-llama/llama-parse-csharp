@@ -49,6 +49,20 @@ public sealed record class ClassifyV2Parameters : JsonModel
     }
 
     /// <summary>
+    /// Whether the result type may be null. 'include' (default) allows it; 'forbid'
+    /// requires a rule type.
+    /// </summary>
+    public ApiEnum<string, AllowNoMatch>? AllowNoMatch
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<ApiEnum<string, AllowNoMatch>>("allow_no_match");
+        }
+        init { this._rawData.Set("allow_no_match", value); }
+    }
+
+    /// <summary>
     /// Classify execution mode
     /// </summary>
     public ApiEnum<string, Mode>? Mode
@@ -111,6 +125,7 @@ public sealed record class ClassifyV2Parameters : JsonModel
         {
             item.Validate();
         }
+        this.AllowNoMatch?.Validate();
         this.Mode?.Validate();
         this.ParsingConfiguration?.Validate();
         _ = this.Version;
@@ -238,6 +253,54 @@ class RuleFromRaw : IFromRawJson<Rule>
     /// <inheritdoc/>
     public Rule FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData) =>
         Rule.FromRawUnchecked(rawData);
+}
+
+/// <summary>
+/// Whether the result type may be null. 'include' (default) allows it; 'forbid'
+/// requires a rule type.
+/// </summary>
+[JsonConverter(typeof(AllowNoMatchConverter))]
+public enum AllowNoMatch
+{
+    Forbid,
+    Include,
+}
+
+sealed class AllowNoMatchConverter : JsonConverter<AllowNoMatch>
+{
+    public override AllowNoMatch Read(
+        ref Utf8JsonReader reader,
+        Type typeToConvert,
+        JsonSerializerOptions options
+    )
+    {
+        return JsonSerializer.Deserialize<string>(ref reader, options) switch
+        {
+            "forbid" => AllowNoMatch.Forbid,
+            "include" => AllowNoMatch.Include,
+            _ => (AllowNoMatch)(-1),
+        };
+    }
+
+    public override void Write(
+        Utf8JsonWriter writer,
+        AllowNoMatch value,
+        JsonSerializerOptions options
+    )
+    {
+        JsonSerializer.Serialize(
+            writer,
+            value switch
+            {
+                AllowNoMatch.Forbid => "forbid",
+                AllowNoMatch.Include => "include",
+                _ => throw new LlamaCloudInvalidDataException(
+                    string.Format("Invalid value '{0}' in {1}", value, nameof(value))
+                ),
+            },
+            options
+        );
+    }
 }
 
 /// <summary>

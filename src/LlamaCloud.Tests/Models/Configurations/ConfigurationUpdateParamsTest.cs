@@ -29,6 +29,7 @@ public class ConfigurationUpdateParamsTest : TestBase
                         Type = "invoice",
                     },
                 ],
+                AllowNoMatch = Configurations::AllowNoMatch.Forbid,
                 Mode = Configurations::Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -55,6 +56,7 @@ public class ConfigurationUpdateParamsTest : TestBase
                         Type = "invoice",
                     },
                 ],
+                AllowNoMatch = Configurations::AllowNoMatch.Forbid,
                 Mode = Configurations::Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -151,6 +153,7 @@ public class ConfigurationUpdateParamsTest : TestBase
                         Type = "invoice",
                     },
                 ],
+                AllowNoMatch = Configurations::AllowNoMatch.Forbid,
                 Mode = Configurations::Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -184,6 +187,7 @@ public class ConfigurationUpdateParamsParametersTest : TestBase
                         Type = "invoice",
                     },
                 ],
+                AllowNoMatch = Configurations::AllowNoMatch.Forbid,
                 Mode = Configurations::Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -511,6 +515,7 @@ public class ConfigurationUpdateParamsParametersTest : TestBase
                         Type = "invoice",
                     },
                 ],
+                AllowNoMatch = Configurations::AllowNoMatch.Forbid,
                 Mode = Configurations::Mode.Fast,
                 ParsingConfiguration = new()
                 {

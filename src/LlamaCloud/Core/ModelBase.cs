@@ -199,6 +199,7 @@ public abstract record class ModelBase
             new ApiEnumConverter<string, Batches::Type>(),
             new ApiEnumConverter<string, Batches::WebhookEvent>(),
             new ApiEnumConverter<string, Batches::Status>(),
+            new ApiEnumConverter<string, Classify::AllowNoMatch>(),
             new ApiEnumConverter<string, Classify::Mode>(),
             new ApiEnumConverter<
                 string,
@@ -225,6 +226,7 @@ public abstract record class ModelBase
             new ApiEnumConverter<string, Classify::WebhookEvent>(),
             new ApiEnumConverter<string, Classify::Status>(),
             new ApiEnumConverter<string, Classify::Condition>(),
+            new ApiEnumConverter<string, Configurations::AllowNoMatch>(),
             new ApiEnumConverter<string, Configurations::Mode>(),
             new ApiEnumConverter<
                 string,

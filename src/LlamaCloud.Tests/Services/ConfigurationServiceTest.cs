@@ -22,6 +22,7 @@ public class ConfigurationServiceTest : TestBase
                             Type = "invoice",
                         },
                     ],
+                    AllowNoMatch = AllowNoMatch.Forbid,
                     Mode = Mode.Fast,
                     ParsingConfiguration = new()
                     {

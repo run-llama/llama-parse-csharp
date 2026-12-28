@@ -29,6 +29,7 @@ public class ClassifyListPageResponseTest : TestBase
                                 Type = "invoice",
                             },
                         ],
+                        AllowNoMatch = AllowNoMatch.Forbid,
                         Mode = Mode.Fast,
                         ParsingConfiguration = new()
                         {
@@ -92,6 +93,7 @@ public class ClassifyListPageResponseTest : TestBase
                             Type = "invoice",
                         },
                     ],
+                    AllowNoMatch = AllowNoMatch.Forbid,
                     Mode = Mode.Fast,
                     ParsingConfiguration = new()
                     {
@@ -169,6 +171,7 @@ public class ClassifyListPageResponseTest : TestBase
                                 Type = "invoice",
                             },
                         ],
+                        AllowNoMatch = AllowNoMatch.Forbid,
                         Mode = Mode.Fast,
                         ParsingConfiguration = new()
                         {
@@ -247,6 +250,7 @@ public class ClassifyListPageResponseTest : TestBase
                                 Type = "invoice",
                             },
                         ],
+                        AllowNoMatch = AllowNoMatch.Forbid,
                         Mode = Mode.Fast,
                         ParsingConfiguration = new()
                         {
@@ -317,6 +321,7 @@ public class ClassifyListPageResponseTest : TestBase
                             Type = "invoice",
                         },
                     ],
+                    AllowNoMatch = AllowNoMatch.Forbid,
                     Mode = Mode.Fast,
                     ParsingConfiguration = new()
                     {
@@ -394,6 +399,7 @@ public class ClassifyListPageResponseTest : TestBase
                                 Type = "invoice",
                             },
                         ],
+                        AllowNoMatch = AllowNoMatch.Forbid,
                         Mode = Mode.Fast,
                         ParsingConfiguration = new()
                         {
@@ -466,6 +472,7 @@ public class ClassifyListPageResponseTest : TestBase
                                 Type = "invoice",
                             },
                         ],
+                        AllowNoMatch = AllowNoMatch.Forbid,
                         Mode = Mode.Fast,
                         ParsingConfiguration = new()
                         {
@@ -539,6 +546,7 @@ public class ClassifyListPageResponseTest : TestBase
                                 Type = "invoice",
                             },
                         ],
+                        AllowNoMatch = AllowNoMatch.Forbid,
                         Mode = Mode.Fast,
                         ParsingConfiguration = new()
                         {
@@ -609,6 +617,7 @@ public class ClassifyListPageResponseTest : TestBase
                                 Type = "invoice",
                             },
                         ],
+                        AllowNoMatch = AllowNoMatch.Forbid,
                         Mode = Mode.Fast,
                         ParsingConfiguration = new()
                         {
@@ -685,6 +694,7 @@ public class ClassifyListPageResponseTest : TestBase
                                 Type = "invoice",
                             },
                         ],
+                        AllowNoMatch = AllowNoMatch.Forbid,
                         Mode = Mode.Fast,
                         ParsingConfiguration = new()
                         {
@@ -758,6 +768,7 @@ public class ClassifyListPageResponseTest : TestBase
                                 Type = "invoice",
                             },
                         ],
+                        AllowNoMatch = AllowNoMatch.Forbid,
                         Mode = Mode.Fast,
                         ParsingConfiguration = new()
                         {
