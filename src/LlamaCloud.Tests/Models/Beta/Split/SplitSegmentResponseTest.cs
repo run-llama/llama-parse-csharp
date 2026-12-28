@@ -15,11 +15,13 @@ public class SplitSegmentResponseTest : TestBase
             Category = "category",
             ConfidenceCategory = "confidence_category",
             Pages = [0],
+            Confidence = 0,
         };
 
         string expectedCategory = "category";
         string expectedConfidenceCategory = "confidence_category";
         List<long> expectedPages = [0];
+        double expectedConfidence = 0;
 
         Assert.Equal(expectedCategory, model.Category);
         Assert.Equal(expectedConfidenceCategory, model.ConfidenceCategory);
@@ -28,6 +30,7 @@ public class SplitSegmentResponseTest : TestBase
         {
             Assert.Equal(expectedPages[i], model.Pages[i]);
         }
+        Assert.Equal(expectedConfidence, model.Confidence);
     }
 
     [Fact]
@@ -38,6 +41,7 @@ public class SplitSegmentResponseTest : TestBase
             Category = "category",
             ConfidenceCategory = "confidence_category",
             Pages = [0],
+            Confidence = 0,
         };
 
         string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -57,6 +61,7 @@ public class SplitSegmentResponseTest : TestBase
             Category = "category",
             ConfidenceCategory = "confidence_category",
             Pages = [0],
+            Confidence = 0,
         };
 
         string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -69,6 +74,7 @@ public class SplitSegmentResponseTest : TestBase
         string expectedCategory = "category";
         string expectedConfidenceCategory = "confidence_category";
         List<long> expectedPages = [0];
+        double expectedConfidence = 0;
 
         Assert.Equal(expectedCategory, deserialized.Category);
         Assert.Equal(expectedConfidenceCategory, deserialized.ConfidenceCategory);
@@ -77,6 +83,7 @@ public class SplitSegmentResponseTest : TestBase
         {
             Assert.Equal(expectedPages[i], deserialized.Pages[i]);
         }
+        Assert.Equal(expectedConfidence, deserialized.Confidence);
     }
 
     [Fact]
@@ -87,6 +94,65 @@ public class SplitSegmentResponseTest : TestBase
             Category = "category",
             ConfidenceCategory = "confidence_category",
             Pages = [0],
+            Confidence = 0,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesUnsetAreNotSet_Works()
+    {
+        var model = new SplitSegmentResponse
+        {
+            Category = "category",
+            ConfidenceCategory = "confidence_category",
+            Pages = [0],
+        };
+
+        Assert.Null(model.Confidence);
+        Assert.False(model.RawData.ContainsKey("confidence"));
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesUnsetValidation_Works()
+    {
+        var model = new SplitSegmentResponse
+        {
+            Category = "category",
+            ConfidenceCategory = "confidence_category",
+            Pages = [0],
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesSetToNullAreSetToNull_Works()
+    {
+        var model = new SplitSegmentResponse
+        {
+            Category = "category",
+            ConfidenceCategory = "confidence_category",
+            Pages = [0],
+
+            Confidence = null,
+        };
+
+        Assert.Null(model.Confidence);
+        Assert.True(model.RawData.ContainsKey("confidence"));
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesSetToNullValidation_Works()
+    {
+        var model = new SplitSegmentResponse
+        {
+            Category = "category",
+            ConfidenceCategory = "confidence_category",
+            Pages = [0],
+
+            Confidence = null,
         };
 
         model.Validate();
@@ -100,6 +166,7 @@ public class SplitSegmentResponseTest : TestBase
             Category = "category",
             ConfidenceCategory = "confidence_category",
             Pages = [0],
+            Confidence = 0,
         };
 
         SplitSegmentResponse copied = new(model);

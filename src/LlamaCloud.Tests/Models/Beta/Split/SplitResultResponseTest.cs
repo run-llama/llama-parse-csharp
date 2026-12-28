@@ -19,6 +19,7 @@ public class SplitResultResponseTest : TestBase
                     Category = "category",
                     ConfidenceCategory = "confidence_category",
                     Pages = [0],
+                    Confidence = 0,
                 },
             ],
         };
@@ -30,6 +31,7 @@ public class SplitResultResponseTest : TestBase
                 Category = "category",
                 ConfidenceCategory = "confidence_category",
                 Pages = [0],
+                Confidence = 0,
             },
         ];
 
@@ -52,6 +54,7 @@ public class SplitResultResponseTest : TestBase
                     Category = "category",
                     ConfidenceCategory = "confidence_category",
                     Pages = [0],
+                    Confidence = 0,
                 },
             ],
         };
@@ -77,6 +80,7 @@ public class SplitResultResponseTest : TestBase
                     Category = "category",
                     ConfidenceCategory = "confidence_category",
                     Pages = [0],
+                    Confidence = 0,
                 },
             ],
         };
@@ -95,6 +99,7 @@ public class SplitResultResponseTest : TestBase
                 Category = "category",
                 ConfidenceCategory = "confidence_category",
                 Pages = [0],
+                Confidence = 0,
             },
         ];
 
@@ -117,6 +122,7 @@ public class SplitResultResponseTest : TestBase
                     Category = "category",
                     ConfidenceCategory = "confidence_category",
                     Pages = [0],
+                    Confidence = 0,
                 },
             ],
         };
@@ -136,6 +142,7 @@ public class SplitResultResponseTest : TestBase
                     Category = "category",
                     ConfidenceCategory = "confidence_category",
                     Pages = [0],
+                    Confidence = 0,
                 },
             ],
         };
