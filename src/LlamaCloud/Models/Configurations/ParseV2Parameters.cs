@@ -1001,10 +1001,25 @@ public sealed record class Image : JsonModel
         init { this._rawData.Set("camera_photo_correction", value); }
     }
 
+    /// <summary>
+    /// Flatten curled, tilted or small photo and scan pages before parsing (`cost_effective`
+    /// and `agentic` only)
+    /// </summary>
+    public bool? PageDewarp
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<bool>("page_dewarp");
+        }
+        init { this._rawData.Set("page_dewarp", value); }
+    }
+
     /// <inheritdoc/>
     public override void Validate()
     {
         _ = this.CameraPhotoCorrection;
+        _ = this.PageDewarp;
     }
 
     public Image() { }

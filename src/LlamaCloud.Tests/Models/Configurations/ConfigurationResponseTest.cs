@@ -519,7 +519,7 @@ public class ConfigurationResponseParametersTest : TestBase
                         RemoveFixedElements = true,
                         RemoveNavigationElements = true,
                     },
-                    Image = new() { CameraPhotoCorrection = true },
+                    Image = new() { CameraPhotoCorrection = true, PageDewarp = true },
                     Pdf = JsonSerializer.Deserialize<JsonElement>("{}"),
                     Presentation = new()
                     {
@@ -861,7 +861,7 @@ public class ConfigurationResponseParametersTest : TestBase
                         RemoveFixedElements = true,
                         RemoveNavigationElements = true,
                     },
-                    Image = new() { CameraPhotoCorrection = true },
+                    Image = new() { CameraPhotoCorrection = true, PageDewarp = true },
                     Pdf = JsonSerializer.Deserialize<JsonElement>("{}"),
                     Presentation = new()
                     {

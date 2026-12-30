@@ -40,7 +40,7 @@ public class ParsingCreateParamsTest : TestBase
                     RemoveFixedElements = true,
                     RemoveNavigationElements = true,
                 },
-                Image = new() { CameraPhotoCorrection = true },
+                Image = new() { CameraPhotoCorrection = true, PageDewarp = true },
                 Pdf = JsonSerializer.Deserialize<JsonElement>("{}"),
                 Presentation = new()
                 {
@@ -248,7 +248,7 @@ public class ParsingCreateParamsTest : TestBase
                 RemoveFixedElements = true,
                 RemoveNavigationElements = true,
             },
-            Image = new() { CameraPhotoCorrection = true },
+            Image = new() { CameraPhotoCorrection = true, PageDewarp = true },
             Pdf = JsonSerializer.Deserialize<JsonElement>("{}"),
             Presentation = new()
             {
@@ -585,7 +585,7 @@ public class ParsingCreateParamsTest : TestBase
                     RemoveFixedElements = true,
                     RemoveNavigationElements = true,
                 },
-                Image = new() { CameraPhotoCorrection = true },
+                Image = new() { CameraPhotoCorrection = true, PageDewarp = true },
                 Pdf = JsonSerializer.Deserialize<JsonElement>("{}"),
                 Presentation = new()
                 {
@@ -808,7 +808,7 @@ public class ParsingCreateParamsTest : TestBase
                     RemoveFixedElements = true,
                     RemoveNavigationElements = true,
                 },
-                Image = new() { CameraPhotoCorrection = true },
+                Image = new() { CameraPhotoCorrection = true, PageDewarp = true },
                 Pdf = JsonSerializer.Deserialize<JsonElement>("{}"),
                 Presentation = new()
                 {
@@ -1076,7 +1076,7 @@ public class ParsingCreateParamsTest : TestBase
                     RemoveFixedElements = true,
                     RemoveNavigationElements = true,
                 },
-                Image = new() { CameraPhotoCorrection = true },
+                Image = new() { CameraPhotoCorrection = true, PageDewarp = true },
                 Pdf = JsonSerializer.Deserialize<JsonElement>("{}"),
                 Presentation = new()
                 {
@@ -1766,7 +1766,7 @@ public class InputOptionsTest : TestBase
                 RemoveFixedElements = true,
                 RemoveNavigationElements = true,
             },
-            Image = new() { CameraPhotoCorrection = true },
+            Image = new() { CameraPhotoCorrection = true, PageDewarp = true },
             Pdf = JsonSerializer.Deserialize<JsonElement>("{}"),
             Presentation = new()
             {
@@ -1789,7 +1789,7 @@ public class InputOptionsTest : TestBase
             RemoveFixedElements = true,
             RemoveNavigationElements = true,
         };
-        Parsing::Image expectedImage = new() { CameraPhotoCorrection = true };
+        Parsing::Image expectedImage = new() { CameraPhotoCorrection = true, PageDewarp = true };
         JsonElement expectedPdf = JsonSerializer.Deserialize<JsonElement>("{}");
         Parsing::Presentation expectedPresentation = new()
         {
@@ -1824,7 +1824,7 @@ public class InputOptionsTest : TestBase
                 RemoveFixedElements = true,
                 RemoveNavigationElements = true,
             },
-            Image = new() { CameraPhotoCorrection = true },
+            Image = new() { CameraPhotoCorrection = true, PageDewarp = true },
             Pdf = JsonSerializer.Deserialize<JsonElement>("{}"),
             Presentation = new()
             {
@@ -1861,7 +1861,7 @@ public class InputOptionsTest : TestBase
                 RemoveFixedElements = true,
                 RemoveNavigationElements = true,
             },
-            Image = new() { CameraPhotoCorrection = true },
+            Image = new() { CameraPhotoCorrection = true, PageDewarp = true },
             Pdf = JsonSerializer.Deserialize<JsonElement>("{}"),
             Presentation = new()
             {
@@ -1891,7 +1891,7 @@ public class InputOptionsTest : TestBase
             RemoveFixedElements = true,
             RemoveNavigationElements = true,
         };
-        Parsing::Image expectedImage = new() { CameraPhotoCorrection = true };
+        Parsing::Image expectedImage = new() { CameraPhotoCorrection = true, PageDewarp = true };
         JsonElement expectedPdf = JsonSerializer.Deserialize<JsonElement>("{}");
         Parsing::Presentation expectedPresentation = new()
         {
@@ -1926,7 +1926,7 @@ public class InputOptionsTest : TestBase
                 RemoveFixedElements = true,
                 RemoveNavigationElements = true,
             },
-            Image = new() { CameraPhotoCorrection = true },
+            Image = new() { CameraPhotoCorrection = true, PageDewarp = true },
             Pdf = JsonSerializer.Deserialize<JsonElement>("{}"),
             Presentation = new()
             {
@@ -2023,7 +2023,7 @@ public class InputOptionsTest : TestBase
                 RemoveFixedElements = true,
                 RemoveNavigationElements = true,
             },
-            Image = new() { CameraPhotoCorrection = true },
+            Image = new() { CameraPhotoCorrection = true, PageDewarp = true },
             Pdf = JsonSerializer.Deserialize<JsonElement>("{}"),
             Presentation = new()
             {
@@ -2198,17 +2198,19 @@ public class ImageTest : TestBase
     [Fact]
     public void FieldRoundtrip_Works()
     {
-        var model = new Parsing::Image { CameraPhotoCorrection = true };
+        var model = new Parsing::Image { CameraPhotoCorrection = true, PageDewarp = true };
 
         bool expectedCameraPhotoCorrection = true;
+        bool expectedPageDewarp = true;
 
         Assert.Equal(expectedCameraPhotoCorrection, model.CameraPhotoCorrection);
+        Assert.Equal(expectedPageDewarp, model.PageDewarp);
     }
 
     [Fact]
     public void SerializationRoundtrip_Works()
     {
-        var model = new Parsing::Image { CameraPhotoCorrection = true };
+        var model = new Parsing::Image { CameraPhotoCorrection = true, PageDewarp = true };
 
         string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
         var deserialized = JsonSerializer.Deserialize<Parsing::Image>(
@@ -2222,7 +2224,7 @@ public class ImageTest : TestBase
     [Fact]
     public void FieldRoundtripThroughSerialization_Works()
     {
-        var model = new Parsing::Image { CameraPhotoCorrection = true };
+        var model = new Parsing::Image { CameraPhotoCorrection = true, PageDewarp = true };
 
         string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
         var deserialized = JsonSerializer.Deserialize<Parsing::Image>(
@@ -2232,14 +2234,16 @@ public class ImageTest : TestBase
         Assert.NotNull(deserialized);
 
         bool expectedCameraPhotoCorrection = true;
+        bool expectedPageDewarp = true;
 
         Assert.Equal(expectedCameraPhotoCorrection, deserialized.CameraPhotoCorrection);
+        Assert.Equal(expectedPageDewarp, deserialized.PageDewarp);
     }
 
     [Fact]
     public void Validation_Works()
     {
-        var model = new Parsing::Image { CameraPhotoCorrection = true };
+        var model = new Parsing::Image { CameraPhotoCorrection = true, PageDewarp = true };
 
         model.Validate();
     }
@@ -2251,6 +2255,8 @@ public class ImageTest : TestBase
 
         Assert.Null(model.CameraPhotoCorrection);
         Assert.False(model.RawData.ContainsKey("camera_photo_correction"));
+        Assert.Null(model.PageDewarp);
+        Assert.False(model.RawData.ContainsKey("page_dewarp"));
     }
 
     [Fact]
@@ -2264,16 +2270,18 @@ public class ImageTest : TestBase
     [Fact]
     public void OptionalNullablePropertiesSetToNullAreSetToNull_Works()
     {
-        var model = new Parsing::Image { CameraPhotoCorrection = null };
+        var model = new Parsing::Image { CameraPhotoCorrection = null, PageDewarp = null };
 
         Assert.Null(model.CameraPhotoCorrection);
         Assert.True(model.RawData.ContainsKey("camera_photo_correction"));
+        Assert.Null(model.PageDewarp);
+        Assert.True(model.RawData.ContainsKey("page_dewarp"));
     }
 
     [Fact]
     public void OptionalNullablePropertiesSetToNullValidation_Works()
     {
-        var model = new Parsing::Image { CameraPhotoCorrection = null };
+        var model = new Parsing::Image { CameraPhotoCorrection = null, PageDewarp = null };
 
         model.Validate();
     }
@@ -2281,7 +2289,7 @@ public class ImageTest : TestBase
     [Fact]
     public void CopyConstructor_Works()
     {
-        var model = new Parsing::Image { CameraPhotoCorrection = true };
+        var model = new Parsing::Image { CameraPhotoCorrection = true, PageDewarp = true };
 
         Parsing::Image copied = new(model);
 
