@@ -31,6 +31,7 @@ public class ConfigurationListPageResponseTest : TestBase
                             },
                         ],
                         AllowNoMatch = AllowNoMatch.Forbid,
+                        DisableCache = true,
                         Mode = Mode.Fast,
                         ParsingConfiguration = new()
                         {
@@ -67,6 +68,7 @@ public class ConfigurationListPageResponseTest : TestBase
                         },
                     ],
                     AllowNoMatch = AllowNoMatch.Forbid,
+                    DisableCache = true,
                     Mode = Mode.Fast,
                     ParsingConfiguration = new()
                     {
@@ -117,6 +119,7 @@ public class ConfigurationListPageResponseTest : TestBase
                             },
                         ],
                         AllowNoMatch = AllowNoMatch.Forbid,
+                        DisableCache = true,
                         Mode = Mode.Fast,
                         ParsingConfiguration = new()
                         {
@@ -168,6 +171,7 @@ public class ConfigurationListPageResponseTest : TestBase
                             },
                         ],
                         AllowNoMatch = AllowNoMatch.Forbid,
+                        DisableCache = true,
                         Mode = Mode.Fast,
                         ParsingConfiguration = new()
                         {
@@ -211,6 +215,7 @@ public class ConfigurationListPageResponseTest : TestBase
                         },
                     ],
                     AllowNoMatch = AllowNoMatch.Forbid,
+                    DisableCache = true,
                     Mode = Mode.Fast,
                     ParsingConfiguration = new()
                     {
@@ -261,6 +266,7 @@ public class ConfigurationListPageResponseTest : TestBase
                             },
                         ],
                         AllowNoMatch = AllowNoMatch.Forbid,
+                        DisableCache = true,
                         Mode = Mode.Fast,
                         ParsingConfiguration = new()
                         {
@@ -306,6 +312,7 @@ public class ConfigurationListPageResponseTest : TestBase
                             },
                         ],
                         AllowNoMatch = AllowNoMatch.Forbid,
+                        DisableCache = true,
                         Mode = Mode.Fast,
                         ParsingConfiguration = new()
                         {
@@ -352,6 +359,7 @@ public class ConfigurationListPageResponseTest : TestBase
                             },
                         ],
                         AllowNoMatch = AllowNoMatch.Forbid,
+                        DisableCache = true,
                         Mode = Mode.Fast,
                         ParsingConfiguration = new()
                         {
@@ -395,6 +403,7 @@ public class ConfigurationListPageResponseTest : TestBase
                             },
                         ],
                         AllowNoMatch = AllowNoMatch.Forbid,
+                        DisableCache = true,
                         Mode = Mode.Fast,
                         ParsingConfiguration = new()
                         {
@@ -444,6 +453,7 @@ public class ConfigurationListPageResponseTest : TestBase
                             },
                         ],
                         AllowNoMatch = AllowNoMatch.Forbid,
+                        DisableCache = true,
                         Mode = Mode.Fast,
                         ParsingConfiguration = new()
                         {
@@ -490,6 +500,7 @@ public class ConfigurationListPageResponseTest : TestBase
                             },
                         ],
                         AllowNoMatch = AllowNoMatch.Forbid,
+                        DisableCache = true,
                         Mode = Mode.Fast,
                         ParsingConfiguration = new()
                         {

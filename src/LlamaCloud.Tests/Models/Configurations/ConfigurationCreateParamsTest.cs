@@ -27,6 +27,7 @@ public class ConfigurationCreateParamsTest : TestBase
                     },
                 ],
                 AllowNoMatch = Configurations::AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Configurations::Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -52,6 +53,7 @@ public class ConfigurationCreateParamsTest : TestBase
                 },
             ],
             AllowNoMatch = Configurations::AllowNoMatch.Forbid,
+            DisableCache = true,
             Mode = Configurations::Mode.Fast,
             ParsingConfiguration = new()
             {
@@ -87,6 +89,7 @@ public class ConfigurationCreateParamsTest : TestBase
                     },
                 ],
                 AllowNoMatch = Configurations::AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Configurations::Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -121,6 +124,7 @@ public class ConfigurationCreateParamsTest : TestBase
                     },
                 ],
                 AllowNoMatch = Configurations::AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Configurations::Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -158,6 +162,7 @@ public class ConfigurationCreateParamsTest : TestBase
                     },
                 ],
                 AllowNoMatch = Configurations::AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Configurations::Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -200,6 +205,7 @@ public class ConfigurationCreateParamsTest : TestBase
                     },
                 ],
                 AllowNoMatch = Configurations::AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Configurations::Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -235,6 +241,7 @@ public class ParametersTest : TestBase
                 },
             ],
             AllowNoMatch = Configurations::AllowNoMatch.Forbid,
+            DisableCache = true,
             Mode = Configurations::Mode.Fast,
             ParsingConfiguration = new()
             {
@@ -553,6 +560,7 @@ public class ParametersTest : TestBase
                 },
             ],
             AllowNoMatch = Configurations::AllowNoMatch.Forbid,
+            DisableCache = true,
             Mode = Configurations::Mode.Fast,
             ParsingConfiguration = new()
             {

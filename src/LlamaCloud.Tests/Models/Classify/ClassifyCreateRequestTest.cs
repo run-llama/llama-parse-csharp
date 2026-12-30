@@ -24,6 +24,7 @@ public class ClassifyCreateRequestTest : TestBase
                     },
                 ],
                 AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -70,6 +71,7 @@ public class ClassifyCreateRequestTest : TestBase
                 },
             ],
             AllowNoMatch = AllowNoMatch.Forbid,
+            DisableCache = true,
             Mode = Mode.Fast,
             ParsingConfiguration = new()
             {
@@ -140,6 +142,7 @@ public class ClassifyCreateRequestTest : TestBase
                     },
                 ],
                 AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -200,6 +203,7 @@ public class ClassifyCreateRequestTest : TestBase
                     },
                 ],
                 AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -253,6 +257,7 @@ public class ClassifyCreateRequestTest : TestBase
                 },
             ],
             AllowNoMatch = AllowNoMatch.Forbid,
+            DisableCache = true,
             Mode = Mode.Fast,
             ParsingConfiguration = new()
             {
@@ -329,6 +334,7 @@ public class ClassifyCreateRequestTest : TestBase
                     },
                 ],
                 AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -465,6 +471,7 @@ public class ClassifyCreateRequestTest : TestBase
                     },
                 ],
                 AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {

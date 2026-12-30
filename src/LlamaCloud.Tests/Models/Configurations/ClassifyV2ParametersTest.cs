@@ -22,6 +22,7 @@ public class ClassifyV2ParametersTest : TestBase
                 },
             ],
             AllowNoMatch = AllowNoMatch.Forbid,
+            DisableCache = true,
             Mode = Mode.Fast,
             ParsingConfiguration = new()
             {
@@ -42,6 +43,7 @@ public class ClassifyV2ParametersTest : TestBase
             },
         ];
         ApiEnum<string, AllowNoMatch> expectedAllowNoMatch = AllowNoMatch.Forbid;
+        bool expectedDisableCache = true;
         ApiEnum<string, Mode> expectedMode = Mode.Fast;
         ParsingConfiguration expectedParsingConfiguration = new()
         {
@@ -58,6 +60,7 @@ public class ClassifyV2ParametersTest : TestBase
             Assert.Equal(expectedRules[i], model.Rules[i]);
         }
         Assert.Equal(expectedAllowNoMatch, model.AllowNoMatch);
+        Assert.Equal(expectedDisableCache, model.DisableCache);
         Assert.Equal(expectedMode, model.Mode);
         Assert.Equal(expectedParsingConfiguration, model.ParsingConfiguration);
         Assert.Equal(expectedVersion, model.Version);
@@ -77,6 +80,7 @@ public class ClassifyV2ParametersTest : TestBase
                 },
             ],
             AllowNoMatch = AllowNoMatch.Forbid,
+            DisableCache = true,
             Mode = Mode.Fast,
             ParsingConfiguration = new()
             {
@@ -110,6 +114,7 @@ public class ClassifyV2ParametersTest : TestBase
                 },
             ],
             AllowNoMatch = AllowNoMatch.Forbid,
+            DisableCache = true,
             Mode = Mode.Fast,
             ParsingConfiguration = new()
             {
@@ -137,6 +142,7 @@ public class ClassifyV2ParametersTest : TestBase
             },
         ];
         ApiEnum<string, AllowNoMatch> expectedAllowNoMatch = AllowNoMatch.Forbid;
+        bool expectedDisableCache = true;
         ApiEnum<string, Mode> expectedMode = Mode.Fast;
         ParsingConfiguration expectedParsingConfiguration = new()
         {
@@ -153,6 +159,7 @@ public class ClassifyV2ParametersTest : TestBase
             Assert.Equal(expectedRules[i], deserialized.Rules[i]);
         }
         Assert.Equal(expectedAllowNoMatch, deserialized.AllowNoMatch);
+        Assert.Equal(expectedDisableCache, deserialized.DisableCache);
         Assert.Equal(expectedMode, deserialized.Mode);
         Assert.Equal(expectedParsingConfiguration, deserialized.ParsingConfiguration);
         Assert.Equal(expectedVersion, deserialized.Version);
@@ -172,6 +179,7 @@ public class ClassifyV2ParametersTest : TestBase
                 },
             ],
             AllowNoMatch = AllowNoMatch.Forbid,
+            DisableCache = true,
             Mode = Mode.Fast,
             ParsingConfiguration = new()
             {
@@ -208,6 +216,8 @@ public class ClassifyV2ParametersTest : TestBase
             Version = "latest",
         };
 
+        Assert.Null(model.DisableCache);
+        Assert.False(model.RawData.ContainsKey("disable_cache"));
         Assert.Null(model.Mode);
         Assert.False(model.RawData.ContainsKey("mode"));
     }
@@ -261,9 +271,12 @@ public class ClassifyV2ParametersTest : TestBase
             Version = "latest",
 
             // Null should be interpreted as omitted for these properties
+            DisableCache = null,
             Mode = null,
         };
 
+        Assert.Null(model.DisableCache);
+        Assert.False(model.RawData.ContainsKey("disable_cache"));
         Assert.Null(model.Mode);
         Assert.False(model.RawData.ContainsKey("mode"));
     }
@@ -291,6 +304,7 @@ public class ClassifyV2ParametersTest : TestBase
             Version = "latest",
 
             // Null should be interpreted as omitted for these properties
+            DisableCache = null,
             Mode = null,
         };
 
@@ -310,6 +324,7 @@ public class ClassifyV2ParametersTest : TestBase
                     Type = "invoice",
                 },
             ],
+            DisableCache = true,
             Mode = Mode.Fast,
         };
 
@@ -334,6 +349,7 @@ public class ClassifyV2ParametersTest : TestBase
                     Type = "invoice",
                 },
             ],
+            DisableCache = true,
             Mode = Mode.Fast,
         };
 
@@ -353,6 +369,7 @@ public class ClassifyV2ParametersTest : TestBase
                     Type = "invoice",
                 },
             ],
+            DisableCache = true,
             Mode = Mode.Fast,
 
             AllowNoMatch = null,
@@ -381,6 +398,7 @@ public class ClassifyV2ParametersTest : TestBase
                     Type = "invoice",
                 },
             ],
+            DisableCache = true,
             Mode = Mode.Fast,
 
             AllowNoMatch = null,
@@ -405,6 +423,7 @@ public class ClassifyV2ParametersTest : TestBase
                 },
             ],
             AllowNoMatch = AllowNoMatch.Forbid,
+            DisableCache = true,
             Mode = Mode.Fast,
             ParsingConfiguration = new()
             {

@@ -26,6 +26,7 @@ public class ClassifyListResponseTest : TestBase
                     },
                 ],
                 AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -82,6 +83,7 @@ public class ClassifyListResponseTest : TestBase
                 },
             ],
             AllowNoMatch = AllowNoMatch.Forbid,
+            DisableCache = true,
             Mode = Mode.Fast,
             ParsingConfiguration = new()
             {
@@ -167,6 +169,7 @@ public class ClassifyListResponseTest : TestBase
                     },
                 ],
                 AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -237,6 +240,7 @@ public class ClassifyListResponseTest : TestBase
                     },
                 ],
                 AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -300,6 +304,7 @@ public class ClassifyListResponseTest : TestBase
                 },
             ],
             AllowNoMatch = AllowNoMatch.Forbid,
+            DisableCache = true,
             Mode = Mode.Fast,
             ParsingConfiguration = new()
             {
@@ -385,6 +390,7 @@ public class ClassifyListResponseTest : TestBase
                     },
                 ],
                 AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -449,6 +455,7 @@ public class ClassifyListResponseTest : TestBase
                     },
                 ],
                 AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -505,6 +512,7 @@ public class ClassifyListResponseTest : TestBase
                     },
                 ],
                 AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -560,6 +568,7 @@ public class ClassifyListResponseTest : TestBase
                     },
                 ],
                 AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -619,6 +628,7 @@ public class ClassifyListResponseTest : TestBase
                     },
                 ],
                 AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -677,6 +687,7 @@ public class ClassifyListResponseTest : TestBase
                     },
                 ],
                 AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -737,6 +748,7 @@ public class ClassifyListResponseTest : TestBase
                     },
                 ],
                 AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -782,6 +794,7 @@ public class ClassifyListResponseTest : TestBase
                     },
                 ],
                 AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -851,6 +864,7 @@ public class ClassifyListResponseTest : TestBase
                     },
                 ],
                 AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -905,6 +919,7 @@ public class ClassifyListResponseTest : TestBase
                     },
                 ],
                 AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {

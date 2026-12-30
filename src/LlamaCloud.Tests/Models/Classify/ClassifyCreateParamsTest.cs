@@ -27,6 +27,7 @@ public class ClassifyCreateParamsTest : TestBase
                     },
                 ],
                 AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -71,6 +72,7 @@ public class ClassifyCreateParamsTest : TestBase
                 },
             ],
             AllowNoMatch = AllowNoMatch.Forbid,
+            DisableCache = true,
             Mode = Mode.Fast,
             ParsingConfiguration = new()
             {
@@ -231,6 +233,7 @@ public class ClassifyCreateParamsTest : TestBase
                     },
                 ],
                 AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {

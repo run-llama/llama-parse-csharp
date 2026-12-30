@@ -50,6 +50,27 @@ public sealed record class ClassifyConfiguration : JsonModel
     }
 
     /// <summary>
+    /// Disable reuse and storage of Classify results
+    /// </summary>
+    public bool? DisableCache
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<bool>("disable_cache");
+        }
+        init
+        {
+            if (value == null)
+            {
+                return;
+            }
+
+            this._rawData.Set("disable_cache", value);
+        }
+    }
+
+    /// <summary>
     /// Classify execution mode
     /// </summary>
     public ApiEnum<string, Mode>? Mode
@@ -104,6 +125,7 @@ public sealed record class ClassifyConfiguration : JsonModel
             item.Validate();
         }
         this.AllowNoMatch?.Validate();
+        _ = this.DisableCache;
         this.Mode?.Validate();
         this.ParsingConfiguration?.Validate();
         _ = this.Version;

@@ -239,7 +239,7 @@ public record class ConfigurationUpdateParamsParameters : ModelBase
         get
         {
             return Match<bool?>(
-                classifyV2: (_) => null,
+                classifyV2: (x) => x.DisableCache,
                 extractV2: (x) => x.DisableCache,
                 parseV2: (x) => x.DisableCache,
                 splitV1: (x) => x.DisableCache,

@@ -23,6 +23,7 @@ public class ConfigurationServiceTest : TestBase
                         },
                     ],
                     AllowNoMatch = AllowNoMatch.Forbid,
+                    DisableCache = true,
                     Mode = Mode.Fast,
                     ParsingConfiguration = new()
                     {

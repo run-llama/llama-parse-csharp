@@ -26,6 +26,7 @@ public class ConfigurationCreateTest : TestBase
                     },
                 ],
                 AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -49,6 +50,7 @@ public class ConfigurationCreateTest : TestBase
                 },
             ],
             AllowNoMatch = AllowNoMatch.Forbid,
+            DisableCache = true,
             Mode = Mode.Fast,
             ParsingConfiguration = new()
             {
@@ -80,6 +82,7 @@ public class ConfigurationCreateTest : TestBase
                     },
                 ],
                 AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -117,6 +120,7 @@ public class ConfigurationCreateTest : TestBase
                     },
                 ],
                 AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -147,6 +151,7 @@ public class ConfigurationCreateTest : TestBase
                 },
             ],
             AllowNoMatch = AllowNoMatch.Forbid,
+            DisableCache = true,
             Mode = Mode.Fast,
             ParsingConfiguration = new()
             {
@@ -178,6 +183,7 @@ public class ConfigurationCreateTest : TestBase
                     },
                 ],
                 AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -209,6 +215,7 @@ public class ConfigurationCreateTest : TestBase
                     },
                 ],
                 AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -242,6 +249,7 @@ public class ConfigurationCreateParametersTest : TestBase
                 },
             ],
             AllowNoMatch = AllowNoMatch.Forbid,
+            DisableCache = true,
             Mode = Mode.Fast,
             ParsingConfiguration = new()
             {
@@ -554,6 +562,7 @@ public class ConfigurationCreateParametersTest : TestBase
                 },
             ],
             AllowNoMatch = AllowNoMatch.Forbid,
+            DisableCache = true,
             Mode = Mode.Fast,
             ParsingConfiguration = new()
             {
