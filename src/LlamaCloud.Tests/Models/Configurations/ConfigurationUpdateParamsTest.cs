@@ -458,6 +458,7 @@ public class ConfigurationUpdateParamsParametersTest : TestBase
             new Configurations::SplitV1Parameters()
             {
                 Categories = [new() { Name = "x", Description = "x" }],
+                DisableCache = true,
                 ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
                 ParseTier = Configurations::SplitV1ParametersParseTier.Fast,
                 SplittingStrategy = new()
@@ -807,6 +808,7 @@ public class ConfigurationUpdateParamsParametersTest : TestBase
             new Configurations::SplitV1Parameters()
             {
                 Categories = [new() { Name = "x", Description = "x" }],
+                DisableCache = true,
                 ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
                 ParseTier = Configurations::SplitV1ParametersParseTier.Fast,
                 SplittingStrategy = new()

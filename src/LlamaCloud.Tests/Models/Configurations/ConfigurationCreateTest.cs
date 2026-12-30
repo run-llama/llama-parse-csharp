@@ -498,6 +498,7 @@ public class ConfigurationCreateParametersTest : TestBase
         ConfigurationCreateParameters value = new SplitV1Parameters()
         {
             Categories = [new() { Name = "x", Description = "x" }],
+            DisableCache = true,
             ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
             ParseTier = SplitV1ParametersParseTier.Fast,
             SplittingStrategy = new()
@@ -827,6 +828,7 @@ public class ConfigurationCreateParametersTest : TestBase
         ConfigurationCreateParameters value = new SplitV1Parameters()
         {
             Categories = [new() { Name = "x", Description = "x" }],
+            DisableCache = true,
             ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
             ParseTier = SplitV1ParametersParseTier.Fast,
             SplittingStrategy = new()

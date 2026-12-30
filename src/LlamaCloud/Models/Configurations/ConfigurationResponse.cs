@@ -203,7 +203,7 @@ public record class ConfigurationResponseParameters : ModelBase
                 classifyV2: (_) => null,
                 extractV2: (x) => x.DisableCache,
                 parseV2: (x) => x.DisableCache,
-                splitV1: (_) => null,
+                splitV1: (x) => x.DisableCache,
                 spreadsheetV1: (_) => null,
                 untyped: (_) => null
             );
