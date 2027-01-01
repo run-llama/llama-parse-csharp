@@ -25,6 +25,8 @@ public class ConfigurationCreateTest : TestBase
                         Type = "invoice",
                     },
                 ],
+                AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -32,6 +34,7 @@ public class ConfigurationCreateTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
         };
 
@@ -46,6 +49,8 @@ public class ConfigurationCreateTest : TestBase
                     Type = "invoice",
                 },
             ],
+            AllowNoMatch = AllowNoMatch.Forbid,
+            DisableCache = true,
             Mode = Mode.Fast,
             ParsingConfiguration = new()
             {
@@ -53,6 +58,7 @@ public class ConfigurationCreateTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
         };
 
         Assert.Equal(expectedName, model.Name);
@@ -75,6 +81,8 @@ public class ConfigurationCreateTest : TestBase
                         Type = "invoice",
                     },
                 ],
+                AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -82,6 +90,7 @@ public class ConfigurationCreateTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
         };
 
@@ -110,6 +119,8 @@ public class ConfigurationCreateTest : TestBase
                         Type = "invoice",
                     },
                 ],
+                AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -117,6 +128,7 @@ public class ConfigurationCreateTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
         };
 
@@ -138,6 +150,8 @@ public class ConfigurationCreateTest : TestBase
                     Type = "invoice",
                 },
             ],
+            AllowNoMatch = AllowNoMatch.Forbid,
+            DisableCache = true,
             Mode = Mode.Fast,
             ParsingConfiguration = new()
             {
@@ -145,6 +159,7 @@ public class ConfigurationCreateTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
         };
 
         Assert.Equal(expectedName, deserialized.Name);
@@ -167,6 +182,8 @@ public class ConfigurationCreateTest : TestBase
                         Type = "invoice",
                     },
                 ],
+                AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -174,6 +191,7 @@ public class ConfigurationCreateTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
         };
 
@@ -196,6 +214,8 @@ public class ConfigurationCreateTest : TestBase
                         Type = "invoice",
                     },
                 ],
+                AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -203,6 +223,7 @@ public class ConfigurationCreateTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
         };
 
@@ -227,6 +248,8 @@ public class ConfigurationCreateParametersTest : TestBase
                     Type = "invoice",
                 },
             ],
+            AllowNoMatch = AllowNoMatch.Forbid,
+            DisableCache = true,
             Mode = Mode.Fast,
             ParsingConfiguration = new()
             {
@@ -234,6 +257,7 @@ public class ConfigurationCreateParametersTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
         };
         value.Validate();
     }
@@ -261,6 +285,7 @@ public class ConfigurationCreateParametersTest : TestBase
             DisableCache = true,
             Effort = Effort.Max,
             ExtractionTarget = ExtractionTarget.PerDoc,
+            MaxCreditsPerPage = 300,
             MaxPages = 10,
             ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
             ParseTier = ParseTier.Fast,
@@ -292,7 +317,7 @@ public class ConfigurationCreateParametersTest : TestBase
                 Top = 0,
             },
             DisableCache = true,
-            FastOptions = JsonSerializer.Deserialize<JsonElement>("{}"),
+            FastOptions = new() { PreserveTypographicPunctuation = true },
             InputOptions = new()
             {
                 Html = new()
@@ -301,7 +326,7 @@ public class ConfigurationCreateParametersTest : TestBase
                     RemoveFixedElements = true,
                     RemoveNavigationElements = true,
                 },
-                Image = new() { CameraPhotoCorrection = true },
+                Image = new() { CameraPhotoCorrection = true, PageDewarp = true },
                 Pdf = JsonSerializer.Deserialize<JsonElement>("{}"),
                 Presentation = new()
                 {
@@ -312,6 +337,7 @@ public class ConfigurationCreateParametersTest : TestBase
                 Spreadsheet = new()
                 {
                     DetectSubTablesInSheets = true,
+                    ExtractCellStyles = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
                 },
@@ -327,6 +353,8 @@ public class ConfigurationCreateParametersTest : TestBase
                     AnnotateLineNumbers = true,
                     AnnotateLinks = true,
                     AnnotateRevisions = true,
+                    ChartsAsImages = true,
+                    DiagramsAsImages = true,
                     InlineImages = true,
                     Tables = new()
                     {
@@ -478,6 +506,7 @@ public class ConfigurationCreateParametersTest : TestBase
         ConfigurationCreateParameters value = new SplitV1Parameters()
         {
             Categories = [new() { Name = "x", Description = "x" }],
+            DisableCache = true,
             ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
             ParseTier = SplitV1ParametersParseTier.Fast,
             SplittingStrategy = new()
@@ -532,6 +561,8 @@ public class ConfigurationCreateParametersTest : TestBase
                     Type = "invoice",
                 },
             ],
+            AllowNoMatch = AllowNoMatch.Forbid,
+            DisableCache = true,
             Mode = Mode.Fast,
             ParsingConfiguration = new()
             {
@@ -539,6 +570,7 @@ public class ConfigurationCreateParametersTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
         };
         string element = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
         var deserialized = JsonSerializer.Deserialize<ConfigurationCreateParameters>(
@@ -572,6 +604,7 @@ public class ConfigurationCreateParametersTest : TestBase
             DisableCache = true,
             Effort = Effort.Max,
             ExtractionTarget = ExtractionTarget.PerDoc,
+            MaxCreditsPerPage = 300,
             MaxPages = 10,
             ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
             ParseTier = ParseTier.Fast,
@@ -609,7 +642,7 @@ public class ConfigurationCreateParametersTest : TestBase
                 Top = 0,
             },
             DisableCache = true,
-            FastOptions = JsonSerializer.Deserialize<JsonElement>("{}"),
+            FastOptions = new() { PreserveTypographicPunctuation = true },
             InputOptions = new()
             {
                 Html = new()
@@ -618,7 +651,7 @@ public class ConfigurationCreateParametersTest : TestBase
                     RemoveFixedElements = true,
                     RemoveNavigationElements = true,
                 },
-                Image = new() { CameraPhotoCorrection = true },
+                Image = new() { CameraPhotoCorrection = true, PageDewarp = true },
                 Pdf = JsonSerializer.Deserialize<JsonElement>("{}"),
                 Presentation = new()
                 {
@@ -629,6 +662,7 @@ public class ConfigurationCreateParametersTest : TestBase
                 Spreadsheet = new()
                 {
                     DetectSubTablesInSheets = true,
+                    ExtractCellStyles = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
                 },
@@ -644,6 +678,8 @@ public class ConfigurationCreateParametersTest : TestBase
                     AnnotateLineNumbers = true,
                     AnnotateLinks = true,
                     AnnotateRevisions = true,
+                    ChartsAsImages = true,
+                    DiagramsAsImages = true,
                     InlineImages = true,
                     Tables = new()
                     {
@@ -801,6 +837,7 @@ public class ConfigurationCreateParametersTest : TestBase
         ConfigurationCreateParameters value = new SplitV1Parameters()
         {
             Categories = [new() { Name = "x", Description = "x" }],
+            DisableCache = true,
             ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
             ParseTier = SplitV1ParametersParseTier.Fast,
             SplittingStrategy = new()

@@ -223,6 +223,27 @@ public sealed record class Configuration : JsonModel
     }
 
     /// <summary>
+    /// Disable reuse and storage of Split results.
+    /// </summary>
+    public bool? DisableCache
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<bool>("disable_cache");
+        }
+        init
+        {
+            if (value == null)
+            {
+                return;
+            }
+
+            this._rawData.Set("disable_cache", value);
+        }
+    }
+
+    /// <summary>
     /// Strategy for splitting documents.
     /// </summary>
     public SplittingStrategy? SplittingStrategy
@@ -264,6 +285,7 @@ public sealed record class Configuration : JsonModel
         {
             item.Validate();
         }
+        _ = this.DisableCache;
         this.SplittingStrategy?.Validate();
         _ = this.Version;
     }

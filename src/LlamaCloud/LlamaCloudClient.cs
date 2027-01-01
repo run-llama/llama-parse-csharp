@@ -96,12 +96,6 @@ public sealed class LlamaCloudClient : ILlamaCloudClient
         get { return _extract.Value; }
     }
 
-    readonly Lazy<IClassifierService> _classifier;
-    public IClassifierService Classifier
-    {
-        get { return _classifier.Value; }
-    }
-
     readonly Lazy<IBatchService> _batches;
     public IBatchService Batches
     {
@@ -136,6 +130,18 @@ public sealed class LlamaCloudClient : ILlamaCloudClient
     public IV2ProjectService V2Projects
     {
         get { return _v2Projects.Value; }
+    }
+
+    readonly Lazy<IOrganizationService> _organizations;
+    public IOrganizationService Organizations
+    {
+        get { return _organizations.Value; }
+    }
+
+    readonly Lazy<IRoleService> _roles;
+    public IRoleService Roles
+    {
+        get { return _roles.Value; }
     }
 
     readonly Lazy<IDataSinkService> _dataSinks;
@@ -209,13 +215,14 @@ public sealed class LlamaCloudClient : ILlamaCloudClient
         _split = new(() => new SplitService(this));
         _parsing = new(() => new ParsingService(this));
         _extract = new(() => new ExtractService(this));
-        _classifier = new(() => new ClassifierService(this));
         _batches = new(() => new BatchService(this));
         _classify = new(() => new ClassifyService(this));
         _configurations = new(() => new ConfigurationService(this));
         _webhookConfigs = new(() => new WebhookConfigService(this));
         _projects = new(() => new ProjectService(this));
         _v2Projects = new(() => new V2ProjectService(this));
+        _organizations = new(() => new OrganizationService(this));
+        _roles = new(() => new RoleService(this));
         _dataSinks = new(() => new DataSinkService(this));
         _extractionAgents = new(() => new ExtractionAgentService(this));
         _dataSources = new(() => new DataSourceService(this));
@@ -325,12 +332,6 @@ public sealed class LlamaCloudClientWithRawResponse : ILlamaCloudClientWithRawRe
         get { return _extract.Value; }
     }
 
-    readonly Lazy<IClassifierServiceWithRawResponse> _classifier;
-    public IClassifierServiceWithRawResponse Classifier
-    {
-        get { return _classifier.Value; }
-    }
-
     readonly Lazy<IBatchServiceWithRawResponse> _batches;
     public IBatchServiceWithRawResponse Batches
     {
@@ -365,6 +366,18 @@ public sealed class LlamaCloudClientWithRawResponse : ILlamaCloudClientWithRawRe
     public IV2ProjectServiceWithRawResponse V2Projects
     {
         get { return _v2Projects.Value; }
+    }
+
+    readonly Lazy<IOrganizationServiceWithRawResponse> _organizations;
+    public IOrganizationServiceWithRawResponse Organizations
+    {
+        get { return _organizations.Value; }
+    }
+
+    readonly Lazy<IRoleServiceWithRawResponse> _roles;
+    public IRoleServiceWithRawResponse Roles
+    {
+        get { return _roles.Value; }
     }
 
     readonly Lazy<IDataSinkServiceWithRawResponse> _dataSinks;
@@ -629,13 +642,14 @@ public sealed class LlamaCloudClientWithRawResponse : ILlamaCloudClientWithRawRe
         _split = new(() => new SplitServiceWithRawResponse(this));
         _parsing = new(() => new ParsingServiceWithRawResponse(this));
         _extract = new(() => new ExtractServiceWithRawResponse(this));
-        _classifier = new(() => new ClassifierServiceWithRawResponse(this));
         _batches = new(() => new BatchServiceWithRawResponse(this));
         _classify = new(() => new ClassifyServiceWithRawResponse(this));
         _configurations = new(() => new ConfigurationServiceWithRawResponse(this));
         _webhookConfigs = new(() => new WebhookConfigServiceWithRawResponse(this));
         _projects = new(() => new ProjectServiceWithRawResponse(this));
         _v2Projects = new(() => new V2ProjectServiceWithRawResponse(this));
+        _organizations = new(() => new OrganizationServiceWithRawResponse(this));
+        _roles = new(() => new RoleServiceWithRawResponse(this));
         _dataSinks = new(() => new DataSinkServiceWithRawResponse(this));
         _extractionAgents = new(() => new ExtractionAgentServiceWithRawResponse(this));
         _dataSources = new(() => new DataSourceServiceWithRawResponse(this));

@@ -36,6 +36,41 @@ public sealed record class ClassifyConfiguration : JsonModel
     }
 
     /// <summary>
+    /// Whether the result type may be null. 'include' (default) allows it; 'forbid'
+    /// requires a rule type.
+    /// </summary>
+    public ApiEnum<string, AllowNoMatch>? AllowNoMatch
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<ApiEnum<string, AllowNoMatch>>("allow_no_match");
+        }
+        init { this._rawData.Set("allow_no_match", value); }
+    }
+
+    /// <summary>
+    /// Disable reuse and storage of Classify results
+    /// </summary>
+    public bool? DisableCache
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<bool>("disable_cache");
+        }
+        init
+        {
+            if (value == null)
+            {
+                return;
+            }
+
+            this._rawData.Set("disable_cache", value);
+        }
+    }
+
+    /// <summary>
     /// Classify execution mode
     /// </summary>
     public ApiEnum<string, Mode>? Mode
@@ -69,6 +104,19 @@ public sealed record class ClassifyConfiguration : JsonModel
         init { this._rawData.Set("parsing_configuration", value); }
     }
 
+    /// <summary>
+    /// Classify version to run, such as '1.0.1'. Omit or use 'latest' for the newest release.
+    /// </summary>
+    public string? Version
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("version");
+        }
+        init { this._rawData.Set("version", value); }
+    }
+
     /// <inheritdoc/>
     public override void Validate()
     {
@@ -76,8 +124,11 @@ public sealed record class ClassifyConfiguration : JsonModel
         {
             item.Validate();
         }
+        this.AllowNoMatch?.Validate();
+        _ = this.DisableCache;
         this.Mode?.Validate();
         this.ParsingConfiguration?.Validate();
+        _ = this.Version;
     }
 
     public ClassifyConfiguration() { }
@@ -197,6 +248,54 @@ class RuleFromRaw : IFromRawJson<Rule>
     /// <inheritdoc/>
     public Rule FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData) =>
         Rule.FromRawUnchecked(rawData);
+}
+
+/// <summary>
+/// Whether the result type may be null. 'include' (default) allows it; 'forbid'
+/// requires a rule type.
+/// </summary>
+[JsonConverter(typeof(AllowNoMatchConverter))]
+public enum AllowNoMatch
+{
+    Forbid,
+    Include,
+}
+
+sealed class AllowNoMatchConverter : JsonConverter<AllowNoMatch>
+{
+    public override AllowNoMatch Read(
+        ref Utf8JsonReader reader,
+        Type typeToConvert,
+        JsonSerializerOptions options
+    )
+    {
+        return JsonSerializer.Deserialize<string>(ref reader, options) switch
+        {
+            "forbid" => AllowNoMatch.Forbid,
+            "include" => AllowNoMatch.Include,
+            _ => (AllowNoMatch)(-1),
+        };
+    }
+
+    public override void Write(
+        Utf8JsonWriter writer,
+        AllowNoMatch value,
+        JsonSerializerOptions options
+    )
+    {
+        JsonSerializer.Serialize(
+            writer,
+            value switch
+            {
+                AllowNoMatch.Forbid => "forbid",
+                AllowNoMatch.Include => "include",
+                _ => throw new LlamaCloudInvalidDataException(
+                    string.Format("Invalid value '{0}' in {1}", value, nameof(value))
+                ),
+            },
+            options
+        );
+    }
 }
 
 /// <summary>

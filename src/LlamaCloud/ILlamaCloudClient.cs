@@ -59,8 +59,6 @@ public interface ILlamaCloudClient : IDisposable
 
     IExtractService Extract { get; }
 
-    IClassifierService Classifier { get; }
-
     IBatchService Batches { get; }
 
     IClassifyService Classify { get; }
@@ -72,6 +70,10 @@ public interface ILlamaCloudClient : IDisposable
     IProjectService Projects { get; }
 
     IV2ProjectService V2Projects { get; }
+
+    IOrganizationService Organizations { get; }
+
+    IRoleService Roles { get; }
 
     IDataSinkService DataSinks { get; }
 
@@ -131,8 +133,6 @@ public interface ILlamaCloudClientWithRawResponse : IDisposable
 
     IExtractServiceWithRawResponse Extract { get; }
 
-    IClassifierServiceWithRawResponse Classifier { get; }
-
     IBatchServiceWithRawResponse Batches { get; }
 
     IClassifyServiceWithRawResponse Classify { get; }
@@ -144,6 +144,10 @@ public interface ILlamaCloudClientWithRawResponse : IDisposable
     IProjectServiceWithRawResponse Projects { get; }
 
     IV2ProjectServiceWithRawResponse V2Projects { get; }
+
+    IOrganizationServiceWithRawResponse Organizations { get; }
+
+    IRoleServiceWithRawResponse Roles { get; }
 
     IDataSinkServiceWithRawResponse DataSinks { get; }
 

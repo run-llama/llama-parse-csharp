@@ -12,6 +12,7 @@ public class FileListParamsTest : TestBase
         var parameters = new FileListParams
         {
             DirectoryID = "directory_id",
+            DirectoryFileIds = ["string"],
             DisplayName = "display_name",
             DisplayNameContains = "display_name_contains",
             Expand = ["string", "string"],
@@ -27,6 +28,7 @@ public class FileListParamsTest : TestBase
         };
 
         string expectedDirectoryID = "directory_id";
+        List<string> expectedDirectoryFileIds = ["string"];
         string expectedDisplayName = "display_name";
         string expectedDisplayNameContains = "display_name_contains";
         List<string> expectedExpand = ["string", "string"];
@@ -45,6 +47,12 @@ public class FileListParamsTest : TestBase
         );
 
         Assert.Equal(expectedDirectoryID, parameters.DirectoryID);
+        Assert.NotNull(parameters.DirectoryFileIds);
+        Assert.Equal(expectedDirectoryFileIds.Count, parameters.DirectoryFileIds.Count);
+        for (int i = 0; i < expectedDirectoryFileIds.Count; i++)
+        {
+            Assert.Equal(expectedDirectoryFileIds[i], parameters.DirectoryFileIds[i]);
+        }
         Assert.Equal(expectedDisplayName, parameters.DisplayName);
         Assert.Equal(expectedDisplayNameContains, parameters.DisplayNameContains);
         Assert.NotNull(parameters.Expand);
@@ -70,6 +78,7 @@ public class FileListParamsTest : TestBase
         var parameters = new FileListParams
         {
             DirectoryID = "directory_id",
+            DirectoryFileIds = ["string"],
             DisplayName = "display_name",
             DisplayNameContains = "display_name_contains",
             Expand = ["string", "string"],
@@ -93,6 +102,7 @@ public class FileListParamsTest : TestBase
         var parameters = new FileListParams
         {
             DirectoryID = "directory_id",
+            DirectoryFileIds = ["string"],
             DisplayName = "display_name",
             DisplayNameContains = "display_name_contains",
             Expand = ["string", "string"],
@@ -118,6 +128,8 @@ public class FileListParamsTest : TestBase
     {
         var parameters = new FileListParams { DirectoryID = "directory_id", IncludeDeleted = true };
 
+        Assert.Null(parameters.DirectoryFileIds);
+        Assert.False(parameters.RawQueryData.ContainsKey("directory_file_ids"));
         Assert.Null(parameters.DisplayName);
         Assert.False(parameters.RawQueryData.ContainsKey("display_name"));
         Assert.Null(parameters.DisplayNameContains);
@@ -150,6 +162,7 @@ public class FileListParamsTest : TestBase
             DirectoryID = "directory_id",
             IncludeDeleted = true,
 
+            DirectoryFileIds = null,
             DisplayName = null,
             DisplayNameContains = null,
             Expand = null,
@@ -163,6 +176,8 @@ public class FileListParamsTest : TestBase
             UpdatedAtOnOrBefore = null,
         };
 
+        Assert.Null(parameters.DirectoryFileIds);
+        Assert.True(parameters.RawQueryData.ContainsKey("directory_file_ids"));
         Assert.Null(parameters.DisplayName);
         Assert.True(parameters.RawQueryData.ContainsKey("display_name"));
         Assert.Null(parameters.DisplayNameContains);
@@ -193,6 +208,7 @@ public class FileListParamsTest : TestBase
         FileListParams parameters = new()
         {
             DirectoryID = "directory_id",
+            DirectoryFileIds = ["string"],
             DisplayName = "display_name",
             DisplayNameContains = "display_name_contains",
             Expand = ["string", "string"],
@@ -212,7 +228,7 @@ public class FileListParamsTest : TestBase
         Assert.True(
             TestBase.UrisEqual(
                 new Uri(
-                    "https://api.cloud.llamaindex.ai/api/v1/beta/directories/directory_id/files?display_name=display_name&display_name_contains=display_name_contains&expand=string&expand=string&file_id=file_id&include_deleted=true&organization_id=182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e&page_size=1&page_token=page_token&project_id=182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e&unique_id=unique_id&updated_at_on_or_after=2019-12-27T18%3a11%3a19.117%2b00%3a00&updated_at_on_or_before=2019-12-27T18%3a11%3a19.117%2b00%3a00"
+                    "https://api.cloud.llamaindex.ai/api/v1/beta/directories/directory_id/files?directory_file_ids=string&display_name=display_name&display_name_contains=display_name_contains&expand=string&expand=string&file_id=file_id&include_deleted=true&organization_id=182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e&page_size=1&page_token=page_token&project_id=182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e&unique_id=unique_id&updated_at_on_or_after=2019-12-27T18%3a11%3a19.117%2b00%3a00&updated_at_on_or_before=2019-12-27T18%3a11%3a19.117%2b00%3a00"
                 ),
                 url
             )
@@ -225,6 +241,7 @@ public class FileListParamsTest : TestBase
         var parameters = new FileListParams
         {
             DirectoryID = "directory_id",
+            DirectoryFileIds = ["string"],
             DisplayName = "display_name",
             DisplayNameContains = "display_name_contains",
             Expand = ["string", "string"],

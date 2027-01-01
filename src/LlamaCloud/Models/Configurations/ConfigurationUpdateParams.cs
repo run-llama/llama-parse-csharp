@@ -239,10 +239,10 @@ public record class ConfigurationUpdateParamsParameters : ModelBase
         get
         {
             return Match<bool?>(
-                classifyV2: (_) => null,
+                classifyV2: (x) => x.DisableCache,
                 extractV2: (x) => x.DisableCache,
                 parseV2: (x) => x.DisableCache,
-                splitV1: (_) => null,
+                splitV1: (x) => x.DisableCache,
                 spreadsheetV1: (_) => null,
                 untyped: (_) => null
             );
@@ -868,6 +868,7 @@ public sealed record class ConfigurationUpdateParamsParametersSpreadsheetV1 : Js
     /// Deprecated: controlled by `tier`. Whether to generate additional metadata
     /// (title, description) for each extracted region. Honored only on `agentic`.
     /// </summary>
+    [Obsolete("deprecated")]
     public bool? GenerateAdditionalMetadata
     {
         get
@@ -933,6 +934,7 @@ public sealed record class ConfigurationUpdateParamsParametersSpreadsheetV1 : Js
     /// 'financial-precise'. Default None uses the general-purpose pipeline. Honored
     /// only on `agentic`.
     /// </summary>
+    [Obsolete("deprecated")]
     public string? Specialization
     {
         get
@@ -947,6 +949,7 @@ public sealed record class ConfigurationUpdateParamsParametersSpreadsheetV1 : Js
     /// Deprecated: controlled by `tier`. Influences how likely similar-looking regions
     /// are merged into a single table. Honored only on `agentic`.
     /// </summary>
+    [Obsolete("deprecated")]
     public ApiEnum<
         string,
         ConfigurationUpdateParamsParametersSpreadsheetV1TableMergeSensitivity
@@ -1001,6 +1004,7 @@ public sealed record class ConfigurationUpdateParamsParametersSpreadsheetV1 : Js
     /// Deprecated: controlled by `tier`. Enables experimental processing. Honored
     /// only on `agentic`.
     /// </summary>
+    [Obsolete("deprecated")]
     public bool? UseExperimentalProcessing
     {
         get
@@ -1094,6 +1098,7 @@ class ConfigurationUpdateParamsParametersSpreadsheetV1FromRaw
 /// Deprecated: controlled by `tier`. Influences how likely similar-looking regions
 /// are merged into a single table. Honored only on `agentic`.
 /// </summary>
+[Obsolete("deprecated")]
 [JsonConverter(
     typeof(ConfigurationUpdateParamsParametersSpreadsheetV1TableMergeSensitivityConverter)
 )]

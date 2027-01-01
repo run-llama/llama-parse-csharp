@@ -31,6 +31,7 @@ public class ExtractConfigurationTest : TestBase
             DisableCache = true,
             Effort = Effort.Max,
             ExtractionTarget = ExtractionTarget.PerDoc,
+            MaxCreditsPerPage = 300,
             MaxPages = 10,
             ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
             ParseTier = ParseTier.Fast,
@@ -61,6 +62,7 @@ public class ExtractConfigurationTest : TestBase
         bool expectedDisableCache = true;
         ApiEnum<string, Effort> expectedEffort = Effort.Max;
         ApiEnum<string, ExtractionTarget> expectedExtractionTarget = ExtractionTarget.PerDoc;
+        long expectedMaxCreditsPerPage = 300;
         long expectedMaxPages = 10;
         string expectedParseConfigID = "cfg-11111111-2222-3333-4444-555555555555";
         ApiEnum<string, ParseTier> expectedParseTier = ParseTier.Fast;
@@ -85,6 +87,7 @@ public class ExtractConfigurationTest : TestBase
         Assert.Equal(expectedDisableCache, model.DisableCache);
         Assert.Equal(expectedEffort, model.Effort);
         Assert.Equal(expectedExtractionTarget, model.ExtractionTarget);
+        Assert.Equal(expectedMaxCreditsPerPage, model.MaxCreditsPerPage);
         Assert.Equal(expectedMaxPages, model.MaxPages);
         Assert.Equal(expectedParseConfigID, model.ParseConfigID);
         Assert.Equal(expectedParseTier, model.ParseTier);
@@ -124,6 +127,7 @@ public class ExtractConfigurationTest : TestBase
             DisableCache = true,
             Effort = Effort.Max,
             ExtractionTarget = ExtractionTarget.PerDoc,
+            MaxCreditsPerPage = 300,
             MaxPages = 10,
             ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
             ParseTier = ParseTier.Fast,
@@ -168,6 +172,7 @@ public class ExtractConfigurationTest : TestBase
             DisableCache = true,
             Effort = Effort.Max,
             ExtractionTarget = ExtractionTarget.PerDoc,
+            MaxCreditsPerPage = 300,
             MaxPages = 10,
             ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
             ParseTier = ParseTier.Fast,
@@ -205,6 +210,7 @@ public class ExtractConfigurationTest : TestBase
         bool expectedDisableCache = true;
         ApiEnum<string, Effort> expectedEffort = Effort.Max;
         ApiEnum<string, ExtractionTarget> expectedExtractionTarget = ExtractionTarget.PerDoc;
+        long expectedMaxCreditsPerPage = 300;
         long expectedMaxPages = 10;
         string expectedParseConfigID = "cfg-11111111-2222-3333-4444-555555555555";
         ApiEnum<string, ParseTier> expectedParseTier = ParseTier.Fast;
@@ -229,6 +235,7 @@ public class ExtractConfigurationTest : TestBase
         Assert.Equal(expectedDisableCache, deserialized.DisableCache);
         Assert.Equal(expectedEffort, deserialized.Effort);
         Assert.Equal(expectedExtractionTarget, deserialized.ExtractionTarget);
+        Assert.Equal(expectedMaxCreditsPerPage, deserialized.MaxCreditsPerPage);
         Assert.Equal(expectedMaxPages, deserialized.MaxPages);
         Assert.Equal(expectedParseConfigID, deserialized.ParseConfigID);
         Assert.Equal(expectedParseTier, deserialized.ParseTier);
@@ -268,6 +275,7 @@ public class ExtractConfigurationTest : TestBase
             DisableCache = true,
             Effort = Effort.Max,
             ExtractionTarget = ExtractionTarget.PerDoc,
+            MaxCreditsPerPage = 300,
             MaxPages = 10,
             ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
             ParseTier = ParseTier.Fast,
@@ -301,6 +309,7 @@ public class ExtractConfigurationTest : TestBase
                 },
             },
             Effort = Effort.Max,
+            MaxCreditsPerPage = 300,
             MaxPages = 10,
             ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
             ParseTier = ParseTier.Fast,
@@ -346,6 +355,7 @@ public class ExtractConfigurationTest : TestBase
                 },
             },
             Effort = Effort.Max,
+            MaxCreditsPerPage = 300,
             MaxPages = 10,
             ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
             ParseTier = ParseTier.Fast,
@@ -376,6 +386,7 @@ public class ExtractConfigurationTest : TestBase
                 },
             },
             Effort = Effort.Max,
+            MaxCreditsPerPage = 300,
             MaxPages = 10,
             ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
             ParseTier = ParseTier.Fast,
@@ -431,6 +442,7 @@ public class ExtractConfigurationTest : TestBase
                 },
             },
             Effort = Effort.Max,
+            MaxCreditsPerPage = 300,
             MaxPages = 10,
             ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
             ParseTier = ParseTier.Fast,
@@ -482,6 +494,8 @@ public class ExtractConfigurationTest : TestBase
 
         Assert.Null(model.Effort);
         Assert.False(model.RawData.ContainsKey("effort"));
+        Assert.Null(model.MaxCreditsPerPage);
+        Assert.False(model.RawData.ContainsKey("max_credits_per_page"));
         Assert.Null(model.MaxPages);
         Assert.False(model.RawData.ContainsKey("max_pages"));
         Assert.Null(model.ParseConfigID);
@@ -553,6 +567,7 @@ public class ExtractConfigurationTest : TestBase
             Version = "latest",
 
             Effort = null,
+            MaxCreditsPerPage = null,
             MaxPages = null,
             ParseConfigID = null,
             ParseTier = null,
@@ -563,6 +578,8 @@ public class ExtractConfigurationTest : TestBase
 
         Assert.Null(model.Effort);
         Assert.True(model.RawData.ContainsKey("effort"));
+        Assert.Null(model.MaxCreditsPerPage);
+        Assert.True(model.RawData.ContainsKey("max_credits_per_page"));
         Assert.Null(model.MaxPages);
         Assert.True(model.RawData.ContainsKey("max_pages"));
         Assert.Null(model.ParseConfigID);
@@ -604,6 +621,7 @@ public class ExtractConfigurationTest : TestBase
             Version = "latest",
 
             Effort = null,
+            MaxCreditsPerPage = null,
             MaxPages = null,
             ParseConfigID = null,
             ParseTier = null,
@@ -638,6 +656,7 @@ public class ExtractConfigurationTest : TestBase
             DisableCache = true,
             Effort = Effort.Max,
             ExtractionTarget = ExtractionTarget.PerDoc,
+            MaxCreditsPerPage = 300,
             MaxPages = 10,
             ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
             ParseTier = ParseTier.Fast,

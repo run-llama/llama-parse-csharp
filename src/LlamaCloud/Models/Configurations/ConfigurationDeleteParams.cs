@@ -11,6 +11,9 @@ namespace LlamaCloud.Models.Configurations;
 /// <summary>
 /// Delete a product configuration.
 ///
+/// <para>Returns 409 and deletes nothing while the configuration is in use; the
+/// response lists what uses it.</para>
+///
 /// <para>NOTE: Do not inherit from this type outside the SDK unless you're okay with
 /// breaking changes in non-major versions. We may add new methods in the future that
 /// cause existing derived classes to break.</para>

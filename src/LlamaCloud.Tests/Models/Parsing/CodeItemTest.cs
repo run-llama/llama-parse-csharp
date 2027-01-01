@@ -31,6 +31,7 @@ public class CodeItemTest : TestBase
                     StartIndex = 0,
                 },
             ],
+            Description = "description",
             Language = "language",
             Type = Type.Code,
         };
@@ -53,6 +54,7 @@ public class CodeItemTest : TestBase
                 StartIndex = 0,
             },
         ];
+        string expectedDescription = "description";
         string expectedLanguage = "language";
         ApiEnum<string, Type> expectedType = Type.Code;
 
@@ -64,6 +66,7 @@ public class CodeItemTest : TestBase
         {
             Assert.Equal(expectedBbox[i], model.Bbox[i]);
         }
+        Assert.Equal(expectedDescription, model.Description);
         Assert.Equal(expectedLanguage, model.Language);
         Assert.Equal(expectedType, model.Type);
     }
@@ -91,6 +94,7 @@ public class CodeItemTest : TestBase
                     StartIndex = 0,
                 },
             ],
+            Description = "description",
             Language = "language",
             Type = Type.Code,
         };
@@ -124,6 +128,7 @@ public class CodeItemTest : TestBase
                     StartIndex = 0,
                 },
             ],
+            Description = "description",
             Language = "language",
             Type = Type.Code,
         };
@@ -153,6 +158,7 @@ public class CodeItemTest : TestBase
                 StartIndex = 0,
             },
         ];
+        string expectedDescription = "description";
         string expectedLanguage = "language";
         ApiEnum<string, Type> expectedType = Type.Code;
 
@@ -164,6 +170,7 @@ public class CodeItemTest : TestBase
         {
             Assert.Equal(expectedBbox[i], deserialized.Bbox[i]);
         }
+        Assert.Equal(expectedDescription, deserialized.Description);
         Assert.Equal(expectedLanguage, deserialized.Language);
         Assert.Equal(expectedType, deserialized.Type);
     }
@@ -191,6 +198,7 @@ public class CodeItemTest : TestBase
                     StartIndex = 0,
                 },
             ],
+            Description = "description",
             Language = "language",
             Type = Type.Code,
         };
@@ -221,6 +229,7 @@ public class CodeItemTest : TestBase
                     StartIndex = 0,
                 },
             ],
+            Description = "description",
             Language = "language",
         };
 
@@ -251,6 +260,7 @@ public class CodeItemTest : TestBase
                     StartIndex = 0,
                 },
             ],
+            Description = "description",
             Language = "language",
         };
 
@@ -280,6 +290,7 @@ public class CodeItemTest : TestBase
                     StartIndex = 0,
                 },
             ],
+            Description = "description",
             Language = "language",
 
             // Null should be interpreted as omitted for these properties
@@ -313,6 +324,7 @@ public class CodeItemTest : TestBase
                     StartIndex = 0,
                 },
             ],
+            Description = "description",
             Language = "language",
 
             // Null should be interpreted as omitted for these properties
@@ -334,6 +346,8 @@ public class CodeItemTest : TestBase
 
         Assert.Null(model.Bbox);
         Assert.False(model.RawData.ContainsKey("bbox"));
+        Assert.Null(model.Description);
+        Assert.False(model.RawData.ContainsKey("description"));
         Assert.Null(model.Language);
         Assert.False(model.RawData.ContainsKey("language"));
     }
@@ -361,11 +375,14 @@ public class CodeItemTest : TestBase
             Type = Type.Code,
 
             Bbox = null,
+            Description = null,
             Language = null,
         };
 
         Assert.Null(model.Bbox);
         Assert.True(model.RawData.ContainsKey("bbox"));
+        Assert.Null(model.Description);
+        Assert.True(model.RawData.ContainsKey("description"));
         Assert.Null(model.Language);
         Assert.True(model.RawData.ContainsKey("language"));
     }
@@ -380,6 +397,7 @@ public class CodeItemTest : TestBase
             Type = Type.Code,
 
             Bbox = null,
+            Description = null,
             Language = null,
         };
 
@@ -409,6 +427,7 @@ public class CodeItemTest : TestBase
                     StartIndex = 0,
                 },
             ],
+            Description = "description",
             Language = "language",
             Type = Type.Code,
         };

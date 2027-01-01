@@ -23,6 +23,8 @@ public class ClassifyCreateRequestTest : TestBase
                         Type = "invoice",
                     },
                 ],
+                AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -30,6 +32,7 @@ public class ClassifyCreateRequestTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
             ConfigurationID = "cfg-11111111-2222-3333-4444-555555555555",
             FileID = "dfl-aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
@@ -67,6 +70,8 @@ public class ClassifyCreateRequestTest : TestBase
                     Type = "invoice",
                 },
             ],
+            AllowNoMatch = AllowNoMatch.Forbid,
+            DisableCache = true,
             Mode = Mode.Fast,
             ParsingConfiguration = new()
             {
@@ -74,6 +79,7 @@ public class ClassifyCreateRequestTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
         };
         string expectedConfigurationID = "cfg-11111111-2222-3333-4444-555555555555";
         string expectedFileID = "dfl-aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee";
@@ -135,6 +141,8 @@ public class ClassifyCreateRequestTest : TestBase
                         Type = "invoice",
                     },
                 ],
+                AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -142,6 +150,7 @@ public class ClassifyCreateRequestTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
             ConfigurationID = "cfg-11111111-2222-3333-4444-555555555555",
             FileID = "dfl-aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
@@ -193,6 +202,8 @@ public class ClassifyCreateRequestTest : TestBase
                         Type = "invoice",
                     },
                 ],
+                AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -200,6 +211,7 @@ public class ClassifyCreateRequestTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
             ConfigurationID = "cfg-11111111-2222-3333-4444-555555555555",
             FileID = "dfl-aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
@@ -244,6 +256,8 @@ public class ClassifyCreateRequestTest : TestBase
                     Type = "invoice",
                 },
             ],
+            AllowNoMatch = AllowNoMatch.Forbid,
+            DisableCache = true,
             Mode = Mode.Fast,
             ParsingConfiguration = new()
             {
@@ -251,6 +265,7 @@ public class ClassifyCreateRequestTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
         };
         string expectedConfigurationID = "cfg-11111111-2222-3333-4444-555555555555";
         string expectedFileID = "dfl-aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee";
@@ -318,6 +333,8 @@ public class ClassifyCreateRequestTest : TestBase
                         Type = "invoice",
                     },
                 ],
+                AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -325,6 +342,7 @@ public class ClassifyCreateRequestTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
             ConfigurationID = "cfg-11111111-2222-3333-4444-555555555555",
             FileID = "dfl-aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
@@ -452,6 +470,8 @@ public class ClassifyCreateRequestTest : TestBase
                         Type = "invoice",
                     },
                 ],
+                AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -459,6 +479,7 @@ public class ClassifyCreateRequestTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
             ConfigurationID = "cfg-11111111-2222-3333-4444-555555555555",
             FileID = "dfl-aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",

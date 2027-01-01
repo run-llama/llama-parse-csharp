@@ -1,39 +1,48 @@
 using System;
 using LlamaCloud.Core;
+using LlamaCloud.Services.Organizations;
 
-namespace LlamaCloud.Services.Classifier;
+namespace LlamaCloud.Services;
 
 /// <summary>
 /// NOTE: Do not inherit from this type outside the SDK unless you're okay with breaking
 /// changes in non-major versions. We may add new methods in the future that cause
 /// existing derived classes to break.
 /// </summary>
-public interface IJobService
+public interface IOrganizationService
 {
     /// <summary>
     /// Returns a view of this service that provides access to raw HTTP responses
     /// for each method.
     /// </summary>
-    IJobServiceWithRawResponse WithRawResponse { get; }
+    IOrganizationServiceWithRawResponse WithRawResponse { get; }
 
     /// <summary>
     /// Returns a view of this service with the given option modifications applied.
     ///
     /// <para>The original service is not modified.</para>
     /// </summary>
-    IJobService WithOptions(Func<ClientOptions, ClientOptions> modifier);
+    IOrganizationService WithOptions(Func<ClientOptions, ClientOptions> modifier);
+
+    IUserService Users { get; }
+
+    IGrantService Grants { get; }
 }
 
 /// <summary>
-/// A view of <see cref="IJobService"/> that provides access to raw
+/// A view of <see cref="IOrganizationService"/> that provides access to raw
 /// HTTP responses for each method.
 /// </summary>
-public interface IJobServiceWithRawResponse
+public interface IOrganizationServiceWithRawResponse
 {
     /// <summary>
     /// Returns a view of this service with the given option modifications applied.
     ///
     /// <para>The original service is not modified.</para>
     /// </summary>
-    IJobServiceWithRawResponse WithOptions(Func<ClientOptions, ClientOptions> modifier);
+    IOrganizationServiceWithRawResponse WithOptions(Func<ClientOptions, ClientOptions> modifier);
+
+    IUserServiceWithRawResponse Users { get; }
+
+    IGrantServiceWithRawResponse Grants { get; }
 }

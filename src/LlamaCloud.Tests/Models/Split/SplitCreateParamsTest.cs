@@ -21,6 +21,7 @@ public class SplitCreateParamsTest : TestBase
             Configuration = new()
             {
                 Categories = [new() { Name = "x", Description = "x" }],
+                DisableCache = true,
                 ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
                 ParseTier = ParseTier.Fast,
                 SplittingStrategy = new()
@@ -58,6 +59,7 @@ public class SplitCreateParamsTest : TestBase
         Configuration expectedConfiguration = new()
         {
             Categories = [new() { Name = "x", Description = "x" }],
+            DisableCache = true,
             ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
             ParseTier = ParseTier.Fast,
             SplittingStrategy = new()
@@ -200,6 +202,7 @@ public class SplitCreateParamsTest : TestBase
             Configuration = new()
             {
                 Categories = [new() { Name = "x", Description = "x" }],
+                DisableCache = true,
                 ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
                 ParseTier = ParseTier.Fast,
                 SplittingStrategy = new()
@@ -245,6 +248,7 @@ public class ConfigurationTest : TestBase
         var model = new Configuration
         {
             Categories = [new() { Name = "x", Description = "x" }],
+            DisableCache = true,
             ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
             ParseTier = ParseTier.Fast,
             SplittingStrategy = new()
@@ -259,6 +263,7 @@ public class ConfigurationTest : TestBase
         };
 
         List<Split::SplitCategory> expectedCategories = [new() { Name = "x", Description = "x" }];
+        bool expectedDisableCache = true;
         string expectedParseConfigID = "cfg-11111111-2222-3333-4444-555555555555";
         ApiEnum<string, ParseTier> expectedParseTier = ParseTier.Fast;
         SplittingStrategy expectedSplittingStrategy = new()
@@ -276,6 +281,7 @@ public class ConfigurationTest : TestBase
         {
             Assert.Equal(expectedCategories[i], model.Categories[i]);
         }
+        Assert.Equal(expectedDisableCache, model.DisableCache);
         Assert.Equal(expectedParseConfigID, model.ParseConfigID);
         Assert.Equal(expectedParseTier, model.ParseTier);
         Assert.Equal(expectedSplittingStrategy, model.SplittingStrategy);
@@ -289,6 +295,7 @@ public class ConfigurationTest : TestBase
         var model = new Configuration
         {
             Categories = [new() { Name = "x", Description = "x" }],
+            DisableCache = true,
             ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
             ParseTier = ParseTier.Fast,
             SplittingStrategy = new()
@@ -317,6 +324,7 @@ public class ConfigurationTest : TestBase
         var model = new Configuration
         {
             Categories = [new() { Name = "x", Description = "x" }],
+            DisableCache = true,
             ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
             ParseTier = ParseTier.Fast,
             SplittingStrategy = new()
@@ -338,6 +346,7 @@ public class ConfigurationTest : TestBase
         Assert.NotNull(deserialized);
 
         List<Split::SplitCategory> expectedCategories = [new() { Name = "x", Description = "x" }];
+        bool expectedDisableCache = true;
         string expectedParseConfigID = "cfg-11111111-2222-3333-4444-555555555555";
         ApiEnum<string, ParseTier> expectedParseTier = ParseTier.Fast;
         SplittingStrategy expectedSplittingStrategy = new()
@@ -355,6 +364,7 @@ public class ConfigurationTest : TestBase
         {
             Assert.Equal(expectedCategories[i], deserialized.Categories[i]);
         }
+        Assert.Equal(expectedDisableCache, deserialized.DisableCache);
         Assert.Equal(expectedParseConfigID, deserialized.ParseConfigID);
         Assert.Equal(expectedParseTier, deserialized.ParseTier);
         Assert.Equal(expectedSplittingStrategy, deserialized.SplittingStrategy);
@@ -368,6 +378,7 @@ public class ConfigurationTest : TestBase
         var model = new Configuration
         {
             Categories = [new() { Name = "x", Description = "x" }],
+            DisableCache = true,
             ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
             ParseTier = ParseTier.Fast,
             SplittingStrategy = new()
@@ -396,6 +407,8 @@ public class ConfigurationTest : TestBase
             Version = "latest",
         };
 
+        Assert.Null(model.DisableCache);
+        Assert.False(model.RawData.ContainsKey("disable_cache"));
         Assert.Null(model.SplittingStrategy);
         Assert.False(model.RawData.ContainsKey("splitting_strategy"));
     }
@@ -427,9 +440,12 @@ public class ConfigurationTest : TestBase
             Version = "latest",
 
             // Null should be interpreted as omitted for these properties
+            DisableCache = null,
             SplittingStrategy = null,
         };
 
+        Assert.Null(model.DisableCache);
+        Assert.False(model.RawData.ContainsKey("disable_cache"));
         Assert.Null(model.SplittingStrategy);
         Assert.False(model.RawData.ContainsKey("splitting_strategy"));
     }
@@ -446,6 +462,7 @@ public class ConfigurationTest : TestBase
             Version = "latest",
 
             // Null should be interpreted as omitted for these properties
+            DisableCache = null,
             SplittingStrategy = null,
         };
 
@@ -458,6 +475,7 @@ public class ConfigurationTest : TestBase
         var model = new Configuration
         {
             Categories = [new() { Name = "x", Description = "x" }],
+            DisableCache = true,
             SplittingStrategy = new()
             {
                 AllowUncategorized = AllowUncategorized.Forbid,
@@ -483,6 +501,7 @@ public class ConfigurationTest : TestBase
         var model = new Configuration
         {
             Categories = [new() { Name = "x", Description = "x" }],
+            DisableCache = true,
             SplittingStrategy = new()
             {
                 AllowUncategorized = AllowUncategorized.Forbid,
@@ -501,6 +520,7 @@ public class ConfigurationTest : TestBase
         var model = new Configuration
         {
             Categories = [new() { Name = "x", Description = "x" }],
+            DisableCache = true,
             SplittingStrategy = new()
             {
                 AllowUncategorized = AllowUncategorized.Forbid,
@@ -531,6 +551,7 @@ public class ConfigurationTest : TestBase
         var model = new Configuration
         {
             Categories = [new() { Name = "x", Description = "x" }],
+            DisableCache = true,
             SplittingStrategy = new()
             {
                 AllowUncategorized = AllowUncategorized.Forbid,
@@ -554,6 +575,7 @@ public class ConfigurationTest : TestBase
         var model = new Configuration
         {
             Categories = [new() { Name = "x", Description = "x" }],
+            DisableCache = true,
             ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
             ParseTier = ParseTier.Fast,
             SplittingStrategy = new()

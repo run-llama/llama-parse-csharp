@@ -51,6 +51,27 @@ public sealed record class SplitV1Parameters : JsonModel
     }
 
     /// <summary>
+    /// Disable reuse and storage of Split results.
+    /// </summary>
+    public bool? DisableCache
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<bool>("disable_cache");
+        }
+        init
+        {
+            if (value == null)
+            {
+                return;
+            }
+
+            this._rawData.Set("disable_cache", value);
+        }
+    }
+
+    /// <summary>
     /// Saved parse configuration ID to control how the document is parsed before
     /// splitting. Takes precedence over parse_tier. Configurations that restrict
     /// pages (`target_pages` or `max_pages` on the parse configuration) are rejected:
@@ -148,6 +169,7 @@ public sealed record class SplitV1Parameters : JsonModel
         {
             throw new LlamaCloudInvalidDataException("Invalid value given for constant");
         }
+        _ = this.DisableCache;
         _ = this.ParseConfigID;
         this.ParseTier?.Validate();
         this.SplittingStrategy?.Validate();

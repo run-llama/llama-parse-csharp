@@ -29,6 +29,8 @@ public class ClassifyListPageResponseTest : TestBase
                                 Type = "invoice",
                             },
                         ],
+                        AllowNoMatch = AllowNoMatch.Forbid,
+                        DisableCache = true,
                         Mode = Mode.Fast,
                         ParsingConfiguration = new()
                         {
@@ -36,6 +38,7 @@ public class ClassifyListPageResponseTest : TestBase
                             MaxPages = 10,
                             TargetPages = "1,3,5-7",
                         },
+                        Version = "latest",
                     },
                     DocumentInputType = ClassifyListResponseDocumentInputType.FileID,
                     FileInput = "file_input",
@@ -51,10 +54,25 @@ public class ClassifyListPageResponseTest : TestBase
                         Confidence = 0,
                         Reasoning = "reasoning",
                         Type = "type",
+                        Truncated = true,
                     },
                     TransactionID = "transaction_id",
                     UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-                    Usage = new() { Credits = 30, ParseCredits = 3 },
+                    Usage = new()
+                    {
+                        ClassifyCredits = 3,
+                        Credits = 30,
+                        ParseCredits = 3,
+                    },
+                    Warnings =
+                    [
+                        new()
+                        {
+                            Code = ClassifyListResponseWarningCode.CatchAllRule,
+                            Message = "message",
+                            RuleTypes = ["string"],
+                        },
+                    ],
                 },
             ],
             NextPageToken = "next_page_token",
@@ -76,6 +94,8 @@ public class ClassifyListPageResponseTest : TestBase
                             Type = "invoice",
                         },
                     ],
+                    AllowNoMatch = AllowNoMatch.Forbid,
+                    DisableCache = true,
                     Mode = Mode.Fast,
                     ParsingConfiguration = new()
                     {
@@ -83,6 +103,7 @@ public class ClassifyListPageResponseTest : TestBase
                         MaxPages = 10,
                         TargetPages = "1,3,5-7",
                     },
+                    Version = "latest",
                 },
                 DocumentInputType = ClassifyListResponseDocumentInputType.FileID,
                 FileInput = "file_input",
@@ -98,10 +119,25 @@ public class ClassifyListPageResponseTest : TestBase
                     Confidence = 0,
                     Reasoning = "reasoning",
                     Type = "type",
+                    Truncated = true,
                 },
                 TransactionID = "transaction_id",
                 UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-                Usage = new() { Credits = 30, ParseCredits = 3 },
+                Usage = new()
+                {
+                    ClassifyCredits = 3,
+                    Credits = 30,
+                    ParseCredits = 3,
+                },
+                Warnings =
+                [
+                    new()
+                    {
+                        Code = ClassifyListResponseWarningCode.CatchAllRule,
+                        Message = "message",
+                        RuleTypes = ["string"],
+                    },
+                ],
             },
         ];
         string expectedNextPageToken = "next_page_token";
@@ -137,6 +173,8 @@ public class ClassifyListPageResponseTest : TestBase
                                 Type = "invoice",
                             },
                         ],
+                        AllowNoMatch = AllowNoMatch.Forbid,
+                        DisableCache = true,
                         Mode = Mode.Fast,
                         ParsingConfiguration = new()
                         {
@@ -144,6 +182,7 @@ public class ClassifyListPageResponseTest : TestBase
                             MaxPages = 10,
                             TargetPages = "1,3,5-7",
                         },
+                        Version = "latest",
                     },
                     DocumentInputType = ClassifyListResponseDocumentInputType.FileID,
                     FileInput = "file_input",
@@ -159,10 +198,25 @@ public class ClassifyListPageResponseTest : TestBase
                         Confidence = 0,
                         Reasoning = "reasoning",
                         Type = "type",
+                        Truncated = true,
                     },
                     TransactionID = "transaction_id",
                     UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-                    Usage = new() { Credits = 30, ParseCredits = 3 },
+                    Usage = new()
+                    {
+                        ClassifyCredits = 3,
+                        Credits = 30,
+                        ParseCredits = 3,
+                    },
+                    Warnings =
+                    [
+                        new()
+                        {
+                            Code = ClassifyListResponseWarningCode.CatchAllRule,
+                            Message = "message",
+                            RuleTypes = ["string"],
+                        },
+                    ],
                 },
             ],
             NextPageToken = "next_page_token",
@@ -199,6 +253,8 @@ public class ClassifyListPageResponseTest : TestBase
                                 Type = "invoice",
                             },
                         ],
+                        AllowNoMatch = AllowNoMatch.Forbid,
+                        DisableCache = true,
                         Mode = Mode.Fast,
                         ParsingConfiguration = new()
                         {
@@ -206,6 +262,7 @@ public class ClassifyListPageResponseTest : TestBase
                             MaxPages = 10,
                             TargetPages = "1,3,5-7",
                         },
+                        Version = "latest",
                     },
                     DocumentInputType = ClassifyListResponseDocumentInputType.FileID,
                     FileInput = "file_input",
@@ -221,10 +278,25 @@ public class ClassifyListPageResponseTest : TestBase
                         Confidence = 0,
                         Reasoning = "reasoning",
                         Type = "type",
+                        Truncated = true,
                     },
                     TransactionID = "transaction_id",
                     UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-                    Usage = new() { Credits = 30, ParseCredits = 3 },
+                    Usage = new()
+                    {
+                        ClassifyCredits = 3,
+                        Credits = 30,
+                        ParseCredits = 3,
+                    },
+                    Warnings =
+                    [
+                        new()
+                        {
+                            Code = ClassifyListResponseWarningCode.CatchAllRule,
+                            Message = "message",
+                            RuleTypes = ["string"],
+                        },
+                    ],
                 },
             ],
             NextPageToken = "next_page_token",
@@ -253,6 +325,8 @@ public class ClassifyListPageResponseTest : TestBase
                             Type = "invoice",
                         },
                     ],
+                    AllowNoMatch = AllowNoMatch.Forbid,
+                    DisableCache = true,
                     Mode = Mode.Fast,
                     ParsingConfiguration = new()
                     {
@@ -260,6 +334,7 @@ public class ClassifyListPageResponseTest : TestBase
                         MaxPages = 10,
                         TargetPages = "1,3,5-7",
                     },
+                    Version = "latest",
                 },
                 DocumentInputType = ClassifyListResponseDocumentInputType.FileID,
                 FileInput = "file_input",
@@ -275,10 +350,25 @@ public class ClassifyListPageResponseTest : TestBase
                     Confidence = 0,
                     Reasoning = "reasoning",
                     Type = "type",
+                    Truncated = true,
                 },
                 TransactionID = "transaction_id",
                 UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-                Usage = new() { Credits = 30, ParseCredits = 3 },
+                Usage = new()
+                {
+                    ClassifyCredits = 3,
+                    Credits = 30,
+                    ParseCredits = 3,
+                },
+                Warnings =
+                [
+                    new()
+                    {
+                        Code = ClassifyListResponseWarningCode.CatchAllRule,
+                        Message = "message",
+                        RuleTypes = ["string"],
+                    },
+                ],
             },
         ];
         string expectedNextPageToken = "next_page_token";
@@ -314,6 +404,8 @@ public class ClassifyListPageResponseTest : TestBase
                                 Type = "invoice",
                             },
                         ],
+                        AllowNoMatch = AllowNoMatch.Forbid,
+                        DisableCache = true,
                         Mode = Mode.Fast,
                         ParsingConfiguration = new()
                         {
@@ -321,6 +413,7 @@ public class ClassifyListPageResponseTest : TestBase
                             MaxPages = 10,
                             TargetPages = "1,3,5-7",
                         },
+                        Version = "latest",
                     },
                     DocumentInputType = ClassifyListResponseDocumentInputType.FileID,
                     FileInput = "file_input",
@@ -336,10 +429,25 @@ public class ClassifyListPageResponseTest : TestBase
                         Confidence = 0,
                         Reasoning = "reasoning",
                         Type = "type",
+                        Truncated = true,
                     },
                     TransactionID = "transaction_id",
                     UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-                    Usage = new() { Credits = 30, ParseCredits = 3 },
+                    Usage = new()
+                    {
+                        ClassifyCredits = 3,
+                        Credits = 30,
+                        ParseCredits = 3,
+                    },
+                    Warnings =
+                    [
+                        new()
+                        {
+                            Code = ClassifyListResponseWarningCode.CatchAllRule,
+                            Message = "message",
+                            RuleTypes = ["string"],
+                        },
+                    ],
                 },
             ],
             NextPageToken = "next_page_token",
@@ -370,6 +478,8 @@ public class ClassifyListPageResponseTest : TestBase
                                 Type = "invoice",
                             },
                         ],
+                        AllowNoMatch = AllowNoMatch.Forbid,
+                        DisableCache = true,
                         Mode = Mode.Fast,
                         ParsingConfiguration = new()
                         {
@@ -377,6 +487,7 @@ public class ClassifyListPageResponseTest : TestBase
                             MaxPages = 10,
                             TargetPages = "1,3,5-7",
                         },
+                        Version = "latest",
                     },
                     DocumentInputType = ClassifyListResponseDocumentInputType.FileID,
                     FileInput = "file_input",
@@ -392,10 +503,25 @@ public class ClassifyListPageResponseTest : TestBase
                         Confidence = 0,
                         Reasoning = "reasoning",
                         Type = "type",
+                        Truncated = true,
                     },
                     TransactionID = "transaction_id",
                     UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-                    Usage = new() { Credits = 30, ParseCredits = 3 },
+                    Usage = new()
+                    {
+                        ClassifyCredits = 3,
+                        Credits = 30,
+                        ParseCredits = 3,
+                    },
+                    Warnings =
+                    [
+                        new()
+                        {
+                            Code = ClassifyListResponseWarningCode.CatchAllRule,
+                            Message = "message",
+                            RuleTypes = ["string"],
+                        },
+                    ],
                 },
             ],
         };
@@ -427,6 +553,8 @@ public class ClassifyListPageResponseTest : TestBase
                                 Type = "invoice",
                             },
                         ],
+                        AllowNoMatch = AllowNoMatch.Forbid,
+                        DisableCache = true,
                         Mode = Mode.Fast,
                         ParsingConfiguration = new()
                         {
@@ -434,6 +562,7 @@ public class ClassifyListPageResponseTest : TestBase
                             MaxPages = 10,
                             TargetPages = "1,3,5-7",
                         },
+                        Version = "latest",
                     },
                     DocumentInputType = ClassifyListResponseDocumentInputType.FileID,
                     FileInput = "file_input",
@@ -449,10 +578,25 @@ public class ClassifyListPageResponseTest : TestBase
                         Confidence = 0,
                         Reasoning = "reasoning",
                         Type = "type",
+                        Truncated = true,
                     },
                     TransactionID = "transaction_id",
                     UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-                    Usage = new() { Credits = 30, ParseCredits = 3 },
+                    Usage = new()
+                    {
+                        ClassifyCredits = 3,
+                        Credits = 30,
+                        ParseCredits = 3,
+                    },
+                    Warnings =
+                    [
+                        new()
+                        {
+                            Code = ClassifyListResponseWarningCode.CatchAllRule,
+                            Message = "message",
+                            RuleTypes = ["string"],
+                        },
+                    ],
                 },
             ],
         };
@@ -481,6 +625,8 @@ public class ClassifyListPageResponseTest : TestBase
                                 Type = "invoice",
                             },
                         ],
+                        AllowNoMatch = AllowNoMatch.Forbid,
+                        DisableCache = true,
                         Mode = Mode.Fast,
                         ParsingConfiguration = new()
                         {
@@ -488,6 +634,7 @@ public class ClassifyListPageResponseTest : TestBase
                             MaxPages = 10,
                             TargetPages = "1,3,5-7",
                         },
+                        Version = "latest",
                     },
                     DocumentInputType = ClassifyListResponseDocumentInputType.FileID,
                     FileInput = "file_input",
@@ -503,10 +650,25 @@ public class ClassifyListPageResponseTest : TestBase
                         Confidence = 0,
                         Reasoning = "reasoning",
                         Type = "type",
+                        Truncated = true,
                     },
                     TransactionID = "transaction_id",
                     UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-                    Usage = new() { Credits = 30, ParseCredits = 3 },
+                    Usage = new()
+                    {
+                        ClassifyCredits = 3,
+                        Credits = 30,
+                        ParseCredits = 3,
+                    },
+                    Warnings =
+                    [
+                        new()
+                        {
+                            Code = ClassifyListResponseWarningCode.CatchAllRule,
+                            Message = "message",
+                            RuleTypes = ["string"],
+                        },
+                    ],
                 },
             ],
 
@@ -541,6 +703,8 @@ public class ClassifyListPageResponseTest : TestBase
                                 Type = "invoice",
                             },
                         ],
+                        AllowNoMatch = AllowNoMatch.Forbid,
+                        DisableCache = true,
                         Mode = Mode.Fast,
                         ParsingConfiguration = new()
                         {
@@ -548,6 +712,7 @@ public class ClassifyListPageResponseTest : TestBase
                             MaxPages = 10,
                             TargetPages = "1,3,5-7",
                         },
+                        Version = "latest",
                     },
                     DocumentInputType = ClassifyListResponseDocumentInputType.FileID,
                     FileInput = "file_input",
@@ -563,10 +728,25 @@ public class ClassifyListPageResponseTest : TestBase
                         Confidence = 0,
                         Reasoning = "reasoning",
                         Type = "type",
+                        Truncated = true,
                     },
                     TransactionID = "transaction_id",
                     UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-                    Usage = new() { Credits = 30, ParseCredits = 3 },
+                    Usage = new()
+                    {
+                        ClassifyCredits = 3,
+                        Credits = 30,
+                        ParseCredits = 3,
+                    },
+                    Warnings =
+                    [
+                        new()
+                        {
+                            Code = ClassifyListResponseWarningCode.CatchAllRule,
+                            Message = "message",
+                            RuleTypes = ["string"],
+                        },
+                    ],
                 },
             ],
 
@@ -598,6 +778,8 @@ public class ClassifyListPageResponseTest : TestBase
                                 Type = "invoice",
                             },
                         ],
+                        AllowNoMatch = AllowNoMatch.Forbid,
+                        DisableCache = true,
                         Mode = Mode.Fast,
                         ParsingConfiguration = new()
                         {
@@ -605,6 +787,7 @@ public class ClassifyListPageResponseTest : TestBase
                             MaxPages = 10,
                             TargetPages = "1,3,5-7",
                         },
+                        Version = "latest",
                     },
                     DocumentInputType = ClassifyListResponseDocumentInputType.FileID,
                     FileInput = "file_input",
@@ -620,10 +803,25 @@ public class ClassifyListPageResponseTest : TestBase
                         Confidence = 0,
                         Reasoning = "reasoning",
                         Type = "type",
+                        Truncated = true,
                     },
                     TransactionID = "transaction_id",
                     UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-                    Usage = new() { Credits = 30, ParseCredits = 3 },
+                    Usage = new()
+                    {
+                        ClassifyCredits = 3,
+                        Credits = 30,
+                        ParseCredits = 3,
+                    },
+                    Warnings =
+                    [
+                        new()
+                        {
+                            Code = ClassifyListResponseWarningCode.CatchAllRule,
+                            Message = "message",
+                            RuleTypes = ["string"],
+                        },
+                    ],
                 },
             ],
             NextPageToken = "next_page_token",

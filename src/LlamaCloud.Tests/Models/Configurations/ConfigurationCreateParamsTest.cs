@@ -26,6 +26,8 @@ public class ConfigurationCreateParamsTest : TestBase
                         Type = "invoice",
                     },
                 ],
+                AllowNoMatch = Configurations::AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Configurations::Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -33,6 +35,7 @@ public class ConfigurationCreateParamsTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
             OrganizationID = "182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e",
             ProjectID = "182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e",
@@ -49,6 +52,8 @@ public class ConfigurationCreateParamsTest : TestBase
                     Type = "invoice",
                 },
             ],
+            AllowNoMatch = Configurations::AllowNoMatch.Forbid,
+            DisableCache = true,
             Mode = Configurations::Mode.Fast,
             ParsingConfiguration = new()
             {
@@ -56,6 +61,7 @@ public class ConfigurationCreateParamsTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
         };
         string expectedOrganizationID = "182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e";
         string expectedProjectID = "182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e";
@@ -82,6 +88,8 @@ public class ConfigurationCreateParamsTest : TestBase
                         Type = "invoice",
                     },
                 ],
+                AllowNoMatch = Configurations::AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Configurations::Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -89,6 +97,7 @@ public class ConfigurationCreateParamsTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
         };
 
@@ -114,6 +123,8 @@ public class ConfigurationCreateParamsTest : TestBase
                         Type = "invoice",
                     },
                 ],
+                AllowNoMatch = Configurations::AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Configurations::Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -121,6 +132,7 @@ public class ConfigurationCreateParamsTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
 
             OrganizationID = null,
@@ -149,6 +161,8 @@ public class ConfigurationCreateParamsTest : TestBase
                         Type = "invoice",
                     },
                 ],
+                AllowNoMatch = Configurations::AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Configurations::Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -156,6 +170,7 @@ public class ConfigurationCreateParamsTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
             OrganizationID = "182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e",
             ProjectID = "182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e",
@@ -189,6 +204,8 @@ public class ConfigurationCreateParamsTest : TestBase
                         Type = "invoice",
                     },
                 ],
+                AllowNoMatch = Configurations::AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Configurations::Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -196,6 +213,7 @@ public class ConfigurationCreateParamsTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
             OrganizationID = "182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e",
             ProjectID = "182bd5e5-6e1a-4fe4-a799-aa6d9a6ab26e",
@@ -222,6 +240,8 @@ public class ParametersTest : TestBase
                     Type = "invoice",
                 },
             ],
+            AllowNoMatch = Configurations::AllowNoMatch.Forbid,
+            DisableCache = true,
             Mode = Configurations::Mode.Fast,
             ParsingConfiguration = new()
             {
@@ -229,6 +249,7 @@ public class ParametersTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
         };
         value.Validate();
     }
@@ -256,6 +277,7 @@ public class ParametersTest : TestBase
             DisableCache = true,
             Effort = Configurations::Effort.Max,
             ExtractionTarget = Configurations::ExtractionTarget.PerDoc,
+            MaxCreditsPerPage = 300,
             MaxPages = 10,
             ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
             ParseTier = Configurations::ParseTier.Fast,
@@ -287,7 +309,7 @@ public class ParametersTest : TestBase
                 Top = 0,
             },
             DisableCache = true,
-            FastOptions = JsonSerializer.Deserialize<JsonElement>("{}"),
+            FastOptions = new() { PreserveTypographicPunctuation = true },
             InputOptions = new()
             {
                 Html = new()
@@ -296,7 +318,7 @@ public class ParametersTest : TestBase
                     RemoveFixedElements = true,
                     RemoveNavigationElements = true,
                 },
-                Image = new() { CameraPhotoCorrection = true },
+                Image = new() { CameraPhotoCorrection = true, PageDewarp = true },
                 Pdf = JsonSerializer.Deserialize<JsonElement>("{}"),
                 Presentation = new()
                 {
@@ -307,6 +329,7 @@ public class ParametersTest : TestBase
                 Spreadsheet = new()
                 {
                     DetectSubTablesInSheets = true,
+                    ExtractCellStyles = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
                 },
@@ -327,6 +350,8 @@ public class ParametersTest : TestBase
                     AnnotateLineNumbers = true,
                     AnnotateLinks = true,
                     AnnotateRevisions = true,
+                    ChartsAsImages = true,
+                    DiagramsAsImages = true,
                     InlineImages = true,
                     Tables = new()
                     {
@@ -480,6 +505,7 @@ public class ParametersTest : TestBase
         Configurations::Parameters value = new Configurations::SplitV1Parameters()
         {
             Categories = [new() { Name = "x", Description = "x" }],
+            DisableCache = true,
             ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
             ParseTier = Configurations::SplitV1ParametersParseTier.Fast,
             SplittingStrategy = new()
@@ -533,6 +559,8 @@ public class ParametersTest : TestBase
                     Type = "invoice",
                 },
             ],
+            AllowNoMatch = Configurations::AllowNoMatch.Forbid,
+            DisableCache = true,
             Mode = Configurations::Mode.Fast,
             ParsingConfiguration = new()
             {
@@ -540,6 +568,7 @@ public class ParametersTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
         };
         string element = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
         var deserialized = JsonSerializer.Deserialize<Configurations::Parameters>(
@@ -573,6 +602,7 @@ public class ParametersTest : TestBase
             DisableCache = true,
             Effort = Configurations::Effort.Max,
             ExtractionTarget = Configurations::ExtractionTarget.PerDoc,
+            MaxCreditsPerPage = 300,
             MaxPages = 10,
             ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
             ParseTier = Configurations::ParseTier.Fast,
@@ -610,7 +640,7 @@ public class ParametersTest : TestBase
                 Top = 0,
             },
             DisableCache = true,
-            FastOptions = JsonSerializer.Deserialize<JsonElement>("{}"),
+            FastOptions = new() { PreserveTypographicPunctuation = true },
             InputOptions = new()
             {
                 Html = new()
@@ -619,7 +649,7 @@ public class ParametersTest : TestBase
                     RemoveFixedElements = true,
                     RemoveNavigationElements = true,
                 },
-                Image = new() { CameraPhotoCorrection = true },
+                Image = new() { CameraPhotoCorrection = true, PageDewarp = true },
                 Pdf = JsonSerializer.Deserialize<JsonElement>("{}"),
                 Presentation = new()
                 {
@@ -630,6 +660,7 @@ public class ParametersTest : TestBase
                 Spreadsheet = new()
                 {
                     DetectSubTablesInSheets = true,
+                    ExtractCellStyles = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
                 },
@@ -650,6 +681,8 @@ public class ParametersTest : TestBase
                     AnnotateLineNumbers = true,
                     AnnotateLinks = true,
                     AnnotateRevisions = true,
+                    ChartsAsImages = true,
+                    DiagramsAsImages = true,
                     InlineImages = true,
                     Tables = new()
                     {
@@ -809,6 +842,7 @@ public class ParametersTest : TestBase
         Configurations::Parameters value = new Configurations::SplitV1Parameters()
         {
             Categories = [new() { Name = "x", Description = "x" }],
+            DisableCache = true,
             ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
             ParseTier = Configurations::SplitV1ParametersParseTier.Fast,
             SplittingStrategy = new()

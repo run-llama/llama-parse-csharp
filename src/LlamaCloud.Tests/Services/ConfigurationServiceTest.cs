@@ -22,6 +22,8 @@ public class ConfigurationServiceTest : TestBase
                             Type = "invoice",
                         },
                     ],
+                    AllowNoMatch = AllowNoMatch.Forbid,
+                    DisableCache = true,
                     Mode = Mode.Fast,
                     ParsingConfiguration = new()
                     {
@@ -29,6 +31,7 @@ public class ConfigurationServiceTest : TestBase
                         MaxPages = 10,
                         TargetPages = "1,3,5-7",
                     },
+                    Version = "latest",
                 },
             },
             TestContext.Current.CancellationToken

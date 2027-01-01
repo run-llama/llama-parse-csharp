@@ -34,6 +34,7 @@ public class SplitListPageResponseTest : TestBase
                                 Category = "category",
                                 ConfidenceCategory = "confidence_category",
                                 Pages = [0],
+                                Confidence = 0,
                             },
                         ]
                     ),
@@ -65,6 +66,7 @@ public class SplitListPageResponseTest : TestBase
                             Category = "category",
                             ConfidenceCategory = "confidence_category",
                             Pages = [0],
+                            Confidence = 0,
                         },
                     ]
                 ),
@@ -109,6 +111,7 @@ public class SplitListPageResponseTest : TestBase
                                 Category = "category",
                                 ConfidenceCategory = "confidence_category",
                                 Pages = [0],
+                                Confidence = 0,
                             },
                         ]
                     ),
@@ -154,6 +157,7 @@ public class SplitListPageResponseTest : TestBase
                                 Category = "category",
                                 ConfidenceCategory = "confidence_category",
                                 Pages = [0],
+                                Confidence = 0,
                             },
                         ]
                     ),
@@ -192,6 +196,7 @@ public class SplitListPageResponseTest : TestBase
                             Category = "category",
                             ConfidenceCategory = "confidence_category",
                             Pages = [0],
+                            Confidence = 0,
                         },
                     ]
                 ),
@@ -236,6 +241,7 @@ public class SplitListPageResponseTest : TestBase
                                 Category = "category",
                                 ConfidenceCategory = "confidence_category",
                                 Pages = [0],
+                                Confidence = 0,
                             },
                         ]
                     ),
@@ -275,6 +281,7 @@ public class SplitListPageResponseTest : TestBase
                                 Category = "category",
                                 ConfidenceCategory = "confidence_category",
                                 Pages = [0],
+                                Confidence = 0,
                             },
                         ]
                     ),
@@ -315,6 +322,7 @@ public class SplitListPageResponseTest : TestBase
                                 Category = "category",
                                 ConfidenceCategory = "confidence_category",
                                 Pages = [0],
+                                Confidence = 0,
                             },
                         ]
                     ),
@@ -352,6 +360,7 @@ public class SplitListPageResponseTest : TestBase
                                 Category = "category",
                                 ConfidenceCategory = "confidence_category",
                                 Pages = [0],
+                                Confidence = 0,
                             },
                         ]
                     ),
@@ -395,6 +404,7 @@ public class SplitListPageResponseTest : TestBase
                                 Category = "category",
                                 ConfidenceCategory = "confidence_category",
                                 Pages = [0],
+                                Confidence = 0,
                             },
                         ]
                     ),
@@ -435,6 +445,7 @@ public class SplitListPageResponseTest : TestBase
                                 Category = "category",
                                 ConfidenceCategory = "confidence_category",
                                 Pages = [0],
+                                Confidence = 0,
                             },
                         ]
                     ),

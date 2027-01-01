@@ -32,6 +32,7 @@ public class ImageItemTest : TestBase
                     StartIndex = 0,
                 },
             ],
+            Description = "description",
             Type = ImageItemType.Image,
         };
 
@@ -54,6 +55,7 @@ public class ImageItemTest : TestBase
                 StartIndex = 0,
             },
         ];
+        string expectedDescription = "description";
         ApiEnum<string, ImageItemType> expectedType = ImageItemType.Image;
 
         Assert.Equal(expectedCaption, model.Caption);
@@ -65,6 +67,7 @@ public class ImageItemTest : TestBase
         {
             Assert.Equal(expectedBbox[i], model.Bbox[i]);
         }
+        Assert.Equal(expectedDescription, model.Description);
         Assert.Equal(expectedType, model.Type);
     }
 
@@ -92,6 +95,7 @@ public class ImageItemTest : TestBase
                     StartIndex = 0,
                 },
             ],
+            Description = "description",
             Type = ImageItemType.Image,
         };
 
@@ -125,6 +129,7 @@ public class ImageItemTest : TestBase
                     StartIndex = 0,
                 },
             ],
+            Description = "description",
             Type = ImageItemType.Image,
         };
 
@@ -154,6 +159,7 @@ public class ImageItemTest : TestBase
                 StartIndex = 0,
             },
         ];
+        string expectedDescription = "description";
         ApiEnum<string, ImageItemType> expectedType = ImageItemType.Image;
 
         Assert.Equal(expectedCaption, deserialized.Caption);
@@ -165,6 +171,7 @@ public class ImageItemTest : TestBase
         {
             Assert.Equal(expectedBbox[i], deserialized.Bbox[i]);
         }
+        Assert.Equal(expectedDescription, deserialized.Description);
         Assert.Equal(expectedType, deserialized.Type);
     }
 
@@ -192,6 +199,7 @@ public class ImageItemTest : TestBase
                     StartIndex = 0,
                 },
             ],
+            Description = "description",
             Type = ImageItemType.Image,
         };
 
@@ -222,6 +230,7 @@ public class ImageItemTest : TestBase
                     StartIndex = 0,
                 },
             ],
+            Description = "description",
         };
 
         Assert.Null(model.Type);
@@ -252,6 +261,7 @@ public class ImageItemTest : TestBase
                     StartIndex = 0,
                 },
             ],
+            Description = "description",
         };
 
         model.Validate();
@@ -281,6 +291,7 @@ public class ImageItemTest : TestBase
                     StartIndex = 0,
                 },
             ],
+            Description = "description",
 
             // Null should be interpreted as omitted for these properties
             Type = null,
@@ -314,6 +325,7 @@ public class ImageItemTest : TestBase
                     StartIndex = 0,
                 },
             ],
+            Description = "description",
 
             // Null should be interpreted as omitted for these properties
             Type = null,
@@ -335,6 +347,8 @@ public class ImageItemTest : TestBase
 
         Assert.Null(model.Bbox);
         Assert.False(model.RawData.ContainsKey("bbox"));
+        Assert.Null(model.Description);
+        Assert.False(model.RawData.ContainsKey("description"));
     }
 
     [Fact]
@@ -362,10 +376,13 @@ public class ImageItemTest : TestBase
             Type = ImageItemType.Image,
 
             Bbox = null,
+            Description = null,
         };
 
         Assert.Null(model.Bbox);
         Assert.True(model.RawData.ContainsKey("bbox"));
+        Assert.Null(model.Description);
+        Assert.True(model.RawData.ContainsKey("description"));
     }
 
     [Fact]
@@ -379,6 +396,7 @@ public class ImageItemTest : TestBase
             Type = ImageItemType.Image,
 
             Bbox = null,
+            Description = null,
         };
 
         model.Validate();
@@ -408,6 +426,7 @@ public class ImageItemTest : TestBase
                     StartIndex = 0,
                 },
             ],
+            Description = "description",
             Type = ImageItemType.Image,
         };
 

@@ -20,6 +20,7 @@ public class SplitCreateParamsTest : TestBase
             Configuration = new()
             {
                 Categories = [new() { Name = "x", Description = "x" }],
+                DisableCache = true,
                 SplittingStrategy = new()
                 {
                     AllowUncategorized = AllowUncategorized.Forbid,
@@ -38,6 +39,7 @@ public class SplitCreateParamsTest : TestBase
         Configuration expectedConfiguration = new()
         {
             Categories = [new() { Name = "x", Description = "x" }],
+            DisableCache = true,
             SplittingStrategy = new()
             {
                 AllowUncategorized = AllowUncategorized.Forbid,
@@ -130,6 +132,7 @@ public class SplitCreateParamsTest : TestBase
             Configuration = new()
             {
                 Categories = [new() { Name = "x", Description = "x" }],
+                DisableCache = true,
                 SplittingStrategy = new()
                 {
                     AllowUncategorized = AllowUncategorized.Forbid,
@@ -156,6 +159,7 @@ public class ConfigurationTest : TestBase
         var model = new Configuration
         {
             Categories = [new() { Name = "x", Description = "x" }],
+            DisableCache = true,
             SplittingStrategy = new()
             {
                 AllowUncategorized = AllowUncategorized.Forbid,
@@ -167,6 +171,7 @@ public class ConfigurationTest : TestBase
         };
 
         List<SplitCategory> expectedCategories = [new() { Name = "x", Description = "x" }];
+        bool expectedDisableCache = true;
         SplittingStrategy expectedSplittingStrategy = new()
         {
             AllowUncategorized = AllowUncategorized.Forbid,
@@ -181,6 +186,7 @@ public class ConfigurationTest : TestBase
         {
             Assert.Equal(expectedCategories[i], model.Categories[i]);
         }
+        Assert.Equal(expectedDisableCache, model.DisableCache);
         Assert.Equal(expectedSplittingStrategy, model.SplittingStrategy);
         Assert.Equal(expectedVersion, model.Version);
     }
@@ -191,6 +197,7 @@ public class ConfigurationTest : TestBase
         var model = new Configuration
         {
             Categories = [new() { Name = "x", Description = "x" }],
+            DisableCache = true,
             SplittingStrategy = new()
             {
                 AllowUncategorized = AllowUncategorized.Forbid,
@@ -216,6 +223,7 @@ public class ConfigurationTest : TestBase
         var model = new Configuration
         {
             Categories = [new() { Name = "x", Description = "x" }],
+            DisableCache = true,
             SplittingStrategy = new()
             {
                 AllowUncategorized = AllowUncategorized.Forbid,
@@ -234,6 +242,7 @@ public class ConfigurationTest : TestBase
         Assert.NotNull(deserialized);
 
         List<SplitCategory> expectedCategories = [new() { Name = "x", Description = "x" }];
+        bool expectedDisableCache = true;
         SplittingStrategy expectedSplittingStrategy = new()
         {
             AllowUncategorized = AllowUncategorized.Forbid,
@@ -248,6 +257,7 @@ public class ConfigurationTest : TestBase
         {
             Assert.Equal(expectedCategories[i], deserialized.Categories[i]);
         }
+        Assert.Equal(expectedDisableCache, deserialized.DisableCache);
         Assert.Equal(expectedSplittingStrategy, deserialized.SplittingStrategy);
         Assert.Equal(expectedVersion, deserialized.Version);
     }
@@ -258,6 +268,7 @@ public class ConfigurationTest : TestBase
         var model = new Configuration
         {
             Categories = [new() { Name = "x", Description = "x" }],
+            DisableCache = true,
             SplittingStrategy = new()
             {
                 AllowUncategorized = AllowUncategorized.Forbid,
@@ -280,6 +291,8 @@ public class ConfigurationTest : TestBase
             Version = "latest",
         };
 
+        Assert.Null(model.DisableCache);
+        Assert.False(model.RawData.ContainsKey("disable_cache"));
         Assert.Null(model.SplittingStrategy);
         Assert.False(model.RawData.ContainsKey("splitting_strategy"));
     }
@@ -305,9 +318,12 @@ public class ConfigurationTest : TestBase
             Version = "latest",
 
             // Null should be interpreted as omitted for these properties
+            DisableCache = null,
             SplittingStrategy = null,
         };
 
+        Assert.Null(model.DisableCache);
+        Assert.False(model.RawData.ContainsKey("disable_cache"));
         Assert.Null(model.SplittingStrategy);
         Assert.False(model.RawData.ContainsKey("splitting_strategy"));
     }
@@ -321,6 +337,7 @@ public class ConfigurationTest : TestBase
             Version = "latest",
 
             // Null should be interpreted as omitted for these properties
+            DisableCache = null,
             SplittingStrategy = null,
         };
 
@@ -333,6 +350,7 @@ public class ConfigurationTest : TestBase
         var model = new Configuration
         {
             Categories = [new() { Name = "x", Description = "x" }],
+            DisableCache = true,
             SplittingStrategy = new()
             {
                 AllowUncategorized = AllowUncategorized.Forbid,
@@ -352,6 +370,7 @@ public class ConfigurationTest : TestBase
         var model = new Configuration
         {
             Categories = [new() { Name = "x", Description = "x" }],
+            DisableCache = true,
             SplittingStrategy = new()
             {
                 AllowUncategorized = AllowUncategorized.Forbid,
@@ -370,6 +389,7 @@ public class ConfigurationTest : TestBase
         var model = new Configuration
         {
             Categories = [new() { Name = "x", Description = "x" }],
+            DisableCache = true,
             SplittingStrategy = new()
             {
                 AllowUncategorized = AllowUncategorized.Forbid,
@@ -391,6 +411,7 @@ public class ConfigurationTest : TestBase
         var model = new Configuration
         {
             Categories = [new() { Name = "x", Description = "x" }],
+            DisableCache = true,
             SplittingStrategy = new()
             {
                 AllowUncategorized = AllowUncategorized.Forbid,
@@ -411,6 +432,7 @@ public class ConfigurationTest : TestBase
         var model = new Configuration
         {
             Categories = [new() { Name = "x", Description = "x" }],
+            DisableCache = true,
             SplittingStrategy = new()
             {
                 AllowUncategorized = AllowUncategorized.Forbid,

@@ -30,6 +30,8 @@ public class ConfigurationListPageResponseTest : TestBase
                                 Type = "invoice",
                             },
                         ],
+                        AllowNoMatch = AllowNoMatch.Forbid,
+                        DisableCache = true,
                         Mode = Mode.Fast,
                         ParsingConfiguration = new()
                         {
@@ -37,6 +39,7 @@ public class ConfigurationListPageResponseTest : TestBase
                             MaxPages = 10,
                             TargetPages = "1,3,5-7",
                         },
+                        Version = "latest",
                     },
                     ProductType = ConfigurationResponseProductType.ClassifyV2,
                     Version = "version",
@@ -64,6 +67,8 @@ public class ConfigurationListPageResponseTest : TestBase
                             Type = "invoice",
                         },
                     ],
+                    AllowNoMatch = AllowNoMatch.Forbid,
+                    DisableCache = true,
                     Mode = Mode.Fast,
                     ParsingConfiguration = new()
                     {
@@ -71,6 +76,7 @@ public class ConfigurationListPageResponseTest : TestBase
                         MaxPages = 10,
                         TargetPages = "1,3,5-7",
                     },
+                    Version = "latest",
                 },
                 ProductType = ConfigurationResponseProductType.ClassifyV2,
                 Version = "version",
@@ -112,6 +118,8 @@ public class ConfigurationListPageResponseTest : TestBase
                                 Type = "invoice",
                             },
                         ],
+                        AllowNoMatch = AllowNoMatch.Forbid,
+                        DisableCache = true,
                         Mode = Mode.Fast,
                         ParsingConfiguration = new()
                         {
@@ -119,6 +127,7 @@ public class ConfigurationListPageResponseTest : TestBase
                             MaxPages = 10,
                             TargetPages = "1,3,5-7",
                         },
+                        Version = "latest",
                     },
                     ProductType = ConfigurationResponseProductType.ClassifyV2,
                     Version = "version",
@@ -161,6 +170,8 @@ public class ConfigurationListPageResponseTest : TestBase
                                 Type = "invoice",
                             },
                         ],
+                        AllowNoMatch = AllowNoMatch.Forbid,
+                        DisableCache = true,
                         Mode = Mode.Fast,
                         ParsingConfiguration = new()
                         {
@@ -168,6 +179,7 @@ public class ConfigurationListPageResponseTest : TestBase
                             MaxPages = 10,
                             TargetPages = "1,3,5-7",
                         },
+                        Version = "latest",
                     },
                     ProductType = ConfigurationResponseProductType.ClassifyV2,
                     Version = "version",
@@ -202,6 +214,8 @@ public class ConfigurationListPageResponseTest : TestBase
                             Type = "invoice",
                         },
                     ],
+                    AllowNoMatch = AllowNoMatch.Forbid,
+                    DisableCache = true,
                     Mode = Mode.Fast,
                     ParsingConfiguration = new()
                     {
@@ -209,6 +223,7 @@ public class ConfigurationListPageResponseTest : TestBase
                         MaxPages = 10,
                         TargetPages = "1,3,5-7",
                     },
+                    Version = "latest",
                 },
                 ProductType = ConfigurationResponseProductType.ClassifyV2,
                 Version = "version",
@@ -250,6 +265,8 @@ public class ConfigurationListPageResponseTest : TestBase
                                 Type = "invoice",
                             },
                         ],
+                        AllowNoMatch = AllowNoMatch.Forbid,
+                        DisableCache = true,
                         Mode = Mode.Fast,
                         ParsingConfiguration = new()
                         {
@@ -257,6 +274,7 @@ public class ConfigurationListPageResponseTest : TestBase
                             MaxPages = 10,
                             TargetPages = "1,3,5-7",
                         },
+                        Version = "latest",
                     },
                     ProductType = ConfigurationResponseProductType.ClassifyV2,
                     Version = "version",
@@ -293,6 +311,8 @@ public class ConfigurationListPageResponseTest : TestBase
                                 Type = "invoice",
                             },
                         ],
+                        AllowNoMatch = AllowNoMatch.Forbid,
+                        DisableCache = true,
                         Mode = Mode.Fast,
                         ParsingConfiguration = new()
                         {
@@ -300,6 +320,7 @@ public class ConfigurationListPageResponseTest : TestBase
                             MaxPages = 10,
                             TargetPages = "1,3,5-7",
                         },
+                        Version = "latest",
                     },
                     ProductType = ConfigurationResponseProductType.ClassifyV2,
                     Version = "version",
@@ -337,6 +358,8 @@ public class ConfigurationListPageResponseTest : TestBase
                                 Type = "invoice",
                             },
                         ],
+                        AllowNoMatch = AllowNoMatch.Forbid,
+                        DisableCache = true,
                         Mode = Mode.Fast,
                         ParsingConfiguration = new()
                         {
@@ -344,6 +367,7 @@ public class ConfigurationListPageResponseTest : TestBase
                             MaxPages = 10,
                             TargetPages = "1,3,5-7",
                         },
+                        Version = "latest",
                     },
                     ProductType = ConfigurationResponseProductType.ClassifyV2,
                     Version = "version",
@@ -378,6 +402,8 @@ public class ConfigurationListPageResponseTest : TestBase
                                 Type = "invoice",
                             },
                         ],
+                        AllowNoMatch = AllowNoMatch.Forbid,
+                        DisableCache = true,
                         Mode = Mode.Fast,
                         ParsingConfiguration = new()
                         {
@@ -385,6 +411,7 @@ public class ConfigurationListPageResponseTest : TestBase
                             MaxPages = 10,
                             TargetPages = "1,3,5-7",
                         },
+                        Version = "latest",
                     },
                     ProductType = ConfigurationResponseProductType.ClassifyV2,
                     Version = "version",
@@ -425,6 +452,8 @@ public class ConfigurationListPageResponseTest : TestBase
                                 Type = "invoice",
                             },
                         ],
+                        AllowNoMatch = AllowNoMatch.Forbid,
+                        DisableCache = true,
                         Mode = Mode.Fast,
                         ParsingConfiguration = new()
                         {
@@ -432,6 +461,7 @@ public class ConfigurationListPageResponseTest : TestBase
                             MaxPages = 10,
                             TargetPages = "1,3,5-7",
                         },
+                        Version = "latest",
                     },
                     ProductType = ConfigurationResponseProductType.ClassifyV2,
                     Version = "version",
@@ -469,6 +499,8 @@ public class ConfigurationListPageResponseTest : TestBase
                                 Type = "invoice",
                             },
                         ],
+                        AllowNoMatch = AllowNoMatch.Forbid,
+                        DisableCache = true,
                         Mode = Mode.Fast,
                         ParsingConfiguration = new()
                         {
@@ -476,6 +508,7 @@ public class ConfigurationListPageResponseTest : TestBase
                             MaxPages = 10,
                             TargetPages = "1,3,5-7",
                         },
+                        Version = "latest",
                     },
                     ProductType = ConfigurationResponseProductType.ClassifyV2,
                     Version = "version",

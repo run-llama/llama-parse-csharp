@@ -60,12 +60,27 @@ public sealed record class SplitSegmentResponse : JsonModel
         }
     }
 
+    /// <summary>
+    /// Beta: 0-1 confidence, lower means review first. Not a probability. Null if
+    /// not computed.
+    /// </summary>
+    public double? Confidence
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<double>("confidence");
+        }
+        init { this._rawData.Set("confidence", value); }
+    }
+
     /// <inheritdoc/>
     public override void Validate()
     {
         _ = this.Category;
         _ = this.ConfidenceCategory;
         _ = this.Pages;
+        _ = this.Confidence;
     }
 
     public SplitSegmentResponse() { }

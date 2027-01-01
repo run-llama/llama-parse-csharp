@@ -52,12 +52,26 @@ public sealed record class ClassifyResult : JsonModel
         init { this._rawData.Set("type", value); }
     }
 
+    /// <summary>
+    /// True if the document was too long to read in full. Null if not recorded.
+    /// </summary>
+    public bool? Truncated
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableStruct<bool>("truncated");
+        }
+        init { this._rawData.Set("truncated", value); }
+    }
+
     /// <inheritdoc/>
     public override void Validate()
     {
         _ = this.Confidence;
         _ = this.Reasoning;
         _ = this.Type;
+        _ = this.Truncated;
     }
 
     public ClassifyResult() { }

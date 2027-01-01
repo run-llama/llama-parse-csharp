@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.Text.Json;
 using LlamaCloud.Core;
 using LlamaCloud.Exceptions;
@@ -24,6 +25,8 @@ public class ClassifyCancelResponseTest : TestBase
                         Type = "invoice",
                     },
                 ],
+                AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -31,6 +34,7 @@ public class ClassifyCancelResponseTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
             DocumentInputType = ClassifyCancelResponseDocumentInputType.FileID,
             FileInput = "file_input",
@@ -46,10 +50,25 @@ public class ClassifyCancelResponseTest : TestBase
                 Confidence = 0,
                 Reasoning = "reasoning",
                 Type = "type",
+                Truncated = true,
             },
             TransactionID = "transaction_id",
             UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-            Usage = new() { Credits = 30, ParseCredits = 3 },
+            Usage = new()
+            {
+                ClassifyCredits = 3,
+                Credits = 30,
+                ParseCredits = 3,
+            },
+            Warnings =
+            [
+                new()
+                {
+                    Code = ClassifyCancelResponseWarningCode.CatchAllRule,
+                    Message = "message",
+                    RuleTypes = ["string"],
+                },
+            ],
         };
 
         string expectedID = "id";
@@ -63,6 +82,8 @@ public class ClassifyCancelResponseTest : TestBase
                     Type = "invoice",
                 },
             ],
+            AllowNoMatch = AllowNoMatch.Forbid,
+            DisableCache = true,
             Mode = Mode.Fast,
             ParsingConfiguration = new()
             {
@@ -70,6 +91,7 @@ public class ClassifyCancelResponseTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
         };
         ApiEnum<string, ClassifyCancelResponseDocumentInputType> expectedDocumentInputType =
             ClassifyCancelResponseDocumentInputType.FileID;
@@ -87,10 +109,25 @@ public class ClassifyCancelResponseTest : TestBase
             Confidence = 0,
             Reasoning = "reasoning",
             Type = "type",
+            Truncated = true,
         };
         string expectedTransactionID = "transaction_id";
         DateTimeOffset expectedUpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z");
-        ClassifyCancelResponseUsage expectedUsage = new() { Credits = 30, ParseCredits = 3 };
+        ClassifyCancelResponseUsage expectedUsage = new()
+        {
+            ClassifyCredits = 3,
+            Credits = 30,
+            ParseCredits = 3,
+        };
+        List<ClassifyCancelResponseWarning> expectedWarnings =
+        [
+            new()
+            {
+                Code = ClassifyCancelResponseWarningCode.CatchAllRule,
+                Message = "message",
+                RuleTypes = ["string"],
+            },
+        ];
 
         Assert.Equal(expectedID, model.ID);
         Assert.Equal(expectedConfiguration, model.Configuration);
@@ -107,6 +144,12 @@ public class ClassifyCancelResponseTest : TestBase
         Assert.Equal(expectedTransactionID, model.TransactionID);
         Assert.Equal(expectedUpdatedAt, model.UpdatedAt);
         Assert.Equal(expectedUsage, model.Usage);
+        Assert.NotNull(model.Warnings);
+        Assert.Equal(expectedWarnings.Count, model.Warnings.Count);
+        for (int i = 0; i < expectedWarnings.Count; i++)
+        {
+            Assert.Equal(expectedWarnings[i], model.Warnings[i]);
+        }
     }
 
     [Fact]
@@ -125,6 +168,8 @@ public class ClassifyCancelResponseTest : TestBase
                         Type = "invoice",
                     },
                 ],
+                AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -132,6 +177,7 @@ public class ClassifyCancelResponseTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
             DocumentInputType = ClassifyCancelResponseDocumentInputType.FileID,
             FileInput = "file_input",
@@ -147,10 +193,25 @@ public class ClassifyCancelResponseTest : TestBase
                 Confidence = 0,
                 Reasoning = "reasoning",
                 Type = "type",
+                Truncated = true,
             },
             TransactionID = "transaction_id",
             UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-            Usage = new() { Credits = 30, ParseCredits = 3 },
+            Usage = new()
+            {
+                ClassifyCredits = 3,
+                Credits = 30,
+                ParseCredits = 3,
+            },
+            Warnings =
+            [
+                new()
+                {
+                    Code = ClassifyCancelResponseWarningCode.CatchAllRule,
+                    Message = "message",
+                    RuleTypes = ["string"],
+                },
+            ],
         };
 
         string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -178,6 +239,8 @@ public class ClassifyCancelResponseTest : TestBase
                         Type = "invoice",
                     },
                 ],
+                AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -185,6 +248,7 @@ public class ClassifyCancelResponseTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
             DocumentInputType = ClassifyCancelResponseDocumentInputType.FileID,
             FileInput = "file_input",
@@ -200,10 +264,25 @@ public class ClassifyCancelResponseTest : TestBase
                 Confidence = 0,
                 Reasoning = "reasoning",
                 Type = "type",
+                Truncated = true,
             },
             TransactionID = "transaction_id",
             UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-            Usage = new() { Credits = 30, ParseCredits = 3 },
+            Usage = new()
+            {
+                ClassifyCredits = 3,
+                Credits = 30,
+                ParseCredits = 3,
+            },
+            Warnings =
+            [
+                new()
+                {
+                    Code = ClassifyCancelResponseWarningCode.CatchAllRule,
+                    Message = "message",
+                    RuleTypes = ["string"],
+                },
+            ],
         };
 
         string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -224,6 +303,8 @@ public class ClassifyCancelResponseTest : TestBase
                     Type = "invoice",
                 },
             ],
+            AllowNoMatch = AllowNoMatch.Forbid,
+            DisableCache = true,
             Mode = Mode.Fast,
             ParsingConfiguration = new()
             {
@@ -231,6 +312,7 @@ public class ClassifyCancelResponseTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
         };
         ApiEnum<string, ClassifyCancelResponseDocumentInputType> expectedDocumentInputType =
             ClassifyCancelResponseDocumentInputType.FileID;
@@ -248,10 +330,25 @@ public class ClassifyCancelResponseTest : TestBase
             Confidence = 0,
             Reasoning = "reasoning",
             Type = "type",
+            Truncated = true,
         };
         string expectedTransactionID = "transaction_id";
         DateTimeOffset expectedUpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z");
-        ClassifyCancelResponseUsage expectedUsage = new() { Credits = 30, ParseCredits = 3 };
+        ClassifyCancelResponseUsage expectedUsage = new()
+        {
+            ClassifyCredits = 3,
+            Credits = 30,
+            ParseCredits = 3,
+        };
+        List<ClassifyCancelResponseWarning> expectedWarnings =
+        [
+            new()
+            {
+                Code = ClassifyCancelResponseWarningCode.CatchAllRule,
+                Message = "message",
+                RuleTypes = ["string"],
+            },
+        ];
 
         Assert.Equal(expectedID, deserialized.ID);
         Assert.Equal(expectedConfiguration, deserialized.Configuration);
@@ -268,6 +365,12 @@ public class ClassifyCancelResponseTest : TestBase
         Assert.Equal(expectedTransactionID, deserialized.TransactionID);
         Assert.Equal(expectedUpdatedAt, deserialized.UpdatedAt);
         Assert.Equal(expectedUsage, deserialized.Usage);
+        Assert.NotNull(deserialized.Warnings);
+        Assert.Equal(expectedWarnings.Count, deserialized.Warnings.Count);
+        for (int i = 0; i < expectedWarnings.Count; i++)
+        {
+            Assert.Equal(expectedWarnings[i], deserialized.Warnings[i]);
+        }
     }
 
     [Fact]
@@ -286,6 +389,8 @@ public class ClassifyCancelResponseTest : TestBase
                         Type = "invoice",
                     },
                 ],
+                AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -293,6 +398,7 @@ public class ClassifyCancelResponseTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
             DocumentInputType = ClassifyCancelResponseDocumentInputType.FileID,
             FileInput = "file_input",
@@ -308,10 +414,257 @@ public class ClassifyCancelResponseTest : TestBase
                 Confidence = 0,
                 Reasoning = "reasoning",
                 Type = "type",
+                Truncated = true,
             },
             TransactionID = "transaction_id",
             UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-            Usage = new() { Credits = 30, ParseCredits = 3 },
+            Usage = new()
+            {
+                ClassifyCredits = 3,
+                Credits = 30,
+                ParseCredits = 3,
+            },
+            Warnings =
+            [
+                new()
+                {
+                    Code = ClassifyCancelResponseWarningCode.CatchAllRule,
+                    Message = "message",
+                    RuleTypes = ["string"],
+                },
+            ],
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesUnsetAreNotSet_Works()
+    {
+        var model = new ClassifyCancelResponse
+        {
+            ID = "id",
+            Configuration = new()
+            {
+                Rules =
+                [
+                    new()
+                    {
+                        Description = "contains invoice number, line items, and total amount",
+                        Type = "invoice",
+                    },
+                ],
+                AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
+                Mode = Mode.Fast,
+                ParsingConfiguration = new()
+                {
+                    Lang = "en",
+                    MaxPages = 10,
+                    TargetPages = "1,3,5-7",
+                },
+                Version = "latest",
+            },
+            DocumentInputType = ClassifyCancelResponseDocumentInputType.FileID,
+            FileInput = "file_input",
+            ProjectID = "project_id",
+            Status = ClassifyCancelResponseStatus.Cancelled,
+            UserID = "user_id",
+            ConfigurationID = "configuration_id",
+            CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            ErrorMessage = "error_message",
+            ParseJobID = "parse_job_id",
+            Result = new()
+            {
+                Confidence = 0,
+                Reasoning = "reasoning",
+                Type = "type",
+                Truncated = true,
+            },
+            TransactionID = "transaction_id",
+            UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            Usage = new()
+            {
+                ClassifyCredits = 3,
+                Credits = 30,
+                ParseCredits = 3,
+            },
+        };
+
+        Assert.Null(model.Warnings);
+        Assert.False(model.RawData.ContainsKey("warnings"));
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesUnsetValidation_Works()
+    {
+        var model = new ClassifyCancelResponse
+        {
+            ID = "id",
+            Configuration = new()
+            {
+                Rules =
+                [
+                    new()
+                    {
+                        Description = "contains invoice number, line items, and total amount",
+                        Type = "invoice",
+                    },
+                ],
+                AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
+                Mode = Mode.Fast,
+                ParsingConfiguration = new()
+                {
+                    Lang = "en",
+                    MaxPages = 10,
+                    TargetPages = "1,3,5-7",
+                },
+                Version = "latest",
+            },
+            DocumentInputType = ClassifyCancelResponseDocumentInputType.FileID,
+            FileInput = "file_input",
+            ProjectID = "project_id",
+            Status = ClassifyCancelResponseStatus.Cancelled,
+            UserID = "user_id",
+            ConfigurationID = "configuration_id",
+            CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            ErrorMessage = "error_message",
+            ParseJobID = "parse_job_id",
+            Result = new()
+            {
+                Confidence = 0,
+                Reasoning = "reasoning",
+                Type = "type",
+                Truncated = true,
+            },
+            TransactionID = "transaction_id",
+            UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            Usage = new()
+            {
+                ClassifyCredits = 3,
+                Credits = 30,
+                ParseCredits = 3,
+            },
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesSetToNullAreNotSet_Works()
+    {
+        var model = new ClassifyCancelResponse
+        {
+            ID = "id",
+            Configuration = new()
+            {
+                Rules =
+                [
+                    new()
+                    {
+                        Description = "contains invoice number, line items, and total amount",
+                        Type = "invoice",
+                    },
+                ],
+                AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
+                Mode = Mode.Fast,
+                ParsingConfiguration = new()
+                {
+                    Lang = "en",
+                    MaxPages = 10,
+                    TargetPages = "1,3,5-7",
+                },
+                Version = "latest",
+            },
+            DocumentInputType = ClassifyCancelResponseDocumentInputType.FileID,
+            FileInput = "file_input",
+            ProjectID = "project_id",
+            Status = ClassifyCancelResponseStatus.Cancelled,
+            UserID = "user_id",
+            ConfigurationID = "configuration_id",
+            CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            ErrorMessage = "error_message",
+            ParseJobID = "parse_job_id",
+            Result = new()
+            {
+                Confidence = 0,
+                Reasoning = "reasoning",
+                Type = "type",
+                Truncated = true,
+            },
+            TransactionID = "transaction_id",
+            UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            Usage = new()
+            {
+                ClassifyCredits = 3,
+                Credits = 30,
+                ParseCredits = 3,
+            },
+
+            // Null should be interpreted as omitted for these properties
+            Warnings = null,
+        };
+
+        Assert.Null(model.Warnings);
+        Assert.False(model.RawData.ContainsKey("warnings"));
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesSetToNullValidation_Works()
+    {
+        var model = new ClassifyCancelResponse
+        {
+            ID = "id",
+            Configuration = new()
+            {
+                Rules =
+                [
+                    new()
+                    {
+                        Description = "contains invoice number, line items, and total amount",
+                        Type = "invoice",
+                    },
+                ],
+                AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
+                Mode = Mode.Fast,
+                ParsingConfiguration = new()
+                {
+                    Lang = "en",
+                    MaxPages = 10,
+                    TargetPages = "1,3,5-7",
+                },
+                Version = "latest",
+            },
+            DocumentInputType = ClassifyCancelResponseDocumentInputType.FileID,
+            FileInput = "file_input",
+            ProjectID = "project_id",
+            Status = ClassifyCancelResponseStatus.Cancelled,
+            UserID = "user_id",
+            ConfigurationID = "configuration_id",
+            CreatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            ErrorMessage = "error_message",
+            ParseJobID = "parse_job_id",
+            Result = new()
+            {
+                Confidence = 0,
+                Reasoning = "reasoning",
+                Type = "type",
+                Truncated = true,
+            },
+            TransactionID = "transaction_id",
+            UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
+            Usage = new()
+            {
+                ClassifyCredits = 3,
+                Credits = 30,
+                ParseCredits = 3,
+            },
+
+            // Null should be interpreted as omitted for these properties
+            Warnings = null,
         };
 
         model.Validate();
@@ -333,6 +686,8 @@ public class ClassifyCancelResponseTest : TestBase
                         Type = "invoice",
                     },
                 ],
+                AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -340,12 +695,22 @@ public class ClassifyCancelResponseTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
             DocumentInputType = ClassifyCancelResponseDocumentInputType.FileID,
             FileInput = "file_input",
             ProjectID = "project_id",
             Status = ClassifyCancelResponseStatus.Cancelled,
             UserID = "user_id",
+            Warnings =
+            [
+                new()
+                {
+                    Code = ClassifyCancelResponseWarningCode.CatchAllRule,
+                    Message = "message",
+                    RuleTypes = ["string"],
+                },
+            ],
         };
 
         Assert.Null(model.ConfigurationID);
@@ -382,6 +747,8 @@ public class ClassifyCancelResponseTest : TestBase
                         Type = "invoice",
                     },
                 ],
+                AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -389,12 +756,22 @@ public class ClassifyCancelResponseTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
             DocumentInputType = ClassifyCancelResponseDocumentInputType.FileID,
             FileInput = "file_input",
             ProjectID = "project_id",
             Status = ClassifyCancelResponseStatus.Cancelled,
             UserID = "user_id",
+            Warnings =
+            [
+                new()
+                {
+                    Code = ClassifyCancelResponseWarningCode.CatchAllRule,
+                    Message = "message",
+                    RuleTypes = ["string"],
+                },
+            ],
         };
 
         model.Validate();
@@ -416,6 +793,8 @@ public class ClassifyCancelResponseTest : TestBase
                         Type = "invoice",
                     },
                 ],
+                AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -423,12 +802,22 @@ public class ClassifyCancelResponseTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
             DocumentInputType = ClassifyCancelResponseDocumentInputType.FileID,
             FileInput = "file_input",
             ProjectID = "project_id",
             Status = ClassifyCancelResponseStatus.Cancelled,
             UserID = "user_id",
+            Warnings =
+            [
+                new()
+                {
+                    Code = ClassifyCancelResponseWarningCode.CatchAllRule,
+                    Message = "message",
+                    RuleTypes = ["string"],
+                },
+            ],
 
             ConfigurationID = null,
             CreatedAt = null,
@@ -474,6 +863,8 @@ public class ClassifyCancelResponseTest : TestBase
                         Type = "invoice",
                     },
                 ],
+                AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -481,12 +872,22 @@ public class ClassifyCancelResponseTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
             DocumentInputType = ClassifyCancelResponseDocumentInputType.FileID,
             FileInput = "file_input",
             ProjectID = "project_id",
             Status = ClassifyCancelResponseStatus.Cancelled,
             UserID = "user_id",
+            Warnings =
+            [
+                new()
+                {
+                    Code = ClassifyCancelResponseWarningCode.CatchAllRule,
+                    Message = "message",
+                    RuleTypes = ["string"],
+                },
+            ],
 
             ConfigurationID = null,
             CreatedAt = null,
@@ -517,6 +918,8 @@ public class ClassifyCancelResponseTest : TestBase
                         Type = "invoice",
                     },
                 ],
+                AllowNoMatch = AllowNoMatch.Forbid,
+                DisableCache = true,
                 Mode = Mode.Fast,
                 ParsingConfiguration = new()
                 {
@@ -524,6 +927,7 @@ public class ClassifyCancelResponseTest : TestBase
                     MaxPages = 10,
                     TargetPages = "1,3,5-7",
                 },
+                Version = "latest",
             },
             DocumentInputType = ClassifyCancelResponseDocumentInputType.FileID,
             FileInput = "file_input",
@@ -539,10 +943,25 @@ public class ClassifyCancelResponseTest : TestBase
                 Confidence = 0,
                 Reasoning = "reasoning",
                 Type = "type",
+                Truncated = true,
             },
             TransactionID = "transaction_id",
             UpdatedAt = DateTimeOffset.Parse("2019-12-27T18:11:19.117Z"),
-            Usage = new() { Credits = 30, ParseCredits = 3 },
+            Usage = new()
+            {
+                ClassifyCredits = 3,
+                Credits = 30,
+                ParseCredits = 3,
+            },
+            Warnings =
+            [
+                new()
+                {
+                    Code = ClassifyCancelResponseWarningCode.CatchAllRule,
+                    Message = "message",
+                    RuleTypes = ["string"],
+                },
+            ],
         };
 
         ClassifyCancelResponse copied = new(model);
@@ -674,11 +1093,18 @@ public class ClassifyCancelResponseUsageTest : TestBase
     [Fact]
     public void FieldRoundtrip_Works()
     {
-        var model = new ClassifyCancelResponseUsage { Credits = 30, ParseCredits = 3 };
+        var model = new ClassifyCancelResponseUsage
+        {
+            ClassifyCredits = 3,
+            Credits = 30,
+            ParseCredits = 3,
+        };
 
+        double expectedClassifyCredits = 3;
         double expectedCredits = 30;
         double expectedParseCredits = 3;
 
+        Assert.Equal(expectedClassifyCredits, model.ClassifyCredits);
         Assert.Equal(expectedCredits, model.Credits);
         Assert.Equal(expectedParseCredits, model.ParseCredits);
     }
@@ -686,7 +1112,12 @@ public class ClassifyCancelResponseUsageTest : TestBase
     [Fact]
     public void SerializationRoundtrip_Works()
     {
-        var model = new ClassifyCancelResponseUsage { Credits = 30, ParseCredits = 3 };
+        var model = new ClassifyCancelResponseUsage
+        {
+            ClassifyCredits = 3,
+            Credits = 30,
+            ParseCredits = 3,
+        };
 
         string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
         var deserialized = JsonSerializer.Deserialize<ClassifyCancelResponseUsage>(
@@ -700,7 +1131,12 @@ public class ClassifyCancelResponseUsageTest : TestBase
     [Fact]
     public void FieldRoundtripThroughSerialization_Works()
     {
-        var model = new ClassifyCancelResponseUsage { Credits = 30, ParseCredits = 3 };
+        var model = new ClassifyCancelResponseUsage
+        {
+            ClassifyCredits = 3,
+            Credits = 30,
+            ParseCredits = 3,
+        };
 
         string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
         var deserialized = JsonSerializer.Deserialize<ClassifyCancelResponseUsage>(
@@ -709,9 +1145,11 @@ public class ClassifyCancelResponseUsageTest : TestBase
         );
         Assert.NotNull(deserialized);
 
+        double expectedClassifyCredits = 3;
         double expectedCredits = 30;
         double expectedParseCredits = 3;
 
+        Assert.Equal(expectedClassifyCredits, deserialized.ClassifyCredits);
         Assert.Equal(expectedCredits, deserialized.Credits);
         Assert.Equal(expectedParseCredits, deserialized.ParseCredits);
     }
@@ -719,7 +1157,12 @@ public class ClassifyCancelResponseUsageTest : TestBase
     [Fact]
     public void Validation_Works()
     {
-        var model = new ClassifyCancelResponseUsage { Credits = 30, ParseCredits = 3 };
+        var model = new ClassifyCancelResponseUsage
+        {
+            ClassifyCredits = 3,
+            Credits = 30,
+            ParseCredits = 3,
+        };
 
         model.Validate();
     }
@@ -729,6 +1172,8 @@ public class ClassifyCancelResponseUsageTest : TestBase
     {
         var model = new ClassifyCancelResponseUsage { };
 
+        Assert.Null(model.ClassifyCredits);
+        Assert.False(model.RawData.ContainsKey("classify_credits"));
         Assert.Null(model.Credits);
         Assert.False(model.RawData.ContainsKey("credits"));
         Assert.Null(model.ParseCredits);
@@ -746,8 +1191,15 @@ public class ClassifyCancelResponseUsageTest : TestBase
     [Fact]
     public void OptionalNullablePropertiesSetToNullAreSetToNull_Works()
     {
-        var model = new ClassifyCancelResponseUsage { Credits = null, ParseCredits = null };
+        var model = new ClassifyCancelResponseUsage
+        {
+            ClassifyCredits = null,
+            Credits = null,
+            ParseCredits = null,
+        };
 
+        Assert.Null(model.ClassifyCredits);
+        Assert.True(model.RawData.ContainsKey("classify_credits"));
         Assert.Null(model.Credits);
         Assert.True(model.RawData.ContainsKey("credits"));
         Assert.Null(model.ParseCredits);
@@ -757,7 +1209,12 @@ public class ClassifyCancelResponseUsageTest : TestBase
     [Fact]
     public void OptionalNullablePropertiesSetToNullValidation_Works()
     {
-        var model = new ClassifyCancelResponseUsage { Credits = null, ParseCredits = null };
+        var model = new ClassifyCancelResponseUsage
+        {
+            ClassifyCredits = null,
+            Credits = null,
+            ParseCredits = null,
+        };
 
         model.Validate();
     }
@@ -765,10 +1222,178 @@ public class ClassifyCancelResponseUsageTest : TestBase
     [Fact]
     public void CopyConstructor_Works()
     {
-        var model = new ClassifyCancelResponseUsage { Credits = 30, ParseCredits = 3 };
+        var model = new ClassifyCancelResponseUsage
+        {
+            ClassifyCredits = 3,
+            Credits = 30,
+            ParseCredits = 3,
+        };
 
         ClassifyCancelResponseUsage copied = new(model);
 
         Assert.Equal(model, copied);
+    }
+}
+
+public class ClassifyCancelResponseWarningTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new ClassifyCancelResponseWarning
+        {
+            Code = ClassifyCancelResponseWarningCode.CatchAllRule,
+            Message = "message",
+            RuleTypes = ["string"],
+        };
+
+        ApiEnum<string, ClassifyCancelResponseWarningCode> expectedCode =
+            ClassifyCancelResponseWarningCode.CatchAllRule;
+        string expectedMessage = "message";
+        List<string> expectedRuleTypes = ["string"];
+
+        Assert.Equal(expectedCode, model.Code);
+        Assert.Equal(expectedMessage, model.Message);
+        Assert.Equal(expectedRuleTypes.Count, model.RuleTypes.Count);
+        for (int i = 0; i < expectedRuleTypes.Count; i++)
+        {
+            Assert.Equal(expectedRuleTypes[i], model.RuleTypes[i]);
+        }
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new ClassifyCancelResponseWarning
+        {
+            Code = ClassifyCancelResponseWarningCode.CatchAllRule,
+            Message = "message",
+            RuleTypes = ["string"],
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<ClassifyCancelResponseWarning>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new ClassifyCancelResponseWarning
+        {
+            Code = ClassifyCancelResponseWarningCode.CatchAllRule,
+            Message = "message",
+            RuleTypes = ["string"],
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<ClassifyCancelResponseWarning>(
+            element,
+            ModelBase.SerializerOptions
+        );
+        Assert.NotNull(deserialized);
+
+        ApiEnum<string, ClassifyCancelResponseWarningCode> expectedCode =
+            ClassifyCancelResponseWarningCode.CatchAllRule;
+        string expectedMessage = "message";
+        List<string> expectedRuleTypes = ["string"];
+
+        Assert.Equal(expectedCode, deserialized.Code);
+        Assert.Equal(expectedMessage, deserialized.Message);
+        Assert.Equal(expectedRuleTypes.Count, deserialized.RuleTypes.Count);
+        for (int i = 0; i < expectedRuleTypes.Count; i++)
+        {
+            Assert.Equal(expectedRuleTypes[i], deserialized.RuleTypes[i]);
+        }
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new ClassifyCancelResponseWarning
+        {
+            Code = ClassifyCancelResponseWarningCode.CatchAllRule,
+            Message = "message",
+            RuleTypes = ["string"],
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new ClassifyCancelResponseWarning
+        {
+            Code = ClassifyCancelResponseWarningCode.CatchAllRule,
+            Message = "message",
+            RuleTypes = ["string"],
+        };
+
+        ClassifyCancelResponseWarning copied = new(model);
+
+        Assert.Equal(model, copied);
+    }
+}
+
+public class ClassifyCancelResponseWarningCodeTest : TestBase
+{
+    [Theory]
+    [InlineData(ClassifyCancelResponseWarningCode.CatchAllRule)]
+    [InlineData(ClassifyCancelResponseWarningCode.NearDuplicateDescription)]
+    [InlineData(ClassifyCancelResponseWarningCode.NearDuplicateType)]
+    public void Validation_Works(ClassifyCancelResponseWarningCode rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, ClassifyCancelResponseWarningCode> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, ClassifyCancelResponseWarningCode>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+
+        Assert.NotNull(value);
+        Assert.Throws<LlamaCloudInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(ClassifyCancelResponseWarningCode.CatchAllRule)]
+    [InlineData(ClassifyCancelResponseWarningCode.NearDuplicateDescription)]
+    [InlineData(ClassifyCancelResponseWarningCode.NearDuplicateType)]
+    public void SerializationRoundtrip_Works(ClassifyCancelResponseWarningCode rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, ClassifyCancelResponseWarningCode> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, ClassifyCancelResponseWarningCode>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, ClassifyCancelResponseWarningCode>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<
+            ApiEnum<string, ClassifyCancelResponseWarningCode>
+        >(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(value, deserialized);
     }
 }

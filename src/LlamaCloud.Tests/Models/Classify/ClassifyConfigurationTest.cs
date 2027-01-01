@@ -21,6 +21,8 @@ public class ClassifyConfigurationTest : TestBase
                     Type = "invoice",
                 },
             ],
+            AllowNoMatch = AllowNoMatch.Forbid,
+            DisableCache = true,
             Mode = Mode.Fast,
             ParsingConfiguration = new()
             {
@@ -28,6 +30,7 @@ public class ClassifyConfigurationTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
         };
 
         List<Rule> expectedRules =
@@ -38,6 +41,8 @@ public class ClassifyConfigurationTest : TestBase
                 Type = "invoice",
             },
         ];
+        ApiEnum<string, AllowNoMatch> expectedAllowNoMatch = AllowNoMatch.Forbid;
+        bool expectedDisableCache = true;
         ApiEnum<string, Mode> expectedMode = Mode.Fast;
         ParsingConfiguration expectedParsingConfiguration = new()
         {
@@ -45,14 +50,18 @@ public class ClassifyConfigurationTest : TestBase
             MaxPages = 10,
             TargetPages = "1,3,5-7",
         };
+        string expectedVersion = "latest";
 
         Assert.Equal(expectedRules.Count, model.Rules.Count);
         for (int i = 0; i < expectedRules.Count; i++)
         {
             Assert.Equal(expectedRules[i], model.Rules[i]);
         }
+        Assert.Equal(expectedAllowNoMatch, model.AllowNoMatch);
+        Assert.Equal(expectedDisableCache, model.DisableCache);
         Assert.Equal(expectedMode, model.Mode);
         Assert.Equal(expectedParsingConfiguration, model.ParsingConfiguration);
+        Assert.Equal(expectedVersion, model.Version);
     }
 
     [Fact]
@@ -68,6 +77,8 @@ public class ClassifyConfigurationTest : TestBase
                     Type = "invoice",
                 },
             ],
+            AllowNoMatch = AllowNoMatch.Forbid,
+            DisableCache = true,
             Mode = Mode.Fast,
             ParsingConfiguration = new()
             {
@@ -75,6 +86,7 @@ public class ClassifyConfigurationTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
         };
 
         string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -99,6 +111,8 @@ public class ClassifyConfigurationTest : TestBase
                     Type = "invoice",
                 },
             ],
+            AllowNoMatch = AllowNoMatch.Forbid,
+            DisableCache = true,
             Mode = Mode.Fast,
             ParsingConfiguration = new()
             {
@@ -106,6 +120,7 @@ public class ClassifyConfigurationTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
         };
 
         string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
@@ -123,6 +138,8 @@ public class ClassifyConfigurationTest : TestBase
                 Type = "invoice",
             },
         ];
+        ApiEnum<string, AllowNoMatch> expectedAllowNoMatch = AllowNoMatch.Forbid;
+        bool expectedDisableCache = true;
         ApiEnum<string, Mode> expectedMode = Mode.Fast;
         ParsingConfiguration expectedParsingConfiguration = new()
         {
@@ -130,14 +147,18 @@ public class ClassifyConfigurationTest : TestBase
             MaxPages = 10,
             TargetPages = "1,3,5-7",
         };
+        string expectedVersion = "latest";
 
         Assert.Equal(expectedRules.Count, deserialized.Rules.Count);
         for (int i = 0; i < expectedRules.Count; i++)
         {
             Assert.Equal(expectedRules[i], deserialized.Rules[i]);
         }
+        Assert.Equal(expectedAllowNoMatch, deserialized.AllowNoMatch);
+        Assert.Equal(expectedDisableCache, deserialized.DisableCache);
         Assert.Equal(expectedMode, deserialized.Mode);
         Assert.Equal(expectedParsingConfiguration, deserialized.ParsingConfiguration);
+        Assert.Equal(expectedVersion, deserialized.Version);
     }
 
     [Fact]
@@ -153,6 +174,8 @@ public class ClassifyConfigurationTest : TestBase
                     Type = "invoice",
                 },
             ],
+            AllowNoMatch = AllowNoMatch.Forbid,
+            DisableCache = true,
             Mode = Mode.Fast,
             ParsingConfiguration = new()
             {
@@ -160,6 +183,7 @@ public class ClassifyConfigurationTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
         };
 
         model.Validate();
@@ -178,14 +202,18 @@ public class ClassifyConfigurationTest : TestBase
                     Type = "invoice",
                 },
             ],
+            AllowNoMatch = AllowNoMatch.Forbid,
             ParsingConfiguration = new()
             {
                 Lang = "en",
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
         };
 
+        Assert.Null(model.DisableCache);
+        Assert.False(model.RawData.ContainsKey("disable_cache"));
         Assert.Null(model.Mode);
         Assert.False(model.RawData.ContainsKey("mode"));
     }
@@ -203,12 +231,14 @@ public class ClassifyConfigurationTest : TestBase
                     Type = "invoice",
                 },
             ],
+            AllowNoMatch = AllowNoMatch.Forbid,
             ParsingConfiguration = new()
             {
                 Lang = "en",
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
         };
 
         model.Validate();
@@ -227,17 +257,22 @@ public class ClassifyConfigurationTest : TestBase
                     Type = "invoice",
                 },
             ],
+            AllowNoMatch = AllowNoMatch.Forbid,
             ParsingConfiguration = new()
             {
                 Lang = "en",
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
 
             // Null should be interpreted as omitted for these properties
+            DisableCache = null,
             Mode = null,
         };
 
+        Assert.Null(model.DisableCache);
+        Assert.False(model.RawData.ContainsKey("disable_cache"));
         Assert.Null(model.Mode);
         Assert.False(model.RawData.ContainsKey("mode"));
     }
@@ -255,14 +290,17 @@ public class ClassifyConfigurationTest : TestBase
                     Type = "invoice",
                 },
             ],
+            AllowNoMatch = AllowNoMatch.Forbid,
             ParsingConfiguration = new()
             {
                 Lang = "en",
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
 
             // Null should be interpreted as omitted for these properties
+            DisableCache = null,
             Mode = null,
         };
 
@@ -282,11 +320,16 @@ public class ClassifyConfigurationTest : TestBase
                     Type = "invoice",
                 },
             ],
+            DisableCache = true,
             Mode = Mode.Fast,
         };
 
+        Assert.Null(model.AllowNoMatch);
+        Assert.False(model.RawData.ContainsKey("allow_no_match"));
         Assert.Null(model.ParsingConfiguration);
         Assert.False(model.RawData.ContainsKey("parsing_configuration"));
+        Assert.Null(model.Version);
+        Assert.False(model.RawData.ContainsKey("version"));
     }
 
     [Fact]
@@ -302,6 +345,7 @@ public class ClassifyConfigurationTest : TestBase
                     Type = "invoice",
                 },
             ],
+            DisableCache = true,
             Mode = Mode.Fast,
         };
 
@@ -321,13 +365,20 @@ public class ClassifyConfigurationTest : TestBase
                     Type = "invoice",
                 },
             ],
+            DisableCache = true,
             Mode = Mode.Fast,
 
+            AllowNoMatch = null,
             ParsingConfiguration = null,
+            Version = null,
         };
 
+        Assert.Null(model.AllowNoMatch);
+        Assert.True(model.RawData.ContainsKey("allow_no_match"));
         Assert.Null(model.ParsingConfiguration);
         Assert.True(model.RawData.ContainsKey("parsing_configuration"));
+        Assert.Null(model.Version);
+        Assert.True(model.RawData.ContainsKey("version"));
     }
 
     [Fact]
@@ -343,9 +394,12 @@ public class ClassifyConfigurationTest : TestBase
                     Type = "invoice",
                 },
             ],
+            DisableCache = true,
             Mode = Mode.Fast,
 
+            AllowNoMatch = null,
             ParsingConfiguration = null,
+            Version = null,
         };
 
         model.Validate();
@@ -364,6 +418,8 @@ public class ClassifyConfigurationTest : TestBase
                     Type = "invoice",
                 },
             ],
+            AllowNoMatch = AllowNoMatch.Forbid,
+            DisableCache = true,
             Mode = Mode.Fast,
             ParsingConfiguration = new()
             {
@@ -371,6 +427,7 @@ public class ClassifyConfigurationTest : TestBase
                 MaxPages = 10,
                 TargetPages = "1,3,5-7",
             },
+            Version = "latest",
         };
 
         ClassifyConfiguration copied = new(model);
@@ -456,6 +513,64 @@ public class RuleTest : TestBase
         Rule copied = new(model);
 
         Assert.Equal(model, copied);
+    }
+}
+
+public class AllowNoMatchTest : TestBase
+{
+    [Theory]
+    [InlineData(AllowNoMatch.Forbid)]
+    [InlineData(AllowNoMatch.Include)]
+    public void Validation_Works(AllowNoMatch rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, AllowNoMatch> value = rawValue;
+        value.Validate();
+    }
+
+    [Fact]
+    public void InvalidEnumValidationThrows_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, AllowNoMatch>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+
+        Assert.NotNull(value);
+        Assert.Throws<LlamaCloudInvalidDataException>(() => value.Validate());
+    }
+
+    [Theory]
+    [InlineData(AllowNoMatch.Forbid)]
+    [InlineData(AllowNoMatch.Include)]
+    public void SerializationRoundtrip_Works(AllowNoMatch rawValue)
+    {
+        // force implicit conversion because Theory can't do that for us
+        ApiEnum<string, AllowNoMatch> value = rawValue;
+
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, AllowNoMatch>>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(value, deserialized);
+    }
+
+    [Fact]
+    public void InvalidEnumSerializationRoundtrip_Works()
+    {
+        var value = JsonSerializer.Deserialize<ApiEnum<string, AllowNoMatch>>(
+            JsonSerializer.SerializeToElement("invalid value"),
+            ModelBase.SerializerOptions
+        );
+        string json = JsonSerializer.Serialize(value, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<ApiEnum<string, AllowNoMatch>>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(value, deserialized);
     }
 }
 

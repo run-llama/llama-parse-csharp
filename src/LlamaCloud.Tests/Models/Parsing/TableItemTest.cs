@@ -36,6 +36,32 @@ public class TableItemTest : TestBase
                     StartIndex = 0,
                 },
             ],
+            CellStyles =
+            [
+                new()
+                {
+                    Cell = "cell",
+                    BackgroundColor = "background_color",
+                    Bold = true,
+                    Color = "color",
+                    Italic = true,
+                    Runs =
+                    [
+                        new()
+                        {
+                            Text = "text",
+                            Bold = true,
+                            Color = "color",
+                            Italic = true,
+                            Strikethrough = true,
+                            Underline = true,
+                        },
+                    ],
+                    Strikethrough = true,
+                    Underline = true,
+                },
+            ],
+            Description = "description",
             MergedFromPages = [0],
             MergedIntoPage = 0,
             ParseConcerns = [new() { Details = "details", Type = "type" }],
@@ -65,6 +91,32 @@ public class TableItemTest : TestBase
                 StartIndex = 0,
             },
         ];
+        List<CellStyle> expectedCellStyles =
+        [
+            new()
+            {
+                Cell = "cell",
+                BackgroundColor = "background_color",
+                Bold = true,
+                Color = "color",
+                Italic = true,
+                Runs =
+                [
+                    new()
+                    {
+                        Text = "text",
+                        Bold = true,
+                        Color = "color",
+                        Italic = true,
+                        Strikethrough = true,
+                        Underline = true,
+                    },
+                ],
+                Strikethrough = true,
+                Underline = true,
+            },
+        ];
+        string expectedDescription = "description";
         List<long> expectedMergedFromPages = [0];
         long expectedMergedIntoPage = 0;
         List<ParseConcern> expectedParseConcerns = [new() { Details = "details", Type = "type" }];
@@ -88,6 +140,13 @@ public class TableItemTest : TestBase
         {
             Assert.Equal(expectedBbox[i], model.Bbox[i]);
         }
+        Assert.NotNull(model.CellStyles);
+        Assert.Equal(expectedCellStyles.Count, model.CellStyles.Count);
+        for (int i = 0; i < expectedCellStyles.Count; i++)
+        {
+            Assert.Equal(expectedCellStyles[i], model.CellStyles[i]);
+        }
+        Assert.Equal(expectedDescription, model.Description);
         Assert.NotNull(model.MergedFromPages);
         Assert.Equal(expectedMergedFromPages.Count, model.MergedFromPages.Count);
         for (int i = 0; i < expectedMergedFromPages.Count; i++)
@@ -132,6 +191,32 @@ public class TableItemTest : TestBase
                     StartIndex = 0,
                 },
             ],
+            CellStyles =
+            [
+                new()
+                {
+                    Cell = "cell",
+                    BackgroundColor = "background_color",
+                    Bold = true,
+                    Color = "color",
+                    Italic = true,
+                    Runs =
+                    [
+                        new()
+                        {
+                            Text = "text",
+                            Bold = true,
+                            Color = "color",
+                            Italic = true,
+                            Strikethrough = true,
+                            Underline = true,
+                        },
+                    ],
+                    Strikethrough = true,
+                    Underline = true,
+                },
+            ],
+            Description = "description",
             MergedFromPages = [0],
             MergedIntoPage = 0,
             ParseConcerns = [new() { Details = "details", Type = "type" }],
@@ -172,6 +257,32 @@ public class TableItemTest : TestBase
                     StartIndex = 0,
                 },
             ],
+            CellStyles =
+            [
+                new()
+                {
+                    Cell = "cell",
+                    BackgroundColor = "background_color",
+                    Bold = true,
+                    Color = "color",
+                    Italic = true,
+                    Runs =
+                    [
+                        new()
+                        {
+                            Text = "text",
+                            Bold = true,
+                            Color = "color",
+                            Italic = true,
+                            Strikethrough = true,
+                            Underline = true,
+                        },
+                    ],
+                    Strikethrough = true,
+                    Underline = true,
+                },
+            ],
+            Description = "description",
             MergedFromPages = [0],
             MergedIntoPage = 0,
             ParseConcerns = [new() { Details = "details", Type = "type" }],
@@ -208,6 +319,32 @@ public class TableItemTest : TestBase
                 StartIndex = 0,
             },
         ];
+        List<CellStyle> expectedCellStyles =
+        [
+            new()
+            {
+                Cell = "cell",
+                BackgroundColor = "background_color",
+                Bold = true,
+                Color = "color",
+                Italic = true,
+                Runs =
+                [
+                    new()
+                    {
+                        Text = "text",
+                        Bold = true,
+                        Color = "color",
+                        Italic = true,
+                        Strikethrough = true,
+                        Underline = true,
+                    },
+                ],
+                Strikethrough = true,
+                Underline = true,
+            },
+        ];
+        string expectedDescription = "description";
         List<long> expectedMergedFromPages = [0];
         long expectedMergedIntoPage = 0;
         List<ParseConcern> expectedParseConcerns = [new() { Details = "details", Type = "type" }];
@@ -231,6 +368,13 @@ public class TableItemTest : TestBase
         {
             Assert.Equal(expectedBbox[i], deserialized.Bbox[i]);
         }
+        Assert.NotNull(deserialized.CellStyles);
+        Assert.Equal(expectedCellStyles.Count, deserialized.CellStyles.Count);
+        for (int i = 0; i < expectedCellStyles.Count; i++)
+        {
+            Assert.Equal(expectedCellStyles[i], deserialized.CellStyles[i]);
+        }
+        Assert.Equal(expectedDescription, deserialized.Description);
         Assert.NotNull(deserialized.MergedFromPages);
         Assert.Equal(expectedMergedFromPages.Count, deserialized.MergedFromPages.Count);
         for (int i = 0; i < expectedMergedFromPages.Count; i++)
@@ -275,6 +419,32 @@ public class TableItemTest : TestBase
                     StartIndex = 0,
                 },
             ],
+            CellStyles =
+            [
+                new()
+                {
+                    Cell = "cell",
+                    BackgroundColor = "background_color",
+                    Bold = true,
+                    Color = "color",
+                    Italic = true,
+                    Runs =
+                    [
+                        new()
+                        {
+                            Text = "text",
+                            Bold = true,
+                            Color = "color",
+                            Italic = true,
+                            Strikethrough = true,
+                            Underline = true,
+                        },
+                    ],
+                    Strikethrough = true,
+                    Underline = true,
+                },
+            ],
+            Description = "description",
             MergedFromPages = [0],
             MergedIntoPage = 0,
             ParseConcerns = [new() { Details = "details", Type = "type" }],
@@ -312,6 +482,32 @@ public class TableItemTest : TestBase
                     StartIndex = 0,
                 },
             ],
+            CellStyles =
+            [
+                new()
+                {
+                    Cell = "cell",
+                    BackgroundColor = "background_color",
+                    Bold = true,
+                    Color = "color",
+                    Italic = true,
+                    Runs =
+                    [
+                        new()
+                        {
+                            Text = "text",
+                            Bold = true,
+                            Color = "color",
+                            Italic = true,
+                            Strikethrough = true,
+                            Underline = true,
+                        },
+                    ],
+                    Strikethrough = true,
+                    Underline = true,
+                },
+            ],
+            Description = "description",
             MergedFromPages = [0],
             MergedIntoPage = 0,
             ParseConcerns = [new() { Details = "details", Type = "type" }],
@@ -349,6 +545,32 @@ public class TableItemTest : TestBase
                     StartIndex = 0,
                 },
             ],
+            CellStyles =
+            [
+                new()
+                {
+                    Cell = "cell",
+                    BackgroundColor = "background_color",
+                    Bold = true,
+                    Color = "color",
+                    Italic = true,
+                    Runs =
+                    [
+                        new()
+                        {
+                            Text = "text",
+                            Bold = true,
+                            Color = "color",
+                            Italic = true,
+                            Strikethrough = true,
+                            Underline = true,
+                        },
+                    ],
+                    Strikethrough = true,
+                    Underline = true,
+                },
+            ],
+            Description = "description",
             MergedFromPages = [0],
             MergedIntoPage = 0,
             ParseConcerns = [new() { Details = "details", Type = "type" }],
@@ -385,6 +607,32 @@ public class TableItemTest : TestBase
                     StartIndex = 0,
                 },
             ],
+            CellStyles =
+            [
+                new()
+                {
+                    Cell = "cell",
+                    BackgroundColor = "background_color",
+                    Bold = true,
+                    Color = "color",
+                    Italic = true,
+                    Runs =
+                    [
+                        new()
+                        {
+                            Text = "text",
+                            Bold = true,
+                            Color = "color",
+                            Italic = true,
+                            Strikethrough = true,
+                            Underline = true,
+                        },
+                    ],
+                    Strikethrough = true,
+                    Underline = true,
+                },
+            ],
+            Description = "description",
             MergedFromPages = [0],
             MergedIntoPage = 0,
             ParseConcerns = [new() { Details = "details", Type = "type" }],
@@ -425,6 +673,32 @@ public class TableItemTest : TestBase
                     StartIndex = 0,
                 },
             ],
+            CellStyles =
+            [
+                new()
+                {
+                    Cell = "cell",
+                    BackgroundColor = "background_color",
+                    Bold = true,
+                    Color = "color",
+                    Italic = true,
+                    Runs =
+                    [
+                        new()
+                        {
+                            Text = "text",
+                            Bold = true,
+                            Color = "color",
+                            Italic = true,
+                            Strikethrough = true,
+                            Underline = true,
+                        },
+                    ],
+                    Strikethrough = true,
+                    Underline = true,
+                },
+            ],
+            Description = "description",
             MergedFromPages = [0],
             MergedIntoPage = 0,
             ParseConcerns = [new() { Details = "details", Type = "type" }],
@@ -453,6 +727,10 @@ public class TableItemTest : TestBase
 
         Assert.Null(model.Bbox);
         Assert.False(model.RawData.ContainsKey("bbox"));
+        Assert.Null(model.CellStyles);
+        Assert.False(model.RawData.ContainsKey("cell_styles"));
+        Assert.Null(model.Description);
+        Assert.False(model.RawData.ContainsKey("description"));
         Assert.Null(model.MergedFromPages);
         Assert.False(model.RawData.ContainsKey("merged_from_pages"));
         Assert.Null(model.MergedIntoPage);
@@ -494,6 +772,8 @@ public class TableItemTest : TestBase
             Type = TableItemType.Table,
 
             Bbox = null,
+            CellStyles = null,
+            Description = null,
             MergedFromPages = null,
             MergedIntoPage = null,
             ParseConcerns = null,
@@ -501,6 +781,10 @@ public class TableItemTest : TestBase
 
         Assert.Null(model.Bbox);
         Assert.True(model.RawData.ContainsKey("bbox"));
+        Assert.Null(model.CellStyles);
+        Assert.True(model.RawData.ContainsKey("cell_styles"));
+        Assert.Null(model.Description);
+        Assert.True(model.RawData.ContainsKey("description"));
         Assert.Null(model.MergedFromPages);
         Assert.True(model.RawData.ContainsKey("merged_from_pages"));
         Assert.Null(model.MergedIntoPage);
@@ -524,6 +808,8 @@ public class TableItemTest : TestBase
             Type = TableItemType.Table,
 
             Bbox = null,
+            CellStyles = null,
+            Description = null,
             MergedFromPages = null,
             MergedIntoPage = null,
             ParseConcerns = null,
@@ -560,6 +846,32 @@ public class TableItemTest : TestBase
                     StartIndex = 0,
                 },
             ],
+            CellStyles =
+            [
+                new()
+                {
+                    Cell = "cell",
+                    BackgroundColor = "background_color",
+                    Bold = true,
+                    Color = "color",
+                    Italic = true,
+                    Runs =
+                    [
+                        new()
+                        {
+                            Text = "text",
+                            Bold = true,
+                            Color = "color",
+                            Italic = true,
+                            Strikethrough = true,
+                            Underline = true,
+                        },
+                    ],
+                    Strikethrough = true,
+                    Underline = true,
+                },
+            ],
+            Description = "description",
             MergedFromPages = [0],
             MergedIntoPage = 0,
             ParseConcerns = [new() { Details = "details", Type = "type" }],
@@ -612,6 +924,494 @@ public class TableItemRowTest : TestBase
         );
 
         Assert.Equal(value, deserialized);
+    }
+}
+
+public class CellStyleTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new CellStyle
+        {
+            Cell = "cell",
+            BackgroundColor = "background_color",
+            Bold = true,
+            Color = "color",
+            Italic = true,
+            Runs =
+            [
+                new()
+                {
+                    Text = "text",
+                    Bold = true,
+                    Color = "color",
+                    Italic = true,
+                    Strikethrough = true,
+                    Underline = true,
+                },
+            ],
+            Strikethrough = true,
+            Underline = true,
+        };
+
+        string expectedCell = "cell";
+        string expectedBackgroundColor = "background_color";
+        bool expectedBold = true;
+        string expectedColor = "color";
+        bool expectedItalic = true;
+        List<Run> expectedRuns =
+        [
+            new()
+            {
+                Text = "text",
+                Bold = true,
+                Color = "color",
+                Italic = true,
+                Strikethrough = true,
+                Underline = true,
+            },
+        ];
+        bool expectedStrikethrough = true;
+        bool expectedUnderline = true;
+
+        Assert.Equal(expectedCell, model.Cell);
+        Assert.Equal(expectedBackgroundColor, model.BackgroundColor);
+        Assert.Equal(expectedBold, model.Bold);
+        Assert.Equal(expectedColor, model.Color);
+        Assert.Equal(expectedItalic, model.Italic);
+        Assert.NotNull(model.Runs);
+        Assert.Equal(expectedRuns.Count, model.Runs.Count);
+        for (int i = 0; i < expectedRuns.Count; i++)
+        {
+            Assert.Equal(expectedRuns[i], model.Runs[i]);
+        }
+        Assert.Equal(expectedStrikethrough, model.Strikethrough);
+        Assert.Equal(expectedUnderline, model.Underline);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new CellStyle
+        {
+            Cell = "cell",
+            BackgroundColor = "background_color",
+            Bold = true,
+            Color = "color",
+            Italic = true,
+            Runs =
+            [
+                new()
+                {
+                    Text = "text",
+                    Bold = true,
+                    Color = "color",
+                    Italic = true,
+                    Strikethrough = true,
+                    Underline = true,
+                },
+            ],
+            Strikethrough = true,
+            Underline = true,
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<CellStyle>(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new CellStyle
+        {
+            Cell = "cell",
+            BackgroundColor = "background_color",
+            Bold = true,
+            Color = "color",
+            Italic = true,
+            Runs =
+            [
+                new()
+                {
+                    Text = "text",
+                    Bold = true,
+                    Color = "color",
+                    Italic = true,
+                    Strikethrough = true,
+                    Underline = true,
+                },
+            ],
+            Strikethrough = true,
+            Underline = true,
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<CellStyle>(
+            element,
+            ModelBase.SerializerOptions
+        );
+        Assert.NotNull(deserialized);
+
+        string expectedCell = "cell";
+        string expectedBackgroundColor = "background_color";
+        bool expectedBold = true;
+        string expectedColor = "color";
+        bool expectedItalic = true;
+        List<Run> expectedRuns =
+        [
+            new()
+            {
+                Text = "text",
+                Bold = true,
+                Color = "color",
+                Italic = true,
+                Strikethrough = true,
+                Underline = true,
+            },
+        ];
+        bool expectedStrikethrough = true;
+        bool expectedUnderline = true;
+
+        Assert.Equal(expectedCell, deserialized.Cell);
+        Assert.Equal(expectedBackgroundColor, deserialized.BackgroundColor);
+        Assert.Equal(expectedBold, deserialized.Bold);
+        Assert.Equal(expectedColor, deserialized.Color);
+        Assert.Equal(expectedItalic, deserialized.Italic);
+        Assert.NotNull(deserialized.Runs);
+        Assert.Equal(expectedRuns.Count, deserialized.Runs.Count);
+        for (int i = 0; i < expectedRuns.Count; i++)
+        {
+            Assert.Equal(expectedRuns[i], deserialized.Runs[i]);
+        }
+        Assert.Equal(expectedStrikethrough, deserialized.Strikethrough);
+        Assert.Equal(expectedUnderline, deserialized.Underline);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new CellStyle
+        {
+            Cell = "cell",
+            BackgroundColor = "background_color",
+            Bold = true,
+            Color = "color",
+            Italic = true,
+            Runs =
+            [
+                new()
+                {
+                    Text = "text",
+                    Bold = true,
+                    Color = "color",
+                    Italic = true,
+                    Strikethrough = true,
+                    Underline = true,
+                },
+            ],
+            Strikethrough = true,
+            Underline = true,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesUnsetAreNotSet_Works()
+    {
+        var model = new CellStyle { Cell = "cell" };
+
+        Assert.Null(model.BackgroundColor);
+        Assert.False(model.RawData.ContainsKey("background_color"));
+        Assert.Null(model.Bold);
+        Assert.False(model.RawData.ContainsKey("bold"));
+        Assert.Null(model.Color);
+        Assert.False(model.RawData.ContainsKey("color"));
+        Assert.Null(model.Italic);
+        Assert.False(model.RawData.ContainsKey("italic"));
+        Assert.Null(model.Runs);
+        Assert.False(model.RawData.ContainsKey("runs"));
+        Assert.Null(model.Strikethrough);
+        Assert.False(model.RawData.ContainsKey("strikethrough"));
+        Assert.Null(model.Underline);
+        Assert.False(model.RawData.ContainsKey("underline"));
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesUnsetValidation_Works()
+    {
+        var model = new CellStyle { Cell = "cell" };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesSetToNullAreSetToNull_Works()
+    {
+        var model = new CellStyle
+        {
+            Cell = "cell",
+
+            BackgroundColor = null,
+            Bold = null,
+            Color = null,
+            Italic = null,
+            Runs = null,
+            Strikethrough = null,
+            Underline = null,
+        };
+
+        Assert.Null(model.BackgroundColor);
+        Assert.True(model.RawData.ContainsKey("background_color"));
+        Assert.Null(model.Bold);
+        Assert.True(model.RawData.ContainsKey("bold"));
+        Assert.Null(model.Color);
+        Assert.True(model.RawData.ContainsKey("color"));
+        Assert.Null(model.Italic);
+        Assert.True(model.RawData.ContainsKey("italic"));
+        Assert.Null(model.Runs);
+        Assert.True(model.RawData.ContainsKey("runs"));
+        Assert.Null(model.Strikethrough);
+        Assert.True(model.RawData.ContainsKey("strikethrough"));
+        Assert.Null(model.Underline);
+        Assert.True(model.RawData.ContainsKey("underline"));
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesSetToNullValidation_Works()
+    {
+        var model = new CellStyle
+        {
+            Cell = "cell",
+
+            BackgroundColor = null,
+            Bold = null,
+            Color = null,
+            Italic = null,
+            Runs = null,
+            Strikethrough = null,
+            Underline = null,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new CellStyle
+        {
+            Cell = "cell",
+            BackgroundColor = "background_color",
+            Bold = true,
+            Color = "color",
+            Italic = true,
+            Runs =
+            [
+                new()
+                {
+                    Text = "text",
+                    Bold = true,
+                    Color = "color",
+                    Italic = true,
+                    Strikethrough = true,
+                    Underline = true,
+                },
+            ],
+            Strikethrough = true,
+            Underline = true,
+        };
+
+        CellStyle copied = new(model);
+
+        Assert.Equal(model, copied);
+    }
+}
+
+public class RunTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new Run
+        {
+            Text = "text",
+            Bold = true,
+            Color = "color",
+            Italic = true,
+            Strikethrough = true,
+            Underline = true,
+        };
+
+        string expectedText = "text";
+        bool expectedBold = true;
+        string expectedColor = "color";
+        bool expectedItalic = true;
+        bool expectedStrikethrough = true;
+        bool expectedUnderline = true;
+
+        Assert.Equal(expectedText, model.Text);
+        Assert.Equal(expectedBold, model.Bold);
+        Assert.Equal(expectedColor, model.Color);
+        Assert.Equal(expectedItalic, model.Italic);
+        Assert.Equal(expectedStrikethrough, model.Strikethrough);
+        Assert.Equal(expectedUnderline, model.Underline);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new Run
+        {
+            Text = "text",
+            Bold = true,
+            Color = "color",
+            Italic = true,
+            Strikethrough = true,
+            Underline = true,
+        };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Run>(json, ModelBase.SerializerOptions);
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new Run
+        {
+            Text = "text",
+            Bold = true,
+            Color = "color",
+            Italic = true,
+            Strikethrough = true,
+            Underline = true,
+        };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<Run>(element, ModelBase.SerializerOptions);
+        Assert.NotNull(deserialized);
+
+        string expectedText = "text";
+        bool expectedBold = true;
+        string expectedColor = "color";
+        bool expectedItalic = true;
+        bool expectedStrikethrough = true;
+        bool expectedUnderline = true;
+
+        Assert.Equal(expectedText, deserialized.Text);
+        Assert.Equal(expectedBold, deserialized.Bold);
+        Assert.Equal(expectedColor, deserialized.Color);
+        Assert.Equal(expectedItalic, deserialized.Italic);
+        Assert.Equal(expectedStrikethrough, deserialized.Strikethrough);
+        Assert.Equal(expectedUnderline, deserialized.Underline);
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new Run
+        {
+            Text = "text",
+            Bold = true,
+            Color = "color",
+            Italic = true,
+            Strikethrough = true,
+            Underline = true,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesUnsetAreNotSet_Works()
+    {
+        var model = new Run { Text = "text" };
+
+        Assert.Null(model.Bold);
+        Assert.False(model.RawData.ContainsKey("bold"));
+        Assert.Null(model.Color);
+        Assert.False(model.RawData.ContainsKey("color"));
+        Assert.Null(model.Italic);
+        Assert.False(model.RawData.ContainsKey("italic"));
+        Assert.Null(model.Strikethrough);
+        Assert.False(model.RawData.ContainsKey("strikethrough"));
+        Assert.Null(model.Underline);
+        Assert.False(model.RawData.ContainsKey("underline"));
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesUnsetValidation_Works()
+    {
+        var model = new Run { Text = "text" };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesSetToNullAreSetToNull_Works()
+    {
+        var model = new Run
+        {
+            Text = "text",
+
+            Bold = null,
+            Color = null,
+            Italic = null,
+            Strikethrough = null,
+            Underline = null,
+        };
+
+        Assert.Null(model.Bold);
+        Assert.True(model.RawData.ContainsKey("bold"));
+        Assert.Null(model.Color);
+        Assert.True(model.RawData.ContainsKey("color"));
+        Assert.Null(model.Italic);
+        Assert.True(model.RawData.ContainsKey("italic"));
+        Assert.Null(model.Strikethrough);
+        Assert.True(model.RawData.ContainsKey("strikethrough"));
+        Assert.Null(model.Underline);
+        Assert.True(model.RawData.ContainsKey("underline"));
+    }
+
+    [Fact]
+    public void OptionalNullablePropertiesSetToNullValidation_Works()
+    {
+        var model = new Run
+        {
+            Text = "text",
+
+            Bold = null,
+            Color = null,
+            Italic = null,
+            Strikethrough = null,
+            Underline = null,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new Run
+        {
+            Text = "text",
+            Bold = true,
+            Color = "color",
+            Italic = true,
+            Strikethrough = true,
+            Underline = true,
+        };
+
+        Run copied = new(model);
+
+        Assert.Equal(model, copied);
     }
 }
 

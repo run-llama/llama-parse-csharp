@@ -15,6 +15,7 @@ public class SplitV1ParametersTest : TestBase
         var model = new SplitV1Parameters
         {
             Categories = [new() { Name = "x", Description = "x" }],
+            DisableCache = true,
             ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
             ParseTier = SplitV1ParametersParseTier.Fast,
             SplittingStrategy = new()
@@ -30,6 +31,7 @@ public class SplitV1ParametersTest : TestBase
 
         List<Split::SplitCategory> expectedCategories = [new() { Name = "x", Description = "x" }];
         JsonElement expectedProductType = JsonSerializer.SerializeToElement("split_v1");
+        bool expectedDisableCache = true;
         string expectedParseConfigID = "cfg-11111111-2222-3333-4444-555555555555";
         ApiEnum<string, SplitV1ParametersParseTier> expectedParseTier =
             SplitV1ParametersParseTier.Fast;
@@ -49,6 +51,7 @@ public class SplitV1ParametersTest : TestBase
             Assert.Equal(expectedCategories[i], model.Categories[i]);
         }
         Assert.True(JsonElement.DeepEquals(expectedProductType, model.ProductType));
+        Assert.Equal(expectedDisableCache, model.DisableCache);
         Assert.Equal(expectedParseConfigID, model.ParseConfigID);
         Assert.Equal(expectedParseTier, model.ParseTier);
         Assert.Equal(expectedSplittingStrategy, model.SplittingStrategy);
@@ -62,6 +65,7 @@ public class SplitV1ParametersTest : TestBase
         var model = new SplitV1Parameters
         {
             Categories = [new() { Name = "x", Description = "x" }],
+            DisableCache = true,
             ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
             ParseTier = SplitV1ParametersParseTier.Fast,
             SplittingStrategy = new()
@@ -90,6 +94,7 @@ public class SplitV1ParametersTest : TestBase
         var model = new SplitV1Parameters
         {
             Categories = [new() { Name = "x", Description = "x" }],
+            DisableCache = true,
             ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
             ParseTier = SplitV1ParametersParseTier.Fast,
             SplittingStrategy = new()
@@ -112,6 +117,7 @@ public class SplitV1ParametersTest : TestBase
 
         List<Split::SplitCategory> expectedCategories = [new() { Name = "x", Description = "x" }];
         JsonElement expectedProductType = JsonSerializer.SerializeToElement("split_v1");
+        bool expectedDisableCache = true;
         string expectedParseConfigID = "cfg-11111111-2222-3333-4444-555555555555";
         ApiEnum<string, SplitV1ParametersParseTier> expectedParseTier =
             SplitV1ParametersParseTier.Fast;
@@ -131,6 +137,7 @@ public class SplitV1ParametersTest : TestBase
             Assert.Equal(expectedCategories[i], deserialized.Categories[i]);
         }
         Assert.True(JsonElement.DeepEquals(expectedProductType, deserialized.ProductType));
+        Assert.Equal(expectedDisableCache, deserialized.DisableCache);
         Assert.Equal(expectedParseConfigID, deserialized.ParseConfigID);
         Assert.Equal(expectedParseTier, deserialized.ParseTier);
         Assert.Equal(expectedSplittingStrategy, deserialized.SplittingStrategy);
@@ -144,6 +151,7 @@ public class SplitV1ParametersTest : TestBase
         var model = new SplitV1Parameters
         {
             Categories = [new() { Name = "x", Description = "x" }],
+            DisableCache = true,
             ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
             ParseTier = SplitV1ParametersParseTier.Fast,
             SplittingStrategy = new()
@@ -172,6 +180,8 @@ public class SplitV1ParametersTest : TestBase
             Version = "latest",
         };
 
+        Assert.Null(model.DisableCache);
+        Assert.False(model.RawData.ContainsKey("disable_cache"));
         Assert.Null(model.SplittingStrategy);
         Assert.False(model.RawData.ContainsKey("splitting_strategy"));
     }
@@ -203,9 +213,12 @@ public class SplitV1ParametersTest : TestBase
             Version = "latest",
 
             // Null should be interpreted as omitted for these properties
+            DisableCache = null,
             SplittingStrategy = null,
         };
 
+        Assert.Null(model.DisableCache);
+        Assert.False(model.RawData.ContainsKey("disable_cache"));
         Assert.Null(model.SplittingStrategy);
         Assert.False(model.RawData.ContainsKey("splitting_strategy"));
     }
@@ -222,6 +235,7 @@ public class SplitV1ParametersTest : TestBase
             Version = "latest",
 
             // Null should be interpreted as omitted for these properties
+            DisableCache = null,
             SplittingStrategy = null,
         };
 
@@ -234,6 +248,7 @@ public class SplitV1ParametersTest : TestBase
         var model = new SplitV1Parameters
         {
             Categories = [new() { Name = "x", Description = "x" }],
+            DisableCache = true,
             SplittingStrategy = new()
             {
                 AllowUncategorized = AllowUncategorized.Forbid,
@@ -259,6 +274,7 @@ public class SplitV1ParametersTest : TestBase
         var model = new SplitV1Parameters
         {
             Categories = [new() { Name = "x", Description = "x" }],
+            DisableCache = true,
             SplittingStrategy = new()
             {
                 AllowUncategorized = AllowUncategorized.Forbid,
@@ -277,6 +293,7 @@ public class SplitV1ParametersTest : TestBase
         var model = new SplitV1Parameters
         {
             Categories = [new() { Name = "x", Description = "x" }],
+            DisableCache = true,
             SplittingStrategy = new()
             {
                 AllowUncategorized = AllowUncategorized.Forbid,
@@ -307,6 +324,7 @@ public class SplitV1ParametersTest : TestBase
         var model = new SplitV1Parameters
         {
             Categories = [new() { Name = "x", Description = "x" }],
+            DisableCache = true,
             SplittingStrategy = new()
             {
                 AllowUncategorized = AllowUncategorized.Forbid,
@@ -330,6 +348,7 @@ public class SplitV1ParametersTest : TestBase
         var model = new SplitV1Parameters
         {
             Categories = [new() { Name = "x", Description = "x" }],
+            DisableCache = true,
             ParseConfigID = "cfg-11111111-2222-3333-4444-555555555555",
             ParseTier = SplitV1ParametersParseTier.Fast,
             SplittingStrategy = new()

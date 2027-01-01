@@ -99,6 +99,19 @@ public sealed record class Pipeline : JsonModel
     }
 
     /// <summary>
+    /// Progress of the current deletion while the pipeline still exists.
+    /// </summary>
+    public DeletionStatus? DeletionStatus
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<DeletionStatus>("deletion_status");
+        }
+        init { this._rawData.Set("deletion_status", value); }
+    }
+
+    /// <summary>
     /// Schema for an embedding model config.
     /// </summary>
     public EmbeddingModelConfig? EmbeddingModelConfig
@@ -283,6 +296,7 @@ public sealed record class Pipeline : JsonModel
         this.ConfigHash?.Validate();
         _ = this.CreatedAt;
         this.DataSink?.Validate();
+        this.DeletionStatus?.Validate();
         this.EmbeddingModelConfig?.Validate();
         _ = this.EmbeddingModelConfigID;
         this.LlamaParseParameters?.Validate();
@@ -1392,6 +1406,179 @@ class ConfigHashFromRaw : IFromRawJson<ConfigHash>
     /// <inheritdoc/>
     public ConfigHash FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData) =>
         ConfigHash.FromRawUnchecked(rawData);
+}
+
+/// <summary>
+/// Progress of the current deletion while the pipeline still exists.
+/// </summary>
+[JsonConverter(typeof(JsonModelConverter<DeletionStatus, DeletionStatusFromRaw>))]
+public sealed record class DeletionStatus : JsonModel
+{
+    /// <summary>
+    /// Deletion is in progress, retrying automatically, or blocked.
+    /// </summary>
+    public required ApiEnum<string, State> State
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNotNullClass<ApiEnum<string, State>>("state");
+        }
+        init { this._rawData.Set("state", value); }
+    }
+
+    /// <summary>
+    /// Why deletion stopped, or null while deletion is in progress.
+    /// </summary>
+    public ApiEnum<string, Reason>? Reason
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<ApiEnum<string, Reason>>("reason");
+        }
+        init { this._rawData.Set("reason", value); }
+    }
+
+    /// <inheritdoc/>
+    public override void Validate()
+    {
+        this.State.Validate();
+        this.Reason?.Validate();
+    }
+
+    public DeletionStatus() { }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    public DeletionStatus(DeletionStatus deletionStatus)
+        : base(deletionStatus) { }
+#pragma warning restore CS8618
+
+    public DeletionStatus(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+
+#pragma warning disable CS8618
+    [SetsRequiredMembers]
+    DeletionStatus(FrozenDictionary<string, JsonElement> rawData)
+    {
+        this._rawData = new(rawData);
+    }
+#pragma warning restore CS8618
+
+    /// <inheritdoc cref="DeletionStatusFromRaw.FromRawUnchecked"/>
+    public static DeletionStatus FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData)
+    {
+        return new(FrozenDictionary.ToFrozenDictionary(rawData));
+    }
+
+    [SetsRequiredMembers]
+    public DeletionStatus(ApiEnum<string, State> state)
+        : this()
+    {
+        this.State = state;
+    }
+}
+
+class DeletionStatusFromRaw : IFromRawJson<DeletionStatus>
+{
+    /// <inheritdoc/>
+    public DeletionStatus FromRawUnchecked(IReadOnlyDictionary<string, JsonElement> rawData) =>
+        DeletionStatus.FromRawUnchecked(rawData);
+}
+
+/// <summary>
+/// Deletion is in progress, retrying automatically, or blocked.
+/// </summary>
+[JsonConverter(typeof(StateConverter))]
+public enum State
+{
+    Deleting,
+    Failed,
+    Retrying,
+}
+
+sealed class StateConverter : JsonConverter<State>
+{
+    public override State Read(
+        ref Utf8JsonReader reader,
+        System::Type typeToConvert,
+        JsonSerializerOptions options
+    )
+    {
+        return JsonSerializer.Deserialize<string>(ref reader, options) switch
+        {
+            "DELETING" => State.Deleting,
+            "FAILED" => State.Failed,
+            "RETRYING" => State.Retrying,
+            _ => (State)(-1),
+        };
+    }
+
+    public override void Write(Utf8JsonWriter writer, State value, JsonSerializerOptions options)
+    {
+        JsonSerializer.Serialize(
+            writer,
+            value switch
+            {
+                State.Deleting => "DELETING",
+                State.Failed => "FAILED",
+                State.Retrying => "RETRYING",
+                _ => throw new LlamaCloudInvalidDataException(
+                    string.Format("Invalid value '{0}' in {1}", value, nameof(value))
+                ),
+            },
+            options
+        );
+    }
+}
+
+/// <summary>
+/// Why deletion stopped, or null while deletion is in progress.
+/// </summary>
+[JsonConverter(typeof(ReasonConverter))]
+public enum Reason
+{
+    StoreAccess,
+    StoreConnection,
+    Unknown,
+}
+
+sealed class ReasonConverter : JsonConverter<Reason>
+{
+    public override Reason Read(
+        ref Utf8JsonReader reader,
+        System::Type typeToConvert,
+        JsonSerializerOptions options
+    )
+    {
+        return JsonSerializer.Deserialize<string>(ref reader, options) switch
+        {
+            "STORE_ACCESS" => Reason.StoreAccess,
+            "STORE_CONNECTION" => Reason.StoreConnection,
+            "UNKNOWN" => Reason.Unknown,
+            _ => (Reason)(-1),
+        };
+    }
+
+    public override void Write(Utf8JsonWriter writer, Reason value, JsonSerializerOptions options)
+    {
+        JsonSerializer.Serialize(
+            writer,
+            value switch
+            {
+                Reason.StoreAccess => "STORE_ACCESS",
+                Reason.StoreConnection => "STORE_CONNECTION",
+                Reason.Unknown => "UNKNOWN",
+                _ => throw new LlamaCloudInvalidDataException(
+                    string.Format("Invalid value '{0}' in {1}", value, nameof(value))
+                ),
+            },
+            options
+        );
+    }
 }
 
 /// <summary>

@@ -26,7 +26,7 @@ public class ParseV2ParametersTest : TestBase
                 Top = 0,
             },
             DisableCache = true,
-            FastOptions = JsonSerializer.Deserialize<JsonElement>("{}"),
+            FastOptions = new() { PreserveTypographicPunctuation = true },
             InputOptions = new()
             {
                 Html = new()
@@ -35,7 +35,7 @@ public class ParseV2ParametersTest : TestBase
                     RemoveFixedElements = true,
                     RemoveNavigationElements = true,
                 },
-                Image = new() { CameraPhotoCorrection = true },
+                Image = new() { CameraPhotoCorrection = true, PageDewarp = true },
                 Pdf = JsonSerializer.Deserialize<JsonElement>("{}"),
                 Presentation = new()
                 {
@@ -46,6 +46,7 @@ public class ParseV2ParametersTest : TestBase
                 Spreadsheet = new()
                 {
                     DetectSubTablesInSheets = true,
+                    ExtractCellStyles = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
                 },
@@ -61,6 +62,8 @@ public class ParseV2ParametersTest : TestBase
                     AnnotateLineNumbers = true,
                     AnnotateLinks = true,
                     AnnotateRevisions = true,
+                    ChartsAsImages = true,
+                    DiagramsAsImages = true,
                     InlineImages = true,
                     Tables = new()
                     {
@@ -217,7 +220,7 @@ public class ParseV2ParametersTest : TestBase
             Top = 0,
         };
         bool expectedDisableCache = true;
-        JsonElement expectedFastOptions = JsonSerializer.Deserialize<JsonElement>("{}");
+        FastOptions expectedFastOptions = new() { PreserveTypographicPunctuation = true };
         InputOptions expectedInputOptions = new()
         {
             Html = new()
@@ -226,7 +229,7 @@ public class ParseV2ParametersTest : TestBase
                 RemoveFixedElements = true,
                 RemoveNavigationElements = true,
             },
-            Image = new() { CameraPhotoCorrection = true },
+            Image = new() { CameraPhotoCorrection = true, PageDewarp = true },
             Pdf = JsonSerializer.Deserialize<JsonElement>("{}"),
             Presentation = new()
             {
@@ -237,6 +240,7 @@ public class ParseV2ParametersTest : TestBase
             Spreadsheet = new()
             {
                 DetectSubTablesInSheets = true,
+                ExtractCellStyles = true,
                 ForceFormulaComputationInSheets = true,
                 IncludeHiddenSheets = true,
             },
@@ -252,6 +256,8 @@ public class ParseV2ParametersTest : TestBase
                 AnnotateLineNumbers = true,
                 AnnotateLinks = true,
                 AnnotateRevisions = true,
+                ChartsAsImages = true,
+                DiagramsAsImages = true,
                 InlineImages = true,
                 Tables = new()
                 {
@@ -397,8 +403,7 @@ public class ParseV2ParametersTest : TestBase
         Assert.Equal(expectedClientName, model.ClientName);
         Assert.Equal(expectedCropBox, model.CropBox);
         Assert.Equal(expectedDisableCache, model.DisableCache);
-        Assert.NotNull(model.FastOptions);
-        Assert.True(JsonElement.DeepEquals(expectedFastOptions, model.FastOptions.Value));
+        Assert.Equal(expectedFastOptions, model.FastOptions);
         Assert.Equal(expectedInputOptions, model.InputOptions);
         Assert.Equal(expectedOutputOptions, model.OutputOptions);
         Assert.Equal(expectedPageRanges, model.PageRanges);
@@ -435,7 +440,7 @@ public class ParseV2ParametersTest : TestBase
                 Top = 0,
             },
             DisableCache = true,
-            FastOptions = JsonSerializer.Deserialize<JsonElement>("{}"),
+            FastOptions = new() { PreserveTypographicPunctuation = true },
             InputOptions = new()
             {
                 Html = new()
@@ -444,7 +449,7 @@ public class ParseV2ParametersTest : TestBase
                     RemoveFixedElements = true,
                     RemoveNavigationElements = true,
                 },
-                Image = new() { CameraPhotoCorrection = true },
+                Image = new() { CameraPhotoCorrection = true, PageDewarp = true },
                 Pdf = JsonSerializer.Deserialize<JsonElement>("{}"),
                 Presentation = new()
                 {
@@ -455,6 +460,7 @@ public class ParseV2ParametersTest : TestBase
                 Spreadsheet = new()
                 {
                     DetectSubTablesInSheets = true,
+                    ExtractCellStyles = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
                 },
@@ -470,6 +476,8 @@ public class ParseV2ParametersTest : TestBase
                     AnnotateLineNumbers = true,
                     AnnotateLinks = true,
                     AnnotateRevisions = true,
+                    ChartsAsImages = true,
+                    DiagramsAsImages = true,
                     InlineImages = true,
                     Tables = new()
                     {
@@ -639,7 +647,7 @@ public class ParseV2ParametersTest : TestBase
                 Top = 0,
             },
             DisableCache = true,
-            FastOptions = JsonSerializer.Deserialize<JsonElement>("{}"),
+            FastOptions = new() { PreserveTypographicPunctuation = true },
             InputOptions = new()
             {
                 Html = new()
@@ -648,7 +656,7 @@ public class ParseV2ParametersTest : TestBase
                     RemoveFixedElements = true,
                     RemoveNavigationElements = true,
                 },
-                Image = new() { CameraPhotoCorrection = true },
+                Image = new() { CameraPhotoCorrection = true, PageDewarp = true },
                 Pdf = JsonSerializer.Deserialize<JsonElement>("{}"),
                 Presentation = new()
                 {
@@ -659,6 +667,7 @@ public class ParseV2ParametersTest : TestBase
                 Spreadsheet = new()
                 {
                     DetectSubTablesInSheets = true,
+                    ExtractCellStyles = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
                 },
@@ -674,6 +683,8 @@ public class ParseV2ParametersTest : TestBase
                     AnnotateLineNumbers = true,
                     AnnotateLinks = true,
                     AnnotateRevisions = true,
+                    ChartsAsImages = true,
+                    DiagramsAsImages = true,
                     InlineImages = true,
                     Tables = new()
                     {
@@ -837,7 +848,7 @@ public class ParseV2ParametersTest : TestBase
             Top = 0,
         };
         bool expectedDisableCache = true;
-        JsonElement expectedFastOptions = JsonSerializer.Deserialize<JsonElement>("{}");
+        FastOptions expectedFastOptions = new() { PreserveTypographicPunctuation = true };
         InputOptions expectedInputOptions = new()
         {
             Html = new()
@@ -846,7 +857,7 @@ public class ParseV2ParametersTest : TestBase
                 RemoveFixedElements = true,
                 RemoveNavigationElements = true,
             },
-            Image = new() { CameraPhotoCorrection = true },
+            Image = new() { CameraPhotoCorrection = true, PageDewarp = true },
             Pdf = JsonSerializer.Deserialize<JsonElement>("{}"),
             Presentation = new()
             {
@@ -857,6 +868,7 @@ public class ParseV2ParametersTest : TestBase
             Spreadsheet = new()
             {
                 DetectSubTablesInSheets = true,
+                ExtractCellStyles = true,
                 ForceFormulaComputationInSheets = true,
                 IncludeHiddenSheets = true,
             },
@@ -872,6 +884,8 @@ public class ParseV2ParametersTest : TestBase
                 AnnotateLineNumbers = true,
                 AnnotateLinks = true,
                 AnnotateRevisions = true,
+                ChartsAsImages = true,
+                DiagramsAsImages = true,
                 InlineImages = true,
                 Tables = new()
                 {
@@ -1017,8 +1031,7 @@ public class ParseV2ParametersTest : TestBase
         Assert.Equal(expectedClientName, deserialized.ClientName);
         Assert.Equal(expectedCropBox, deserialized.CropBox);
         Assert.Equal(expectedDisableCache, deserialized.DisableCache);
-        Assert.NotNull(deserialized.FastOptions);
-        Assert.True(JsonElement.DeepEquals(expectedFastOptions, deserialized.FastOptions.Value));
+        Assert.Equal(expectedFastOptions, deserialized.FastOptions);
         Assert.Equal(expectedInputOptions, deserialized.InputOptions);
         Assert.Equal(expectedOutputOptions, deserialized.OutputOptions);
         Assert.Equal(expectedPageRanges, deserialized.PageRanges);
@@ -1061,7 +1074,7 @@ public class ParseV2ParametersTest : TestBase
                 Top = 0,
             },
             DisableCache = true,
-            FastOptions = JsonSerializer.Deserialize<JsonElement>("{}"),
+            FastOptions = new() { PreserveTypographicPunctuation = true },
             InputOptions = new()
             {
                 Html = new()
@@ -1070,7 +1083,7 @@ public class ParseV2ParametersTest : TestBase
                     RemoveFixedElements = true,
                     RemoveNavigationElements = true,
                 },
-                Image = new() { CameraPhotoCorrection = true },
+                Image = new() { CameraPhotoCorrection = true, PageDewarp = true },
                 Pdf = JsonSerializer.Deserialize<JsonElement>("{}"),
                 Presentation = new()
                 {
@@ -1081,6 +1094,7 @@ public class ParseV2ParametersTest : TestBase
                 Spreadsheet = new()
                 {
                     DetectSubTablesInSheets = true,
+                    ExtractCellStyles = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
                 },
@@ -1096,6 +1110,8 @@ public class ParseV2ParametersTest : TestBase
                     AnnotateLineNumbers = true,
                     AnnotateLinks = true,
                     AnnotateRevisions = true,
+                    ChartsAsImages = true,
+                    DiagramsAsImages = true,
                     InlineImages = true,
                     Tables = new()
                     {
@@ -1252,7 +1268,7 @@ public class ParseV2ParametersTest : TestBase
             AgenticOptions = new() { CustomPrompt = "custom_prompt" },
             ClientName = "client_name",
             DisableCache = true,
-            FastOptions = JsonSerializer.Deserialize<JsonElement>("{}"),
+            FastOptions = new() { PreserveTypographicPunctuation = true },
             WebhookConfigurationIds = ["whc-...", "whc-..."],
         };
 
@@ -1282,7 +1298,7 @@ public class ParseV2ParametersTest : TestBase
             AgenticOptions = new() { CustomPrompt = "custom_prompt" },
             ClientName = "client_name",
             DisableCache = true,
-            FastOptions = JsonSerializer.Deserialize<JsonElement>("{}"),
+            FastOptions = new() { PreserveTypographicPunctuation = true },
             WebhookConfigurationIds = ["whc-...", "whc-..."],
         };
 
@@ -1299,7 +1315,7 @@ public class ParseV2ParametersTest : TestBase
             AgenticOptions = new() { CustomPrompt = "custom_prompt" },
             ClientName = "client_name",
             DisableCache = true,
-            FastOptions = JsonSerializer.Deserialize<JsonElement>("{}"),
+            FastOptions = new() { PreserveTypographicPunctuation = true },
             WebhookConfigurationIds = ["whc-...", "whc-..."],
 
             // Null should be interpreted as omitted for these properties
@@ -1338,7 +1354,7 @@ public class ParseV2ParametersTest : TestBase
             AgenticOptions = new() { CustomPrompt = "custom_prompt" },
             ClientName = "client_name",
             DisableCache = true,
-            FastOptions = JsonSerializer.Deserialize<JsonElement>("{}"),
+            FastOptions = new() { PreserveTypographicPunctuation = true },
             WebhookConfigurationIds = ["whc-...", "whc-..."],
 
             // Null should be interpreted as omitted for these properties
@@ -1376,7 +1392,7 @@ public class ParseV2ParametersTest : TestBase
                     RemoveFixedElements = true,
                     RemoveNavigationElements = true,
                 },
-                Image = new() { CameraPhotoCorrection = true },
+                Image = new() { CameraPhotoCorrection = true, PageDewarp = true },
                 Pdf = JsonSerializer.Deserialize<JsonElement>("{}"),
                 Presentation = new()
                 {
@@ -1387,6 +1403,7 @@ public class ParseV2ParametersTest : TestBase
                 Spreadsheet = new()
                 {
                     DetectSubTablesInSheets = true,
+                    ExtractCellStyles = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
                 },
@@ -1402,6 +1419,8 @@ public class ParseV2ParametersTest : TestBase
                     AnnotateLineNumbers = true,
                     AnnotateLinks = true,
                     AnnotateRevisions = true,
+                    ChartsAsImages = true,
+                    DiagramsAsImages = true,
                     InlineImages = true,
                     Tables = new()
                     {
@@ -1578,7 +1597,7 @@ public class ParseV2ParametersTest : TestBase
                     RemoveFixedElements = true,
                     RemoveNavigationElements = true,
                 },
-                Image = new() { CameraPhotoCorrection = true },
+                Image = new() { CameraPhotoCorrection = true, PageDewarp = true },
                 Pdf = JsonSerializer.Deserialize<JsonElement>("{}"),
                 Presentation = new()
                 {
@@ -1589,6 +1608,7 @@ public class ParseV2ParametersTest : TestBase
                 Spreadsheet = new()
                 {
                     DetectSubTablesInSheets = true,
+                    ExtractCellStyles = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
                 },
@@ -1604,6 +1624,8 @@ public class ParseV2ParametersTest : TestBase
                     AnnotateLineNumbers = true,
                     AnnotateLinks = true,
                     AnnotateRevisions = true,
+                    ChartsAsImages = true,
+                    DiagramsAsImages = true,
                     InlineImages = true,
                     Tables = new()
                     {
@@ -1771,7 +1793,7 @@ public class ParseV2ParametersTest : TestBase
                     RemoveFixedElements = true,
                     RemoveNavigationElements = true,
                 },
-                Image = new() { CameraPhotoCorrection = true },
+                Image = new() { CameraPhotoCorrection = true, PageDewarp = true },
                 Pdf = JsonSerializer.Deserialize<JsonElement>("{}"),
                 Presentation = new()
                 {
@@ -1782,6 +1804,7 @@ public class ParseV2ParametersTest : TestBase
                 Spreadsheet = new()
                 {
                     DetectSubTablesInSheets = true,
+                    ExtractCellStyles = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
                 },
@@ -1797,6 +1820,8 @@ public class ParseV2ParametersTest : TestBase
                     AnnotateLineNumbers = true,
                     AnnotateLinks = true,
                     AnnotateRevisions = true,
+                    ChartsAsImages = true,
+                    DiagramsAsImages = true,
                     InlineImages = true,
                     Tables = new()
                     {
@@ -1979,7 +2004,7 @@ public class ParseV2ParametersTest : TestBase
                     RemoveFixedElements = true,
                     RemoveNavigationElements = true,
                 },
-                Image = new() { CameraPhotoCorrection = true },
+                Image = new() { CameraPhotoCorrection = true, PageDewarp = true },
                 Pdf = JsonSerializer.Deserialize<JsonElement>("{}"),
                 Presentation = new()
                 {
@@ -1990,6 +2015,7 @@ public class ParseV2ParametersTest : TestBase
                 Spreadsheet = new()
                 {
                     DetectSubTablesInSheets = true,
+                    ExtractCellStyles = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
                 },
@@ -2005,6 +2031,8 @@ public class ParseV2ParametersTest : TestBase
                     AnnotateLineNumbers = true,
                     AnnotateLinks = true,
                     AnnotateRevisions = true,
+                    ChartsAsImages = true,
+                    DiagramsAsImages = true,
                     InlineImages = true,
                     Tables = new()
                     {
@@ -2173,7 +2201,7 @@ public class ParseV2ParametersTest : TestBase
                 Top = 0,
             },
             DisableCache = true,
-            FastOptions = JsonSerializer.Deserialize<JsonElement>("{}"),
+            FastOptions = new() { PreserveTypographicPunctuation = true },
             InputOptions = new()
             {
                 Html = new()
@@ -2182,7 +2210,7 @@ public class ParseV2ParametersTest : TestBase
                     RemoveFixedElements = true,
                     RemoveNavigationElements = true,
                 },
-                Image = new() { CameraPhotoCorrection = true },
+                Image = new() { CameraPhotoCorrection = true, PageDewarp = true },
                 Pdf = JsonSerializer.Deserialize<JsonElement>("{}"),
                 Presentation = new()
                 {
@@ -2193,6 +2221,7 @@ public class ParseV2ParametersTest : TestBase
                 Spreadsheet = new()
                 {
                     DetectSubTablesInSheets = true,
+                    ExtractCellStyles = true,
                     ForceFormulaComputationInSheets = true,
                     IncludeHiddenSheets = true,
                 },
@@ -2208,6 +2237,8 @@ public class ParseV2ParametersTest : TestBase
                     AnnotateLineNumbers = true,
                     AnnotateLinks = true,
                     AnnotateRevisions = true,
+                    ChartsAsImages = true,
+                    DiagramsAsImages = true,
                     InlineImages = true,
                     Tables = new()
                     {
@@ -2423,7 +2454,8 @@ public class VersionTest : TestBase
 {
     [Theory]
     [InlineData(Version.Latest)]
-    [InlineData(Version.V2026_12_01)]
+    [InlineData(Version.V2026_12_15)]
+    [InlineData(Version.V2026_12_14)]
     [InlineData(Version.V2026_11_30)]
     public void Validation_Works(Version rawValue)
     {
@@ -2446,7 +2478,8 @@ public class VersionTest : TestBase
 
     [Theory]
     [InlineData(Version.Latest)]
-    [InlineData(Version.V2026_12_01)]
+    [InlineData(Version.V2026_12_15)]
+    [InlineData(Version.V2026_12_14)]
     [InlineData(Version.V2026_11_30)]
     public void SerializationRoundtrip_Works(Version rawValue)
     {
@@ -2734,6 +2767,113 @@ public class CropBoxTest : TestBase
     }
 }
 
+public class FastOptionsTest : TestBase
+{
+    [Fact]
+    public void FieldRoundtrip_Works()
+    {
+        var model = new FastOptions { PreserveTypographicPunctuation = true };
+
+        bool expectedPreserveTypographicPunctuation = true;
+
+        Assert.Equal(expectedPreserveTypographicPunctuation, model.PreserveTypographicPunctuation);
+    }
+
+    [Fact]
+    public void SerializationRoundtrip_Works()
+    {
+        var model = new FastOptions { PreserveTypographicPunctuation = true };
+
+        string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<FastOptions>(
+            json,
+            ModelBase.SerializerOptions
+        );
+
+        Assert.Equal(model, deserialized);
+    }
+
+    [Fact]
+    public void FieldRoundtripThroughSerialization_Works()
+    {
+        var model = new FastOptions { PreserveTypographicPunctuation = true };
+
+        string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
+        var deserialized = JsonSerializer.Deserialize<FastOptions>(
+            element,
+            ModelBase.SerializerOptions
+        );
+        Assert.NotNull(deserialized);
+
+        bool expectedPreserveTypographicPunctuation = true;
+
+        Assert.Equal(
+            expectedPreserveTypographicPunctuation,
+            deserialized.PreserveTypographicPunctuation
+        );
+    }
+
+    [Fact]
+    public void Validation_Works()
+    {
+        var model = new FastOptions { PreserveTypographicPunctuation = true };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesUnsetAreNotSet_Works()
+    {
+        var model = new FastOptions { };
+
+        Assert.Null(model.PreserveTypographicPunctuation);
+        Assert.False(model.RawData.ContainsKey("preserve_typographic_punctuation"));
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesUnsetValidation_Works()
+    {
+        var model = new FastOptions { };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesSetToNullAreNotSet_Works()
+    {
+        var model = new FastOptions
+        {
+            // Null should be interpreted as omitted for these properties
+            PreserveTypographicPunctuation = null,
+        };
+
+        Assert.Null(model.PreserveTypographicPunctuation);
+        Assert.False(model.RawData.ContainsKey("preserve_typographic_punctuation"));
+    }
+
+    [Fact]
+    public void OptionalNonNullablePropertiesSetToNullValidation_Works()
+    {
+        var model = new FastOptions
+        {
+            // Null should be interpreted as omitted for these properties
+            PreserveTypographicPunctuation = null,
+        };
+
+        model.Validate();
+    }
+
+    [Fact]
+    public void CopyConstructor_Works()
+    {
+        var model = new FastOptions { PreserveTypographicPunctuation = true };
+
+        FastOptions copied = new(model);
+
+        Assert.Equal(model, copied);
+    }
+}
+
 public class InputOptionsTest : TestBase
 {
     [Fact]
@@ -2747,7 +2887,7 @@ public class InputOptionsTest : TestBase
                 RemoveFixedElements = true,
                 RemoveNavigationElements = true,
             },
-            Image = new() { CameraPhotoCorrection = true },
+            Image = new() { CameraPhotoCorrection = true, PageDewarp = true },
             Pdf = JsonSerializer.Deserialize<JsonElement>("{}"),
             Presentation = new()
             {
@@ -2758,6 +2898,7 @@ public class InputOptionsTest : TestBase
             Spreadsheet = new()
             {
                 DetectSubTablesInSheets = true,
+                ExtractCellStyles = true,
                 ForceFormulaComputationInSheets = true,
                 IncludeHiddenSheets = true,
             },
@@ -2769,7 +2910,7 @@ public class InputOptionsTest : TestBase
             RemoveFixedElements = true,
             RemoveNavigationElements = true,
         };
-        Image expectedImage = new() { CameraPhotoCorrection = true };
+        Image expectedImage = new() { CameraPhotoCorrection = true, PageDewarp = true };
         JsonElement expectedPdf = JsonSerializer.Deserialize<JsonElement>("{}");
         Presentation expectedPresentation = new()
         {
@@ -2780,6 +2921,7 @@ public class InputOptionsTest : TestBase
         Spreadsheet expectedSpreadsheet = new()
         {
             DetectSubTablesInSheets = true,
+            ExtractCellStyles = true,
             ForceFormulaComputationInSheets = true,
             IncludeHiddenSheets = true,
         };
@@ -2803,7 +2945,7 @@ public class InputOptionsTest : TestBase
                 RemoveFixedElements = true,
                 RemoveNavigationElements = true,
             },
-            Image = new() { CameraPhotoCorrection = true },
+            Image = new() { CameraPhotoCorrection = true, PageDewarp = true },
             Pdf = JsonSerializer.Deserialize<JsonElement>("{}"),
             Presentation = new()
             {
@@ -2814,6 +2956,7 @@ public class InputOptionsTest : TestBase
             Spreadsheet = new()
             {
                 DetectSubTablesInSheets = true,
+                ExtractCellStyles = true,
                 ForceFormulaComputationInSheets = true,
                 IncludeHiddenSheets = true,
             },
@@ -2839,7 +2982,7 @@ public class InputOptionsTest : TestBase
                 RemoveFixedElements = true,
                 RemoveNavigationElements = true,
             },
-            Image = new() { CameraPhotoCorrection = true },
+            Image = new() { CameraPhotoCorrection = true, PageDewarp = true },
             Pdf = JsonSerializer.Deserialize<JsonElement>("{}"),
             Presentation = new()
             {
@@ -2850,6 +2993,7 @@ public class InputOptionsTest : TestBase
             Spreadsheet = new()
             {
                 DetectSubTablesInSheets = true,
+                ExtractCellStyles = true,
                 ForceFormulaComputationInSheets = true,
                 IncludeHiddenSheets = true,
             },
@@ -2868,7 +3012,7 @@ public class InputOptionsTest : TestBase
             RemoveFixedElements = true,
             RemoveNavigationElements = true,
         };
-        Image expectedImage = new() { CameraPhotoCorrection = true };
+        Image expectedImage = new() { CameraPhotoCorrection = true, PageDewarp = true };
         JsonElement expectedPdf = JsonSerializer.Deserialize<JsonElement>("{}");
         Presentation expectedPresentation = new()
         {
@@ -2879,6 +3023,7 @@ public class InputOptionsTest : TestBase
         Spreadsheet expectedSpreadsheet = new()
         {
             DetectSubTablesInSheets = true,
+            ExtractCellStyles = true,
             ForceFormulaComputationInSheets = true,
             IncludeHiddenSheets = true,
         };
@@ -2902,7 +3047,7 @@ public class InputOptionsTest : TestBase
                 RemoveFixedElements = true,
                 RemoveNavigationElements = true,
             },
-            Image = new() { CameraPhotoCorrection = true },
+            Image = new() { CameraPhotoCorrection = true, PageDewarp = true },
             Pdf = JsonSerializer.Deserialize<JsonElement>("{}"),
             Presentation = new()
             {
@@ -2913,6 +3058,7 @@ public class InputOptionsTest : TestBase
             Spreadsheet = new()
             {
                 DetectSubTablesInSheets = true,
+                ExtractCellStyles = true,
                 ForceFormulaComputationInSheets = true,
                 IncludeHiddenSheets = true,
             },
@@ -2998,7 +3144,7 @@ public class InputOptionsTest : TestBase
                 RemoveFixedElements = true,
                 RemoveNavigationElements = true,
             },
-            Image = new() { CameraPhotoCorrection = true },
+            Image = new() { CameraPhotoCorrection = true, PageDewarp = true },
             Pdf = JsonSerializer.Deserialize<JsonElement>("{}"),
             Presentation = new()
             {
@@ -3009,6 +3155,7 @@ public class InputOptionsTest : TestBase
             Spreadsheet = new()
             {
                 DetectSubTablesInSheets = true,
+                ExtractCellStyles = true,
                 ForceFormulaComputationInSheets = true,
                 IncludeHiddenSheets = true,
             },
@@ -3166,17 +3313,19 @@ public class ImageTest : TestBase
     [Fact]
     public void FieldRoundtrip_Works()
     {
-        var model = new Image { CameraPhotoCorrection = true };
+        var model = new Image { CameraPhotoCorrection = true, PageDewarp = true };
 
         bool expectedCameraPhotoCorrection = true;
+        bool expectedPageDewarp = true;
 
         Assert.Equal(expectedCameraPhotoCorrection, model.CameraPhotoCorrection);
+        Assert.Equal(expectedPageDewarp, model.PageDewarp);
     }
 
     [Fact]
     public void SerializationRoundtrip_Works()
     {
-        var model = new Image { CameraPhotoCorrection = true };
+        var model = new Image { CameraPhotoCorrection = true, PageDewarp = true };
 
         string json = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
         var deserialized = JsonSerializer.Deserialize<Image>(json, ModelBase.SerializerOptions);
@@ -3187,21 +3336,23 @@ public class ImageTest : TestBase
     [Fact]
     public void FieldRoundtripThroughSerialization_Works()
     {
-        var model = new Image { CameraPhotoCorrection = true };
+        var model = new Image { CameraPhotoCorrection = true, PageDewarp = true };
 
         string element = JsonSerializer.Serialize(model, ModelBase.SerializerOptions);
         var deserialized = JsonSerializer.Deserialize<Image>(element, ModelBase.SerializerOptions);
         Assert.NotNull(deserialized);
 
         bool expectedCameraPhotoCorrection = true;
+        bool expectedPageDewarp = true;
 
         Assert.Equal(expectedCameraPhotoCorrection, deserialized.CameraPhotoCorrection);
+        Assert.Equal(expectedPageDewarp, deserialized.PageDewarp);
     }
 
     [Fact]
     public void Validation_Works()
     {
-        var model = new Image { CameraPhotoCorrection = true };
+        var model = new Image { CameraPhotoCorrection = true, PageDewarp = true };
 
         model.Validate();
     }
@@ -3213,6 +3364,8 @@ public class ImageTest : TestBase
 
         Assert.Null(model.CameraPhotoCorrection);
         Assert.False(model.RawData.ContainsKey("camera_photo_correction"));
+        Assert.Null(model.PageDewarp);
+        Assert.False(model.RawData.ContainsKey("page_dewarp"));
     }
 
     [Fact]
@@ -3226,16 +3379,18 @@ public class ImageTest : TestBase
     [Fact]
     public void OptionalNullablePropertiesSetToNullAreSetToNull_Works()
     {
-        var model = new Image { CameraPhotoCorrection = null };
+        var model = new Image { CameraPhotoCorrection = null, PageDewarp = null };
 
         Assert.Null(model.CameraPhotoCorrection);
         Assert.True(model.RawData.ContainsKey("camera_photo_correction"));
+        Assert.Null(model.PageDewarp);
+        Assert.True(model.RawData.ContainsKey("page_dewarp"));
     }
 
     [Fact]
     public void OptionalNullablePropertiesSetToNullValidation_Works()
     {
-        var model = new Image { CameraPhotoCorrection = null };
+        var model = new Image { CameraPhotoCorrection = null, PageDewarp = null };
 
         model.Validate();
     }
@@ -3243,7 +3398,7 @@ public class ImageTest : TestBase
     [Fact]
     public void CopyConstructor_Works()
     {
-        var model = new Image { CameraPhotoCorrection = true };
+        var model = new Image { CameraPhotoCorrection = true, PageDewarp = true };
 
         Image copied = new(model);
 
@@ -3406,15 +3561,18 @@ public class SpreadsheetTest : TestBase
         var model = new Spreadsheet
         {
             DetectSubTablesInSheets = true,
+            ExtractCellStyles = true,
             ForceFormulaComputationInSheets = true,
             IncludeHiddenSheets = true,
         };
 
         bool expectedDetectSubTablesInSheets = true;
+        bool expectedExtractCellStyles = true;
         bool expectedForceFormulaComputationInSheets = true;
         bool expectedIncludeHiddenSheets = true;
 
         Assert.Equal(expectedDetectSubTablesInSheets, model.DetectSubTablesInSheets);
+        Assert.Equal(expectedExtractCellStyles, model.ExtractCellStyles);
         Assert.Equal(
             expectedForceFormulaComputationInSheets,
             model.ForceFormulaComputationInSheets
@@ -3428,6 +3586,7 @@ public class SpreadsheetTest : TestBase
         var model = new Spreadsheet
         {
             DetectSubTablesInSheets = true,
+            ExtractCellStyles = true,
             ForceFormulaComputationInSheets = true,
             IncludeHiddenSheets = true,
         };
@@ -3447,6 +3606,7 @@ public class SpreadsheetTest : TestBase
         var model = new Spreadsheet
         {
             DetectSubTablesInSheets = true,
+            ExtractCellStyles = true,
             ForceFormulaComputationInSheets = true,
             IncludeHiddenSheets = true,
         };
@@ -3459,10 +3619,12 @@ public class SpreadsheetTest : TestBase
         Assert.NotNull(deserialized);
 
         bool expectedDetectSubTablesInSheets = true;
+        bool expectedExtractCellStyles = true;
         bool expectedForceFormulaComputationInSheets = true;
         bool expectedIncludeHiddenSheets = true;
 
         Assert.Equal(expectedDetectSubTablesInSheets, deserialized.DetectSubTablesInSheets);
+        Assert.Equal(expectedExtractCellStyles, deserialized.ExtractCellStyles);
         Assert.Equal(
             expectedForceFormulaComputationInSheets,
             deserialized.ForceFormulaComputationInSheets
@@ -3476,6 +3638,7 @@ public class SpreadsheetTest : TestBase
         var model = new Spreadsheet
         {
             DetectSubTablesInSheets = true,
+            ExtractCellStyles = true,
             ForceFormulaComputationInSheets = true,
             IncludeHiddenSheets = true,
         };
@@ -3490,6 +3653,8 @@ public class SpreadsheetTest : TestBase
 
         Assert.Null(model.DetectSubTablesInSheets);
         Assert.False(model.RawData.ContainsKey("detect_sub_tables_in_sheets"));
+        Assert.Null(model.ExtractCellStyles);
+        Assert.False(model.RawData.ContainsKey("extract_cell_styles"));
         Assert.Null(model.ForceFormulaComputationInSheets);
         Assert.False(model.RawData.ContainsKey("force_formula_computation_in_sheets"));
         Assert.Null(model.IncludeHiddenSheets);
@@ -3510,12 +3675,15 @@ public class SpreadsheetTest : TestBase
         var model = new Spreadsheet
         {
             DetectSubTablesInSheets = null,
+            ExtractCellStyles = null,
             ForceFormulaComputationInSheets = null,
             IncludeHiddenSheets = null,
         };
 
         Assert.Null(model.DetectSubTablesInSheets);
         Assert.True(model.RawData.ContainsKey("detect_sub_tables_in_sheets"));
+        Assert.Null(model.ExtractCellStyles);
+        Assert.True(model.RawData.ContainsKey("extract_cell_styles"));
         Assert.Null(model.ForceFormulaComputationInSheets);
         Assert.True(model.RawData.ContainsKey("force_formula_computation_in_sheets"));
         Assert.Null(model.IncludeHiddenSheets);
@@ -3528,6 +3696,7 @@ public class SpreadsheetTest : TestBase
         var model = new Spreadsheet
         {
             DetectSubTablesInSheets = null,
+            ExtractCellStyles = null,
             ForceFormulaComputationInSheets = null,
             IncludeHiddenSheets = null,
         };
@@ -3541,6 +3710,7 @@ public class SpreadsheetTest : TestBase
         var model = new Spreadsheet
         {
             DetectSubTablesInSheets = true,
+            ExtractCellStyles = true,
             ForceFormulaComputationInSheets = true,
             IncludeHiddenSheets = true,
         };
@@ -3567,6 +3737,8 @@ public class OutputOptionsTest : TestBase
                 AnnotateLineNumbers = true,
                 AnnotateLinks = true,
                 AnnotateRevisions = true,
+                ChartsAsImages = true,
+                DiagramsAsImages = true,
                 InlineImages = true,
                 Tables = new()
                 {
@@ -3607,6 +3779,8 @@ public class OutputOptionsTest : TestBase
             AnnotateLineNumbers = true,
             AnnotateLinks = true,
             AnnotateRevisions = true,
+            ChartsAsImages = true,
+            DiagramsAsImages = true,
             InlineImages = true,
             Tables = new()
             {
@@ -3672,6 +3846,8 @@ public class OutputOptionsTest : TestBase
                 AnnotateLineNumbers = true,
                 AnnotateLinks = true,
                 AnnotateRevisions = true,
+                ChartsAsImages = true,
+                DiagramsAsImages = true,
                 InlineImages = true,
                 Tables = new()
                 {
@@ -3716,6 +3892,8 @@ public class OutputOptionsTest : TestBase
                 AnnotateLineNumbers = true,
                 AnnotateLinks = true,
                 AnnotateRevisions = true,
+                ChartsAsImages = true,
+                DiagramsAsImages = true,
                 InlineImages = true,
                 Tables = new()
                 {
@@ -3763,6 +3941,8 @@ public class OutputOptionsTest : TestBase
             AnnotateLineNumbers = true,
             AnnotateLinks = true,
             AnnotateRevisions = true,
+            ChartsAsImages = true,
+            DiagramsAsImages = true,
             InlineImages = true,
             Tables = new()
             {
@@ -3828,6 +4008,8 @@ public class OutputOptionsTest : TestBase
                 AnnotateLineNumbers = true,
                 AnnotateLinks = true,
                 AnnotateRevisions = true,
+                ChartsAsImages = true,
+                DiagramsAsImages = true,
                 InlineImages = true,
                 Tables = new()
                 {
@@ -3956,6 +4138,8 @@ public class OutputOptionsTest : TestBase
                 AnnotateLineNumbers = true,
                 AnnotateLinks = true,
                 AnnotateRevisions = true,
+                ChartsAsImages = true,
+                DiagramsAsImages = true,
                 InlineImages = true,
                 Tables = new()
                 {
@@ -3998,6 +4182,8 @@ public class OutputOptionsTest : TestBase
                 AnnotateLineNumbers = true,
                 AnnotateLinks = true,
                 AnnotateRevisions = true,
+                ChartsAsImages = true,
+                DiagramsAsImages = true,
                 InlineImages = true,
                 Tables = new()
                 {
@@ -4031,6 +4217,8 @@ public class OutputOptionsTest : TestBase
                 AnnotateLineNumbers = true,
                 AnnotateLinks = true,
                 AnnotateRevisions = true,
+                ChartsAsImages = true,
+                DiagramsAsImages = true,
                 InlineImages = true,
                 Tables = new()
                 {
@@ -4079,6 +4267,8 @@ public class OutputOptionsTest : TestBase
                 AnnotateLineNumbers = true,
                 AnnotateLinks = true,
                 AnnotateRevisions = true,
+                ChartsAsImages = true,
+                DiagramsAsImages = true,
                 InlineImages = true,
                 Tables = new()
                 {
@@ -4120,6 +4310,8 @@ public class OutputOptionsTest : TestBase
                 AnnotateLineNumbers = true,
                 AnnotateLinks = true,
                 AnnotateRevisions = true,
+                ChartsAsImages = true,
+                DiagramsAsImages = true,
                 InlineImages = true,
                 Tables = new()
                 {
@@ -4279,6 +4471,8 @@ public class MarkdownTest : TestBase
             AnnotateLineNumbers = true,
             AnnotateLinks = true,
             AnnotateRevisions = true,
+            ChartsAsImages = true,
+            DiagramsAsImages = true,
             InlineImages = true,
             Tables = new()
             {
@@ -4292,6 +4486,8 @@ public class MarkdownTest : TestBase
         bool expectedAnnotateLineNumbers = true;
         bool expectedAnnotateLinks = true;
         bool expectedAnnotateRevisions = true;
+        bool expectedChartsAsImages = true;
+        bool expectedDiagramsAsImages = true;
         bool expectedInlineImages = true;
         Tables expectedTables = new()
         {
@@ -4304,6 +4500,8 @@ public class MarkdownTest : TestBase
         Assert.Equal(expectedAnnotateLineNumbers, model.AnnotateLineNumbers);
         Assert.Equal(expectedAnnotateLinks, model.AnnotateLinks);
         Assert.Equal(expectedAnnotateRevisions, model.AnnotateRevisions);
+        Assert.Equal(expectedChartsAsImages, model.ChartsAsImages);
+        Assert.Equal(expectedDiagramsAsImages, model.DiagramsAsImages);
         Assert.Equal(expectedInlineImages, model.InlineImages);
         Assert.Equal(expectedTables, model.Tables);
     }
@@ -4316,6 +4514,8 @@ public class MarkdownTest : TestBase
             AnnotateLineNumbers = true,
             AnnotateLinks = true,
             AnnotateRevisions = true,
+            ChartsAsImages = true,
+            DiagramsAsImages = true,
             InlineImages = true,
             Tables = new()
             {
@@ -4340,6 +4540,8 @@ public class MarkdownTest : TestBase
             AnnotateLineNumbers = true,
             AnnotateLinks = true,
             AnnotateRevisions = true,
+            ChartsAsImages = true,
+            DiagramsAsImages = true,
             InlineImages = true,
             Tables = new()
             {
@@ -4360,6 +4562,8 @@ public class MarkdownTest : TestBase
         bool expectedAnnotateLineNumbers = true;
         bool expectedAnnotateLinks = true;
         bool expectedAnnotateRevisions = true;
+        bool expectedChartsAsImages = true;
+        bool expectedDiagramsAsImages = true;
         bool expectedInlineImages = true;
         Tables expectedTables = new()
         {
@@ -4372,6 +4576,8 @@ public class MarkdownTest : TestBase
         Assert.Equal(expectedAnnotateLineNumbers, deserialized.AnnotateLineNumbers);
         Assert.Equal(expectedAnnotateLinks, deserialized.AnnotateLinks);
         Assert.Equal(expectedAnnotateRevisions, deserialized.AnnotateRevisions);
+        Assert.Equal(expectedChartsAsImages, deserialized.ChartsAsImages);
+        Assert.Equal(expectedDiagramsAsImages, deserialized.DiagramsAsImages);
         Assert.Equal(expectedInlineImages, deserialized.InlineImages);
         Assert.Equal(expectedTables, deserialized.Tables);
     }
@@ -4384,6 +4590,8 @@ public class MarkdownTest : TestBase
             AnnotateLineNumbers = true,
             AnnotateLinks = true,
             AnnotateRevisions = true,
+            ChartsAsImages = true,
+            DiagramsAsImages = true,
             InlineImages = true,
             Tables = new()
             {
@@ -4405,6 +4613,8 @@ public class MarkdownTest : TestBase
             AnnotateLineNumbers = true,
             AnnotateLinks = true,
             AnnotateRevisions = true,
+            ChartsAsImages = true,
+            DiagramsAsImages = true,
             InlineImages = true,
         };
 
@@ -4420,6 +4630,8 @@ public class MarkdownTest : TestBase
             AnnotateLineNumbers = true,
             AnnotateLinks = true,
             AnnotateRevisions = true,
+            ChartsAsImages = true,
+            DiagramsAsImages = true,
             InlineImages = true,
         };
 
@@ -4434,6 +4646,8 @@ public class MarkdownTest : TestBase
             AnnotateLineNumbers = true,
             AnnotateLinks = true,
             AnnotateRevisions = true,
+            ChartsAsImages = true,
+            DiagramsAsImages = true,
             InlineImages = true,
 
             // Null should be interpreted as omitted for these properties
@@ -4452,6 +4666,8 @@ public class MarkdownTest : TestBase
             AnnotateLineNumbers = true,
             AnnotateLinks = true,
             AnnotateRevisions = true,
+            ChartsAsImages = true,
+            DiagramsAsImages = true,
             InlineImages = true,
 
             // Null should be interpreted as omitted for these properties
@@ -4481,6 +4697,10 @@ public class MarkdownTest : TestBase
         Assert.False(model.RawData.ContainsKey("annotate_links"));
         Assert.Null(model.AnnotateRevisions);
         Assert.False(model.RawData.ContainsKey("annotate_revisions"));
+        Assert.Null(model.ChartsAsImages);
+        Assert.False(model.RawData.ContainsKey("charts_as_images"));
+        Assert.Null(model.DiagramsAsImages);
+        Assert.False(model.RawData.ContainsKey("diagrams_as_images"));
         Assert.Null(model.InlineImages);
         Assert.False(model.RawData.ContainsKey("inline_images"));
     }
@@ -4518,6 +4738,8 @@ public class MarkdownTest : TestBase
             AnnotateLineNumbers = null,
             AnnotateLinks = null,
             AnnotateRevisions = null,
+            ChartsAsImages = null,
+            DiagramsAsImages = null,
             InlineImages = null,
         };
 
@@ -4527,6 +4749,10 @@ public class MarkdownTest : TestBase
         Assert.True(model.RawData.ContainsKey("annotate_links"));
         Assert.Null(model.AnnotateRevisions);
         Assert.True(model.RawData.ContainsKey("annotate_revisions"));
+        Assert.Null(model.ChartsAsImages);
+        Assert.True(model.RawData.ContainsKey("charts_as_images"));
+        Assert.Null(model.DiagramsAsImages);
+        Assert.True(model.RawData.ContainsKey("diagrams_as_images"));
         Assert.Null(model.InlineImages);
         Assert.True(model.RawData.ContainsKey("inline_images"));
     }
@@ -4547,6 +4773,8 @@ public class MarkdownTest : TestBase
             AnnotateLineNumbers = null,
             AnnotateLinks = null,
             AnnotateRevisions = null,
+            ChartsAsImages = null,
+            DiagramsAsImages = null,
             InlineImages = null,
         };
 
@@ -4561,6 +4789,8 @@ public class MarkdownTest : TestBase
             AnnotateLineNumbers = true,
             AnnotateLinks = true,
             AnnotateRevisions = true,
+            ChartsAsImages = true,
+            DiagramsAsImages = true,
             InlineImages = true,
             Tables = new()
             {
@@ -8951,7 +9181,8 @@ public class ParsingConfVersionTest : TestBase
 {
     [Theory]
     [InlineData(ParsingConfVersion.Latest)]
-    [InlineData(ParsingConfVersion.V2026_12_01)]
+    [InlineData(ParsingConfVersion.V2026_12_15)]
+    [InlineData(ParsingConfVersion.V2026_12_14)]
     [InlineData(ParsingConfVersion.V2026_11_30)]
     public void Validation_Works(ParsingConfVersion rawValue)
     {
@@ -8974,7 +9205,8 @@ public class ParsingConfVersionTest : TestBase
 
     [Theory]
     [InlineData(ParsingConfVersion.Latest)]
-    [InlineData(ParsingConfVersion.V2026_12_01)]
+    [InlineData(ParsingConfVersion.V2026_12_15)]
+    [InlineData(ParsingConfVersion.V2026_12_14)]
     [InlineData(ParsingConfVersion.V2026_11_30)]
     public void SerializationRoundtrip_Works(ParsingConfVersion rawValue)
     {

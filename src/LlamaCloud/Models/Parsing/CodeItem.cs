@@ -59,6 +59,21 @@ public sealed record class CodeItem : JsonModel
     }
 
     /// <summary>
+    /// Agentic Max: a short generated description of the Mermaid diagram this code
+    /// block holds, when no image item surrounds it. Model-written, not printed on
+    /// the page; absent when not generated
+    /// </summary>
+    public string? Description
+    {
+        get
+        {
+            this._rawData.Freeze();
+            return this._rawData.GetNullableClass<string>("description");
+        }
+        init { this._rawData.Set("description", value); }
+    }
+
+    /// <summary>
     /// Programming language identifier
     /// </summary>
     public string? Language
@@ -103,6 +118,7 @@ public sealed record class CodeItem : JsonModel
         {
             item.Validate();
         }
+        _ = this.Description;
         _ = this.Language;
         this.Type?.Validate();
     }

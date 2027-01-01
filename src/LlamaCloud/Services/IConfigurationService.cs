@@ -75,6 +75,9 @@ public interface IConfigurationService
 
     /// <summary>
     /// Delete a product configuration.
+    ///
+    /// <para>Returns 409 and deletes nothing while the configuration is in use; the
+    /// response lists what uses it.</para>
     /// </summary>
     Task Delete(
         ConfigurationDeleteParams parameters,
